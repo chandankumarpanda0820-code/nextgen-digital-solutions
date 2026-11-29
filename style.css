@@ -6868,3 +6868,1114 @@ a.ng-footer-contact-link:hover {
 /* ==================================================
    END: NEXTGEN EDITORIAL FAQ CSS
 ================================================== */
+
+/* ==================================================
+   START: NEXTGEN INDUSTRIES VISUAL CAROUSEL
+================================================== */
+
+.industry-carousel-section {
+  width: 100%;
+  padding: 85px 5% 75px;
+  background: #0b1220;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.industry-carousel-container {
+  max-width: 1350px;
+  margin: auto;
+}
+
+/* HEADING */
+
+.industry-carousel-heading {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.industry-overline {
+  color: #60a5fa;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.industry-carousel-heading h2 {
+  margin: 13px 0 9px;
+  color: #ffffff;
+  font-size: clamp(34px, 4vw, 48px);
+  line-height: 1.15;
+  font-weight: 850;
+  letter-spacing: -1.8px;
+}
+
+.industry-carousel-heading h2 span {
+  color: #1682ff;
+}
+
+.industry-carousel-heading p {
+  color: #aab6c8;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* CAROUSEL */
+
+.industry-carousel {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.industry-carousel-track {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 0.75fr 1.35fr 0.75fr;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+}
+
+/* SLIDES */
+
+.industry-slide {
+  position: relative;
+  height: 285px;
+  min-width: 0;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #17243a;
+}
+
+.industry-slide img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.industry-slide-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(4, 10, 22, 0.9) 0%,
+    rgba(4, 10, 22, 0.05) 80%
+  );
+}
+
+.active-slide {
+  height: 380px;
+  border: 1px solid rgba(96, 165, 250, 0.55);
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.3);
+  z-index: 2;
+}
+
+.side-slide {
+  height: 285px;
+  opacity: 0.75;
+  transform: scale(0.94);
+}
+
+.industry-side-caption {
+  position: absolute;
+  left: 18px;
+  right: 12px;
+  bottom: 20px;
+  z-index: 2;
+  color: #ffffff;
+}
+
+.industry-side-caption i {
+  display: block;
+  font-size: 23px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.industry-side-caption h3 {
+  font-size: 15px;
+  line-height: 1.3;
+  font-weight: 800;
+  margin: 0;
+  color: #ffffff;
+}
+
+/* FEATURED CONTENT */
+
+.industry-featured-content {
+  position: absolute;
+  left: 30px;
+  right: 30px;
+  bottom: 28px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.industry-featured-number {
+  display: inline-block;
+  color: #bfdbfe;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 13px;
+}
+
+.industry-featured-icon {
+  color: #ffffff;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.industry-featured-content h3 {
+  color: #ffffff;
+  font-size: clamp(23px, 2.5vw, 32px);
+  line-height: 1.2;
+  font-weight: 850;
+  margin: 0 0 9px;
+}
+
+.industry-featured-content p {
+  max-width: 430px;
+  color: #e2e8f0;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0 0 17px;
+}
+
+/* EXPLORE BUTTON */
+
+.industry-contact-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding: 11px 17px;
+  border: none;
+  border-radius: 6px;
+  background: #0879f9;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+  pointer-events: auto;
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.industry-contact-btn:hover {
+  background: #16a34a;
+  transform: translateY(-2px);
+}
+
+/* IMAGE CLICK AREA */
+
+.industry-image-click {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.industry-featured-content {
+  z-index: 3;
+}
+
+.industry-contact-btn {
+  position: relative;
+  z-index: 4;
+}
+
+/* ARROWS */
+
+.industry-arrow {
+  position: absolute;
+  z-index: 5;
+  top: 50%;
+  width: 39px;
+  height: 39px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #dbeafe;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #0879f9;
+  font-size: 15px;
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.industry-arrow:hover {
+  background: #0879f9;
+  color: #ffffff;
+}
+
+.industry-prev {
+  left: -19px;
+}
+
+.industry-next {
+  right: -19px;
+}
+
+/* PAGINATION */
+
+.industry-carousel-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 26px;
+}
+
+.industry-pagination {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.industry-pagination button {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: none;
+  border-radius: 50px;
+  background: #64748b;
+  cursor: pointer;
+  transition:
+    width 0.25s ease,
+    background 0.25s ease;
+}
+
+.industry-pagination button.active {
+  width: 23px;
+  background: #1682ff;
+}
+
+.industry-counter {
+  color: #94a3b8;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* ==================================================
+   INDUSTRY DETAILS POPUP
+================================================== */
+
+.industry-details-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 18px;
+  background: rgba(5, 12, 25, 0.78);
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 0.25s ease,
+    visibility 0.25s ease;
+}
+
+.industry-details-modal.active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.industry-details-box {
+  position: relative;
+  width: 100%;
+  max-width: 760px;
+  max-height: 85vh;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: auto;
+  transform: translateY(15px);
+  transition: transform 0.3s ease;
+}
+
+.industry-details-modal.active .industry-details-box {
+  transform: translateY(0);
+}
+
+/* CLOSE BUTTON */
+
+.industry-details-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 5;
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #111827;
+  font-size: 13px;
+  cursor: pointer;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.industry-details-close:hover {
+  background: #0879f9;
+  color: #ffffff;
+}
+
+/* POPUP IMAGE */
+
+.industry-details-image {
+  position: relative;
+  min-height: 420px;
+  background: #0f172a;
+}
+
+.industry-details-image img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+}
+
+.industry-details-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.55), transparent 65%);
+}
+
+.industry-details-image > span {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* POPUP CONTENT */
+
+.industry-details-content {
+  padding: 42px 30px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.details-small-label {
+  color: #0879f9;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.industry-details-content h2 {
+  margin: 13px 0;
+  font-size: 28px;
+  line-height: 1.2;
+  color: #111827;
+  font-weight: 850;
+}
+
+.industry-details-content > p {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+.industry-details-content h4 {
+  color: #111827;
+  font-size: 10px;
+  letter-spacing: 1.3px;
+  margin-bottom: 12px;
+}
+
+.industry-details-content ul {
+  width: 100%;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 22px;
+}
+
+.industry-details-content li {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #edf0f4;
+  color: #475569;
+  font-size: 11px;
+}
+
+.industry-details-content li i {
+  color: #16a34a;
+}
+
+/* CONTACT BUTTON */
+
+.details-contact-button {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 15px;
+  background: #0879f9;
+  color: #ffffff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 750;
+  transition: background 0.2s ease;
+}
+
+.details-contact-button:hover {
+  background: #16a34a;
+  color: #ffffff;
+}
+
+.industry-details-footer {
+  margin-top: 17px;
+  color: #94a3b8;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* ==================================================
+   TABLET RESPONSIVE
+================================================== */
+
+@media (max-width: 850px) {
+  .industry-carousel-section {
+    padding: 70px 35px;
+  }
+
+  .industry-carousel-track {
+    grid-template-columns: 0.55fr 1.5fr 0.55fr;
+    gap: 9px;
+  }
+
+  .side-slide {
+    height: 240px;
+  }
+
+  .active-slide {
+    height: 330px;
+  }
+
+  .industry-side-caption {
+    left: 12px;
+    bottom: 16px;
+  }
+
+  .industry-side-caption h3 {
+    font-size: 12px;
+  }
+
+  .industry-featured-content {
+    left: 20px;
+    right: 20px;
+    bottom: 22px;
+  }
+
+  .industry-prev {
+    left: -20px;
+  }
+
+  .industry-next {
+    right: -20px;
+  }
+}
+
+/* ==================================================
+   MOBILE RESPONSIVE
+================================================== */
+
+@media (max-width: 600px) {
+  .industry-carousel-section {
+    padding: 60px 18px;
+  }
+
+  .industry-carousel-heading {
+    margin-bottom: 28px;
+  }
+
+  .industry-carousel-heading h2 {
+    font-size: 34px;
+  }
+
+  .industry-carousel-heading p {
+    font-size: 12px;
+  }
+
+  .industry-carousel-track {
+    display: block;
+  }
+
+  .industry-slide {
+    display: none;
+  }
+
+  .industry-slide.active-slide {
+    display: block;
+    height: 340px;
+    width: 100%;
+  }
+
+  .industry-featured-content {
+    left: 20px;
+    right: 20px;
+    bottom: 22px;
+  }
+
+  .industry-featured-content h3 {
+    font-size: 25px;
+  }
+
+  .industry-featured-content p {
+    font-size: 11px;
+  }
+
+  .industry-arrow {
+    width: 34px;
+    height: 34px;
+    top: 50%;
+  }
+
+  .industry-prev {
+    left: -12px;
+  }
+
+  .industry-next {
+    right: -12px;
+  }
+
+  .industry-carousel-footer {
+    margin-top: 20px;
+  }
+
+  /* MOBILE POPUP */
+
+  .industry-details-modal {
+    padding: 12px;
+  }
+
+  .industry-details-box {
+    max-width: 430px;
+    max-height: 85vh;
+    max-height: 85dvh;
+    grid-template-columns: 1fr;
+  }
+
+  .industry-details-image {
+    height: 175px;
+    min-height: 175px;
+  }
+
+  .industry-details-image img {
+    height: 175px;
+  }
+
+  .industry-details-content {
+    padding: 25px 20px;
+  }
+
+  .industry-details-content h2 {
+    font-size: 24px;
+  }
+
+  .industry-details-content > p {
+    font-size: 11px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .industry-details-box {
+    max-width: 100%;
+  }
+
+  .industry-details-image {
+    height: 155px;
+    min-height: 155px;
+  }
+
+  .industry-details-image img {
+    height: 155px;
+  }
+
+  .industry-details-content {
+    padding: 22px 16px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .industry-slide,
+  .industry-contact-btn,
+  .industry-arrow,
+  .industry-pagination button,
+  .industry-details-modal,
+  .industry-details-box {
+    transition: none;
+  }
+}
+
+/* ==================================================
+   END: NEXTGEN INDUSTRIES VISUAL CAROUSEL
+================================================== */
+
+/* =====================================================
+   NEXTGEN DIGITAL SOLUTIONS
+   OUR TECHNOLOGY STACK
+   Interactive Tabs | Navy Blue Theme
+===================================================== */
+
+/* SECTION */
+
+.tech-stack-section {
+  position: relative;
+  overflow: hidden;
+  padding: 100px 6%;
+  background:
+    radial-gradient(
+      circle at 85% 10%,
+      rgba(8, 121, 249, 0.15),
+      transparent 32%
+    ),
+    linear-gradient(135deg, #081323, #0d1b30 55%, #081323);
+  color: #ffffff;
+}
+
+.tech-stack-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* HEADING */
+
+.tech-stack-heading {
+  max-width: 720px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.tech-eyebrow {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #50a5ff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.tech-stack-heading h2 {
+  margin: 0 0 16px;
+  color: #ffffff;
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.tech-stack-heading h2 span {
+  color: #1685ff;
+}
+
+.tech-stack-heading p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #a9b8cb;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* MAIN LAYOUT */
+
+.tech-stack-layout {
+  display: grid;
+  grid-template-columns: 270px minmax(0, 1fr);
+  gap: 25px;
+  align-items: stretch;
+}
+
+/* LEFT CATEGORY PANEL */
+
+.tech-category-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.tech-tab {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  width: 100%;
+  padding: 17px 15px;
+
+  border: 1px solid transparent;
+  border-radius: 11px;
+
+  background: transparent;
+  color: #aebdd0;
+
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tech-tab > i:first-child {
+  color: #68adff;
+  font-size: 19px;
+}
+
+.tech-tab span {
+  flex: 1;
+}
+
+.tech-tab > i:last-child {
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.tech-tab:hover,
+.tech-tab.active {
+  color: #ffffff;
+
+  background: linear-gradient(
+    100deg,
+    rgba(8, 121, 249, 0.25),
+    rgba(8, 121, 249, 0.07)
+  );
+
+  border-color: rgba(55, 151, 255, 0.35);
+}
+
+.tech-tab.active {
+  box-shadow: inset 3px 0 #1685ff;
+}
+
+.tech-tab.active > i:last-child,
+.tech-tab:hover > i:last-child {
+  opacity: 1;
+  color: #4da3ff;
+}
+
+/* RIGHT CONTENT PANEL */
+
+.tech-content-panel {
+  min-width: 0;
+  padding: 32px;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.045);
+  backdrop-filter: blur(14px);
+}
+
+.tech-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.tech-panel-label {
+  color: #56a7ff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.tech-panel-heading h3 {
+  margin: 9px 0 0;
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 750;
+}
+
+.tech-panel-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+
+  width: 52px;
+  height: 52px;
+
+  border-radius: 14px;
+  background: rgba(8, 121, 249, 0.15);
+
+  color: #58aaff;
+  font-size: 23px;
+}
+
+.tech-panel-description {
+  max-width: 620px;
+  margin: 17px 0 27px;
+
+  color: #a9b8cb;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* TECHNOLOGY GRID */
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* TECHNOLOGY CARD */
+
+.tech-card {
+  min-width: 0;
+  min-height: 145px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+
+  padding: 20px 10px;
+
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.035);
+
+  text-align: center;
+
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    background 0.35s ease,
+    box-shadow 0.35s ease;
+
+  animation: techCardReveal 0.45s ease both;
+}
+
+.tech-card:hover {
+  transform: translateY(-7px);
+
+  border-color: rgba(35, 143, 255, 0.6);
+
+  background: rgba(8, 121, 249, 0.11);
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* ORIGINAL TECHNOLOGY LOGOS */
+
+.tech-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 55px;
+}
+
+.tech-card-icon i {
+  font-size: 48px;
+  line-height: 1;
+
+  transition: transform 0.35s ease;
+}
+
+.tech-card:hover .tech-card-icon i {
+  transform: scale(1.15);
+}
+
+/* MONOCHROME LOGO VISIBILITY ON DARK BACKGROUND */
+
+.tech-card-icon .devicon-github-original,
+.tech-card-icon .devicon-express-original {
+  filter: brightness(0) invert(1);
+}
+
+.tech-card-name {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: 0.2px;
+}
+
+/* CARD ANIMATION */
+
+@keyframes techCardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* BOTTOM TAGLINE */
+
+.tech-stack-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  margin-top: 35px;
+
+  color: #c1d0e2;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.tech-stack-bottom i {
+  color: #50a5ff;
+  font-size: 18px;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 850px) {
+  .tech-stack-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .tech-category-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tech-content-panel {
+    padding: 25px;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 520px) {
+  .tech-stack-section {
+    padding: 70px 16px;
+  }
+
+  .tech-stack-heading {
+    margin-bottom: 35px;
+  }
+
+  .tech-category-tabs {
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .tech-tab {
+    padding: 14px 10px;
+    font-size: 13px;
+  }
+
+  .tech-content-panel {
+    padding: 20px 14px;
+  }
+
+  .tech-panel-heading h3 {
+    font-size: 20px;
+  }
+
+  .tech-panel-icon {
+    width: 43px;
+    height: 43px;
+    font-size: 19px;
+  }
+
+  .tech-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .tech-card {
+    min-height: 125px;
+    padding: 15px 7px;
+  }
+
+  .tech-card-icon {
+    min-height: 45px;
+  }
+
+  .tech-card-icon i {
+    font-size: 40px;
+  }
+
+  .tech-card-name {
+    font-size: 12px;
+  }
+
+  .tech-stack-bottom {
+    font-size: 11px;
+    line-height: 1.6;
+  }
+}
+
+/* END: OUR TECHNOLOGY STACK */
+
+
+/* ==========================================
+   NAVBAR SECTION SCROLL ALIGNMENT
+========================================== */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+section[id] {
+  scroll-margin-top: 100px;
+}
+
+@media (max-width: 1199px) {
+
+  html {
+    scroll-padding-top: 85px;
+  }
+
+  section[id] {
+    scroll-margin-top: 85px;
+  }
+
+}
+

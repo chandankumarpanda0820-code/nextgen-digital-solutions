@@ -2,8 +2,8 @@
 /* =====================================================
    NEXTGEN DIGITAL SOLUTIONS
    NEW GENERATION NAVBAR SYSTEM
+   FIXED ACTIVE LINK + SCROLL ALIGNMENT
 ===================================================== */
-
 
 /* ==================== NAVBAR JS START ==================== */
 
@@ -19,7 +19,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
   if (!header || !navbar || !toggler) return;
 
-
   /* BOOTSTRAP COLLAPSE */
 
   if (typeof bootstrap === "undefined") {
@@ -32,7 +31,6 @@ document.addEventListener("DOMContentLoaded", function () {
       toggle: false
     });
 
-
   /* BREAKPOINT */
 
   const mobileQuery = window.matchMedia(
@@ -40,7 +38,6 @@ document.addEventListener("DOMContentLoaded", function () {
   );
 
   const isMobile = () => mobileQuery.matches;
-
 
   /* COLLECT SECTIONS */
 
@@ -58,6 +55,7 @@ document.addEventListener("DOMContentLoaded", function () {
     })
     .filter(Boolean);
 
+  if (!sections.length) return;
 
   /* ACTIVE NAVIGATION */
 
@@ -80,6 +78,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
+  /* HEADER HEIGHT */
+
+  function getHeaderHeight() {
+    return header.getBoundingClientRect().height;
+  }
 
   /* HEADER SHADOW */
 
@@ -92,21 +95,21 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
-
-  /* UPDATE CURRENT SECTION */
+  /* CURRENT SECTION DETECTION */
 
   function updateActiveSection() {
 
-    if (!sections.length) return;
-
-    const offset =
-      window.scrollY + header.offsetHeight + 110;
+    const activationPoint =
+      getHeaderHeight() + 45;
 
     let currentSection = sections[0];
 
     sections.forEach(section => {
 
-      if (section.offsetTop <= offset) {
+      const sectionTop =
+        section.getBoundingClientRect().top;
+
+      if (sectionTop <= activationPoint) {
         currentSection = section;
       }
 
@@ -118,6 +121,24 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
+  /* PRECISE SECTION SCROLL */
+
+  function scrollToSection(section) {
+
+    const headerHeight = getHeaderHeight();
+
+    const targetPosition =
+      section.getBoundingClientRect().top +
+      window.scrollY -
+      headerHeight -
+      12;
+
+    window.scrollTo({
+      top: Math.max(0, targetPosition),
+      behavior: "smooth"
+    });
+
+  }
 
   /* OPTIMIZED SCROLL */
 
@@ -140,7 +161,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }, { passive: true });
 
-
   /* CLOSE MOBILE MENU */
 
   function closeMenu() {
@@ -150,10 +170,12 @@ document.addEventListener("DOMContentLoaded", function () {
       navbar.classList.contains("show")
     ) {
       mobileMenu.hide();
+      return true;
     }
 
-  }
+    return false;
 
+  }
 
   /* NAVIGATION CLICK */
 
@@ -172,14 +194,47 @@ document.addEventListener("DOMContentLoaded", function () {
         return;
       }
 
+      event.preventDefault();
+
       setActiveLink(section.id);
 
-      closeMenu();
+      /* Close mobile menu before scrolling */
+
+      const menuWasOpen = closeMenu();
+
+      if (menuWasOpen) {
+
+        navbar.addEventListener(
+          "hidden.bs.collapse",
+          function handleMenuClosed() {
+
+            navbar.removeEventListener(
+              "hidden.bs.collapse",
+              handleMenuClosed
+            );
+
+            scrollToSection(section);
+
+          }
+        );
+
+      } else {
+
+        scrollToSection(section);
+
+      }
+
+      /* Update URL hash */
+
+      history.replaceState(
+        null,
+        "",
+        "#" + section.id
+      );
 
     });
 
   });
-
 
   /* OUTSIDE CLICK */
 
@@ -198,7 +253,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
   });
 
-
   /* ESCAPE KEY */
 
   document.addEventListener("keydown", function (event) {
@@ -208,7 +262,6 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
   });
-
 
   /* OPEN EVENT */
 
@@ -226,7 +279,6 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   );
 
-
   /* CLOSE EVENT */
 
   navbar.addEventListener(
@@ -243,7 +295,6 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   );
 
-
   /* RESPONSIVE RESIZE */
 
   function handleResize() {
@@ -252,22 +303,33 @@ document.addEventListener("DOMContentLoaded", function () {
       mobileMenu.hide();
     }
 
+    updateActiveSection();
+
   }
 
   window.addEventListener("resize", handleResize, {
     passive: true
   });
 
-
   /* INITIAL STATE */
 
   updateHeader();
-  updateActiveSection();
-
 
   /* PAGE LOAD */
 
   window.addEventListener("load", function () {
+
+    if (window.location.hash) {
+
+      const target = document.querySelector(
+        window.location.hash
+      );
+
+      if (target && sections.includes(target)) {
+        scrollToSection(target);
+      }
+
+    }
 
     updateHeader();
     updateActiveSection();
@@ -275,7 +337,6 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
 });
-
 
 /* ==================== NAVBAR JS END ==================== */
 
@@ -311,7 +372,6 @@ document.addEventListener("DOMContentLoaded", function () {
     { limit: 99, text: "ALMOST READY..." }
   ];
 
-
   // PROGRESS ANIMATION
 
   const progressTimer = setInterval(function () {
@@ -333,7 +393,6 @@ document.addEventListener("DOMContentLoaded", function () {
     updateProgress(progress);
 
   }, 45);
-
 
   // UPDATE PROGRESS
 
@@ -359,7 +418,6 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
   }
-
 
   // FINISH WHEN BOTH CONDITIONS ARE MET
 
@@ -401,7 +459,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
-
   // PAGE LOAD COMPLETE
 
   if (!pageLoaded) {
@@ -419,7 +476,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
-
   // SAFETY FALLBACK: 10 SECONDS
 
   setTimeout(function () {
@@ -434,7 +490,6 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 /* ==================== PRELOADER JS END ==================== */
-
 
 /* =====================================================
    START: NEXTGEN HOME SECTION ANIMATIONS
@@ -483,7 +538,6 @@ document.addEventListener("DOMContentLoaded", () => {
 /* =====================================================
    END: NEXTGEN HOME SECTION ANIMATIONS
 ===================================================== */
-
 
 /* =====================================================
    START: NEXTGEN EXPERIMENTAL ABOUT ANIMATIONS
@@ -567,7 +621,6 @@ document.addEventListener("DOMContentLoaded", function () {
    END: NEXTGEN EXPERIMENTAL ABOUT ANIMATIONS
 ===================================================== */
 
-
 /* =====================================================
    START: NEXTGEN SIGNATURE FOUNDER ANIMATION
 ===================================================== */
@@ -635,7 +688,6 @@ document.addEventListener("DOMContentLoaded", function () {
    END: NEXTGEN SIGNATURE FOUNDER ANIMATION
 ===================================================== */
 
-
 /* =====================================================
    START: NEXTGEN SERVICES REVEAL
 ===================================================== */
@@ -699,7 +751,6 @@ document.addEventListener("DOMContentLoaded", function () {
 /* =====================================================
    END: NEXTGEN SERVICES REVEAL
 ===================================================== */
-
 
 /* =====================================================
    START: NEXTGEN PROJECTS REVEAL
@@ -766,7 +817,6 @@ document.addEventListener("DOMContentLoaded", function () {
    END: NEXTGEN PROJECTS REVEAL
 ===================================================== */
 
-
 /* =====================================================
    START: NEXTGEN CATALOGUE JAVASCRIPT
 ===================================================== */
@@ -823,7 +873,6 @@ document.addEventListener("DOMContentLoaded", function () {
    END: NEXTGEN CATALOGUE JAVASCRIPT
 ===================================================== */
 
-
 /* =====================================================
    START: NEXTGEN GET IN TOUCH JAVASCRIPT
 ===================================================== */
@@ -879,7 +928,6 @@ document.addEventListener("DOMContentLoaded", function () {
    END: NEXTGEN GET IN TOUCH JAVASCRIPT
 ===================================================== */
 
-
 /* =====================================================
    START: NEXTGEN FOOTER JAVASCRIPT
 ===================================================== */
@@ -927,7 +975,6 @@ document.addEventListener("DOMContentLoaded", function () {
 /* =====================================================
    END: NEXTGEN FOOTER JAVASCRIPT
 ===================================================== */
-
 
 /* =====================================================
    START: NEXTGEN SCROLL PROGRESS JAVASCRIPT
@@ -977,7 +1024,6 @@ document.addEventListener("DOMContentLoaded", function () {
 /* =====================================================
    END: NEXTGEN SCROLL PROGRESS JAVASCRIPT
 ===================================================== */
-
 
 /* =========================================
    NEXTGEN — FULL WEBSITE SEARCH ENGINE
@@ -1405,7 +1451,6 @@ document.addEventListener("DOMContentLoaded", function () {
 })();
 
 
-
 /* ==========================================
    START: NEXTGEN WHY CHOOSE US JAVASCRIPT
 ========================================== */
@@ -1476,7 +1521,6 @@ document.addEventListener("DOMContentLoaded", function () {
 /* ==========================================
    END: NEXTGEN WHY CHOOSE US JAVASCRIPT
 ========================================== */
-
 
 
 /* ==================================================
@@ -1600,7 +1644,6 @@ document.addEventListener("DOMContentLoaded", function () {
 ================================================== */
 
 
-
 /* ==================================================
    START: NEXTGEN EDITORIAL FAQ JAVASCRIPT
 ================================================== */
@@ -1657,3 +1700,873 @@ document.addEventListener("DOMContentLoaded", function () {
 /* ==================================================
    END: NEXTGEN EDITORIAL FAQ JAVASCRIPT
 ================================================== */
+
+
+/* ==================================================
+   START: NEXTGEN INDUSTRIES CAROUSEL & POPUP
+================================================== */
+
+(() => {
+
+  function initializeIndustries() {
+
+    /* ==========================================
+       INDUSTRY DATA
+    ========================================== */
+
+    const industries = [
+      {
+        title: "E-Commerce & Retail",
+        description:
+          "Build powerful online stores and digital retail platforms that help businesses showcase products, connect with customers and grow their online sales.",
+
+        image:
+          "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1400&auto=format&fit=crop",
+
+        icon: "bi-cart3",
+
+        services: [
+          "E-Commerce Website Development",
+          "Online Shopping Platforms",
+          "Product Catalogues",
+          "Payment Integration",
+          "Digital Branding"
+        ]
+      },
+
+      {
+        title: "Education & Training",
+        description:
+          "Create modern educational experiences with professional websites, online learning platforms and digital student management solutions.",
+
+        image:
+          "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1400&auto=format&fit=crop",
+
+        icon: "bi-mortarboard",
+
+        services: [
+          "School & College Websites",
+          "Coaching Institute Websites",
+          "Learning Management Systems",
+          "Student Portals",
+          "Online Course Platforms"
+        ]
+      },
+
+      {
+        title: "Real Estate",
+        description:
+          "Showcase properties, residential projects and real estate services through professional digital platforms designed to attract potential buyers.",
+
+        image:
+          "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1400&auto=format&fit=crop",
+
+        icon: "bi-buildings",
+
+        services: [
+          "Real Estate Websites",
+          "Property Listing Platforms",
+          "Project Showcases",
+          "Property Enquiry Systems",
+          "Business Branding"
+        ]
+      },
+
+      {
+        title: "Healthcare",
+        description:
+          "Help healthcare providers build a strong digital presence with accessible and professional websites for patients and visitors.",
+
+        image:
+          "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1400&auto=format&fit=crop",
+
+        icon: "bi-heart-pulse",
+
+        services: [
+          "Hospital & Clinic Websites",
+          "Doctor Profile Pages",
+          "Healthcare Information Portals",
+          "Appointment Enquiry Systems",
+          "Healthcare Branding"
+        ]
+      },
+
+      {
+        title: "Food & Hospitality",
+        description:
+          "Create memorable online experiences for restaurants, cafes, hotels and hospitality businesses with modern digital platforms.",
+
+        image:
+          "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400&auto=format&fit=crop",
+
+        icon: "bi-cup-hot",
+
+        services: [
+          "Restaurant Websites",
+          "Digital Food Menus",
+          "Food Ordering Platforms",
+          "Hotel Websites",
+          "Online Enquiry Systems"
+        ]
+      },
+
+      {
+        title: "Corporate & Business",
+        description:
+          "Establish a professional business identity with modern company websites, digital portfolios and custom web solutions.",
+
+        image:
+          "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1400&auto=format&fit=crop",
+
+        icon: "bi-briefcase",
+
+        services: [
+          "Corporate Websites",
+          "Company Profile Websites",
+          "Business Portfolios",
+          "Custom Web Solutions",
+          "IT Consultancy"
+        ]
+      },
+
+      {
+        title: "Marketing & Media",
+        description:
+          "Grow brand visibility through creative digital marketing, visual identity, social media and engaging digital communication.",
+
+        image:
+          "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1400&auto=format&fit=crop",
+
+        icon: "bi-megaphone",
+
+        services: [
+          "Digital Marketing",
+          "Social Media Management",
+          "Graphic Designing",
+          "Brand Identity",
+          "Creative Campaigns"
+        ]
+      },
+
+      {
+        title: "Manufacturing & Industrial",
+        description:
+          "Bring industrial businesses online with professional websites, product showcases and digital platforms for manufacturers and suppliers.",
+
+        image:
+          "https://images.unsplash.com/photo-1567789884554-0b844b597180?w=1400&auto=format&fit=crop",
+
+        icon: "bi-gear-wide-connected",
+
+        services: [
+          "Industrial Websites",
+          "Manufacturer Profiles",
+          "Product Catalogues",
+          "Supplier Platforms",
+          "Corporate Branding"
+        ]
+      }
+    ];
+
+
+    /* ==========================================
+       ELEMENTS
+    ========================================== */
+
+    const previousSlide =
+      document.getElementById("industryPrevious");
+
+    const nextSlide =
+      document.getElementById("industryNext");
+
+    const activeImage =
+      document.getElementById("industryActiveImage");
+
+    const activeTitle =
+      document.getElementById("industryActiveTitle");
+
+    const activeDescription =
+      document.getElementById("industryActiveDescription");
+
+    const activeNumber =
+      document.getElementById("industryActiveNumber");
+
+    const activeIcon =
+      document.getElementById("industryActiveIcon");
+
+    const counter =
+      document.getElementById("industryCounter");
+
+    const pagination =
+      document.getElementById("industryPagination");
+
+    const previousButton =
+      document.getElementById("industryPrev");
+
+    const nextButton =
+      document.getElementById("industryNextButton");
+
+    const detailsButton =
+      document.getElementById("industryDetailsButton");
+
+    const imageClick =
+      document.getElementById("industryImageClick");
+
+
+    /* POPUP ELEMENTS */
+
+    const modal =
+      document.getElementById("industryDetailsModal");
+
+    const modalClose =
+      document.getElementById("industryDetailsClose");
+
+    const modalImage =
+      document.getElementById("detailsIndustryImage");
+
+    const modalNumber =
+      document.getElementById("detailsIndustryNumber");
+
+    const modalTitle =
+      document.getElementById("detailsIndustryTitle");
+
+    const modalDescription =
+      document.getElementById("detailsIndustryDescription");
+
+    const modalServices =
+      document.getElementById("detailsIndustryServices");
+
+
+    /* CHECK REQUIRED ELEMENTS */
+
+    if (
+      !previousSlide ||
+      !nextSlide ||
+      !activeImage ||
+      !previousButton ||
+      !nextButton ||
+      !pagination ||
+      !modal ||
+      !modalClose
+    ) {
+      return;
+    }
+
+
+    /* ==========================================
+       CAROUSEL STATE
+    ========================================== */
+
+    let currentIndex = 0;
+    let previousFocus = null;
+
+    function getIndex(index) {
+      return (index + industries.length) % industries.length;
+    }
+
+
+    /* ==========================================
+       SIDE PREVIEW
+    ========================================== */
+
+    function updatePreview(element, industry) {
+
+      const image = document.createElement("img");
+      image.src = industry.image;
+      image.alt = industry.title;
+
+      const shade = document.createElement("div");
+      shade.className = "industry-slide-shade";
+
+      const caption = document.createElement("div");
+      caption.className = "industry-side-caption";
+
+      const icon = document.createElement("i");
+      icon.className = `bi ${industry.icon}`;
+
+      const title = document.createElement("h3");
+      title.textContent = industry.title;
+
+      caption.append(icon, title);
+
+      element.replaceChildren(image, shade, caption);
+    }
+
+
+    /* ==========================================
+       RENDER CAROUSEL
+    ========================================== */
+
+    function renderCarousel() {
+
+      const current = industries[currentIndex];
+
+      const previousIndustry =
+        industries[getIndex(currentIndex - 1)];
+
+      const nextIndustry =
+        industries[getIndex(currentIndex + 1)];
+
+
+      activeImage.src = current.image;
+      activeImage.alt = current.title;
+
+      activeTitle.textContent = current.title;
+
+      activeDescription.textContent =
+        current.description;
+
+      activeNumber.textContent =
+        `${String(currentIndex + 1).padStart(2, "0")} / 08`;
+
+      activeIcon.innerHTML =
+        `<i class="bi ${current.icon}"></i>`;
+
+
+      updatePreview(previousSlide, previousIndustry);
+      updatePreview(nextSlide, nextIndustry);
+
+
+      counter.textContent =
+        `${String(currentIndex + 1).padStart(2, "0")} — 08`;
+
+
+      pagination.querySelectorAll("button").forEach(
+        (dot, index) => {
+
+          dot.classList.toggle(
+            "active",
+            index === currentIndex
+          );
+
+          dot.setAttribute(
+            "aria-current",
+            index === currentIndex ? "true" : "false"
+          );
+
+        }
+      );
+
+    }
+
+
+    /* ==========================================
+       CHANGE INDUSTRY
+    ========================================== */
+
+    function changeIndustry(direction) {
+
+      currentIndex = getIndex(
+        currentIndex + direction
+      );
+
+      renderCarousel();
+
+    }
+
+
+    previousButton.addEventListener("click", () => {
+      changeIndustry(-1);
+    });
+
+    nextButton.addEventListener("click", () => {
+      changeIndustry(1);
+    });
+
+
+    /* PAGINATION CLICK */
+
+    pagination.querySelectorAll("button").forEach(
+      (dot) => {
+
+        dot.addEventListener("click", () => {
+
+          currentIndex = getIndex(
+            Number(dot.dataset.index)
+          );
+
+          renderCarousel();
+
+        });
+
+      }
+    );
+
+
+    /* ==========================================
+       OPEN DETAILS POPUP
+    ========================================== */
+
+    function openIndustryDetails() {
+
+      const industry = industries[currentIndex];
+
+      previousFocus = document.activeElement;
+
+      modalImage.src = industry.image;
+      modalImage.alt = industry.title;
+
+      modalNumber.textContent =
+        `${String(currentIndex + 1).padStart(2, "0")} / 08`;
+
+      modalTitle.textContent = industry.title;
+
+      modalDescription.textContent =
+        industry.description;
+
+
+      /* SERVICES LIST */
+
+      modalServices.replaceChildren();
+
+      industry.services.forEach((service) => {
+
+        const li = document.createElement("li");
+
+        const icon = document.createElement("i");
+
+        icon.className = "bi bi-check-circle-fill";
+
+        li.append(
+          icon,
+          document.createTextNode(service)
+        );
+
+        modalServices.appendChild(li);
+
+      });
+
+
+      /* SHOW POPUP */
+
+      modal.classList.add("active");
+
+      modal.setAttribute(
+        "aria-hidden",
+        "false"
+      );
+
+      document.body.style.overflow = "hidden";
+
+      modalClose.focus();
+
+    }
+
+
+    /* ==========================================
+       CLOSE DETAILS POPUP
+    ========================================== */
+
+    function closeIndustryDetails() {
+
+      modal.classList.remove("active");
+
+      modal.setAttribute(
+        "aria-hidden",
+        "true"
+      );
+
+      document.body.style.overflow = "";
+
+      if (previousFocus) {
+        previousFocus.focus();
+      }
+
+    }
+
+
+    /* IMAGE CLICK */
+
+    activeImage.addEventListener(
+      "click",
+      openIndustryDetails
+    );
+
+    imageClick.addEventListener(
+      "click",
+      openIndustryDetails
+    );
+
+
+    /* EXPLORE DETAILS BUTTON */
+
+    if (detailsButton) {
+
+      detailsButton.addEventListener(
+        "click",
+        openIndustryDetails
+      );
+
+    }
+
+
+    /* CLOSE BUTTON */
+
+    modalClose.addEventListener(
+      "click",
+      closeIndustryDetails
+    );
+
+
+    /* CLICK OUTSIDE POPUP */
+
+    modal.addEventListener("click", (event) => {
+
+      if (event.target === modal) {
+        closeIndustryDetails();
+      }
+
+    });
+
+
+    /* ESCAPE KEY */
+
+    document.addEventListener("keydown", (event) => {
+
+      if (
+        event.key === "Escape" &&
+        modal.classList.contains("active")
+      ) {
+        closeIndustryDetails();
+      }
+
+    });
+
+
+    /* ==========================================
+       KEYBOARD CAROUSEL NAVIGATION
+    ========================================== */
+
+    const carouselSection =
+      document.getElementById("industries");
+
+    carouselSection.addEventListener("keydown", (event) => {
+
+      if (
+        event.target.closest("button") &&
+        (event.key === "ArrowLeft" || event.key === "ArrowRight")
+      ) {
+
+        event.preventDefault();
+
+        if (event.key === "ArrowLeft") {
+          changeIndustry(-1);
+        }
+
+        if (event.key === "ArrowRight") {
+          changeIndustry(1);
+        }
+
+      }
+
+    });
+
+
+    /* INITIAL RENDER */
+
+    renderCarousel();
+
+  }
+
+
+  /* ==========================================
+     DOM INITIALIZATION
+  ========================================== */
+
+  if (document.readyState === "loading") {
+
+    document.addEventListener(
+      "DOMContentLoaded",
+      initializeIndustries
+    );
+
+  } else {
+
+    initializeIndustries();
+
+  }
+
+})();
+
+/* ==================================================
+   END: NEXTGEN INDUSTRIES CAROUSEL & POPUP
+================================================== */
+
+
+/* =====================================================
+   NEXTGEN DIGITAL SOLUTIONS
+   OUR TECHNOLOGY STACK
+   Interactive Tabs JavaScript
+===================================================== */
+
+function initTechnologyStack() {
+
+  const section = document.querySelector("#tech-stack");
+
+  if (!section || section.dataset.initialized === "true") {
+    return;
+  }
+
+  section.dataset.initialized = "true";
+
+  /* TECHNOLOGY DATA */
+
+  const techData = {
+
+    /* FRONTEND */
+
+    frontend: {
+      title: "Frontend Development",
+
+      description:
+        "We create responsive, interactive and user-friendly interfaces using modern frontend technologies.",
+
+      technologies: [
+        {
+          name: "HTML5",
+          icon: "devicon-html5-plain colored"
+        },
+        {
+          name: "CSS3",
+          icon: "devicon-css3-plain colored"
+        },
+        {
+          name: "JavaScript",
+          icon: "devicon-javascript-plain colored"
+        },
+        {
+          name: "React.js",
+          icon: "devicon-react-original colored"
+        },
+        {
+          name: "Bootstrap",
+          icon: "devicon-bootstrap-plain colored"
+        },
+        {
+          name: "Tailwind CSS",
+          icon: "devicon-tailwindcss-original colored"
+        }
+      ]
+    },
+
+    /* BACKEND */
+
+    backend: {
+      title: "Backend Development",
+
+      description:
+        "We develop secure, scalable and efficient server-side applications, business logic and APIs.",
+
+      technologies: [
+        {
+          name: "Node.js",
+          icon: "devicon-nodejs-plain colored"
+        },
+        {
+          name: "Express.js",
+          icon: "devicon-express-original"
+        },
+        {
+          name: "PHP",
+          icon: "devicon-php-plain colored"
+        },
+        {
+          name: "Python",
+          icon: "devicon-python-plain colored"
+        },
+        {
+          name: "Java",
+          icon: "devicon-java-plain colored"
+        },
+        {
+          name: "REST API",
+          icon: "bi bi-braces"
+        }
+      ]
+    },
+
+    /* DATABASE */
+
+    database: {
+      title: "Database Management",
+
+      description:
+        "We manage application data using reliable database technologies for performance, security and scalability.",
+
+      technologies: [
+        {
+          name: "MongoDB",
+          icon: "devicon-mongodb-plain colored"
+        },
+        {
+          name: "MySQL",
+          icon: "devicon-mysql-plain colored"
+        },
+        {
+          name: "PostgreSQL",
+          icon: "devicon-postgresql-plain colored"
+        },
+        {
+          name: "Firebase",
+          icon: "devicon-firebase-plain colored"
+        },
+        {
+          name: "SQLite",
+          icon: "devicon-sqlite-plain colored"
+        },
+        {
+          name: "Redis",
+          icon: "devicon-redis-plain colored"
+        }
+      ]
+    },
+
+    /* TOOLS & OTHERS */
+
+    tools: {
+      title: "Tools & Others",
+
+      description:
+        "We use professional development, design, version control and deployment tools to deliver quality projects.",
+
+      technologies: [
+        {
+          name: "Git",
+          icon: "devicon-git-plain colored"
+        },
+        {
+          name: "GitHub",
+          icon: "devicon-github-original"
+        },
+        {
+          name: "VS Code",
+          icon: "devicon-vscode-plain colored"
+        },
+        {
+          name: "Figma",
+          icon: "devicon-figma-plain colored"
+        },
+        {
+          name: "Docker",
+          icon: "devicon-docker-plain colored"
+        },
+        {
+          name: "Postman",
+          icon: "devicon-postman-plain colored"
+        }
+      ]
+    }
+
+  };
+
+  /* SELECT HTML ELEMENTS */
+
+  const tabs = section.querySelectorAll(".tech-tab");
+
+  const title = section.querySelector(
+    "#tech-category-title"
+  );
+
+  const description = section.querySelector(
+    "#tech-category-description"
+  );
+
+  const grid = section.querySelector(
+    "#tech-grid"
+  );
+
+  /* RENDER TECHNOLOGY CARDS */
+
+  function renderTechnology(category) {
+
+    const data = techData[category];
+
+    if (!data || !grid || !title || !description) {
+      return;
+    }
+
+    /* ACTIVE TAB */
+
+    tabs.forEach(tab => {
+
+      const isActive =
+        tab.dataset.category === category;
+
+      tab.classList.toggle("active", isActive);
+
+      tab.setAttribute(
+        "aria-pressed",
+        String(isActive)
+      );
+
+    });
+
+    /* UPDATE HEADING */
+
+    title.textContent = data.title;
+
+    description.textContent = data.description;
+
+    /* UPDATE TECHNOLOGY CARDS */
+
+    grid.innerHTML = data.technologies.map(
+      (tech, index) => {
+
+        return `
+          <div
+            class="tech-card"
+            style="animation-delay: ${index * 0.06}s"
+          >
+
+            <div class="tech-card-icon">
+              <i class="${tech.icon}" aria-hidden="true"></i>
+            </div>
+
+            <div class="tech-card-name">
+              ${tech.name}
+            </div>
+
+          </div>
+        `;
+
+      }
+    ).join("");
+
+  }
+
+  /* TAB CLICK EVENTS */
+
+  tabs.forEach(tab => {
+
+    tab.addEventListener("click", () => {
+
+      const category = tab.dataset.category;
+
+      renderTechnology(category);
+
+    });
+
+  });
+
+  /* DEFAULT CATEGORY */
+
+  renderTechnology("frontend");
+
+}
+
+/* INITIALIZATION */
+
+if (document.readyState === "loading") {
+
+  document.addEventListener(
+    "DOMContentLoaded",
+    initTechnologyStack
+  );
+
+} else {
+
+  initTechnologyStack();
+
+}
+
+/* END: OUR TECHNOLOGY STACK */

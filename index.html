@@ -213,8 +213,8 @@
 
         <div class="collapse navbar-collapse" id="mainNavbar">
 
-          <ul class="navbar-nav mx-auto ng-nav">
 
+          <ul class="navbar-nav mx-auto ng-nav">
 
             <li class="nav-item">
               <a class="nav-link active" href="#home">Home</a>
@@ -234,6 +234,14 @@
 
             <li class="nav-item">
               <a class="nav-link" href="#services">Services</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#industries">Industries We Serve</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#tech-stack">Technology Stack</a>
             </li>
 
             <li class="nav-item">
@@ -257,6 +265,7 @@
             </li>
 
           </ul>
+
 
           <!-- NAVIGATION END -->
 
@@ -779,6 +788,128 @@
   <!-- =====================================================
      END: NEXTGEN FOUNDER — SIGNATURE EXPERIENCE
 ===================================================== -->
+
+
+  <!-- Add inside <head> -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+  <!-- ==================================================
+     START: OUR TECHNOLOGY STACK
+================================================== -->
+
+  <section class="tech-stack-section" id="tech-stack">
+
+    <div class="tech-stack-container">
+
+      <!-- SECTION HEADING -->
+      <div class="tech-stack-heading">
+        <span class="tech-eyebrow">OUR TECHNOLOGY</span>
+
+        <h2>
+          Our Technology <span>Stack</span>
+        </h2>
+
+        <p>
+          We use modern technologies and powerful development
+          tools to build innovative, scalable and high-performance
+          digital solutions.
+        </p>
+      </div>
+
+      <!-- MAIN CONTENT -->
+      <div class="tech-stack-layout">
+
+        <!-- LEFT CATEGORY TABS -->
+        <div class="tech-category-tabs">
+
+          <button class="tech-tab active" type="button" data-category="frontend" aria-pressed="true">
+
+            <i class="bi bi-code-slash"></i>
+            <span>Frontend</span>
+            <i class="bi bi-arrow-right"></i>
+
+          </button>
+
+          <button class="tech-tab" type="button" data-category="backend" aria-pressed="false">
+
+            <i class="bi bi-server"></i>
+            <span>Backend</span>
+            <i class="bi bi-arrow-right"></i>
+
+          </button>
+
+          <button class="tech-tab" type="button" data-category="database" aria-pressed="false">
+
+            <i class="bi bi-database"></i>
+            <span>Database</span>
+            <i class="bi bi-arrow-right"></i>
+
+          </button>
+
+          <button class="tech-tab" type="button" data-category="tools" aria-pressed="false">
+
+            <i class="bi bi-tools"></i>
+            <span>Tools & Others</span>
+            <i class="bi bi-arrow-right"></i>
+
+          </button>
+
+        </div>
+
+        <!-- RIGHT TECHNOLOGY PANEL -->
+        <div class="tech-content-panel">
+
+          <div class="tech-panel-heading">
+
+            <div>
+              <span class="tech-panel-label">
+                TECHNOLOGIES WE USE
+              </span>
+
+              <h3 id="tech-category-title">
+                Frontend Development
+              </h3>
+            </div>
+
+            <div class="tech-panel-icon">
+              <i class="bi bi-code-square"></i>
+            </div>
+
+          </div>
+
+          <p class="tech-panel-description" id="tech-category-description">
+
+            We create responsive, interactive and user-friendly
+            interfaces using modern frontend technologies.
+
+          </p>
+
+          <!-- TECHNOLOGY CARDS WILL LOAD HERE -->
+          <div class="tech-grid" id="tech-grid"></div>
+
+        </div>
+
+      </div>
+
+      <!-- BOTTOM TAGLINE -->
+      <div class="tech-stack-bottom">
+
+        <i class="bi bi-lightning-charge-fill"></i>
+
+        <span>
+          Right Technology. Right Solution. Better Results.
+        </span>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ==================================================
+     END: OUR TECHNOLOGY STACK
+================================================== -->
+
 
 
   <!-- =====================================================
@@ -1861,6 +1992,226 @@
 ===================================================== -->
 
 
+
+  <!-- ==================================================
+     START: NEXTGEN INDUSTRIES WE SERVE
+================================================== -->
+
+  <section class="industry-carousel-section" id="industries">
+
+    <div class="industry-carousel-container">
+
+      <!-- SECTION HEADING -->
+      <div class="industry-carousel-heading">
+        <span class="industry-overline">
+          OUR INDUSTRY EXPERTISE
+        </span>
+
+        <h2>
+          Industries <span>We Serve</span>
+        </h2>
+
+        <p>
+          Digital solutions crafted for diverse industries
+          and business needs.
+        </p>
+      </div>
+
+      <!-- CAROUSEL -->
+      <div class="industry-carousel">
+
+        <button class="industry-arrow industry-prev" id="industryPrev" aria-label="Previous industry">
+          <i class="bi bi-chevron-left"></i>
+        </button>
+
+        <div class="industry-carousel-track">
+
+          <!-- PREVIOUS IMAGE -->
+          <article class="industry-slide side-slide" id="industryPrevious">
+          </article>
+
+          <!-- ACTIVE IMAGE -->
+          <article class="industry-slide active-slide" id="industryActive">
+
+            <img id="industryActiveImage" src="" alt="Industry showcase" tabindex="0" role="button"
+              aria-label="View industry details">
+
+            <div class="industry-slide-shade"></div>
+
+            <div class="industry-featured-content">
+
+              <span class="industry-featured-number" id="industryActiveNumber">
+                01 / 08
+              </span>
+
+              <div class="industry-featured-icon" id="industryActiveIcon">
+                <i class="bi bi-cart3"></i>
+              </div>
+
+              <h3 id="industryActiveTitle">
+                E-Commerce & Retail
+              </h3>
+
+              <p id="industryActiveDescription">
+                Build powerful online stores and digital retail platforms.
+              </p>
+
+              <button class="industry-contact-btn" id="industryDetailsButton" type="button">
+                Explore Details
+                <i class="bi bi-arrow-up-right"></i>
+              </button>
+
+            </div>
+
+            <button class="industry-image-click" id="industryImageClick" type="button"
+              aria-label="Open industry details">
+            </button>
+
+          </article>
+
+          <!-- NEXT IMAGE -->
+          <article class="industry-slide side-slide" id="industryNext">
+          </article>
+
+        </div>
+
+        <button class="industry-arrow industry-next" id="industryNextButton" aria-label="Next industry">
+          <i class="bi bi-chevron-right"></i>
+        </button>
+
+      </div>
+
+      <!-- CAROUSEL FOOTER -->
+      <div class="industry-carousel-footer">
+
+        <div class="industry-pagination" id="industryPagination">
+
+          <button class="active" data-index="0" aria-label="Industry 1"></button>
+          <button data-index="1" aria-label="Industry 2"></button>
+          <button data-index="2" aria-label="Industry 3"></button>
+          <button data-index="3" aria-label="Industry 4"></button>
+          <button data-index="4" aria-label="Industry 5"></button>
+          <button data-index="5" aria-label="Industry 6"></button>
+          <button data-index="6" aria-label="Industry 7"></button>
+          <button data-index="7" aria-label="Industry 8"></button>
+
+        </div>
+
+        <span class="industry-counter" id="industryCounter">
+          01 — 08
+        </span>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ==================================================
+     INDUSTRY DETAILS POPUP
+================================================== -->
+
+  <div class="industry-details-modal" id="industryDetailsModal" aria-hidden="true">
+
+    <div class="industry-details-box" role="dialog" aria-modal="true" aria-labelledby="detailsIndustryTitle">
+
+      <!-- CLOSE BUTTON -->
+      <button type="button" class="industry-details-close" id="industryDetailsClose" aria-label="Close popup">
+
+        <i class="bi bi-x-lg"></i>
+
+      </button>
+
+      <!-- POPUP IMAGE -->
+      <div class="industry-details-image">
+
+        <img id="detailsIndustryImage" src="" alt="Industry image">
+
+        <div class="industry-details-image-overlay"></div>
+
+        <span id="detailsIndustryNumber">
+          01 / 08
+        </span>
+
+      </div>
+
+      <!-- POPUP DETAILS -->
+      <div class="industry-details-content">
+
+        <span class="details-small-label">
+          INDUSTRY OVERVIEW
+        </span>
+
+        <h2 id="detailsIndustryTitle">
+          E-Commerce & Retail
+        </h2>
+
+        <p id="detailsIndustryDescription"></p>
+
+        <h4>OUR DIGITAL SOLUTIONS</h4>
+
+        <ul id="detailsIndustryServices"></ul>
+
+        <a class="details-contact-button" id="detailsContactButton"
+          href="https://docs.google.com/forms/d/e/1FAIpQLSfsRbX1Iihn8zd1axw14-dt2F0qeviMpRTspT46f6vhUB4D2g/viewform?pli=1"
+          target="_blank" rel="noopener noreferrer">
+
+          Contact Us About This Industry
+
+          <i class="bi bi-arrow-up-right"></i>
+
+        </a>
+
+        <span class="industry-details-footer">
+          LET'S CREATE SOMETHING MEANINGFUL.
+        </span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ==================================================
+     END: NEXTGEN INDUSTRIES WE SERVE
+================================================== -->
+
+
+  <!-- =====================================================
+     START: NEXTGEN FLOATING CONTACT
+===================================================== -->
+
+  <div class="ng-floating-contact" aria-label="Quick contact options">
+
+    <!-- WHATSAPP -->
+    <a href="https://wa.me/918984240820" class="ng-float-btn ng-float-whatsapp" target="_blank"
+      rel="noopener noreferrer" aria-label="Chat with NextGen on WhatsApp" title="WhatsApp">
+      <i class="bi bi-whatsapp"></i>
+      <span class="ng-float-tooltip">Chat on WhatsApp</span>
+    </a>
+
+    <!-- INSTAGRAM -->
+    <a href="https://www.instagram.com/nextgendigitalsolutions.sbp/" class="ng-float-btn ng-float-instagram"
+      target="_blank" rel="noopener noreferrer" aria-label="Visit NextGen Instagram" title="Instagram">
+      <i class="bi bi-instagram"></i>
+      <span class="ng-float-tooltip">Follow on Instagram</span>
+    </a>
+
+    <!-- CALL -->
+    <a href="tel:+918984240820" class="ng-float-btn ng-float-call" aria-label="Call NextGen Digital Solutions"
+      title="Call us">
+      <i class="bi bi-telephone-fill"></i>
+      <span class="ng-float-tooltip">Call +91 89842 40820</span>
+    </a>
+
+  </div>
+
+  <!-- =====================================================
+     END: NEXTGEN FLOATING CONTACT
+===================================================== -->
+
+
   <!-- NEXTGEN PREMIUM CATALOGUE START -->
   <section class="ng-catalogue-v2" id="catalogue">
 
@@ -2843,38 +3194,8 @@
 
 
 
-  <!-- =====================================================
-     START: NEXTGEN FLOATING CONTACT
-===================================================== -->
 
-  <div class="ng-floating-contact" aria-label="Quick contact options">
 
-    <!-- WHATSAPP -->
-    <a href="https://wa.me/918984240820" class="ng-float-btn ng-float-whatsapp" target="_blank"
-      rel="noopener noreferrer" aria-label="Chat with NextGen on WhatsApp" title="WhatsApp">
-      <i class="bi bi-whatsapp"></i>
-      <span class="ng-float-tooltip">Chat on WhatsApp</span>
-    </a>
-
-    <!-- INSTAGRAM -->
-    <a href="https://www.instagram.com/nextgendigitalsolutions.sbp/" class="ng-float-btn ng-float-instagram"
-      target="_blank" rel="noopener noreferrer" aria-label="Visit NextGen Instagram" title="Instagram">
-      <i class="bi bi-instagram"></i>
-      <span class="ng-float-tooltip">Follow on Instagram</span>
-    </a>
-
-    <!-- CALL -->
-    <a href="tel:+918984240820" class="ng-float-btn ng-float-call" aria-label="Call NextGen Digital Solutions"
-      title="Call us">
-      <i class="bi bi-telephone-fill"></i>
-      <span class="ng-float-tooltip">Call +91 89842 40820</span>
-    </a>
-
-  </div>
-
-  <!-- =====================================================
-     END: NEXTGEN FLOATING CONTACT
-===================================================== -->
 
   <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
