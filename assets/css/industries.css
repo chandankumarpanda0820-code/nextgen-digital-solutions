@@ -1,0 +1,539 @@
+/* =========================================================
+   NEXTGEN DIGITAL SOLUTIONS
+   INDUSTRIES WE SERVE — UNIQUE DESIGN
+   File: assets/css/industries.css
+========================================================= */
+
+.ng-industries {
+  position: relative;
+  isolation: isolate;
+  padding: 110px 0;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 5% 15%, rgba(21, 94, 239, 0.06), transparent 28%),
+    radial-gradient(
+      circle at 95% 85%,
+      rgba(21, 94, 239, 0.05),
+      transparent 28%
+    ),
+    #ffffff;
+}
+
+.ng-industries::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.3;
+  pointer-events: none;
+  background-image: radial-gradient(#a9c8fa 0.8px, transparent 0.8px);
+  background-size: 25px 25px;
+  mask-image: linear-gradient(90deg, black, transparent 65%);
+}
+
+/* =========================================================
+   1. SECTION HEADER
+========================================================= */
+
+.ng-industries-header {
+  max-width: 750px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.ng-industries-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  color: #155eef;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.ng-industries-label span {
+  width: 25px;
+  height: 2px;
+  background: #155eef;
+  border-radius: 5px;
+}
+
+.ng-industries-title {
+  margin: 0 0 17px;
+  color: #102c55;
+  font-size: clamp(33px, 4vw, 49px);
+  font-weight: 900;
+  line-height: 1.18;
+  letter-spacing: -1.8px;
+}
+
+.ng-industries-title span {
+  display: block;
+  color: #155eef;
+}
+
+.ng-industries-description {
+  max-width: 590px;
+  margin: 0 auto;
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* =========================================================
+   2. INDUSTRIES GRID
+========================================================= */
+
+.ng-industries-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* =========================================================
+   3. INDUSTRY CARD
+========================================================= */
+
+.ng-industry-card {
+  --industry-accent: #155eef;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  min-width: 0;
+  min-height: 305px;
+  padding: 28px;
+
+  overflow: hidden;
+  isolation: isolate;
+
+  border: 1px solid #e5edfa;
+  border-radius: 18px;
+
+  color: inherit;
+  background: linear-gradient(145deg, #ffffff, #f9fbff);
+
+  box-shadow: 0 7px 25px rgba(18, 59, 120, 0.035);
+
+  text-decoration: none;
+
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+/* Top gradient border */
+
+.ng-industry-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+
+  background: linear-gradient(90deg, #155eef, #66a5ff, transparent);
+
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+/* Background decorative circle */
+
+.ng-industry-card::after {
+  content: "";
+  position: absolute;
+  top: -75px;
+  right: -75px;
+  z-index: -1;
+
+  width: 180px;
+  height: 180px;
+
+  border: 1px solid rgba(21, 94, 239, 0.08);
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 0 22px rgba(21, 94, 239, 0.025),
+    0 0 0 45px rgba(21, 94, 239, 0.018);
+
+  transition: transform 0.5s ease;
+}
+
+.ng-industry-card:hover {
+  transform: translateY(-9px);
+  border-color: #afcbfa;
+  box-shadow: 0 22px 45px rgba(18, 59, 120, 0.11);
+}
+
+.ng-industry-card:hover::before {
+  transform: scaleX(1);
+}
+
+.ng-industry-card:hover::after {
+  transform: scale(1.25);
+}
+
+/* =========================================================
+   4. PREMIUM ICON DESIGN
+========================================================= */
+
+.ng-industry-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 66px;
+  height: 66px;
+  margin-bottom: 27px;
+
+  border: 1px solid rgba(21, 94, 239, 0.13);
+  border-radius: 19px;
+
+  color: #ffffff;
+
+  background: linear-gradient(145deg, #347df5, #155eef 60%, #123b78);
+
+  box-shadow:
+    0 9px 22px rgba(21, 94, 239, 0.23),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+
+  transition:
+    transform 0.35s ease,
+    border-radius 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+/* Icon inner glow */
+
+.ng-industry-icon::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 14px;
+
+  pointer-events: none;
+}
+
+.ng-industry-icon i {
+  position: relative;
+  z-index: 1;
+  font-size: 29px;
+  line-height: 1;
+  transition: transform 0.35s ease;
+}
+
+.ng-industry-card:hover .ng-industry-icon {
+  transform: translateY(-4px) rotate(-5deg);
+  border-radius: 22px;
+  box-shadow:
+    0 14px 30px rgba(21, 94, 239, 0.3),
+    0 0 25px rgba(21, 94, 239, 0.12);
+}
+
+.ng-industry-card:hover .ng-industry-icon i {
+  transform: scale(1.13) rotate(5deg);
+}
+
+/* =========================================================
+   5. INDUSTRY NUMBER
+========================================================= */
+
+.ng-industry-number {
+  position: absolute;
+  top: 31px;
+  right: 28px;
+
+  color: #dce8fa;
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: -1px;
+
+  transition: color 0.3s ease;
+}
+
+.ng-industry-card:hover .ng-industry-number {
+  color: #a6c7ff;
+}
+
+/* =========================================================
+   6. CARD CONTENT
+========================================================= */
+
+.ng-industry-card h3 {
+  position: relative;
+  z-index: 1;
+
+  margin: 0 0 12px;
+
+  color: #172b4d;
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: -0.4px;
+
+  transition: color 0.3s ease;
+}
+
+.ng-industry-card:hover h3 {
+  color: #155eef;
+}
+
+.ng-industry-card p {
+  position: relative;
+  z-index: 1;
+
+  max-width: 330px;
+  margin: 0 0 23px;
+
+  color: #718096;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+/* =========================================================
+   7. EXPLORE INDUSTRY LINK
+========================================================= */
+
+.ng-industry-link {
+  position: relative;
+  z-index: 1;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-top: auto;
+
+  color: #155eef;
+  font-size: 10px;
+  font-weight: 900;
+
+  transition: color 0.25s ease;
+}
+
+.ng-industry-link i {
+  font-size: 13px;
+  transition: transform 0.25s ease;
+}
+
+.ng-industry-card:hover .ng-industry-link {
+  color: #123b78;
+}
+
+.ng-industry-card:hover .ng-industry-link i {
+  transform: translate(4px, -4px);
+}
+
+/* =========================================================
+   8. INDUSTRIES BOTTOM CTA
+========================================================= */
+
+.ng-industries-bottom {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+
+  margin-top: 55px;
+  padding: 33px 38px;
+
+  overflow: hidden;
+  border-radius: 17px;
+
+  background:
+    radial-gradient(circle at 90% 0%, rgba(93, 157, 255, 0.4), transparent 35%),
+    linear-gradient(110deg, #102c55, #155eef);
+
+  box-shadow: 0 18px 40px rgba(18, 59, 120, 0.15);
+}
+
+.ng-industries-bottom > div {
+  position: relative;
+  z-index: 1;
+}
+
+.ng-industries-bottom > div > span {
+  display: block;
+  margin-bottom: 9px;
+
+  color: #bbd5ff;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 1.7px;
+}
+
+.ng-industries-bottom h3 {
+  max-width: 520px;
+  margin: 0;
+
+  color: #ffffff;
+  font-size: clamp(19px, 2.4vw, 25px);
+  font-weight: 900;
+  line-height: 1.4;
+}
+
+/* CTA button */
+
+.ng-industries-btn {
+  position: relative;
+  z-index: 1;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+
+  min-height: 49px;
+  flex-shrink: 0;
+  padding: 0 21px;
+
+  border: 1px solid #ffffff;
+  border-radius: 9px;
+
+  color: #123b78;
+  background: #ffffff;
+
+  font-size: 10px;
+  font-weight: 900;
+  text-decoration: none;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.ng-industries-btn:hover {
+  color: #ffffff;
+  background: transparent;
+  transform: translateY(-3px);
+}
+
+/* =========================================================
+   9. TABLET RESPONSIVE
+========================================================= */
+
+@media (max-width: 991.98px) {
+  .ng-industries {
+    padding: 85px 0;
+  }
+
+  .ng-industries-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+  }
+
+  .ng-industry-card {
+    min-height: 290px;
+    padding: 24px;
+  }
+
+  .ng-industries-bottom {
+    padding: 28px;
+  }
+}
+
+/* =========================================================
+   10. MOBILE RESPONSIVE
+========================================================= */
+
+@media (max-width: 575.98px) {
+  .ng-industries {
+    padding: 65px 0;
+  }
+
+  .ng-industries-header {
+    margin-bottom: 37px;
+  }
+
+  .ng-industries-label {
+    font-size: 9px;
+  }
+
+  .ng-industries-title {
+    font-size: clamp(30px, 8vw, 37px);
+    letter-spacing: -1.3px;
+  }
+
+  .ng-industries-description {
+    font-size: 11px;
+  }
+
+  .ng-industries-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .ng-industry-card {
+    min-height: 270px;
+    padding: 24px;
+    border-radius: 15px;
+  }
+
+  .ng-industry-icon {
+    width: 58px;
+    height: 58px;
+    margin-bottom: 23px;
+    border-radius: 16px;
+  }
+
+  .ng-industry-icon i {
+    font-size: 25px;
+  }
+
+  .ng-industry-number {
+    top: 27px;
+    right: 24px;
+    font-size: 22px;
+  }
+
+  .ng-industry-card h3 {
+    font-size: 16px;
+  }
+
+  .ng-industry-card p {
+    font-size: 11px;
+  }
+
+  .ng-industries-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 21px;
+
+    margin-top: 35px;
+    padding: 26px 22px;
+  }
+
+  .ng-industries-bottom h3 {
+    font-size: 20px;
+  }
+
+  .ng-industries-btn {
+    min-height: 46px;
+    padding: 0 17px;
+    font-size: 9px;
+  }
+}
+
+/* =========================================================
+   11. REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .ng-industries *,
+  .ng-industries *::before,
+  .ng-industries *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,1286 @@
+
+/* =========================================================
+   NEXTGEN DIGITAL SOLUTIONS
+   HERO SECTION STYLES
+   File: assets/css/hero.css
+
+   DESIGN:
+   - Premium White & Blue Theme
+   - Dashboard Visual
+   - Floating Information Cards
+   - Smooth Animations
+   - Fully Responsive Layout
+========================================================= */
+
+
+/* =========================================================
+   1. HERO SECTION VARIABLES
+========================================================= */
+
+:root {
+  --ng-hero-primary: #155EEF;
+  --ng-hero-primary-dark: #123B78;
+  --ng-hero-text: #172B4D;
+  --ng-hero-muted: #64748B;
+  --ng-hero-white: #FFFFFF;
+  --ng-hero-light: #EFF6FF;
+  --ng-hero-border: #E5EFFF;
+}
+
+
+/* =========================================================
+   2. MAIN HERO SECTION
+========================================================= */
+
+.ng-hero {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: 680px;
+  padding: 85px 0 95px;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 85% 45%,
+      rgba(21, 94, 239, 0.09),
+      transparent 32%
+    ),
+    linear-gradient(
+      135deg,
+      #FFFFFF 0%,
+      #F8FBFF 55%,
+      #EFF6FF 100%
+    );
+}
+
+
+/* Subtle background decoration */
+
+.ng-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 52%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.45;
+
+  background-image:
+    linear-gradient(rgba(21, 94, 239, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(21, 94, 239, 0.045) 1px, transparent 1px);
+
+  background-size: 42px 42px;
+
+  mask-image: linear-gradient(
+    to left,
+    black,
+    transparent
+  );
+}
+
+
+/* Main layout */
+
+.ng-hero-wrapper {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  align-items: center;
+  gap: 55px;
+}
+
+
+/* =========================================================
+   3. LEFT SIDE CONTENT
+========================================================= */
+
+.ng-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 590px;
+  animation: ngHeroContentEnter 0.75s ease both;
+}
+
+
+/* Eyebrow */
+
+.ng-hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+  padding: 10px 16px;
+  border: 1px solid rgba(21, 94, 239, 0.18);
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.85);
+
+  color: var(--ng-hero-primary-dark);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+
+/* Status indicator */
+
+.ng-hero-status {
+  position: relative;
+  width: 9px;
+  height: 9px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #16A34A;
+}
+
+.ng-hero-status::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border: 1px solid rgba(22, 163, 74, 0.5);
+  border-radius: 50%;
+  animation: ngStatusPulse 2s ease-out infinite;
+}
+
+
+/* Main heading */
+
+.ng-hero-title {
+  max-width: 650px;
+  margin: 0 0 23px;
+
+  color: var(--ng-hero-text);
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(43px, 5vw, 66px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -2.8px;
+}
+
+.ng-hero-title span {
+  display: inline;
+  color: var(--ng-hero-primary);
+}
+
+
+/* Description */
+
+.ng-hero-description {
+  max-width: 520px;
+  margin: 0;
+
+  color: var(--ng-hero-muted);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.85;
+}
+
+
+/* =========================================================
+   4. HERO BUTTONS
+========================================================= */
+
+.ng-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+
+.ng-hero-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+
+  min-height: 53px;
+  padding: 0 24px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+
+/* Primary button */
+
+.ng-hero-btn-primary {
+  color: var(--ng-hero-white);
+  background: var(--ng-hero-primary);
+  box-shadow: 0 8px 20px rgba(21, 94, 239, 0.18);
+}
+
+.ng-hero-btn-primary:hover {
+  color: var(--ng-hero-white);
+  background: var(--ng-hero-primary-dark);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(21, 94, 239, 0.24);
+}
+
+
+/* Secondary button */
+
+.ng-hero-btn-secondary {
+  color: var(--ng-hero-primary-dark);
+  background: rgba(255, 255, 255, 0.8);
+  border-color: #D7E5FA;
+}
+
+.ng-hero-btn-secondary:hover {
+  color: var(--ng-hero-primary);
+  background: var(--ng-hero-light);
+  border-color: var(--ng-hero-primary);
+  transform: translateY(-3px);
+}
+
+
+/* =========================================================
+   5. HERO HIGHLIGHTS
+========================================================= */
+
+.ng-hero-highlights {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 26px;
+  margin-top: 42px;
+}
+
+
+.ng-hero-highlight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+
+.ng-hero-highlight-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+
+  border: 1px solid var(--ng-hero-border);
+  border-radius: 11px;
+
+  color: var(--ng-hero-primary);
+  background: var(--ng-hero-white);
+
+  font-size: 19px;
+}
+
+
+.ng-hero-highlight h3 {
+  margin: 0 0 4px;
+  color: var(--ng-hero-text);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+
+.ng-hero-highlight p {
+  margin: 0;
+  color: var(--ng-hero-muted);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   6. RIGHT SIDE VISUAL
+========================================================= */
+
+.ng-hero-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 0;
+  min-height: 520px;
+  perspective: 1200px;
+}
+
+
+/* Background orbs */
+
+.ng-hero-orb {
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(2px);
+}
+
+
+.ng-hero-orb-one {
+  top: 4%;
+  right: 4%;
+  width: 290px;
+  height: 290px;
+
+  background: radial-gradient(
+    circle,
+    rgba(21, 94, 239, 0.18),
+    rgba(21, 94, 239, 0.02) 70%
+  );
+}
+
+
+.ng-hero-orb-two {
+  bottom: 2%;
+  left: 5%;
+  width: 220px;
+  height: 220px;
+
+  background: radial-gradient(
+    circle,
+    rgba(59, 130, 246, 0.14),
+    transparent 70%
+  );
+}
+
+
+/* =========================================================
+   7. MAIN DASHBOARD
+========================================================= */
+
+.ng-dashboard {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 570px;
+
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 17px;
+
+  background: rgba(255, 255, 255, 0.92);
+
+  box-shadow:
+    0 25px 70px rgba(18, 59, 120, 0.13),
+    0 5px 20px rgba(21, 94, 239, 0.06);
+
+  animation: ngDashboardFloat 6s ease-in-out infinite;
+  transform-style: preserve-3d;
+}
+
+
+/* Dashboard header */
+
+.ng-dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  min-height: 58px;
+  padding: 0 19px;
+
+  border-bottom: 1px solid var(--ng-hero-border);
+  background: #FFFFFF;
+}
+
+
+.ng-dashboard-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: var(--ng-hero-text);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+
+.ng-dashboard-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 29px;
+  height: 29px;
+
+  border-radius: 8px;
+  color: #FFFFFF;
+  background: var(--ng-hero-primary);
+}
+
+
+.ng-dashboard-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+
+.ng-dashboard-controls span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #C7D8F0;
+}
+
+.ng-dashboard-controls span:first-child {
+  background: #F59E0B;
+}
+
+.ng-dashboard-controls span:nth-child(2) {
+  background: #22C55E;
+}
+
+.ng-dashboard-controls span:nth-child(3) {
+  background: #155EEF;
+}
+
+
+/* =========================================================
+   8. DASHBOARD BODY
+========================================================= */
+
+.ng-dashboard-body {
+  display: grid;
+  grid-template-columns: 54px minmax(0, 1fr);
+  min-height: 390px;
+  background: #F8FBFF;
+}
+
+
+/* Sidebar */
+
+.ng-dashboard-sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 19px;
+
+  padding: 21px 0;
+
+  border-right: 1px solid var(--ng-hero-border);
+  background: #FFFFFF;
+}
+
+
+.ng-sidebar-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+
+  border-radius: 8px;
+  color: #91A4C0;
+
+  font-size: 15px;
+  transition:
+    color 0.2s ease,
+    background 0.2s ease;
+}
+
+
+.ng-sidebar-item.active {
+  color: var(--ng-hero-primary);
+  background: var(--ng-hero-light);
+}
+
+
+/* Dashboard main content */
+
+.ng-dashboard-main {
+  min-width: 0;
+  padding: 20px 17px;
+}
+
+
+/* Welcome section */
+
+.ng-dashboard-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+
+.ng-dashboard-welcome span {
+  display: block;
+  color: #8A9AB2;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+
+.ng-dashboard-welcome h3 {
+  margin: 5px 0 0;
+  color: var(--ng-hero-text);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+
+.ng-dashboard-date {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 5px;
+
+  padding: 7px 9px;
+  border: 1px solid var(--ng-hero-border);
+  border-radius: 6px;
+
+  color: var(--ng-hero-muted) !important;
+  background: #FFFFFF;
+
+  font-size: 9px !important;
+  letter-spacing: 0 !important;
+}
+
+
+/* =========================================================
+   9. DASHBOARD CARDS
+========================================================= */
+
+.ng-dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+  margin-bottom: 15px;
+}
+
+
+.ng-dashboard-card {
+  padding: 13px;
+  border: 1px solid var(--ng-hero-border);
+  border-radius: 10px;
+  background: #FFFFFF;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+
+.ng-dashboard-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(21, 94, 239, 0.08);
+}
+
+
+.ng-dashboard-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 31px;
+  height: 31px;
+  margin-bottom: 11px;
+
+  border-radius: 8px;
+  color: var(--ng-hero-primary);
+  background: var(--ng-hero-light);
+
+  font-size: 15px;
+}
+
+
+.ng-dashboard-card p {
+  margin: 0 0 5px;
+  color: var(--ng-hero-muted);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+
+.ng-dashboard-card h4 {
+  margin: 0;
+  color: var(--ng-hero-text);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   10. ANALYTICS PANEL
+========================================================= */
+
+.ng-analytics-panel {
+  padding: 15px;
+  border: 1px solid var(--ng-hero-border);
+  border-radius: 11px;
+  background: #FFFFFF;
+}
+
+
+.ng-analytics-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+
+.ng-analytics-heading span {
+  color: #91A4C0;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+
+.ng-analytics-heading h4 {
+  margin: 5px 0 0;
+  color: var(--ng-hero-text);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+
+.ng-analytics-heading > i {
+  color: var(--ng-hero-muted);
+  font-size: 18px;
+}
+
+
+/* Chart */
+
+.ng-chart {
+  position: relative;
+  height: 125px;
+  overflow: hidden;
+}
+
+
+.ng-chart-grid {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+.ng-chart-grid span {
+  display: block;
+  width: 100%;
+  border-top: 1px dashed #E8EFF8;
+}
+
+
+.ng-chart-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+
+.ng-chart-line {
+  stroke-dasharray: 650;
+  stroke-dashoffset: 650;
+  animation: ngChartDraw 2s ease forwards 0.4s;
+}
+
+
+/* =========================================================
+   11. DASHBOARD BOTTOM
+========================================================= */
+
+.ng-dashboard-bottom {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-top: 15px;
+}
+
+
+.ng-dashboard-feature {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  color: var(--ng-hero-muted);
+  font-size: 9px;
+  font-weight: 700;
+}
+
+
+.ng-dashboard-feature i {
+  color: #16A34A;
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   12. FLOATING INFORMATION CARDS
+========================================================= */
+
+.ng-floating-card {
+  position: absolute;
+  z-index: 4;
+
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  padding: 13px 16px;
+
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.95);
+
+  box-shadow: 0 12px 30px rgba(18, 59, 120, 0.13);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+
+.ng-floating-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 37px;
+  height: 37px;
+  flex-shrink: 0;
+
+  border-radius: 9px;
+  color: #FFFFFF;
+  background: var(--ng-hero-primary);
+
+  font-size: 17px;
+}
+
+
+.ng-floating-card strong {
+  display: block;
+  color: var(--ng-hero-text);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+
+.ng-floating-card small {
+  display: block;
+  margin-top: 4px;
+  color: var(--ng-hero-muted);
+  font-size: 9px;
+  font-weight: 600;
+}
+
+
+/* Development card */
+
+.ng-floating-code {
+  top: 24%;
+  left: -35px;
+  animation: ngFloatingCardOne 5s ease-in-out infinite;
+}
+
+
+/* Growth card */
+
+.ng-floating-growth {
+  right: -24px;
+  bottom: 15%;
+  animation: ngFloatingCardTwo 5.5s ease-in-out infinite;
+}
+
+
+/* =========================================================
+   13. CIRCULAR DECORATIVE ELEMENT
+========================================================= */
+
+.ng-hero-circle-text {
+  position: absolute;
+  top: 5%;
+  right: 1%;
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+
+  width: 93px;
+  height: 93px;
+
+  border: 1px solid rgba(21, 94, 239, 0.2);
+  border-radius: 50%;
+
+  color: var(--ng-hero-primary);
+  background: #FFFFFF;
+
+  box-shadow: 0 10px 30px rgba(21, 94, 239, 0.1);
+
+  animation: ngCircleRotate 16s linear infinite;
+}
+
+
+.ng-hero-circle-text span {
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+
+.ng-hero-circle-text i {
+  font-size: 22px;
+}
+
+
+/* =========================================================
+   14. KEYFRAME ANIMATIONS
+========================================================= */
+
+@keyframes ngHeroContentEnter {
+
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+@keyframes ngDashboardFloat {
+
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-9px);
+  }
+
+}
+
+
+@keyframes ngFloatingCardOne {
+
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-11px);
+  }
+
+}
+
+
+@keyframes ngFloatingCardTwo {
+
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(10px);
+  }
+
+}
+
+
+@keyframes ngCircleRotate {
+
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+
+}
+
+
+@keyframes ngStatusPulse {
+
+  0% {
+    transform: scale(0.8);
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+
+}
+
+
+@keyframes ngChartDraw {
+
+  to {
+    stroke-dashoffset: 0;
+  }
+
+}
+
+
+/* =========================================================
+   15. TABLET RESPONSIVE
+========================================================= */
+
+@media (max-width: 991.98px) {
+
+  .ng-hero {
+    padding: 65px 0 75px;
+  }
+
+  .ng-hero-wrapper {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .ng-hero-content {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .ng-hero-title {
+    max-width: 680px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: clamp(42px, 7vw, 62px);
+  }
+
+  .ng-hero-description {
+    margin: 0 auto;
+  }
+
+  .ng-hero-actions,
+  .ng-hero-highlights {
+    justify-content: center;
+  }
+
+  .ng-hero-visual {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+    min-height: 490px;
+  }
+
+  .ng-dashboard {
+    max-width: 550px;
+  }
+
+  .ng-floating-code {
+    left: 0;
+  }
+
+  .ng-floating-growth {
+    right: 0;
+  }
+
+}
+
+
+/* =========================================================
+   16. MOBILE RESPONSIVE
+========================================================= */
+
+@media (max-width: 575.98px) {
+
+  .ng-hero {
+    padding: 48px 0 60px;
+  }
+
+  .ng-hero-wrapper {
+    gap: 42px;
+  }
+
+  .ng-hero-eyebrow {
+    margin-bottom: 19px;
+    padding: 8px 12px;
+    font-size: 9px;
+    letter-spacing: 0.8px;
+  }
+
+  .ng-hero-title {
+    margin-bottom: 17px;
+    font-size: clamp(34px, 9vw, 44px);
+    line-height: 1.15;
+    letter-spacing: -1.8px;
+  }
+
+  .ng-hero-description {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+
+  .ng-hero-actions {
+    gap: 10px;
+    margin-top: 24px;
+  }
+
+  .ng-hero-btn {
+    min-height: 48px;
+    padding: 0 16px;
+    font-size: 11px;
+  }
+
+  .ng-hero-highlights {
+    gap: 18px;
+    margin-top: 30px;
+  }
+
+  .ng-hero-highlight {
+    gap: 8px;
+    text-align: left;
+  }
+
+  .ng-hero-highlight-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 15px;
+  }
+
+  .ng-hero-highlight h3 {
+    font-size: 10px;
+  }
+
+  .ng-hero-highlight p {
+    font-size: 8px;
+  }
+
+  .ng-hero-visual {
+    min-height: 340px;
+  }
+
+  .ng-dashboard {
+    border-radius: 12px;
+  }
+
+  .ng-dashboard-header {
+    min-height: 47px;
+    padding: 0 11px;
+  }
+
+  .ng-dashboard-brand {
+    gap: 7px;
+    font-size: 10px;
+  }
+
+  .ng-dashboard-logo {
+    width: 24px;
+    height: 24px;
+  }
+
+  .ng-dashboard-body {
+    grid-template-columns: 37px minmax(0, 1fr);
+    min-height: 295px;
+  }
+
+  .ng-dashboard-sidebar {
+    gap: 15px;
+    padding: 15px 0;
+  }
+
+  .ng-sidebar-item {
+    width: 27px;
+    height: 27px;
+    font-size: 12px;
+  }
+
+  .ng-dashboard-main {
+    padding: 13px 10px;
+  }
+
+  .ng-dashboard-welcome {
+    margin-bottom: 13px;
+  }
+
+  .ng-dashboard-welcome span {
+    font-size: 7px;
+  }
+
+  .ng-dashboard-welcome h3 {
+    font-size: 14px;
+  }
+
+  .ng-dashboard-date {
+    padding: 5px 6px;
+    font-size: 7px !important;
+  }
+
+  .ng-dashboard-cards {
+    gap: 7px;
+    margin-bottom: 10px;
+  }
+
+  .ng-dashboard-card {
+    padding: 9px;
+    border-radius: 8px;
+  }
+
+  .ng-dashboard-card-icon {
+    width: 26px;
+    height: 26px;
+    margin-bottom: 8px;
+    font-size: 12px;
+  }
+
+  .ng-dashboard-card p {
+    font-size: 8px;
+  }
+
+  .ng-dashboard-card h4 {
+    font-size: 10px;
+  }
+
+  .ng-analytics-panel {
+    padding: 10px;
+    border-radius: 8px;
+  }
+
+  .ng-analytics-heading span {
+    font-size: 7px;
+  }
+
+  .ng-analytics-heading h4 {
+    font-size: 11px;
+  }
+
+  .ng-chart {
+    height: 85px;
+  }
+
+  .ng-dashboard-bottom {
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .ng-dashboard-feature {
+    gap: 4px;
+    font-size: 7px;
+  }
+
+  .ng-dashboard-feature i {
+    font-size: 10px;
+  }
+
+  .ng-floating-card {
+    gap: 7px;
+    padding: 8px 10px;
+    border-radius: 9px;
+  }
+
+  .ng-floating-icon {
+    width: 28px;
+    height: 28px;
+    font-size: 13px;
+  }
+
+  .ng-floating-card strong {
+    font-size: 8px;
+  }
+
+  .ng-floating-card small {
+    font-size: 7px;
+  }
+
+  .ng-floating-code {
+    top: 13%;
+    left: -5px;
+  }
+
+  .ng-floating-growth {
+    right: -5px;
+    bottom: 8%;
+  }
+
+  .ng-hero-circle-text {
+    top: -5%;
+    right: 0;
+    width: 66px;
+    height: 66px;
+  }
+
+  .ng-hero-circle-text span {
+    font-size: 5px;
+    letter-spacing: 0.3px;
+  }
+
+  .ng-hero-circle-text i {
+    font-size: 16px;
+  }
+
+}
+
+
+/* =========================================================
+   17. EXTRA SMALL DEVICES
+========================================================= */
+
+@media (max-width: 360px) {
+
+  .ng-hero-title {
+    font-size: 32px;
+    letter-spacing: -1.4px;
+  }
+
+  .ng-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ng-hero-btn {
+    width: 100%;
+  }
+
+  .ng-hero-highlights {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .ng-floating-card {
+    padding: 7px;
+  }
+
+}
+
+
+/* =========================================================
+   18. REDUCED MOTION ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .ng-hero *,
+  .ng-hero *::before,
+  .ng-hero *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+}

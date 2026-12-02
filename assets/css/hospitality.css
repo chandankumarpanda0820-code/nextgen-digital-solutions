@@ -1,0 +1,2348 @@
+/* =========================================================
+   NEXTGEN DIGITAL SOLUTIONS
+   File: assets/css/hospitality.css
+
+   HOSPITALITY INDUSTRY PAGE
+
+   Design:
+   Premium Hospitality | White | Royal Blue | Navy
+   Responsive | Animated | Modern | Professional
+========================================================= */
+
+/* =========================================================
+   01. ROOT VARIABLES
+========================================================= */
+
+:root {
+  --hospitality-primary: #2563eb;
+  --hospitality-primary-dark: #1746b5;
+  --hospitality-navy: #101d3a;
+  --hospitality-text: #26334d;
+  --hospitality-muted: #718096;
+  --hospitality-light: #f5f8ff;
+  --hospitality-border: #e5ebf5;
+  --hospitality-white: #ffffff;
+
+  --hospitality-shadow: 0 20px 55px rgba(24, 55, 110, 0.09);
+
+  --hospitality-radius: 22px;
+}
+
+/* =========================================================
+   02. GLOBAL HOSPITALITY STYLES
+========================================================= */
+
+.ng-hospitality-section {
+  position: relative;
+  padding: 105px 0;
+  overflow: hidden;
+  background: var(--hospitality-white);
+}
+
+.ng-hospitality-section *,
+.ng-hospitality-hero *,
+.ng-hospitality-cta * {
+  box-sizing: border-box;
+}
+
+.ng-hospitality-section p {
+  color: var(--hospitality-muted);
+  line-height: 1.85;
+}
+
+.ng-hospitality-section-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  color: var(--hospitality-primary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.ng-hospitality-section-label > span {
+  width: 27px;
+  height: 3px;
+  display: inline-block;
+  border-radius: 20px;
+  background: var(--hospitality-primary);
+}
+
+.ng-hospitality-section-title {
+  margin: 0 0 22px;
+  color: var(--hospitality-navy);
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.23;
+  font-weight: 800;
+  letter-spacing: -1.6px;
+}
+
+.ng-hospitality-section-title span {
+  display: block;
+  color: var(--hospitality-primary);
+}
+
+.ng-hospitality-section-heading {
+  max-width: 760px;
+  margin: 0 auto 55px;
+}
+
+.ng-hospitality-section-heading .ng-hospitality-section-label {
+  justify-content: center;
+}
+
+.ng-hospitality-section-heading > p {
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 15px;
+}
+
+/* =========================================================
+   03. HERO SECTION
+========================================================= */
+
+.ng-hospitality-hero {
+  position: relative;
+  min-height: 760px;
+  display: flex;
+  align-items: center;
+  padding: 110px 0 105px;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(80, 145, 255, 0.14),
+      transparent 32%
+    ),
+    linear-gradient(120deg, #f8fbff 0%, #edf4ff 52%, #f8fbff 100%);
+}
+
+.ng-hospitality-hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.ng-hospitality-grid {
+  position: absolute;
+  inset: 0;
+  opacity: 0.25;
+  background-image:
+    linear-gradient(rgba(37, 99, 235, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 99, 235, 0.08) 1px, transparent 1px);
+  background-size: 55px 55px;
+  mask-image: linear-gradient(to bottom, black, transparent 90%);
+}
+
+.hospitality-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(2px);
+  pointer-events: none;
+}
+
+.hospitality-orb-one {
+  width: 350px;
+  height: 350px;
+  top: -140px;
+  left: -100px;
+  background: rgba(69, 132, 255, 0.1);
+  animation: hospitalityOrbFloat 12s ease-in-out infinite;
+}
+
+.hospitality-orb-two {
+  width: 280px;
+  height: 280px;
+  right: -90px;
+  bottom: -100px;
+  background: rgba(15, 170, 160, 0.09);
+  animation: hospitalityOrbFloat 10s ease-in-out infinite reverse;
+}
+
+@keyframes hospitalityOrbFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  50% {
+    transform: translate3d(20px, -24px, 0);
+  }
+}
+
+.ng-hospitality-hero-container {
+  position: relative;
+  z-index: 2;
+}
+
+.ng-hospitality-hero-content {
+  position: relative;
+  max-width: 590px;
+  animation: hospitalityFadeUp 0.8s ease both;
+}
+
+@keyframes hospitalityFadeUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.ng-hospitality-badge {
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 16px 10px 10px;
+  margin-bottom: 27px;
+  border: 1px solid rgba(37, 99, 235, 0.15);
+  border-radius: 50px;
+  color: #2858b7;
+  background: rgba(255, 255, 255, 0.8);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  box-shadow: 0 8px 25px rgba(37, 99, 235, 0.06);
+}
+
+.ng-hospitality-badge-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  background: linear-gradient(135deg, #2563eb, #0e9fbd);
+  font-size: 16px;
+}
+
+.ng-hospitality-hero h1 {
+  margin: 0 0 24px;
+  color: var(--hospitality-navy);
+  font-size: clamp(39px, 5vw, 62px);
+  font-weight: 800;
+  line-height: 1.13;
+  letter-spacing: -2.5px;
+}
+
+.ng-hospitality-hero h1 span {
+  display: block;
+  color: var(--hospitality-primary);
+}
+
+.ng-hospitality-hero-content > p {
+  max-width: 540px;
+  margin: 0 0 30px;
+  color: #687991;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.ng-hospitality-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.ng-hospitality-btn-primary,
+.ng-hospitality-btn-outline {
+  min-height: 54px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 23px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.ng-hospitality-btn-primary {
+  color: #fff;
+  background: linear-gradient(120deg, #2563eb, #1746b5);
+  box-shadow: 0 12px 25px rgba(37, 99, 235, 0.22);
+}
+
+.ng-hospitality-btn-primary:hover {
+  color: #fff;
+  transform: translateY(-4px);
+  box-shadow: 0 18px 35px rgba(37, 99, 235, 0.3);
+}
+
+.ng-hospitality-btn-outline {
+  color: var(--hospitality-navy);
+  border: 1px solid #d8e2f2;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.ng-hospitality-btn-outline:hover {
+  color: var(--hospitality-primary);
+  border-color: var(--hospitality-primary);
+  transform: translateY(-4px);
+  background: #fff;
+}
+
+.ng-hospitality-btn-primary i,
+.ng-hospitality-btn-outline i {
+  font-size: 16px;
+  transition: transform 0.3s ease;
+}
+
+.ng-hospitality-btn-primary:hover i {
+  transform: translate(3px, -3px);
+}
+
+.ng-hospitality-trust {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 39px;
+}
+
+.ng-hospitality-trust-icon {
+  width: 47px;
+  height: 47px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border: 1px solid rgba(37, 99, 235, 0.15);
+  border-radius: 14px;
+  color: #2563eb;
+  background: #fff;
+  font-size: 20px;
+}
+
+.ng-hospitality-trust strong,
+.ng-hospitality-trust span {
+  display: block;
+}
+
+.ng-hospitality-trust strong {
+  margin-bottom: 4px;
+  color: var(--hospitality-navy);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.ng-hospitality-trust span {
+  color: var(--hospitality-muted);
+  font-size: 11px;
+}
+
+/* =========================================================
+   04. HERO DASHBOARD VISUAL
+========================================================= */
+
+.ng-hospitality-visual {
+  position: relative;
+  width: 100%;
+  max-width: 555px;
+  margin: 0 auto;
+  padding: 15px 10px;
+  animation: hospitalityVisualEnter 1s ease both;
+}
+
+@keyframes hospitalityVisualEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(25px, 10px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.ng-hospitality-decoration {
+  position: absolute;
+  top: -10px;
+  right: 10px;
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  z-index: 3;
+  border: 5px solid #edf4ff;
+  border-radius: 20px;
+  color: #fff;
+  background: linear-gradient(135deg, #12a5ad, #087b94);
+  font-size: 25px;
+  transform: rotate(10deg);
+  box-shadow: 0 15px 30px rgba(8, 123, 148, 0.2);
+}
+
+.ng-hospitality-dashboard {
+  position: relative;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 30px 80px rgba(26, 57, 108, 0.14);
+  backdrop-filter: blur(15px);
+}
+
+.ng-hospitality-dashboard-header,
+.ng-hospitality-dashboard-brand,
+.ng-hospitality-live {
+  display: flex;
+  align-items: center;
+}
+
+.ng-hospitality-dashboard-header {
+  justify-content: space-between;
+  padding-bottom: 17px;
+  border-bottom: 1px solid #edf1f7;
+}
+
+.ng-hospitality-dashboard-brand {
+  gap: 11px;
+}
+
+.ng-hospitality-dashboard-logo {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  color: #fff;
+  background: linear-gradient(135deg, #2563eb, #0c9ba9);
+  font-size: 20px;
+}
+
+.ng-hospitality-dashboard-brand strong,
+.ng-hospitality-dashboard-brand small {
+  display: block;
+}
+
+.ng-hospitality-dashboard-brand strong {
+  color: var(--hospitality-navy);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.ng-hospitality-dashboard-brand small {
+  margin-top: 3px;
+  color: #8a96a9;
+  font-size: 10px;
+}
+
+.ng-hospitality-live {
+  gap: 6px;
+  padding: 7px 10px;
+  border-radius: 30px;
+  color: #159b72;
+  background: #e9fbf3;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.ng-hospitality-live span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #16b981;
+  box-shadow: 0 0 0 4px rgba(22, 185, 129, 0.12);
+}
+
+.ng-hospitality-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 20px 0 15px;
+}
+
+.ng-hospitality-welcome small {
+  color: #8996aa;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+
+.ng-hospitality-welcome h3 {
+  margin: 5px 0 0;
+  color: var(--hospitality-navy);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.ng-hospitality-welcome-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  color: #a56a20;
+  background: #fff3df;
+  font-size: 21px;
+}
+
+/* Booking Preview */
+
+.ng-hospitality-booking-preview {
+  padding: 13px;
+  border: 1px solid #e9edf4;
+  border-radius: 17px;
+  background: #fff;
+}
+
+.ng-hospitality-booking-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.ng-hospitality-booking-top small,
+.ng-hospitality-booking-top strong {
+  display: block;
+}
+
+.ng-hospitality-booking-top small {
+  margin-bottom: 5px;
+  color: #b18342;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.ng-hospitality-booking-top strong {
+  color: var(--hospitality-navy);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.ng-hospitality-booking-top > span {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 11px;
+  color: #d39b45;
+  background: #fff7e9;
+  font-size: 17px;
+}
+
+/* Room illustration */
+
+.ng-hospitality-room-visual {
+  position: relative;
+  height: 155px;
+  overflow: hidden;
+  border-radius: 13px;
+  background: linear-gradient(145deg, #d7e5e9 0%, #e7e1d6 48%, #b7c7c9 100%);
+}
+
+.hospitality-room-window {
+  position: absolute;
+  top: 14px;
+  right: 23px;
+  width: 105px;
+  height: 77px;
+  border: 7px solid #fff;
+  border-radius: 7px;
+  background: linear-gradient(135deg, #91c6da, #d9e8e2);
+  box-shadow: 0 8px 15px rgba(30, 54, 76, 0.12);
+}
+
+.hospitality-room-window::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 4px;
+  background: #fff;
+}
+
+.hospitality-room-window::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: #fff;
+}
+
+.hospitality-room-bed {
+  position: absolute;
+  left: 34px;
+  bottom: 19px;
+  width: 220px;
+  height: 43px;
+  border-radius: 12px 12px 5px 5px;
+  background: linear-gradient(180deg, #f8f7f1, #d3dce3);
+  box-shadow: 0 10px 16px rgba(35, 53, 70, 0.13);
+}
+
+.hospitality-room-bed::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -16px;
+  height: 20px;
+  border-radius: 10px 10px 4px 4px;
+  background: #f9f8f3;
+}
+
+.hospitality-room-bed::after {
+  content: "";
+  position: absolute;
+  left: 8px;
+  bottom: -9px;
+  width: 7px;
+  height: 12px;
+  background: #816d58;
+  box-shadow: 205px 0 #816d58;
+}
+
+.hospitality-room-pillow {
+  position: absolute;
+  z-index: 1;
+  bottom: 52px;
+  left: 50px;
+  width: 54px;
+  height: 20px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(30, 50, 70, 0.1);
+}
+
+.hospitality-room-lamp {
+  position: absolute;
+  bottom: 54px;
+  right: 48px;
+  width: 5px;
+  height: 49px;
+  border-radius: 10px;
+  background: #8e785e;
+}
+
+.hospitality-room-lamp::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: -13px;
+  width: 30px;
+  height: 19px;
+  border-radius: 10px 10px 4px 4px;
+  background: #e9c88e;
+  box-shadow: 0 0 18px rgba(255, 205, 112, 0.35);
+}
+
+.ng-hospitality-room-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 0 11px;
+}
+
+.ng-hospitality-room-info strong,
+.ng-hospitality-room-info small {
+  display: block;
+}
+
+.ng-hospitality-room-info strong {
+  color: var(--hospitality-navy);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.ng-hospitality-room-info small {
+  margin-top: 5px;
+  color: #8793a7;
+  font-size: 9px;
+}
+
+.ng-hospitality-room-info small i {
+  color: #d29a3f;
+}
+
+.ng-hospitality-room-rating {
+  padding: 6px 9px;
+  border-radius: 8px;
+  color: #9a6b22;
+  background: #fff5df;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.ng-hospitality-room-rating i {
+  color: #f2ae36;
+}
+
+.ng-hospitality-booking-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  padding: 11px 0;
+  border-top: 1px solid #edf0f5;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.ng-hospitality-booking-details > div {
+  padding-left: 10px;
+  border-left: 2px solid #e5ebf5;
+}
+
+.ng-hospitality-booking-details small,
+.ng-hospitality-booking-details strong {
+  display: block;
+}
+
+.ng-hospitality-booking-details small {
+  margin-bottom: 5px;
+  color: #94a0b2;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.ng-hospitality-booking-details strong {
+  color: var(--hospitality-navy);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.ng-hospitality-booking-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 11px;
+  padding: 10px 13px;
+  border-radius: 9px;
+  color: #fff;
+  background: linear-gradient(100deg, #2563eb, #168eaf);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.ng-hospitality-booking-button i {
+  font-size: 14px;
+}
+
+/* Dashboard stats */
+
+.ng-hospitality-dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.ng-hospitality-dashboard-stats > div {
+  display: grid;
+  grid-template-columns: 35px 1fr;
+  align-items: center;
+  column-gap: 9px;
+  padding: 11px;
+  border: 1px solid #edf0f5;
+  border-radius: 12px;
+  background: #fbfcff;
+}
+
+.hospitality-stat-icon {
+  width: 35px;
+  height: 35px;
+  grid-row: span 2;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  color: #168d75;
+  background: #e5f8f1;
+  font-size: 16px;
+}
+
+.hospitality-stat-purple {
+  color: #7853d5;
+  background: #f0eaff;
+}
+
+.ng-hospitality-dashboard-stats small {
+  color: #8793a6;
+  font-size: 8px;
+}
+
+.ng-hospitality-dashboard-stats strong {
+  margin-top: 3px;
+  color: var(--hospitality-navy);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.ng-hospitality-dashboard-footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 13px;
+  padding: 12px;
+  border-radius: 12px;
+  color: #168b79;
+  background: #effaf7;
+}
+
+.ng-hospitality-dashboard-footer > i:first-child {
+  font-size: 19px;
+}
+
+.ng-hospitality-dashboard-footer > i:last-child {
+  margin-left: auto;
+  font-size: 17px;
+}
+
+.ng-hospitality-dashboard-footer strong,
+.ng-hospitality-dashboard-footer small {
+  display: block;
+}
+
+.ng-hospitality-dashboard-footer strong {
+  color: #205c54;
+  font-size: 10px;
+}
+
+.ng-hospitality-dashboard-footer small {
+  margin-top: 3px;
+  color: #7b9e96;
+  font-size: 8px;
+}
+
+/* Floating cards */
+
+.ng-hospitality-floating {
+  position: absolute;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 13px 15px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 15px 35px rgba(30, 57, 105, 0.12);
+  animation: hospitalityFloat 5s ease-in-out infinite;
+}
+
+.ng-hospitality-floating > span {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  color: #fff;
+  background: linear-gradient(135deg, #e2a747, #c78a2f);
+  font-size: 18px;
+}
+
+.ng-hospitality-floating strong,
+.ng-hospitality-floating small {
+  display: block;
+}
+
+.ng-hospitality-floating strong {
+  color: var(--hospitality-navy);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.ng-hospitality-floating small {
+  margin-top: 4px;
+  color: #8a96a8;
+  font-size: 9px;
+}
+
+.hospitality-float-one {
+  top: 22%;
+  left: -45px;
+}
+
+.hospitality-float-two {
+  right: -35px;
+  bottom: 15%;
+  animation-delay: -2.5s;
+}
+
+.hospitality-float-two > span {
+  background: linear-gradient(135deg, #11a99b, #087d83);
+}
+
+@keyframes hospitalityFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* =========================================================
+   05. INTRODUCTION SECTION
+========================================================= */
+
+.ng-hospitality-intro {
+  background: #fff;
+}
+
+.ng-hospitality-intro-visual {
+  position: relative;
+  min-height: 430px;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+}
+
+.ng-hospitality-intro-circle {
+  position: absolute;
+  z-index: -1;
+  width: 340px;
+  height: 340px;
+  border: 1px dashed rgba(37, 99, 235, 0.25);
+  border-radius: 50%;
+  animation: hospitalityCircleRotate 35s linear infinite;
+}
+
+.ng-hospitality-intro-circle::before,
+.ng-hospitality-intro-circle::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(37, 99, 235, 0.12);
+}
+
+.ng-hospitality-intro-circle::before {
+  inset: 22px;
+}
+
+.ng-hospitality-intro-circle::after {
+  inset: 48px;
+}
+
+@keyframes hospitalityCircleRotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ng-hospitality-intro-main {
+  position: relative;
+  z-index: 1;
+  width: 265px;
+  min-height: 265px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 35px;
+  background: linear-gradient(145deg, #fff, #edf4ff);
+  box-shadow: 0 25px 65px rgba(37, 99, 235, 0.13);
+  text-align: center;
+}
+
+.ng-hospitality-intro-icon {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 18px;
+  border-radius: 21px;
+  color: #fff;
+  background: linear-gradient(135deg, #2563eb, #0c94b0);
+  font-size: 29px;
+  box-shadow: 0 12px 25px rgba(37, 99, 235, 0.22);
+}
+
+.ng-hospitality-intro-main h3 {
+  margin: 0 0 11px;
+  color: var(--hospitality-navy);
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.ng-hospitality-intro-main p {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.ng-hospitality-intro-mini {
+  position: absolute;
+  z-index: 2;
+  width: 57px;
+  height: 57px;
+  display: grid;
+  place-items: center;
+  border: 5px solid #fff;
+  border-radius: 18px;
+  font-size: 22px;
+  box-shadow: 0 12px 25px rgba(20, 40, 80, 0.12);
+  animation: hospitalityFloat 5s ease-in-out infinite;
+}
+
+.hospitality-intro-one {
+  top: 35px;
+  left: 55px;
+  color: #fff;
+  background: #2563eb;
+}
+
+.hospitality-intro-two {
+  top: 65px;
+  right: 50px;
+  color: #fff;
+  background: #d49b43;
+  animation-delay: -1.5s;
+}
+
+.hospitality-intro-three {
+  bottom: 42px;
+  right: 65px;
+  color: #fff;
+  background: #159e8a;
+  animation-delay: -3s;
+}
+
+.ng-hospitality-intro-text {
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.ng-hospitality-check-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px 12px;
+  margin: 27px 0;
+}
+
+.ng-hospitality-check-list > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--hospitality-text);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.ng-hospitality-check-list i {
+  color: #12a47e;
+  font-size: 15px;
+}
+
+.ng-hospitality-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--hospitality-primary);
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.ng-hospitality-text-link i {
+  transition: transform 0.3s ease;
+}
+
+.ng-hospitality-text-link:hover {
+  color: var(--hospitality-primary-dark);
+}
+
+.ng-hospitality-text-link:hover i {
+  transform: translateX(5px);
+}
+
+/* =========================================================
+   06. SOLUTIONS SECTION
+========================================================= */
+
+.ng-hospitality-solutions {
+  background: #f6f9ff;
+}
+
+.ng-hospitality-solution-card {
+  position: relative;
+  height: 100%;
+  min-height: 280px;
+  padding: 30px 27px;
+  overflow: hidden;
+  border: 1px solid #e8eef8;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(25, 55, 105, 0.035);
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.ng-hospitality-solution-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #2563eb, #11a6aa);
+  transition: width 0.4s ease;
+}
+
+.ng-hospitality-solution-card:hover {
+  transform: translateY(-8px);
+  border-color: #cbdcfb;
+  box-shadow: 0 22px 45px rgba(37, 99, 235, 0.1);
+}
+
+.ng-hospitality-solution-card:hover::before {
+  width: 100%;
+}
+
+.ng-hospitality-card-number {
+  position: absolute;
+  top: 23px;
+  right: 25px;
+  color: #e7edf7;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.ng-hospitality-solution-icon {
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 25px;
+  border-radius: 19px;
+  font-size: 26px;
+  transition:
+    transform 0.35s ease,
+    border-radius 0.35s ease;
+}
+
+.ng-hospitality-solution-card:hover .ng-hospitality-solution-icon {
+  transform: rotate(-7deg) scale(1.08);
+  border-radius: 15px;
+}
+
+.hospitality-icon-hotel {
+  color: #2563eb;
+  background: #e9f0ff;
+}
+
+.hospitality-icon-restaurant {
+  color: #c17b26;
+  background: #fff3e1;
+}
+
+.hospitality-icon-booking {
+  color: #168f9f;
+  background: #e4f8f8;
+}
+
+.hospitality-icon-resort {
+  color: #149b70;
+  background: #e4f8ed;
+}
+
+.hospitality-icon-cafe {
+  color: #9a60c5;
+  background: #f4eaff;
+}
+
+.hospitality-icon-management {
+  color: #d45d79;
+  background: #ffedf2;
+}
+
+.ng-hospitality-solution-card h3 {
+  margin: 0 0 12px;
+  color: var(--hospitality-navy);
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.45;
+}
+
+.ng-hospitality-solution-card p {
+  margin-bottom: 21px;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.ng-hospitality-solution-card a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--hospitality-primary);
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.ng-hospitality-solution-card a i {
+  transition: transform 0.3s ease;
+}
+
+.ng-hospitality-solution-card a:hover i {
+  transform: translate(3px, -3px);
+}
+
+/* =========================================================
+   07. BUSINESS TYPES SECTION
+========================================================= */
+
+.ng-hospitality-types {
+  background: #fff;
+}
+
+.ng-hospitality-type-card {
+  position: relative;
+  height: 100%;
+  min-height: 230px;
+  padding: 27px 22px;
+  overflow: hidden;
+  border: 1px solid #e8edf5;
+  border-radius: 20px;
+  background: #fff;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.ng-hospitality-type-card::after {
+  content: "";
+  position: absolute;
+  right: -40px;
+  bottom: -55px;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.045;
+  transition: transform 0.4s ease;
+}
+
+.ng-hospitality-type-card:hover {
+  transform: translateY(-7px);
+  box-shadow: var(--hospitality-shadow);
+}
+
+.ng-hospitality-type-card:hover::after {
+  transform: scale(1.4);
+}
+
+.ng-hospitality-type-icon {
+  width: 57px;
+  height: 57px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 20px;
+  border-radius: 17px;
+  font-size: 24px;
+}
+
+.hospitality-type-hotel {
+  color: #2563eb;
+  background: #f4f7ff;
+}
+
+.hospitality-type-hotel .ng-hospitality-type-icon {
+  color: #2563eb;
+  background: #e4edff;
+}
+
+.hospitality-type-food {
+  color: #c17b26;
+  background: #fffbf5;
+}
+
+.hospitality-type-food .ng-hospitality-type-icon {
+  color: #c17b26;
+  background: #fff0d9;
+}
+
+.hospitality-type-resort {
+  color: #139a79;
+  background: #f3fcf8;
+}
+
+.hospitality-type-resort .ng-hospitality-type-icon {
+  color: #139a79;
+  background: #dff7eb;
+}
+
+.hospitality-type-cafe {
+  color: #9456c7;
+  background: #faf6ff;
+}
+
+.hospitality-type-cafe .ng-hospitality-type-icon {
+  color: #9456c7;
+  background: #f0e4ff;
+}
+
+.ng-hospitality-type-card h3 {
+  margin: 0 0 9px;
+  color: var(--hospitality-navy);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.ng-hospitality-type-card p {
+  margin: 0;
+  color: var(--hospitality-muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.ng-hospitality-type-card > span {
+  position: absolute;
+  right: 20px;
+  bottom: 15px;
+  color: currentColor;
+  opacity: 0.18;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+/* =========================================================
+   08. FEATURES SECTION
+========================================================= */
+
+.ng-hospitality-features {
+  background: #f6f9ff;
+}
+
+.ng-hospitality-feature-description {
+  max-width: 450px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.ng-hospitality-feature-card {
+  height: 100%;
+  min-height: 130px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 22px 17px;
+  border: 1px solid #e8edf5;
+  border-radius: 17px;
+  background: #fff;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ng-hospitality-feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 35px rgba(37, 99, 235, 0.09);
+}
+
+.ng-hospitality-feature-icon {
+  width: 47px;
+  height: 47px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 14px;
+  font-size: 20px;
+}
+
+.feature-rooms {
+  color: #2563eb;
+  background: #eaf0ff;
+}
+
+.feature-booking {
+  color: #0c9b87;
+  background: #e3f8f2;
+}
+
+.feature-menu {
+  color: #bf842b;
+  background: #fff4e1;
+}
+
+.feature-gallery {
+  color: #925bc8;
+  background: #f3eaff;
+}
+
+.feature-contact {
+  color: #d85c7c;
+  background: #ffedf2;
+}
+
+.feature-mobile {
+  color: #188fb4;
+  background: #e5f6fc;
+}
+
+.ng-hospitality-feature-card h3 {
+  margin: 3px 0 7px;
+  color: var(--hospitality-navy);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.ng-hospitality-feature-card p {
+  margin: 0;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* =========================================================
+   09. TECHNOLOGY SECTION
+========================================================= */
+
+.ng-hospitality-tech {
+  background: #fff;
+}
+
+.ng-hospitality-tech-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+}
+
+.ng-hospitality-tech-item {
+  min-height: 145px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 12px;
+  border: 1px solid #e9eef6;
+  border-radius: 17px;
+  background: #fff;
+  box-shadow: 0 7px 22px rgba(30, 55, 100, 0.035);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.ng-hospitality-tech-item:hover {
+  transform: translateY(-6px);
+  border-color: #c9d9f8;
+  box-shadow: 0 15px 30px rgba(37, 99, 235, 0.09);
+}
+
+.ng-hospitality-tech-item > i {
+  margin-bottom: 12px;
+  font-size: 33px;
+}
+
+.ng-hospitality-tech-item strong {
+  color: var(--hospitality-navy);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.ng-hospitality-tech-item small {
+  margin-top: 5px;
+  color: #8a96a8;
+  font-size: 10px;
+}
+
+.tech-html > i {
+  color: #e76a38;
+}
+
+.tech-css > i {
+  color: #286ed0;
+}
+
+.tech-js > i {
+  color: #d5a400;
+}
+
+.tech-bootstrap > i {
+  color: #7952b3;
+}
+
+.tech-react > i {
+  color: #17a8c7;
+}
+
+.tech-node > i {
+  color: #438e50;
+}
+
+.tech-mongo > i {
+  color: #48a65b;
+}
+
+.tech-wordpress > i {
+  color: #39769b;
+}
+
+/* =========================================================
+   10. DEVELOPMENT PROCESS
+========================================================= */
+
+.ng-hospitality-process {
+  background: #f6f9ff;
+}
+
+.ng-hospitality-process-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+}
+
+.ng-hospitality-process-card {
+  position: relative;
+  min-height: 255px;
+  padding: 27px 19px;
+  overflow: hidden;
+  border: 1px solid #e5ebf5;
+  border-radius: 19px;
+  background: #fff;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ng-hospitality-process-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 35px rgba(37, 99, 235, 0.09);
+}
+
+.ng-hospitality-process-number {
+  position: absolute;
+  top: 15px;
+  right: 17px;
+  color: #e7edf7;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.ng-hospitality-process-icon {
+  width: 53px;
+  height: 53px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 23px;
+  border-radius: 16px;
+  color: #fff;
+  background: linear-gradient(135deg, #2563eb, #1596b3);
+  font-size: 22px;
+}
+
+.ng-hospitality-process-card:nth-child(2) .ng-hospitality-process-icon {
+  background: linear-gradient(135deg, #9a61d2, #6742ba);
+}
+
+.ng-hospitality-process-card:nth-child(3) .ng-hospitality-process-icon {
+  background: linear-gradient(135deg, #e4a63e, #c57c29);
+}
+
+.ng-hospitality-process-card:nth-child(4) .ng-hospitality-process-icon {
+  background: linear-gradient(135deg, #16a982, #0b806b);
+}
+
+.ng-hospitality-process-card:nth-child(5) .ng-hospitality-process-icon {
+  background: linear-gradient(135deg, #e16b8a, #bd4775);
+}
+
+.ng-hospitality-process-card h3 {
+  margin: 0 0 10px;
+  color: var(--hospitality-navy);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.ng-hospitality-process-card p {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* =========================================================
+   11. FAQ SECTION
+========================================================= */
+
+.ng-hospitality-faq {
+  background: #fff;
+}
+
+.ng-hospitality-faq-intro {
+  max-width: 430px;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.ng-hospitality-faq-help {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  max-width: 410px;
+  padding: 20px;
+  border: 1px solid #e5ebf5;
+  border-radius: 17px;
+  background: #f8faff;
+}
+
+.ng-hospitality-faq-help > span {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 13px;
+  color: #fff;
+  background: linear-gradient(135deg, #2563eb, #1598ae);
+  font-size: 20px;
+}
+
+.ng-hospitality-faq-help strong {
+  color: var(--hospitality-navy);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.ng-hospitality-faq-help p {
+  margin: 6px 0 9px;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.ng-hospitality-faq-help a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--hospitality-primary);
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.ng-hospitality-accordion .accordion-item {
+  margin-bottom: 13px;
+  overflow: hidden;
+  border: 1px solid #e7edf5 !important;
+  border-radius: 14px !important;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(25, 55, 105, 0.025);
+}
+
+.ng-hospitality-accordion .accordion-button {
+  min-height: 65px;
+  padding: 18px 21px;
+  color: var(--hospitality-navy);
+  background: #fff;
+  box-shadow: none;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.ng-hospitality-accordion .accordion-button:not(.collapsed) {
+  color: var(--hospitality-primary);
+  background: #f6f9ff;
+}
+
+.ng-hospitality-accordion .accordion-button::after {
+  width: 15px;
+  height: 15px;
+  background-size: 15px;
+}
+
+.ng-hospitality-accordion .accordion-body {
+  padding: 0 21px 21px;
+  color: #718096;
+  background: #f6f9ff;
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+/* =========================================================
+   12. FINAL CTA
+========================================================= */
+
+.ng-hospitality-cta {
+  position: relative;
+  padding: 30px 0 105px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.ng-hospitality-cta-box {
+  position: relative;
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 65px 30px;
+  overflow: hidden;
+  border-radius: 28px;
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      rgba(93, 158, 255, 0.2),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 90% 100%,
+      rgba(20, 178, 178, 0.2),
+      transparent 35%
+    ),
+    linear-gradient(120deg, #10244b, #173f83);
+  box-shadow: 0 25px 60px rgba(16, 36, 75, 0.17);
+}
+
+.ng-hospitality-cta-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.1;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.3) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.3) 1px, transparent 1px);
+  background-size: 45px 45px;
+  mask-image: linear-gradient(to bottom, black, transparent);
+}
+
+.ng-hospitality-cta-content {
+  position: relative;
+  z-index: 2;
+  max-width: 710px;
+  text-align: center;
+}
+
+.ng-hospitality-cta-label {
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 auto 20px;
+  padding: 9px 15px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50px;
+  color: #d9e8ff;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.ng-hospitality-cta-label i {
+  color: #ffcf72;
+}
+
+.ng-hospitality-cta-content h2 {
+  margin: 0 0 18px;
+  color: #fff;
+  font-size: clamp(30px, 4vw, 45px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -1.5px;
+}
+
+.ng-hospitality-cta-content h2 span {
+  display: block;
+  color: #8fc2ff;
+}
+
+.ng-hospitality-cta-content > p {
+  max-width: 590px;
+  margin: 0 auto 27px;
+  color: #c4d4ef;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.ng-hospitality-cta-content .ng-hospitality-btn-primary {
+  color: #1746a0;
+  background: #fff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.ng-hospitality-cta-content .ng-hospitality-btn-primary:hover {
+  color: #1746a0;
+  background: #edf4ff;
+}
+
+.ng-hospitality-cta-decoration {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 24px;
+  color: rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.06);
+  font-size: 55px;
+}
+
+.hospitality-cta-one {
+  top: 30px;
+  left: 35px;
+  width: 105px;
+  height: 105px;
+  transform: rotate(-12deg);
+}
+
+.hospitality-cta-two {
+  right: 40px;
+  bottom: 28px;
+  width: 115px;
+  height: 115px;
+  transform: rotate(12deg);
+}
+
+/* =========================================================
+   13. RESPONSIVE DESIGN
+========================================================= */
+
+@media (max-width: 1199px) {
+  .ng-hospitality-hero {
+    min-height: auto;
+  }
+
+  .ng-hospitality-hero h1 {
+    font-size: 53px;
+  }
+
+  .ng-hospitality-visual {
+    max-width: 500px;
+  }
+
+  .hospitality-float-one {
+    left: -20px;
+  }
+
+  .hospitality-float-two {
+    right: -15px;
+  }
+
+  .ng-hospitality-process-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 991px) {
+  .ng-hospitality-section {
+    padding: 80px 0;
+  }
+
+  .ng-hospitality-hero {
+    padding: 85px 0 80px;
+  }
+
+  .ng-hospitality-hero-content {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .ng-hospitality-badge {
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .ng-hospitality-hero-content > p {
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .ng-hospitality-hero-actions {
+    justify-content: center;
+  }
+
+  .ng-hospitality-trust {
+    justify-content: center;
+    text-align: left;
+  }
+
+  .ng-hospitality-visual {
+    max-width: 540px;
+    margin-top: 35px;
+  }
+
+  .ng-hospitality-intro-visual {
+    max-width: 550px;
+    margin: 0 auto 25px;
+  }
+
+  .ng-hospitality-process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ng-hospitality-cta {
+    padding-bottom: 80px;
+  }
+}
+
+@media (max-width: 767px) {
+  .ng-hospitality-section {
+    padding: 68px 0;
+  }
+
+  .ng-hospitality-hero {
+    padding: 65px 0 70px;
+  }
+
+  .ng-hospitality-hero h1 {
+    font-size: clamp(35px, 8vw, 47px);
+    letter-spacing: -1.8px;
+  }
+
+  .ng-hospitality-hero-content > p {
+    font-size: 13px;
+  }
+
+  .ng-hospitality-section-title {
+    font-size: 32px;
+    letter-spacing: -1px;
+  }
+
+  .ng-hospitality-section-heading {
+    margin-bottom: 38px;
+  }
+
+  .ng-hospitality-dashboard {
+    padding: 14px;
+    border-radius: 20px;
+  }
+
+  .ng-hospitality-room-visual {
+    height: 135px;
+  }
+
+  .hospitality-float-one {
+    top: 18%;
+    left: -8px;
+  }
+
+  .hospitality-float-two {
+    right: -8px;
+    bottom: 12%;
+  }
+
+  .ng-hospitality-floating {
+    padding: 9px 11px;
+    gap: 8px;
+  }
+
+  .ng-hospitality-floating > span {
+    width: 32px;
+    height: 32px;
+    font-size: 15px;
+  }
+
+  .ng-hospitality-floating strong {
+    font-size: 9px;
+  }
+
+  .ng-hospitality-floating small {
+    font-size: 8px;
+  }
+
+  .ng-hospitality-intro-circle {
+    width: 290px;
+    height: 290px;
+  }
+
+  .ng-hospitality-intro-main {
+    width: 225px;
+    min-height: 225px;
+    padding: 22px;
+  }
+
+  .ng-hospitality-intro-main h3 {
+    font-size: 18px;
+  }
+
+  .ng-hospitality-intro-mini {
+    width: 48px;
+    height: 48px;
+    border-width: 4px;
+    font-size: 19px;
+  }
+
+  .hospitality-intro-one {
+    left: 12px;
+    top: 40px;
+  }
+
+  .hospitality-intro-two {
+    right: 10px;
+    top: 55px;
+  }
+
+  .hospitality-intro-three {
+    right: 20px;
+    bottom: 38px;
+  }
+
+  .ng-hospitality-check-list {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .ng-hospitality-solution-card {
+    min-height: 255px;
+    padding: 25px 22px;
+  }
+
+  .ng-hospitality-type-card {
+    min-height: 220px;
+    padding: 23px 17px;
+  }
+
+  .ng-hospitality-feature-card {
+    min-height: 120px;
+    padding: 17px 13px;
+    gap: 10px;
+  }
+
+  .ng-hospitality-feature-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    font-size: 17px;
+  }
+
+  .ng-hospitality-feature-card h3 {
+    font-size: 12px;
+  }
+
+  .ng-hospitality-tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .ng-hospitality-process-grid {
+    gap: 12px;
+  }
+
+  .ng-hospitality-process-card {
+    min-height: 230px;
+    padding: 23px 15px;
+  }
+
+  .ng-hospitality-cta-box {
+    min-height: 350px;
+    padding: 55px 22px;
+    border-radius: 22px;
+  }
+
+  .ng-hospitality-cta-content h2 {
+    font-size: 32px;
+  }
+
+  .hospitality-cta-one {
+    left: 10px;
+    top: 10px;
+    width: 65px;
+    height: 65px;
+    font-size: 34px;
+  }
+
+  .hospitality-cta-two {
+    right: 10px;
+    bottom: 10px;
+    width: 70px;
+    height: 70px;
+    font-size: 35px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ng-hospitality-hero {
+    padding: 55px 0 60px;
+  }
+
+  .ng-hospitality-hero h1 {
+    font-size: 36px;
+  }
+
+  .ng-hospitality-badge {
+    gap: 8px;
+    padding: 8px 12px 8px 8px;
+    font-size: 9px;
+    letter-spacing: 0.7px;
+  }
+
+  .ng-hospitality-badge-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .ng-hospitality-btn-primary,
+  .ng-hospitality-btn-outline {
+    min-height: 49px;
+    padding: 0 15px;
+    font-size: 11px;
+  }
+
+  .ng-hospitality-dashboard {
+    padding: 11px;
+  }
+
+  .ng-hospitality-dashboard-brand strong {
+    font-size: 12px;
+  }
+
+  .ng-hospitality-dashboard-brand small {
+    font-size: 9px;
+  }
+
+  .ng-hospitality-live {
+    padding: 6px 8px;
+    font-size: 8px;
+  }
+
+  .ng-hospitality-welcome h3 {
+    font-size: 14px;
+  }
+
+  .ng-hospitality-booking-preview {
+    padding: 9px;
+  }
+
+  .ng-hospitality-booking-top strong {
+    font-size: 11px;
+  }
+
+  .ng-hospitality-room-visual {
+    height: 115px;
+  }
+
+  .hospitality-room-bed {
+    width: 180px;
+  }
+
+  .hospitality-room-bed::after {
+    box-shadow: 165px 0 #816d58;
+  }
+
+  .ng-hospitality-booking-details {
+    gap: 5px;
+  }
+
+  .ng-hospitality-booking-details > div {
+    padding-left: 6px;
+  }
+
+  .ng-hospitality-booking-details strong {
+    font-size: 9px;
+  }
+
+  .ng-hospitality-dashboard-stats {
+    gap: 7px;
+  }
+
+  .ng-hospitality-dashboard-stats > div {
+    grid-template-columns: 29px 1fr;
+    gap: 6px;
+    padding: 8px;
+  }
+
+  .hospitality-stat-icon {
+    width: 29px;
+    height: 29px;
+    font-size: 13px;
+  }
+
+  .ng-hospitality-dashboard-stats small {
+    font-size: 7px;
+  }
+
+  .ng-hospitality-dashboard-stats strong {
+    font-size: 9px;
+  }
+
+  .ng-hospitality-dashboard-footer {
+    gap: 7px;
+    padding: 9px;
+  }
+
+  .ng-hospitality-dashboard-footer strong {
+    font-size: 9px;
+  }
+
+  .ng-hospitality-dashboard-footer small {
+    font-size: 7px;
+  }
+
+  .ng-hospitality-floating {
+    padding: 7px 8px;
+    border-radius: 11px;
+  }
+
+  .ng-hospitality-floating > span {
+    width: 27px;
+    height: 27px;
+    font-size: 13px;
+  }
+
+  .ng-hospitality-floating strong {
+    font-size: 8px;
+  }
+
+  .ng-hospitality-floating small {
+    font-size: 7px;
+  }
+
+  .ng-hospitality-decoration {
+    width: 49px;
+    height: 49px;
+    font-size: 19px;
+    border-width: 3px;
+  }
+
+  .ng-hospitality-intro-visual {
+    min-height: 330px;
+  }
+
+  .ng-hospitality-intro-circle {
+    width: 250px;
+    height: 250px;
+  }
+
+  .ng-hospitality-intro-main {
+    width: 200px;
+    min-height: 200px;
+  }
+
+  .ng-hospitality-intro-icon {
+    width: 52px;
+    height: 52px;
+    font-size: 23px;
+    margin-bottom: 12px;
+  }
+
+  .ng-hospitality-intro-main h3 {
+    font-size: 16px;
+  }
+
+  .ng-hospitality-intro-main p {
+    font-size: 10px;
+  }
+
+  .ng-hospitality-section-title {
+    font-size: 29px;
+  }
+
+  .ng-hospitality-section-heading > p {
+    font-size: 12px;
+  }
+
+  .ng-hospitality-type-card {
+    min-height: 210px;
+    padding: 19px 13px;
+  }
+
+  .ng-hospitality-type-icon {
+    width: 46px;
+    height: 46px;
+    margin-bottom: 15px;
+    font-size: 20px;
+  }
+
+  .ng-hospitality-type-card h3 {
+    font-size: 13px;
+  }
+
+  .ng-hospitality-type-card p {
+    font-size: 10px;
+  }
+
+  .ng-hospitality-process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ng-hospitality-process-card {
+    min-height: 215px;
+    padding: 19px 13px;
+  }
+
+  .ng-hospitality-process-icon {
+    width: 45px;
+    height: 45px;
+    margin-bottom: 18px;
+    font-size: 19px;
+  }
+
+  .ng-hospitality-process-card h3 {
+    font-size: 14px;
+  }
+
+  .ng-hospitality-process-card p {
+    font-size: 10px;
+  }
+
+  .ng-hospitality-accordion .accordion-button {
+    min-height: 58px;
+    padding: 14px;
+    font-size: 11px;
+  }
+
+  .ng-hospitality-accordion .accordion-body {
+    padding: 0 14px 17px;
+    font-size: 11px;
+  }
+
+  .ng-hospitality-faq-help {
+    padding: 15px;
+  }
+
+  .ng-hospitality-cta {
+    padding-bottom: 60px;
+  }
+
+  .ng-hospitality-cta-box {
+    min-height: 335px;
+    padding: 45px 17px;
+  }
+
+  .ng-hospitality-cta-content h2 {
+    font-size: 27px;
+  }
+
+  .ng-hospitality-cta-content > p {
+    font-size: 11px;
+  }
+
+  .ng-hospitality-cta-label {
+    font-size: 8px;
+    letter-spacing: 0.8px;
+  }
+}
+
+/* =========================================================
+   14. REDUCED MOTION ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .ng-hospitality-hero *,
+  .ng-hospitality-section *,
+  .ng-hospitality-cta * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

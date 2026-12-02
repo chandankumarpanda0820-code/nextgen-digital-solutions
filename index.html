@@ -25,6 +25,7 @@
   <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" as="style">
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
   <!-- Business Card Export -->
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 
@@ -37,8 +38,22 @@
 
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 
-  <!-- Custom CSS -->
-  <link rel="stylesheet" href="style.css">
+  <!-- Custom CSS Files -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/navbar.css">
+  <link rel="stylesheet" href="assets/css/hero.css">
+  <link rel="stylesheet" href="assets/css/about.css">
+  <link rel="stylesheet" href="assets/css/founder.css">
+  <link rel="stylesheet" href="assets/css/why-choose-us.css">
+  <link rel="stylesheet" href="assets/css/services.css">
+  <link rel="stylesheet" href="assets/css/industries.css">
+  <link rel="stylesheet" href="assets/css/process.css">
+  <link rel="stylesheet" href="assets/css/projects.css">
+  <link rel="stylesheet" href="assets/css/catalogue.css">
+  <link rel="stylesheet" href="assets/css/faq.css">
+  <link rel="stylesheet" href="assets/css/contact.css">
+  <link rel="stylesheet" href="assets/css/footer.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
 
 
   <!-- NextGen Digital Solutions - Local Business SEO Schema -->
@@ -92,3000 +107,2240 @@
 
 <body>
 
+  <!-- Preloader Component -->
+  <div id="preloader-container"></div>
 
-  <!-- START: NEXTGEN SCROLL PROGRESS BAR -->
+  <!-- Navbar Component -->
+  <div id="navbar-container"></div>
 
-  <div class="ng-scroll-progress" id="ngScrollProgress" role="progressbar" aria-label="Page scroll progress"
-    aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
-
-    <div class="ng-scroll-progress-fill" id="ngScrollProgressFill">
-    </div>
-
-  </div>
-
-  <!-- END: NEXTGEN SCROLL PROGRESS BAR -->
+  <!-- Main Homepage Content -->
+  <main>
 
 
-  <!-- =================================================
+    <!-- =========================================================
      NEXTGEN DIGITAL SOLUTIONS
-     PRELOADER START
-================================================== -->
+     HERO SECTION
+     File: index.html
 
-  <div class="ng-preloader" id="ngPreloader">
+     Layout:
+     1. Left Side - Hero Content
+     2. Right Side - Digital Dashboard Mockup
+     3. Primary and Secondary CTA Buttons
+========================================================= -->
 
-    <div class="ng-loader-content">
-
-      <!-- LOGO -->
-
-      <div class="ng-loader-logo">
-        <img src="images/logo.png" alt="NextGen Digital Solutions">
-      </div>
-
-      <!-- BRAND NAME -->
-
-      <div class="ng-loader-brand">
-        <h1>NextGen</h1>
-        <span>DIGITAL SOLUTIONS</span>
-      </div>
-
-      <!-- TAGLINE -->
-
-      <p class="ng-loader-tagline">
-        POWERING YOUR DIGITAL FUTURE
-      </p>
-
-      <!-- PROGRESS -->
-
-      <div class="ng-loader-progress">
-
-        <div class="ng-progress-track">
-          <div class="ng-progress-fill" id="ngProgressFill"></div>
-        </div>
-
-        <div class="ng-progress-info">
-          <span id="ngLoadingText">INITIALIZING...</span>
-          <span id="ngLoadingPercent">0%</span>
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
-  <!-- =================================================
-     PRELOADER END
-================================================== -->
-
-
-
-  <!-- =================================================
-     NEXTGEN DIGITAL SOLUTIONS
-     NAVBAR START
-================================================== -->
-
-  <header class="ng-header" id="siteHeader">
-
-    <nav class="navbar navbar-expand-xl ng-navbar">
+    <section class="ng-hero" id="home">
 
       <div class="container">
 
-        <!-- BRAND LOGO START -->
+        <div class="ng-hero-wrapper">
 
-        <a href="#home" class="navbar-brand ng-brand">
+          <!-- =====================================
+           LEFT SIDE - HERO CONTENT
+      ====================================== -->
 
-          <img src="images/logo.png" alt="NextGen Digital Solutions Logo" class="ng-logo" width="64" height="64">
+          <div class="ng-hero-content">
 
-          <span class="ng-brand-text">
-            <strong>NextGen</strong>
-            <small>DIGITAL SOLUTIONS</small>
-          </span>
+            <!-- Hero Eyebrow -->
+            <div class="ng-hero-eyebrow">
+              <span class="ng-hero-status"></span>
+              <span>YOUR DIGITAL SOLUTIONS PARTNER</span>
+            </div>
 
-        </a>
 
-        <!-- BRAND LOGO END -->
+            <!-- Main Heading -->
+            <h1 class="ng-hero-title">
+              Transforming Ideas Into
+              <span>Powerful Digital Solutions.</span>
+            </h1>
 
 
-        <!-- UNIQUE MOBILE MENU BUTTON START -->
-
-        <button class="navbar-toggler ng-menu-toggle" type="button" data-bs-toggle="collapse"
-          data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false"
-          aria-label="Open navigation menu">
-
-          <span class="ng-menu-symbol">
-
-            <span class="ng-menu-line line-one"></span>
-
-            <span class="ng-menu-line line-two"></span>
-
-            <span class="ng-menu-line line-three"></span>
-
-          </span>
-
-          <span class="ng-menu-label">MENU</span>
-
-        </button>
-
-        <!-- UNIQUE MOBILE MENU BUTTON END -->
-
-
-        <!-- NAVIGATION START -->
-
-        <div class="collapse navbar-collapse" id="mainNavbar">
-
-
-          <ul class="navbar-nav mx-auto ng-nav">
-
-            <li class="nav-item">
-              <a class="nav-link active" href="#home">Home</a>
-            </li>
-
-            <li class="nav-item">
-              <a class="nav-link" href="#about">About</a>
-            </li>
-
-            <li class="nav-item">
-              <a class="nav-link" href="#founder">Founder</a>
-            </li>
-
-            <li class="nav-item">
-              <a class="nav-link" href="#why-us">Why Choose Us</a>
-            </li>
-
-            <li class="nav-item">
-              <a class="nav-link" href="#services">Services</a>
-            </li>
-
-            <li class="nav-item">
-              <a class="nav-link" href="#industries">Industries We Serve</a>
-            </li>
-
-            <li class="nav-item">
-              <a class="nav-link" href="#tech-stack">Technology Stack</a>
-            </li>
-
-            <li class="nav-item">
-              <a class="nav-link" href="#process">Our Process</a>
-            </li>
-
-            <li class="nav-item">
-              <a class="nav-link" href="#projects">Projects</a>
-            </li>
-
-            <li class="nav-item">
-              <a class="nav-link" href="#catalogue">Catalogue</a>
-            </li>
-
-            <li class="nav-item">
-              <a class="nav-link" href="#faq">FAQ</a>
-            </li>
-
-            <li class="nav-item">
-              <a class="nav-link" href="#contact">Get in Touch</a>
-            </li>
-
-          </ul>
-
-
-          <!-- NAVIGATION END -->
-
-
-          <!-- CLIENT INQUIRY START -->
-
-          <div class="ng-nav-action">
-
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfsRbX1Iihn8zd1axw14-dt2F0qeviMpRTspT46f6vhUB4D2g/viewform?pli=1"
-              class="ng-btn ng-btn-primary" target="_blank" rel="noopener noreferrer">
-
-              <span>Client Inquiry</span>
-
-              <i class="bi bi-arrow-up-right"></i>
-
-            </a>
-
-          </div>
-
-          <!-- CLIENT INQUIRY END -->
-
-        </div>
-
-      </div>
-
-    </nav>
-
-  </header>
-
-  <!-- =================================================
-     NAVBAR END
-================================================== -->
-
-
-
-  <!-- NEXTGEN WEBSITE SEARCH START -->
-  <div class="ng-search-wrapper" id="ngSearchWrapper">
-
-    <button type="button" class="ng-search-trigger" id="ngSearchTrigger" aria-label="Search website"
-      aria-expanded="false" aria-controls="ngSearchPanel">
-      <i class="bi bi-search"></i>
-      <span>Search anything...</span>
-      <kbd>Ctrl K</kbd>
-    </button>
-
-    <div class="ng-search-panel" id="ngSearchPanel" hidden>
-      <div class="ng-search-box">
-        <i class="bi bi-search"></i>
-
-        <input type="search" id="ngSearchInput" placeholder="Search services, projects, sections..." autocomplete="off"
-          aria-label="Search all website content">
-
-        <button type="button" id="ngSearchClose" aria-label="Close search">
-          <i class="bi bi-x-lg"></i>
-        </button>
-      </div>
-
-      <div class="ng-search-results" id="ngSearchResults" aria-live="polite">
-        <p class="ng-search-hint">
-          <i class="bi bi-lightbulb"></i>
-          Search anything across NextGen Digital Solutions.
-        </p>
-      </div>
-
-      <div class="ng-search-footer">
-        <span>POWERED BY NEXTGEN</span>
-        <span>ESC TO CLOSE</span>
-      </div>
-    </div>
-
-  </div>
-  <!-- NEXTGEN WEBSITE SEARCH END -->
-
-
-
-  <!-- ========== START: HOME / HERO SECTION ========== -->
-  <section id="home" class="ng-home">
-    <div class="container">
-      <div class="row align-items-center">
-
-        <!-- LEFT: HERO IMAGE -->
-        <div class="col-lg-6 ng-home-image">
-          <div class="ng-image-wrapper">
-            <img src="images/home-hero.png" class="img-fluid" alt="NextGen Digital Solutions">
-          </div>
-        </div>
-
-        <!-- RIGHT: HERO CONTENT -->
-        <div class="col-lg-6 ng-home-content">
-          <span class="ng-home-tag">
-            <span class="ng-tag-dot"></span>
-            NEXTGEN DIGITAL SOLUTIONS
-          </span>
-
-          <h1>
-            Turning Your
-            <span>Ideas</span>
-            Into Digital Reality.
-          </h1>
-
-          <p>
-            We create modern websites, powerful digital
-            experiences and smart technology solutions
-            that help businesses move forward.
-          </p>
-
-          <div class="ng-home-actions">
-            <a href="#contact" class="ng-btn ng-btn-primary">
-              Start Your Project <i class="bi bi-arrow-up-right"></i>
-            </a>
-
-            <a href="#services" class="ng-home-secondary">
-              Explore Services
-              <i class="bi bi-arrow-down-right"></i>
-            </a>
-          </div>
-
-          <div class="ng-home-note">
-            <span></span>
-            Creative Thinking. Digital Excellence.
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-  <!-- ========== END: HOME / HERO SECTION ========== -->
-
-
-
-  <!-- =====================================================
-     START: NEXTGEN EXPERIMENTAL ABOUT EXPERIENCE
-===================================================== -->
-
-  <section class="ng-universe-about" id="about">
-
-    <!-- TOP BRAND STRIP START -->
-    <div class="ngu-topbar">
-      <span>NGDS — DIGITAL THINKERS & CREATORS</span>
-      <span>ABOUT THE BRAND / 001</span>
-    </div>
-    <!-- TOP BRAND STRIP END -->
-
-
-    <!-- GIANT HERO TYPOGRAPHY START -->
-    <div class="ngu-hero">
-
-      <div class="ngu-hero-small">
-        <span>INTRODUCING NEXTGEN</span>
-        <span>EST. DIGITAL ERA</span>
-      </div>
-
-      <h2 class="ngu-giant-title">
-        WE THINK<span> .</span><br>
-        WE CREATE<span> .</span><br>
-        <span class="ngu-title-blue">WE EVOLVE .</span>
-      </h2>
-
-      <div class="ngu-hero-bottom">
-        <span>CREATIVITY MEETS TECHNOLOGY</span>
-        <span>SCROLL TO DISCOVER ↓</span>
-      </div>
-
-    </div>
-    <!-- GIANT HERO TYPOGRAPHY END -->
-
-
-    <!-- ARTWORK EXPERIENCE START -->
-    <div class="ngu-artwork">
-
-      <div class="ngu-artwork-label ngu-artwork-label-left">
-        <span>01</span>
-        <span>OUR DIGITAL IDENTITY</span>
-      </div>
-
-      <div class="ngu-artwork-image">
-        <img src="images/about-3d.png" alt="NextGen futuristic three-dimensional brand artwork" width="1408"
-          height="1024" loading="lazy" decoding="async">
-      </div>
-
-      <div class="ngu-artwork-caption">
-        <span>NG.</span>
-        <span>BUILT ON IDEAS. DRIVEN BY INNOVATION.</span>
-      </div>
-
-      <div class="ngu-artwork-side-text">
-        THE FUTURE IS DIGITAL
-      </div>
-
-    </div>
-    <!-- ARTWORK EXPERIENCE END -->
-
-
-    <!-- BRAND STORY START -->
-    <div class="ngu-story">
-
-      <div class="ngu-story-index">
-        <span>02 / WHO WE ARE</span>
-        <span>THE NEXTGEN STORY</span>
-      </div>
-
-      <div class="ngu-story-content">
-
-        <h3>
-          WE DON'T JUST BUILD WEBSITES.
-          <span>WE BUILD DIGITAL EXPERIENCES.</span>
-        </h3>
-
-        <div class="ngu-story-details">
-
-          <div class="ngu-story-highlight">
-            A DIFFERENT WAY TO THINK ABOUT DIGITAL.
-          </div>
-
-          <div class="ngu-story-copy">
-            <p>
-              NextGen Digital Solutions is a digital solutions
-              company focused on helping businesses establish
-              and strengthen their digital presence.
+            <!-- Hero Description -->
+            <p class="ng-hero-description">
+              We design, develop and deliver innovative digital solutions
+              that help businesses build their online presence, connect
+              with customers and move forward with confidence.
             </p>
 
-            <p>
-              By combining creativity, technology and thoughtful
-              digital strategies, we aim to create meaningful
-              online experiences that help businesses connect
-              with their audience and move forward.
-            </p>
 
-            <a href="#services" class="ngu-story-link">
-              DISCOVER WHAT WE DO
-              <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </div>
+            <!-- Hero Action Buttons -->
+            <div class="ng-hero-actions">
 
-        </div>
-
-      </div>
-
-    </div>
-    <!-- BRAND STORY END -->
-
-
-    <!-- MISSION VISION EDITORIAL START -->
-    <div class="ngu-purpose">
-
-      <div class="ngu-purpose-header">
-        <span>03 / WHAT DRIVES US</span>
-        <span>OUR PURPOSE. OUR DIRECTION.</span>
-      </div>
-
-      <!-- MISSION -->
-      <article class="ngu-purpose-item ngu-purpose-mission">
-
-        <div class="ngu-purpose-number">01</div>
-
-        <div class="ngu-purpose-content">
-          <span>OUR PURPOSE</span>
-          <h3>MISSION<span>.</span></h3>
-          <p>
-            To help businesses build a strong digital presence
-            through creative thinking, meaningful design
-            and modern technology.
-          </p>
-        </div>
-
-        <div class="ngu-purpose-symbol">
-          <i class="bi bi-bullseye"></i>
-        </div>
-
-      </article>
-
-      <!-- VISION -->
-      <article class="ngu-purpose-item ngu-purpose-vision">
-
-        <div class="ngu-purpose-number">02</div>
-
-        <div class="ngu-purpose-content">
-          <span>OUR DIRECTION</span>
-          <h3>VISION<span>.</span></h3>
-          <p>
-            To create meaningful digital experiences and help
-            businesses move forward in an evolving digital world.
-          </p>
-        </div>
-
-        <div class="ngu-purpose-symbol">
-          <i class="bi bi-eye"></i>
-        </div>
-
-      </article>
-
-    </div>
-    <!-- MISSION VISION EDITORIAL END -->
-
-
-    <!-- SIGNATURE BRAND ENDING START -->
-    <div class="ngu-ending">
-
-      <div class="ngu-ending-top">
-        <span>THE NEXTGEN WAY</span>
-        <span>04 / OUR PHILOSOPHY</span>
-      </div>
-
-      <h3>
-        IDEAS INTO
-        <span>IMPACT.</span>
-      </h3>
-
-      <div class="ngu-ending-bottom">
-        <p>WE IMAGINE. WE CREATE. WE MOVE FORWARD.</p>
-
-        <a href="#contact">
-          LET'S BUILD SOMETHING
-          <i class="bi bi-arrow-up-right"></i>
-        </a>
-      </div>
-
-      <div class="ngu-ending-watermark">NG.</div>
-
-    </div>
-    <!-- SIGNATURE BRAND ENDING END -->
-
-
-  </section>
-
-  <!-- =====================================================
-     END: NEXTGEN EXPERIMENTAL ABOUT EXPERIENCE
-===================================================== -->
-
-
-
-  <!-- =====================================================
-     START: NEXTGEN FOUNDER — SIGNATURE EXPERIENCE
-===================================================== -->
-
-  <section class="ng-signature-founder" id="founder">
-
-    <div class="container">
-
-      <!-- TOP BAR -->
-      <div class="ng-sf-topbar">
-        <div class="ng-sf-top-label">
-          <span class="ng-sf-live-dot"></span>
-          THE FOUNDER'S STORY
-        </div>
-
-        <div class="ng-sf-top-index">
-          NEXTGEN DIGITAL SOLUTIONS / 002
-        </div>
-      </div>
-
-
-      <!-- GIANT HEADING -->
-      <div class="ng-sf-heading">
-        <div class="ng-sf-heading-small">
-          THE MIND
-          <span>BEHIND</span>
-        </div>
-
-        <h2>
-          NEXT<span>GEN.</span>
-        </h2>
-
-        <div class="ng-sf-heading-note">
-          ONE VISION.<br>
-          A DIGITAL FUTURE.
-        </div>
-      </div>
-
-
-      <!-- MAIN FOUNDER COMPOSITION -->
-      <div class="ng-sf-main">
-
-        <!-- LEFT: PHOTO -->
-        <div class="ng-sf-portrait">
-
-          <div class="ng-sf-photo-background"></div>
-
-          <div class="ng-sf-photo-frame">
-
-            <img src="images/chandan-founder.webp" alt="Chandan Kumar Panda - Founder of NextGen Digital Solutions"
-              width="650" height="780" loading="lazy" decoding="async">
-
-          </div>
-
-          <div class="ng-sf-photo-label">
-            <span>FOUNDER</span>
-            <strong>CHANDAN KUMAR PANDA</strong>
-          </div>
-
-          <div class="ng-sf-photo-index">
-            01 / THE PERSON
-          </div>
-
-          <div class="ng-sf-blue-square"></div>
-
-        </div>
-
-
-        <!-- RIGHT: INTRODUCTION -->
-        <div class="ng-sf-information">
-
-          <div class="ng-sf-intro-label">
-            <span>01</span>
-            <span>INTRODUCING THE FOUNDER</span>
-          </div>
-
-          <p class="ng-sf-hello">
-            HELLO, I'M
-          </p>
-
-          <h3>
-            Chandan
-            <span>Kumar Panda.</span>
-          </h3>
-
-          <div class="ng-sf-designation">
-            <span></span>
-            FOUNDER &amp; OWNER
-          </div>
-
-          <div class="ng-sf-divider"></div>
-
-          <p class="ng-sf-description-main">
-            Building ideas into digital experiences.
-          </p>
-
-          <p class="ng-sf-description">
-            I'm the founder of NextGen Digital Solutions,
-            driven by a passion for technology, creativity
-            and building meaningful digital experiences.
-          </p>
-
-          <p class="ng-sf-description">
-            My vision is to help businesses, startups and
-            individuals strengthen their digital presence
-            through modern websites, creative design and
-            smart digital solutions.
-          </p>
-
-
-          <!-- PERSONAL PHILOSOPHY -->
-          <div class="ng-sf-philosophy">
-
-            <span class="ng-sf-philosophy-line"></span>
-
-            <p>
-              "Every great digital journey begins with
-              an idea and the courage to build it."
-            </p>
-
-          </div>
-
-
-          <!-- CONTACT -->
-          <div class="ng-sf-connect">
-
-            <p class="ng-sf-connect-label">
-              LET'S CONNECT
-            </p>
-
-            <div class="ng-sf-social-links">
-
-              <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer"
-                aria-label="WhatsApp Chandan">
-                <span class="ng-sf-social-icon">
-                  <i class="bi bi-whatsapp"></i>
-                </span>
-                <span>WHATSAPP</span>
-                <i class="bi bi-arrow-up-right ng-sf-arrow"></i>
-              </a>
-
-
-              <a href="https://www.instagram.com/pravatpanda0820/" target="_blank" rel="noopener noreferrer"
-                aria-label="Instagram Chandan">
-                <span class="ng-sf-social-icon">
-                  <i class="bi bi-instagram"></i>
-                </span>
-                <span>INSTAGRAM</span>
-                <i class="bi bi-arrow-up-right ng-sf-arrow"></i>
-              </a>
-
-
-              <a href="mailto:chandankumarpanda0820@gmail.com" aria-label="Email Chandan">
-                <span class="ng-sf-social-icon">
-                  <i class="bi bi-envelope"></i>
-                </span>
-                <span>EMAIL ME</span>
-                <i class="bi bi-arrow-up-right ng-sf-arrow"></i>
-              </a>
-
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-
-
-      <!-- BOTTOM SIGNATURE -->
-      <div class="ng-sf-footer">
-
-        <div class="ng-sf-footer-left">
-          <span>CHANDAN KUMAR PANDA</span>
-          <span>FOUNDER &amp; OWNER — NEXTGEN</span>
-        </div>
-
-        <div class="ng-sf-footer-right">
-          ONE VISION.
-          <strong>ENDLESS POSSIBILITIES.</strong>
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- =====================================================
-     END: NEXTGEN FOUNDER — SIGNATURE EXPERIENCE
-===================================================== -->
-
-
-  <!-- Add inside <head> -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
-
-  <!-- ==================================================
-     START: OUR TECHNOLOGY STACK
-================================================== -->
-
-  <section class="tech-stack-section" id="tech-stack">
-
-    <div class="tech-stack-container">
-
-      <!-- SECTION HEADING -->
-      <div class="tech-stack-heading">
-        <span class="tech-eyebrow">OUR TECHNOLOGY</span>
-
-        <h2>
-          Our Technology <span>Stack</span>
-        </h2>
-
-        <p>
-          We use modern technologies and powerful development
-          tools to build innovative, scalable and high-performance
-          digital solutions.
-        </p>
-      </div>
-
-      <!-- MAIN CONTENT -->
-      <div class="tech-stack-layout">
-
-        <!-- LEFT CATEGORY TABS -->
-        <div class="tech-category-tabs">
-
-          <button class="tech-tab active" type="button" data-category="frontend" aria-pressed="true">
-
-            <i class="bi bi-code-slash"></i>
-            <span>Frontend</span>
-            <i class="bi bi-arrow-right"></i>
-
-          </button>
-
-          <button class="tech-tab" type="button" data-category="backend" aria-pressed="false">
-
-            <i class="bi bi-server"></i>
-            <span>Backend</span>
-            <i class="bi bi-arrow-right"></i>
-
-          </button>
-
-          <button class="tech-tab" type="button" data-category="database" aria-pressed="false">
-
-            <i class="bi bi-database"></i>
-            <span>Database</span>
-            <i class="bi bi-arrow-right"></i>
-
-          </button>
-
-          <button class="tech-tab" type="button" data-category="tools" aria-pressed="false">
-
-            <i class="bi bi-tools"></i>
-            <span>Tools & Others</span>
-            <i class="bi bi-arrow-right"></i>
-
-          </button>
-
-        </div>
-
-        <!-- RIGHT TECHNOLOGY PANEL -->
-        <div class="tech-content-panel">
-
-          <div class="tech-panel-heading">
-
-            <div>
-              <span class="tech-panel-label">
-                TECHNOLOGIES WE USE
-              </span>
-
-              <h3 id="tech-category-title">
-                Frontend Development
-              </h3>
-            </div>
-
-            <div class="tech-panel-icon">
-              <i class="bi bi-code-square"></i>
-            </div>
-
-          </div>
-
-          <p class="tech-panel-description" id="tech-category-description">
-
-            We create responsive, interactive and user-friendly
-            interfaces using modern frontend technologies.
-
-          </p>
-
-          <!-- TECHNOLOGY CARDS WILL LOAD HERE -->
-          <div class="tech-grid" id="tech-grid"></div>
-
-        </div>
-
-      </div>
-
-      <!-- BOTTOM TAGLINE -->
-      <div class="tech-stack-bottom">
-
-        <i class="bi bi-lightning-charge-fill"></i>
-
-        <span>
-          Right Technology. Right Solution. Better Results.
-        </span>
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- ==================================================
-     END: OUR TECHNOLOGY STACK
-================================================== -->
-
-
-
-  <!-- =====================================================
-     START: NEXTGEN SERVICES SECTION
-===================================================== -->
-
-  <section class="ng-services" id="services">
-
-    <div class="container">
-
-      <!-- SECTION HEADER -->
-      <div class="ng-services-header">
-
-        <div>
-          <span class="ng-services-eyebrow">
-            <span></span>
-            WHAT WE DO
-          </span>
-
-          <h2>
-            OUR DIGITAL
-            <span>SERVICES.</span>
-          </h2>
-        </div>
-
-        <div class="ng-services-intro">
-          <p>
-            We combine creativity, technology and strategy
-            to help businesses build a powerful digital presence.
-          </p>
-
-          <span>CREATIVE IDEAS. DIGITAL RESULTS.</span>
-        </div>
-
-      </div>
-
-
-      <!-- SERVICES GRID -->
-      <div class="ng-services-grid">
-
-
-        <!-- SERVICE 01 -->
-        <article class="ng-service-card">
-
-          <div class="ng-service-top">
-            <span class="ng-service-number">01</span>
-            <i class="bi bi-code-slash"></i>
-          </div>
-
-          <h3>Website Development</h3>
-
-          <p>
-            Modern, responsive and professional websites
-            designed to establish your business online.
-          </p>
-
-          <div class="ng-service-tags">
-            <span>Business Website</span>
-            <span>Portfolio</span>
-            <span>Landing Page</span>
-          </div>
-
-          <a href="#contact" class="ng-service-link">
-            EXPLORE SERVICE
-            <i class="bi bi-arrow-up-right"></i>
-          </a>
-
-        </article>
-
-
-        <!-- SERVICE 02 -->
-        <article class="ng-service-card">
-
-          <div class="ng-service-top">
-            <span class="ng-service-number">02</span>
-            <i class="bi bi-cart3"></i>
-          </div>
-
-          <h3>E-Commerce Website Development</h3>
-
-          <p>
-            Powerful online stores that help businesses
-            showcase products and sell online.
-          </p>
-
-          <div class="ng-service-tags">
-            <span>Online Store</span>
-            <span>Shopping Cart</span>
-            <span>Payment Integration</span>
-          </div>
-
-          <a href="#contact" class="ng-service-link">
-            EXPLORE SERVICE
-            <i class="bi bi-arrow-up-right"></i>
-          </a>
-
-        </article>
-
-
-        <!-- SERVICE 03 -->
-        <article class="ng-service-card">
-
-          <div class="ng-service-top">
-            <span class="ng-service-number">03</span>
-            <i class="bi bi-megaphone"></i>
-          </div>
-
-          <h3>Digital Marketing Services</h3>
-
-          <p>
-            Strategic digital promotion to increase brand
-            awareness, reach potential customers and grow online.
-          </p>
-
-          <div class="ng-service-tags">
-            <span>Online Campaigns</span>
-            <span>Lead Generation</span>
-            <span>Brand Promotion</span>
-          </div>
-
-          <a href="#contact" class="ng-service-link">
-            EXPLORE SERVICE
-            <i class="bi bi-arrow-up-right"></i>
-          </a>
-
-        </article>
-
-
-        <!-- SERVICE 04 -->
-        <article class="ng-service-card">
-
-          <div class="ng-service-top">
-            <span class="ng-service-number">04</span>
-            <i class="bi bi-instagram"></i>
-          </div>
-
-          <h3>Social Media Management</h3>
-
-          <p>
-            Build a consistent social media presence through
-            creative content, post planning and account management.
-          </p>
-
-          <div class="ng-service-tags">
-            <span>Instagram</span>
-            <span>Facebook</span>
-            <span>Content Planning</span>
-          </div>
-
-          <a href="#contact" class="ng-service-link">
-            EXPLORE SERVICE
-            <i class="bi bi-arrow-up-right"></i>
-          </a>
-
-        </article>
-
-
-        <!-- SERVICE 05 -->
-        <article class="ng-service-card">
-
-          <div class="ng-service-top">
-            <span class="ng-service-number">05</span>
-            <i class="bi bi-search"></i>
-          </div>
-
-          <h3>SEO Services in Sambalpur</h3>
-
-          <p>
-            Improve your website's search visibility and help
-            potential customers discover your business online.
-          </p>
-
-          <div class="ng-service-tags">
-            <span>On-Page SEO</span>
-            <span>Technical SEO</span>
-            <span>Local SEO</span>
-          </div>
-
-          <a href="#contact" class="ng-service-link">
-            EXPLORE SERVICE
-            <i class="bi bi-arrow-up-right"></i>
-          </a>
-
-        </article>
-
-
-        <!-- SERVICE 06 -->
-        <article class="ng-service-card">
-
-          <div class="ng-service-top">
-            <span class="ng-service-number">06</span>
-            <i class="bi bi-palette"></i>
-          </div>
-
-          <h3>Branding &amp; Graphic Design</h3>
-
-          <p>
-            Create a memorable brand identity with professional
-            graphics, logo designs and engaging video content.
-          </p>
-
-          <div class="ng-service-tags">
-            <span>Logo Design</span>
-            <span>Graphic Design</span>
-            <span>Video Making</span>
-          </div>
-
-          <a href="#contact" class="ng-service-link">
-            EXPLORE SERVICE
-            <i class="bi bi-arrow-up-right"></i>
-          </a>
-
-        </article>
-
-      </div>
-
-
-      <!-- BOTTOM CTA -->
-      <div class="ng-services-bottom">
-
-        <div>
-          <span>HAVE A PROJECT IN MIND?</span>
-          <h3>LET'S BUILD SOMETHING GREAT.</h3>
-        </div>
-
-        <a href="#contact" class="ng-services-cta">
-          START YOUR PROJECT
-          <i class="bi bi-arrow-up-right"></i>
-        </a>
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- =====================================================
-     END: NEXTGEN SERVICES SECTION
-===================================================== -->
-
-
-  <!-- ==========================================
-     START: NEXTGEN WHY CHOOSE US SECTION
-========================================== -->
-
-  <section class="ng-why" id="why-us">
-
-    <div class="ng-why-container">
-
-      <!-- SECTION HEADER START -->
-      <div class="ng-why-header">
-
-        <span class="ng-why-label">
-          <span class="ng-why-label-dot"></span>
-          WHY NEXTGEN
-        </span>
-
-        <h2>
-          Why Choose <span>Us?</span>
-        </h2>
-
-        <p>
-          More than digital services, we bring ideas,
-          creativity and technology together to build
-          meaningful digital experiences for your business.
-        </p>
-
-      </div>
-      <!-- SECTION HEADER END -->
-
-
-      <!-- WHY CHOOSE US CARDS START -->
-      <div class="ng-why-grid">
-
-        <!-- CARD 01 -->
-        <article class="ng-why-card">
-          <div class="ng-why-card-top">
-            <div class="ng-why-icon">
-              <i class="bi bi-lightbulb"></i>
-            </div>
-            <span class="ng-why-number">01</span>
-          </div>
-
-          <h3>Creative Thinking</h3>
-
-          <p>
-            We turn ideas into creative digital experiences
-            that help your brand build a distinctive identity.
-          </p>
-
-          <div class="ng-why-card-bottom">
-            <span>CREATIVITY</span>
-            <i class="bi bi-arrow-up-right"></i>
-          </div>
-        </article>
-
-
-        <!-- CARD 02 -->
-        <article class="ng-why-card">
-          <div class="ng-why-card-top">
-            <div class="ng-why-icon">
-              <i class="bi bi-code-slash"></i>
-            </div>
-            <span class="ng-why-number">02</span>
-          </div>
-
-          <h3>Modern Technology</h3>
-
-          <p>
-            We use modern development technologies to create
-            functional, scalable and engaging digital solutions.
-          </p>
-
-          <div class="ng-why-card-bottom">
-            <span>TECHNOLOGY</span>
-            <i class="bi bi-arrow-up-right"></i>
-          </div>
-        </article>
-
-
-        <!-- CARD 03 -->
-        <article class="ng-why-card">
-          <div class="ng-why-card-top">
-            <div class="ng-why-icon">
-              <i class="bi bi-person-check"></i>
-            </div>
-            <span class="ng-why-number">03</span>
-          </div>
-
-          <h3>Client-Focused Approach</h3>
-
-          <p>
-            Your goals matter. We understand your requirements
-            and work towards solutions that match your vision.
-          </p>
-
-          <div class="ng-why-card-bottom">
-            <span>CLIENT FIRST</span>
-            <i class="bi bi-arrow-up-right"></i>
-          </div>
-        </article>
-
-
-        <!-- CARD 04 -->
-        <article class="ng-why-card">
-          <div class="ng-why-card-top">
-            <div class="ng-why-icon">
-              <i class="bi bi-phone"></i>
-            </div>
-            <span class="ng-why-number">04</span>
-          </div>
-
-          <h3>Responsive Design</h3>
-
-          <p>
-            We create responsive digital experiences designed
-            for smooth viewing across mobile, tablet and desktop.
-          </p>
-
-          <div class="ng-why-card-bottom">
-            <span>RESPONSIVE</span>
-            <i class="bi bi-arrow-up-right"></i>
-          </div>
-        </article>
-
-
-        <!-- CARD 05 -->
-        <article class="ng-why-card">
-          <div class="ng-why-card-top">
-            <div class="ng-why-icon">
-              <i class="bi bi-gem"></i>
-            </div>
-            <span class="ng-why-number">05</span>
-          </div>
-
-          <h3>Quality & Attention</h3>
-
-          <p>
-            We pay attention to design details, usability
-            and the overall quality of every project.
-          </p>
-
-          <div class="ng-why-card-bottom">
-            <span>QUALITY</span>
-            <i class="bi bi-arrow-up-right"></i>
-          </div>
-        </article>
-
-
-        <!-- CARD 06 -->
-        <article class="ng-why-card">
-          <div class="ng-why-card-top">
-            <div class="ng-why-icon">
-              <i class="bi bi-headset"></i>
-            </div>
-            <span class="ng-why-number">06</span>
-          </div>
-
-          <h3>Dedicated Support</h3>
-
-          <p>
-            We value clear communication and aim to provide
-            support throughout your project journey.
-          </p>
-
-          <div class="ng-why-card-bottom">
-            <span>SUPPORT</span>
-            <i class="bi bi-arrow-up-right"></i>
-          </div>
-        </article>
-
-      </div>
-      <!-- WHY CHOOSE US CARDS END -->
-
-
-      <!-- BOTTOM CTA START -->
-      <div class="ng-why-bottom">
-
-        <div class="ng-why-bottom-text">
-          <span>LET'S CREATE SOMETHING GREAT</span>
-          <h3>Your Vision. Our Digital Expertise.</h3>
-        </div>
-
-        <a href="#contact" class="ng-why-cta">
-          Let's Work Together
-          <i class="bi bi-arrow-up-right"></i>
-        </a>
-
-      </div>
-      <!-- BOTTOM CTA END -->
-
-    </div>
-
-  </section>
-
-  <!-- ==========================================
-     END: NEXTGEN WHY CHOOSE US SECTION
-========================================== -->
-
-
-  <!-- ==================================================
-     START: NEXTGEN EDITORIAL WORK PROCESS
-================================================== -->
-
-  <section class="ng-editorial-process" id="process">
-
-    <div class="ng-ep-container">
-
-      <!-- TOP EDITORIAL HEADER START -->
-      <div class="ng-ep-topline">
-        <span>NEXTGEN DIGITAL SOLUTIONS</span>
-        <span>OUR APPROACH / 003</span>
-      </div>
-      <!-- TOP EDITORIAL HEADER END -->
-
-
-      <!-- MAIN EDITORIAL LAYOUT START -->
-      <div class="ng-ep-layout">
-
-        <!-- LEFT STICKY EDITORIAL PANEL START -->
-        <div class="ng-ep-intro">
-
-          <span class="ng-ep-kicker">
-            FROM FIRST IDEA TO FINAL LAUNCH
-          </span>
-
-          <h2>
-            HOW WE
-            <span>MAKE</span>
-            <span class="ng-ep-outline">IT HAPPEN.</span>
-          </h2>
-
-          <div class="ng-ep-intro-line"></div>
-
-          <p>
-            Great digital experiences don't happen by accident.
-            They are built through understanding, thoughtful
-            planning, creative execution and attention to detail.
-          </p>
-
-          <div class="ng-ep-intro-bottom">
-            <span class="ng-ep-scroll-symbol">
-              <i class="bi bi-arrow-down"></i>
-            </span>
-            <span>EXPLORE OUR PROCESS</span>
-          </div>
-
-        </div>
-        <!-- LEFT STICKY EDITORIAL PANEL END -->
-
-
-        <!-- RIGHT PROCESS TIMELINE START -->
-        <div class="ng-ep-timeline">
-
-          <div class="ng-ep-track">
-            <div class="ng-ep-track-fill"></div>
-          </div>
-
-
-          <!-- PROCESS 01 START -->
-          <article class="ng-ep-stage is-active" data-process-stage>
-
-            <div class="ng-ep-stage-index">
-              <span>01</span>
-              <span>DISCOVER</span>
-            </div>
-
-            <div class="ng-ep-stage-content">
-
-              <span class="ng-ep-stage-label">
-                THE BEGINNING
-              </span>
-
-              <h3>
-                First, We
-                <em>Listen.</em>
-              </h3>
-
-              <p>
-                Every project begins with a conversation.
-                We learn about your business, understand your
-                vision and identify what you really need.
-              </p>
-
-              <div class="ng-ep-stage-meta">
-                <span>YOUR VISION</span>
-                <span>OUR UNDERSTANDING</span>
-              </div>
-
-            </div>
-
-          </article>
-          <!-- PROCESS 01 END -->
-
-
-          <!-- PROCESS 02 START -->
-          <article class="ng-ep-stage" data-process-stage>
-
-            <div class="ng-ep-stage-index">
-              <span>02</span>
-              <span>STRATEGY</span>
-            </div>
-
-            <div class="ng-ep-stage-content">
-
-              <span class="ng-ep-stage-label">
-                THE BLUEPRINT
-              </span>
-
-              <h3>
-                Then, We
-                <em>Plan.</em>
-              </h3>
-
-              <p>
-                We organize the requirements, define the project
-                direction and establish a clear roadmap before
-                moving into execution.
-              </p>
-
-              <div class="ng-ep-stage-meta">
-                <span>IDEAS</span>
-                <span>INTO STRATEGY</span>
-              </div>
-
-            </div>
-
-          </article>
-          <!-- PROCESS 02 END -->
-
-
-          <!-- PROCESS 03 START -->
-          <article class="ng-ep-stage" data-process-stage>
-
-            <div class="ng-ep-stage-index">
-              <span>03</span>
-              <span>CREATE</span>
-            </div>
-
-            <div class="ng-ep-stage-content">
-
-              <span class="ng-ep-stage-label">
-                THE CREATIVE STAGE
-              </span>
-
-              <h3>
-                We Build
-                <em>Something.</em>
-              </h3>
-
-              <p>
-                This is where ideas take shape. We bring together
-                design, technology and creativity to develop
-                your digital solution.
-              </p>
-
-              <div class="ng-ep-stage-meta">
-                <span>DESIGN</span>
-                <span>DEVELOPMENT</span>
-              </div>
-
-            </div>
-
-          </article>
-          <!-- PROCESS 03 END -->
-
-
-          <!-- PROCESS 04 START -->
-          <article class="ng-ep-stage" data-process-stage>
-
-            <div class="ng-ep-stage-index">
-              <span>04</span>
-              <span>DELIVER</span>
-            </div>
-
-            <div class="ng-ep-stage-content">
-
-              <span class="ng-ep-stage-label">
-                THE FINAL CHAPTER
-              </span>
-
-              <h3>
-                Ready to
-                <em>Launch.</em>
-              </h3>
-
-              <p>
-                We review the completed work, make necessary
-                refinements and deliver the project according
-                to the agreed requirements.
-              </p>
-
-              <div class="ng-ep-stage-meta">
-                <span>FINAL REVIEW</span>
-                <span>PROJECT DELIVERY</span>
-              </div>
-
-            </div>
-
-          </article>
-          <!-- PROCESS 04 END -->
-
-        </div>
-        <!-- RIGHT PROCESS TIMELINE END -->
-
-      </div>
-      <!-- MAIN EDITORIAL LAYOUT END -->
-
-
-      <!-- BOTTOM SIGNATURE PANEL START -->
-      <div class="ng-ep-signature">
-
-        <div class="ng-ep-signature-copy">
-          <span>THE NEXT CHAPTER STARTS WITH YOU</span>
-          <h3>
-            Have an idea worth building?
-          </h3>
-          <p>
-            Let's create something meaningful together.
-          </p>
-        </div>
-
-        <a href="#contact" class="ng-ep-signature-link">
-          START A PROJECT
-          <i class="bi bi-arrow-up-right"></i>
-        </a>
-
-        <span class="ng-ep-signature-mark">NG.</span>
-
-      </div>
-      <!-- BOTTOM SIGNATURE PANEL END -->
-
-
-      <!-- BOTTOM FOOTNOTE START -->
-      <div class="ng-ep-footnote">
-        <span>THOUGHTFUL PROCESS. MEANINGFUL DIGITAL EXPERIENCES.</span>
-        <span>© NEXTGEN DIGITAL SOLUTIONS</span>
-      </div>
-      <!-- BOTTOM FOOTNOTE END -->
-
-    </div>
-
-  </section>
-
-  <!-- ==================================================
-     END: NEXTGEN EDITORIAL WORK PROCESS
-================================================== -->
-
-
-
-  <!-- =====================================================
-     START: NEXTGEN PROJECTS SECTION
-===================================================== -->
-
-  <section class="ng-projects" id="projects">
-
-    <div class="container">
-
-      <!-- TOP HEADER -->
-      <div class="ng-projects-top">
-
-        <span class="ng-projects-eyebrow">
-          <span></span>
-          OUR SELECTED WORK
-        </span>
-
-        <span class="ng-projects-index">
-          PORTFOLIO / 2026
-        </span>
-
-      </div>
-
-
-      <!-- MAIN HEADING -->
-      <div class="ng-projects-heading">
-
-        <div>
-          <p>IDEAS INTO REALITY.</p>
-
-          <h2>
-            SELECTED
-            <span>PROJECTS.</span>
-          </h2>
-        </div>
-
-        <div class="ng-projects-intro">
-          <p>
-            A collection of digital experiences, creative
-            concepts and websites built with technology,
-            imagination and attention to detail.
-          </p>
-        </div>
-
-      </div>
-
-
-      <!-- PROJECT GRID -->
-      <div class="ng-projects-grid">
-
-
-        <!-- PROJECT 01 -->
-        <article class="ng-project-card ng-project-featured">
-
-          <div class="ng-project-preview ng-preview-nexora">
-
-            <div class="ng-preview-browser">
-              <div class="ng-preview-browser-top">
-                <span></span>
-                <span></span>
-                <span></span>
-                <small>NEXORA INSTITUTE</small>
-              </div>
-
-              <div class="ng-preview-nexora-content">
-                <span>THE FUTURE STARTS HERE</span>
-
-                <strong>
-                  DON'T JUST LEARN.
-                  <br>
-                  CREATE YOUR FUTURE.
-                </strong>
-
-                <div class="ng-preview-nexora-line"></div>
-
-                <small>
-                  LEARN · CREATE · GROW
-                </small>
-              </div>
-            </div>
-
-            <span class="ng-project-preview-label">
-              EDUCATION WEBSITE
-            </span>
-
-          </div>
-
-          <div class="ng-project-info">
-
-            <div class="ng-project-meta">
-              <span>01 / EDUCATION & TECHNOLOGY</span>
-              <span>2026</span>
-            </div>
-
-            <h3>Nexora Institute</h3>
-
-            <p>
-              A professional institute website designed
-              to showcase educational programs, technology
-              courses and learning opportunities.
-            </p>
-
-            <div class="ng-project-tech">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-            </div>
-
-            <a href="https://chandankumarpanda0820-code.github.io/nexora-institute/" target="_blank"
-              rel="noopener noreferrer" class="ng-project-visit">
-              EXPLORE PROJECT
-              <i class="bi bi-arrow-up-right"></i>
-            </a>
-
-          </div>
-
-        </article>
-
-
-        <!-- PROJECT 02 -->
-        <article class="ng-project-card">
-
-          <div class="ng-project-preview ng-preview-portfolio">
-
-            <div class="ng-preview-portfolio-content">
-
-              <span>PERSONAL PORTFOLIO</span>
-
-              <strong>
-                CHANDAN<span>.</span>
-              </strong>
-
-              <p>
-                CREATIVE DEVELOPER
-              </p>
-
-              <div class="ng-preview-portfolio-bar"></div>
-
-              <small>
-                DESIGN / DEVELOP / CREATE
-              </small>
-
-            </div>
-
-            <span class="ng-project-preview-label">
-              DEVELOPER PORTFOLIO
-            </span>
-
-          </div>
-
-          <div class="ng-project-info">
-
-            <div class="ng-project-meta">
-              <span>02 / PERSONAL BRANDING</span>
-              <span>2026</span>
-            </div>
-
-            <h3>Chandan Kumar Panda Portfolio</h3>
-
-            <p>
-              A personal developer portfolio presenting
-              technical skills, education, development
-              journey and selected work.
-            </p>
-
-            <div class="ng-project-tech">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-              <span>Bootstrap</span>
-            </div>
-
-            <a href="https://chandankumarpanda0820-code.github.io/Portfolio-chandan/" target="_blank"
-              rel="noopener noreferrer" class="ng-project-visit">
-              EXPLORE PROJECT
-              <i class="bi bi-arrow-up-right"></i>
-            </a>
-
-          </div>
-
-        </article>
-
-
-        <!-- PROJECT 03 -->
-        <article class="ng-project-card">
-
-          <div class="ng-project-preview ng-preview-digital">
-
-            <div class="ng-preview-digital-content">
-
-              <span>MY DIGITAL UNIVERSE</span>
-
-              <strong>
-                THINK.
-                <br>
-                CREATE.
-                <br>
-                BUILD<span>.</span>
-              </strong>
-
-              <small>
-                CHANDAN'S DIGITAL WORLD
-              </small>
-
-            </div>
-
-            <span class="ng-project-preview-label">
-              CREATIVE DIGITAL WEBSITE
-            </span>
-
-          </div>
-
-          <div class="ng-project-info">
-
-            <div class="ng-project-meta">
-              <span>03 / CREATIVE DIGITAL EXPERIENCE</span>
-              <span>2026</span>
-            </div>
-
-            <h3>Chandan's Digital World</h3>
-
-            <p>
-              A personal digital headquarters showcasing
-              creative projects, technical interests,
-              ideas and a continuous learning journey.
-            </p>
-
-            <div class="ng-project-tech">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-              <span>Bootstrap</span>
-            </div>
-
-            <a href="https://chandankumarpanda0820-code.github.io/chandans-digital-world/" target="_blank"
-              rel="noopener noreferrer" class="ng-project-visit">
-              EXPLORE PROJECT
-              <i class="bi bi-arrow-up-right"></i>
-            </a>
-
-          </div>
-
-        </article>
-
-
-        <!-- PROJECT 04 -->
-        <article class="ng-project-card">
-
-          <div class="ng-project-preview ng-preview-luxora">
-
-            <div class="ng-preview-luxora-content">
-
-              <span>THE ART OF LUXURY</span>
-
-              <strong>
-                LUXORA
-                <br>
-                ESTATES.
-              </strong>
-
-              <small>
-                EXCEPTIONAL PROPERTIES.
-                <br>
-                EXTRAORDINARY LIVING.
-              </small>
-
-            </div>
-
-            <span class="ng-project-preview-label">
-              REAL ESTATE WEBSITE
-            </span>
-
-          </div>
-
-          <div class="ng-project-info">
-
-            <div class="ng-project-meta">
-              <span>04 / REAL ESTATE</span>
-              <span>2026</span>
-            </div>
-
-            <h3>Luxora Estates</h3>
-
-            <p>
-              A premium real estate website concept
-              showcasing luxury properties, curated
-              residences and property services.
-            </p>
-
-            <div class="ng-project-tech">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-              <span>Bootstrap</span>
-            </div>
-
-            <a href="https://chandankumarpanda0820-code.github.io/luxora-estates/" target="_blank"
-              rel="noopener noreferrer" class="ng-project-visit">
-              EXPLORE PROJECT
-              <i class="bi bi-arrow-up-right"></i>
-            </a>
-
-          </div>
-
-        </article>
-
-
-        <!-- PROJECT 05 -->
-        <article class="ng-project-card">
-
-          <div class="ng-project-preview ng-preview-lifedrop">
-
-            <div class="ng-preview-lifedrop-content">
-
-              <span>EVERY DROP MATTERS</span>
-
-              <strong>
-                GIVE BLOOD.
-                <br>
-                <span>SAVE LIVES.</span>
-              </strong>
-
-              <small>
-                LIFEDROP — BLOOD SUPPORT NETWORK
-              </small>
-
-            </div>
-
-            <span class="ng-project-preview-label">
-              SOCIAL IMPACT PLATFORM
-            </span>
-
-          </div>
-
-          <div class="ng-project-info">
-
-            <div class="ng-project-meta">
-              <span>05 / SOCIAL IMPACT</span>
-              <span>2026</span>
-            </div>
-
-            <h3>LifeDrop</h3>
-
-            <p>
-              A blood support network concept designed
-              to connect patients with voluntary donors
-              and authorized blood banks.
-            </p>
-
-            <div class="ng-project-tech">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-              <span>Bootstrap</span>
-            </div>
-
-            <a href="https://chandankumarpanda0820-code.github.io/LifeDrop/" target="_blank" rel="noopener noreferrer"
-              class="ng-project-visit">
-              EXPLORE PROJECT
-              <i class="bi bi-arrow-up-right"></i>
-            </a>
-
-          </div>
-
-        </article>
-
-
-      </div>
-
-
-      <!-- BOTTOM STATEMENT -->
-      <div class="ng-projects-footer">
-
-        <div>
-          <span>BUILT WITH CREATIVITY.</span>
-          <strong>POWERED BY TECHNOLOGY.</strong>
-        </div>
-
-        <span class="ng-projects-footer-number">
-          05 SELECTED PROJECTS
-        </span>
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- =====================================================
-     END: NEXTGEN PROJECTS SECTION
-===================================================== -->
-
-
-
-  <!-- ==================================================
-     START: NEXTGEN INDUSTRIES WE SERVE
-================================================== -->
-
-  <section class="industry-carousel-section" id="industries">
-
-    <div class="industry-carousel-container">
-
-      <!-- SECTION HEADING -->
-      <div class="industry-carousel-heading">
-        <span class="industry-overline">
-          OUR INDUSTRY EXPERTISE
-        </span>
-
-        <h2>
-          Industries <span>We Serve</span>
-        </h2>
-
-        <p>
-          Digital solutions crafted for diverse industries
-          and business needs.
-        </p>
-      </div>
-
-      <!-- CAROUSEL -->
-      <div class="industry-carousel">
-
-        <button class="industry-arrow industry-prev" id="industryPrev" aria-label="Previous industry">
-          <i class="bi bi-chevron-left"></i>
-        </button>
-
-        <div class="industry-carousel-track">
-
-          <!-- PREVIOUS IMAGE -->
-          <article class="industry-slide side-slide" id="industryPrevious">
-          </article>
-
-          <!-- ACTIVE IMAGE -->
-          <article class="industry-slide active-slide" id="industryActive">
-
-            <img id="industryActiveImage" src="" alt="Industry showcase" tabindex="0" role="button"
-              aria-label="View industry details">
-
-            <div class="industry-slide-shade"></div>
-
-            <div class="industry-featured-content">
-
-              <span class="industry-featured-number" id="industryActiveNumber">
-                01 / 08
-              </span>
-
-              <div class="industry-featured-icon" id="industryActiveIcon">
-                <i class="bi bi-cart3"></i>
-              </div>
-
-              <h3 id="industryActiveTitle">
-                E-Commerce & Retail
-              </h3>
-
-              <p id="industryActiveDescription">
-                Build powerful online stores and digital retail platforms.
-              </p>
-
-              <button class="industry-contact-btn" id="industryDetailsButton" type="button">
-                Explore Details
+              <!-- Primary CTA -->
+              <a href="#contact" class="ng-hero-btn ng-hero-btn-primary">
+                Start Your Project
                 <i class="bi bi-arrow-up-right"></i>
-              </button>
+              </a>
+
+              <!-- Secondary CTA -->
+              <a href="#services" class="ng-hero-btn ng-hero-btn-secondary">
+                Explore Services
+                <i class="bi bi-arrow-right"></i>
+              </a>
 
             </div>
 
-            <button class="industry-image-click" id="industryImageClick" type="button"
-              aria-label="Open industry details">
-            </button>
 
-          </article>
+            <!-- Hero Trust / Expertise Highlights -->
+            <div class="ng-hero-highlights">
 
-          <!-- NEXT IMAGE -->
-          <article class="industry-slide side-slide" id="industryNext">
-          </article>
+              <div class="ng-hero-highlight">
 
-        </div>
-
-        <button class="industry-arrow industry-next" id="industryNextButton" aria-label="Next industry">
-          <i class="bi bi-chevron-right"></i>
-        </button>
-
-      </div>
-
-      <!-- CAROUSEL FOOTER -->
-      <div class="industry-carousel-footer">
-
-        <div class="industry-pagination" id="industryPagination">
-
-          <button class="active" data-index="0" aria-label="Industry 1"></button>
-          <button data-index="1" aria-label="Industry 2"></button>
-          <button data-index="2" aria-label="Industry 3"></button>
-          <button data-index="3" aria-label="Industry 4"></button>
-          <button data-index="4" aria-label="Industry 5"></button>
-          <button data-index="5" aria-label="Industry 6"></button>
-          <button data-index="6" aria-label="Industry 7"></button>
-          <button data-index="7" aria-label="Industry 8"></button>
-
-        </div>
-
-        <span class="industry-counter" id="industryCounter">
-          01 — 08
-        </span>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- ==================================================
-     INDUSTRY DETAILS POPUP
-================================================== -->
-
-  <div class="industry-details-modal" id="industryDetailsModal" aria-hidden="true">
-
-    <div class="industry-details-box" role="dialog" aria-modal="true" aria-labelledby="detailsIndustryTitle">
-
-      <!-- CLOSE BUTTON -->
-      <button type="button" class="industry-details-close" id="industryDetailsClose" aria-label="Close popup">
-
-        <i class="bi bi-x-lg"></i>
-
-      </button>
-
-      <!-- POPUP IMAGE -->
-      <div class="industry-details-image">
-
-        <img id="detailsIndustryImage" src="" alt="Industry image">
-
-        <div class="industry-details-image-overlay"></div>
-
-        <span id="detailsIndustryNumber">
-          01 / 08
-        </span>
-
-      </div>
-
-      <!-- POPUP DETAILS -->
-      <div class="industry-details-content">
-
-        <span class="details-small-label">
-          INDUSTRY OVERVIEW
-        </span>
-
-        <h2 id="detailsIndustryTitle">
-          E-Commerce & Retail
-        </h2>
-
-        <p id="detailsIndustryDescription"></p>
-
-        <h4>OUR DIGITAL SOLUTIONS</h4>
-
-        <ul id="detailsIndustryServices"></ul>
-
-        <a class="details-contact-button" id="detailsContactButton"
-          href="https://docs.google.com/forms/d/e/1FAIpQLSfsRbX1Iihn8zd1axw14-dt2F0qeviMpRTspT46f6vhUB4D2g/viewform?pli=1"
-          target="_blank" rel="noopener noreferrer">
-
-          Contact Us About This Industry
-
-          <i class="bi bi-arrow-up-right"></i>
-
-        </a>
-
-        <span class="industry-details-footer">
-          LET'S CREATE SOMETHING MEANINGFUL.
-        </span>
-
-      </div>
-
-    </div>
-
-  </div>
-
-  <!-- ==================================================
-     END: NEXTGEN INDUSTRIES WE SERVE
-================================================== -->
-
-
-  <!-- =====================================================
-     START: NEXTGEN FLOATING CONTACT
-===================================================== -->
-
-  <div class="ng-floating-contact" aria-label="Quick contact options">
-
-    <!-- WHATSAPP -->
-    <a href="https://wa.me/918984240820" class="ng-float-btn ng-float-whatsapp" target="_blank"
-      rel="noopener noreferrer" aria-label="Chat with NextGen on WhatsApp" title="WhatsApp">
-      <i class="bi bi-whatsapp"></i>
-      <span class="ng-float-tooltip">Chat on WhatsApp</span>
-    </a>
-
-    <!-- INSTAGRAM -->
-    <a href="https://www.instagram.com/nextgendigitalsolutions.sbp/" class="ng-float-btn ng-float-instagram"
-      target="_blank" rel="noopener noreferrer" aria-label="Visit NextGen Instagram" title="Instagram">
-      <i class="bi bi-instagram"></i>
-      <span class="ng-float-tooltip">Follow on Instagram</span>
-    </a>
-
-    <!-- CALL -->
-    <a href="tel:+918984240820" class="ng-float-btn ng-float-call" aria-label="Call NextGen Digital Solutions"
-      title="Call us">
-      <i class="bi bi-telephone-fill"></i>
-      <span class="ng-float-tooltip">Call +91 89842 40820</span>
-    </a>
-
-  </div>
-
-  <!-- =====================================================
-     END: NEXTGEN FLOATING CONTACT
-===================================================== -->
-
-
-  <!-- NEXTGEN PREMIUM CATALOGUE START -->
-  <section class="ng-catalogue-v2" id="catalogue">
-
-    <div class="ng-cat-v2-container">
-
-      <div class="ng-cat-v2-heading">
-        <span class="ng-cat-v2-label">
-          <i class="bi bi-file-earmark-pdf"></i>
-          OFFICIAL COMPANY CATALOGUE
-        </span>
-
-        <h2>
-          Explore Our Digital
-          <span>Catalogue.</span>
-        </h2>
-
-        <p>
-          Discover our services, digital solutions and creative
-          offerings designed to help your business grow.
-        </p>
-      </div>
-
-      <div class="ng-cat-v2-content">
-
-        <!-- LEFT CONTENT -->
-        <div class="ng-cat-v2-info">
-
-          <span class="ng-cat-v2-eyebrow">
-            YOUR DIGITAL GROWTH STARTS HERE
-          </span>
-
-          <h3>
-            Everything Your Business Needs,
-            <span>In One Place.</span>
-          </h3>
-
-          <p>
-            Explore the official NextGen Digital Solutions
-            catalogue and discover how we can help transform
-            your business with modern digital solutions.
-          </p>
-
-          <div class="ng-cat-v2-features">
-
-            <div class="ng-cat-v2-feature">
-              <div class="ng-cat-v2-feature-icon">
-                <i class="bi bi-file-earmark-pdf"></i>
-              </div>
-              <div>
-                <h4>Official PDF Catalogue</h4>
-                <p>Our company service document</p>
-              </div>
-            </div>
-
-            <div class="ng-cat-v2-feature">
-              <div class="ng-cat-v2-feature-icon">
-                <i class="bi bi-eye"></i>
-              </div>
-              <div>
-                <h4>Easy Online Access</h4>
-                <p>Open the catalogue in a new tab</p>
-              </div>
-            </div>
-
-            <div class="ng-cat-v2-feature">
-              <div class="ng-cat-v2-feature-icon">
-                <i class="bi bi-download"></i>
-              </div>
-              <div>
-                <h4>Download Anytime</h4>
-                <p>Keep a copy for future reference</p>
-              </div>
-            </div>
-
-          </div>
-
-          <div class="ng-cat-v2-actions">
-
-            <a href="https://github.com/chandankumarpanda0820-code/nextgen-digital-solutions/blob/main/NextGen_Digital_Solutions_Client_Service_Catalogue.pdf"
-              target="_blank" rel="noopener noreferrer" class="ng-cat-v2-primary">
-              <i class="bi bi-eye"></i>
-              View Full Catalogue
-            </a>
-
-            <a href="https://raw.githubusercontent.com/chandankumarpanda0820-code/nextgen-digital-solutions/main/NextGen_Digital_Solutions_Client_Service_Catalogue.pdf"
-              target="_blank" rel="noopener noreferrer" class="ng-cat-v2-secondary">
-              <i class="bi bi-download"></i>
-              Download PDF
-            </a>
-
-          </div>
-
-          <div class="ng-cat-v2-trust">
-            <i class="bi bi-shield-check"></i>
-            Official NextGen Digital Solutions Document
-          </div>
-
-        </div>
-
-        <!-- RIGHT VISUAL SHOWCASE -->
-        <div class="ng-cat-v2-visual">
-
-          <div class="ng-cat-v2-visual-top">
-            <span>
-              <i class="bi bi-stars"></i>
-              NEXTGEN DIGITAL SOLUTIONS
-            </span>
-            <span class="ng-cat-v2-live">
-              <i></i> OFFICIAL
-            </span>
-          </div>
-
-          <div class="ng-cat-v2-document-area">
-
-            <div class="ng-cat-v2-document">
-
-              <div class="ng-cat-v2-doc-top">
-                <span class="ng-cat-v2-doc-logo">NG.</span>
-                <span>COMPANY PROFILE</span>
-              </div>
-
-              <div class="ng-cat-v2-doc-main">
-                <span class="ng-cat-v2-doc-small">
-                  YOUR DIGITAL PARTNER
+                <span class="ng-hero-highlight-icon">
+                  <i class="bi bi-code-slash"></i>
                 </span>
 
-                <h3>
-                  NEXTGEN
-                  <span>DIGITAL SOLUTIONS</span>
-                </h3>
+                <div>
+                  <h3>Web Development</h3>
+                  <p>Modern Digital Experiences</p>
+                </div>
 
-                <div class="ng-cat-v2-doc-line"></div>
+              </div>
+
+
+              <div class="ng-hero-highlight">
+
+                <span class="ng-hero-highlight-icon">
+                  <i class="bi bi-graph-up-arrow"></i>
+                </span>
+
+                <div>
+                  <h3>Digital Solutions</h3>
+                  <p>Built Around Your Goals</p>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- =====================================
+           RIGHT SIDE - DASHBOARD VISUAL
+      ====================================== -->
+
+          <div class="ng-hero-visual">
+
+            <!-- Decorative Background Elements -->
+            <div class="ng-hero-orb ng-hero-orb-one"></div>
+            <div class="ng-hero-orb ng-hero-orb-two"></div>
+
+
+            <!-- Main Dashboard Window -->
+            <div class="ng-dashboard">
+
+              <!-- Dashboard Header -->
+              <div class="ng-dashboard-header">
+
+                <div class="ng-dashboard-brand">
+
+                  <span class="ng-dashboard-logo">
+                    <i class="bi bi-grid-fill"></i>
+                  </span>
+
+                  <span>NextGen Dashboard</span>
+
+                </div>
+
+                <div class="ng-dashboard-controls">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+
+              </div>
+
+
+              <!-- Dashboard Body -->
+              <div class="ng-dashboard-body">
+
+                <!-- Sidebar -->
+                <aside class="ng-dashboard-sidebar">
+
+                  <div class="ng-sidebar-item active">
+                    <i class="bi bi-house-door"></i>
+                  </div>
+
+                  <div class="ng-sidebar-item">
+                    <i class="bi bi-bar-chart"></i>
+                  </div>
+
+                  <div class="ng-sidebar-item">
+                    <i class="bi bi-globe"></i>
+                  </div>
+
+                  <div class="ng-sidebar-item">
+                    <i class="bi bi-gear"></i>
+                  </div>
+
+                </aside>
+
+
+                <!-- Dashboard Main Content -->
+                <div class="ng-dashboard-main">
+
+                  <!-- Dashboard Welcome -->
+                  <div class="ng-dashboard-welcome">
+
+                    <div>
+                      <span>WELCOME TO NEXTGEN</span>
+                      <h3>Digital Overview</h3>
+                    </div>
+
+                    <span class="ng-dashboard-date">
+                      <i class="bi bi-calendar3"></i>
+                      Dashboard
+                    </span>
+
+                  </div>
+
+
+                  <!-- Dashboard Cards -->
+                  <div class="ng-dashboard-cards">
+
+                    <div class="ng-dashboard-card">
+
+                      <span class="ng-dashboard-card-icon">
+                        <i class="bi bi-window"></i>
+                      </span>
+
+                      <p>Web Solutions</p>
+                      <h4>Development</h4>
+
+                    </div>
+
+
+                    <div class="ng-dashboard-card">
+
+                      <span class="ng-dashboard-card-icon">
+                        <i class="bi bi-megaphone"></i>
+                      </span>
+
+                      <p>Digital Reach</p>
+                      <h4>Marketing</h4>
+
+                    </div>
+
+                  </div>
+
+
+                  <!-- Analytics Panel -->
+                  <div class="ng-analytics-panel">
+
+                    <div class="ng-analytics-heading">
+
+                      <div>
+                        <span>PERFORMANCE</span>
+                        <h4>Growth Analytics</h4>
+                      </div>
+
+                      <i class="bi bi-three-dots"></i>
+
+                    </div>
+
+
+                    <!-- Chart Visualization -->
+                    <div class="ng-chart">
+
+                      <div class="ng-chart-grid">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                      </div>
+
+                      <svg class="ng-chart-svg" viewBox="0 0 500 180" role="img"
+                        aria-label="Decorative upward analytics chart">
+
+                        <defs>
+                          <linearGradient id="ngChartGradient" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#155EEF" stop-opacity="0.35" />
+                            <stop offset="100%" stop-color="#155EEF" stop-opacity="0" />
+                          </linearGradient>
+                        </defs>
+
+                        <path class="ng-chart-area"
+                          d="M0 145 C45 130 65 110 105 120 S165 90 205 100 S270 65 310 82 S370 42 410 55 S460 20 500 10 L500 180 L0 180 Z"
+                          fill="url(#ngChartGradient)" />
+
+                        <path class="ng-chart-line"
+                          d="M0 145 C45 130 65 110 105 120 S165 90 205 100 S270 65 310 82 S370 42 410 55 S460 20 500 10"
+                          fill="none" stroke="#155EEF" stroke-width="5" stroke-linecap="round" />
+
+                        <circle cx="500" cy="10" r="7" fill="#155EEF" />
+
+                      </svg>
+
+                    </div>
+
+                  </div>
+
+
+                  <!-- Dashboard Bottom Features -->
+                  <div class="ng-dashboard-bottom">
+
+                    <div class="ng-dashboard-feature">
+                      <i class="bi bi-shield-check"></i>
+                      <span>Secure Solutions</span>
+                    </div>
+
+                    <div class="ng-dashboard-feature">
+                      <i class="bi bi-lightning-charge"></i>
+                      <span>Modern Technology</span>
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+            <!-- Floating Development Card -->
+            <div class="ng-floating-card ng-floating-code">
+
+              <span class="ng-floating-icon">
+                <i class="bi bi-code-slash"></i>
+              </span>
+
+              <div>
+                <strong>Development</strong>
+                <small>Ideas into reality</small>
+              </div>
+
+            </div>
+
+
+            <!-- Floating Growth Card -->
+            <div class="ng-floating-card ng-floating-growth">
+
+              <span class="ng-floating-icon">
+                <i class="bi bi-graph-up-arrow"></i>
+              </span>
+
+              <div>
+                <strong>Business Growth</strong>
+                <small>Digital innovation</small>
+              </div>
+
+            </div>
+
+
+            <!-- Decorative Circular Element -->
+            <div class="ng-hero-circle-text">
+              <span>DESIGN • DEVELOP • GROW •</span>
+              <i class="bi bi-arrow-up-right"></i>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================================
+     NEXTGEN DIGITAL SOLUTIONS
+     ABOUT US SECTION
+     File: index.html
+===================================================== -->
+
+    <section class="ng-about" id="about">
+
+      <div class="container">
+
+        <div class="ng-about-wrapper">
+
+          <!-- Left Side: About Visual -->
+          <div class="ng-about-visual">
+
+            <div class="ng-about-main-card">
+
+              <div class="ng-about-card-header">
+                <span class="ng-about-card-icon">
+                  <i class="bi bi-globe2"></i>
+                </span>
+
+                <span>ABOUT NEXTGEN</span>
+              </div>
+
+              <div class="ng-about-visual-content">
+                <span class="ng-about-visual-label">DIGITAL INNOVATION</span>
+
+                <h3>Ideas Into Digital Reality.</h3>
 
                 <p>
-                  Turning Ideas Into Digital Reality.
+                  Creating meaningful digital experiences through
+                  technology, creativity and innovation.
                 </p>
+              </div>
 
-                <div class="ng-cat-v2-doc-symbol">
-                  <i class="bi bi-lightning-charge-fill"></i>
+              <div class="ng-about-visual-footer">
+                <span><i class="bi bi-code-slash"></i> DEVELOPMENT</span>
+                <span><i class="bi bi-lightbulb"></i> INNOVATION</span>
+              </div>
+
+            </div>
+
+            <!-- Floating Element -->
+            <div class="ng-about-floating">
+              <i class="bi bi-lightning-charge-fill"></i>
+              <span>Think. Create. Grow.</span>
+            </div>
+
+            <!-- Decorative Shape -->
+            <div class="ng-about-decoration"></div>
+
+          </div>
+
+
+          <!-- Right Side: About Content -->
+          <div class="ng-about-content">
+
+            <span class="ng-about-label">
+              <span></span>
+              ABOUT OUR COMPANY
+            </span>
+
+            <h2 class="ng-about-title">
+              Your Partner in
+              <span>Digital Transformation.</span>
+            </h2>
+
+            <p class="ng-about-description">
+              NextGen Digital Solutions is a digital solutions company
+              based in Sambalpur, Odisha. We focus on helping businesses
+              establish and strengthen their digital presence through
+              modern technology and creative solutions.
+            </p>
+
+            <p class="ng-about-description">
+              From website development and e-commerce solutions to SEO,
+              branding and digital marketing, we bring different digital
+              services together to support your business goals.
+            </p>
+
+
+            <!-- About Highlights -->
+            <div class="ng-about-highlights">
+
+              <div class="ng-about-highlight">
+                <span class="ng-about-check">
+                  <i class="bi bi-check-lg"></i>
+                </span>
+                <span>Modern Technology Solutions</span>
+              </div>
+
+              <div class="ng-about-highlight">
+                <span class="ng-about-check">
+                  <i class="bi bi-check-lg"></i>
+                </span>
+                <span>Creative & Business-Focused Approach</span>
+              </div>
+
+              <div class="ng-about-highlight">
+                <span class="ng-about-check">
+                  <i class="bi bi-check-lg"></i>
+                </span>
+                <span>Solutions Across Multiple Industries</span>
+              </div>
+
+              <div class="ng-about-highlight">
+                <span class="ng-about-check">
+                  <i class="bi bi-check-lg"></i>
+                </span>
+                <span>Commitment to Quality & Innovation</span>
+              </div>
+
+            </div>
+
+
+            <!-- About CTA -->
+            <a href="#founder" class="ng-about-btn">
+              Know More About Us
+              <i class="bi bi-arrow-right"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================================
+     NEXTGEN DIGITAL SOLUTIONS
+     FOUNDER SECTION
+========================================= -->
+
+    <section class="ng-founder" id="founder">
+
+      <div class="container">
+
+        <div class="ng-founder-wrapper">
+
+          <!-- Founder Visual -->
+          <div class="ng-founder-visual">
+
+            <div class="ng-founder-image-card">
+
+              <div class="ng-founder-initials">
+                CP
+              </div>
+
+              <div class="ng-founder-image-overlay">
+                <span>THE FOUNDER</span>
+                <h3>Chandan Kumar Panda</h3>
+                <p>Founder – NextGen Digital Solutions</p>
+              </div>
+
+            </div>
+
+            <div class="ng-founder-experience-card">
+              <i class="bi bi-lightbulb-fill"></i>
+              <span>Ideas. Innovation. Technology.</span>
+            </div>
+
+            <div class="ng-founder-decoration"></div>
+
+          </div>
+
+
+          <!-- Founder Content -->
+          <div class="ng-founder-content">
+
+            <span class="ng-founder-label">
+              <span></span>
+              MEET OUR FOUNDER
+            </span>
+
+            <h2 class="ng-founder-title">
+              Meet the Mind Behind
+              <span>NextGen Digital Solutions.</span>
+            </h2>
+
+            <h3 class="ng-founder-name">
+              Chandan Kumar Panda
+            </h3>
+
+            <span class="ng-founder-role">
+              Founder & Entrepreneur
+            </span>
+
+            <p class="ng-founder-description">
+              NextGen Digital Solutions was founded with a vision
+              to make modern digital technology and creative
+              solutions accessible to businesses.
+            </p>
+
+            <p class="ng-founder-description">
+              With an interest in technology, web development and
+              digital innovation, Chandan Kumar Panda leads the
+              company's vision of delivering meaningful digital
+              solutions that support business growth.
+            </p>
+
+            <!-- Founder Focus Areas -->
+            <div class="ng-founder-focus">
+
+              <div class="ng-founder-focus-item">
+                <span class="ng-founder-focus-icon">
+                  <i class="bi bi-code-slash"></i>
+                </span>
+                <div>
+                  <h4>Technology</h4>
+                  <p>Modern Digital Solutions</p>
                 </div>
               </div>
 
-              <div class="ng-cat-v2-doc-bottom">
-                <span>CREATIVITY • TECHNOLOGY • GROWTH</span>
-                <span>OFFICIAL CATALOGUE</span>
+              <div class="ng-founder-focus-item">
+                <span class="ng-founder-focus-icon">
+                  <i class="bi bi-graph-up-arrow"></i>
+                </span>
+                <div>
+                  <h4>Innovation</h4>
+                  <p>Creative Business Ideas</p>
+                </div>
               </div>
 
             </div>
 
-            <div class="ng-cat-v2-decoration ng-cat-v2-decoration-one">
+            <!-- Founder Quote -->
+            <div class="ng-founder-quote">
+              <i class="bi bi-quote"></i>
+              <p>
+                Building digital experiences that turn ideas
+                into meaningful solutions.
+              </p>
+            </div>
+
+            <!-- Contact Button -->
+            <a href="#contact" class="ng-founder-btn">
+              Connect With Us
+              <i class="bi bi-arrow-up-right"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+     NEXTGEN DIGITAL SOLUTIONS
+     WHY CHOOSE US SECTION
+========================================= -->
+
+    <section class="ng-why-us" id="why-us">
+
+      <div class="container">
+
+        <!-- Section Heading -->
+        <div class="ng-why-header">
+
+          <span class="ng-why-label">
+            <span></span>
+            WHY CHOOSE NEXTGEN
+          </span>
+
+          <h2 class="ng-why-title">
+            Why Businesses Choose
+            <span>NextGen Digital Solutions.</span>
+          </h2>
+
+          <p class="ng-why-description">
+            We combine technology, creativity and a business-focused
+            approach to deliver digital solutions that support your goals.
+          </p>
+
+        </div>
+
+
+        <!-- Feature Cards -->
+        <div class="ng-why-grid">
+
+          <!-- Card 1 -->
+          <div class="ng-why-card">
+
+            <div class="ng-why-icon">
+              <i class="bi bi-lightbulb"></i>
+            </div>
+
+            <span class="ng-why-number">01</span>
+
+            <h3>Creative & Innovative</h3>
+
+            <p>
+              We bring creative thinking and modern ideas together
+              to build meaningful digital experiences.
+            </p>
+
+          </div>
+
+
+          <!-- Card 2 -->
+          <div class="ng-why-card">
+
+            <div class="ng-why-icon">
               <i class="bi bi-code-slash"></i>
             </div>
 
-            <div class="ng-cat-v2-decoration ng-cat-v2-decoration-two">
-              <i class="bi bi-globe"></i>
+            <span class="ng-why-number">02</span>
+
+            <h3>Modern Technology</h3>
+
+            <p>
+              We use modern tools and technologies to create
+              functional, responsive and scalable solutions.
+            </p>
+
+          </div>
+
+
+          <!-- Card 3 -->
+          <div class="ng-why-card">
+
+            <div class="ng-why-icon">
+              <i class="bi bi-people"></i>
+            </div>
+
+            <span class="ng-why-number">03</span>
+
+            <h3>Client-Focused Approach</h3>
+
+            <p>
+              We understand your requirements and focus on
+              solutions aligned with your business objectives.
+            </p>
+
+          </div>
+
+
+          <!-- Card 4 -->
+          <div class="ng-why-card">
+
+            <div class="ng-why-icon">
+              <i class="bi bi-grid-1x2"></i>
+            </div>
+
+            <span class="ng-why-number">04</span>
+
+            <h3>Multiple Digital Services</h3>
+
+            <p>
+              From website development to branding and digital
+              marketing, we bring essential services together.
+            </p>
+
+          </div>
+
+
+          <!-- Card 5 -->
+          <div class="ng-why-card">
+
+            <div class="ng-why-icon">
+              <i class="bi bi-phone"></i>
+            </div>
+
+            <span class="ng-why-number">05</span>
+
+            <h3>Responsive Experiences</h3>
+
+            <p>
+              We focus on creating digital experiences that
+              work smoothly across desktop, tablet and mobile.
+            </p>
+
+          </div>
+
+
+          <!-- Card 6 -->
+          <div class="ng-why-card">
+
+            <div class="ng-why-icon">
+              <i class="bi bi-headset"></i>
+            </div>
+
+            <span class="ng-why-number">06</span>
+
+            <h3>Communication & Support</h3>
+
+            <p>
+              We value clear communication and aim to provide
+              support throughout the project journey.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- Bottom CTA -->
+        <div class="ng-why-bottom">
+
+          <div class="ng-why-bottom-content">
+            <span>LET'S BUILD SOMETHING GREAT</span>
+            <h3>Have a Digital Project in Mind?</h3>
+          </div>
+
+          <a href="#contact" class="ng-why-btn">
+            Discuss Your Project
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================================
+     NEXTGEN DIGITAL SOLUTIONS
+     SERVICES SECTION
+========================================= -->
+
+    <section class="ng-services" id="services">
+
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="ng-services-header">
+
+          <span class="ng-services-label">
+            <span></span>
+            WHAT WE OFFER
+          </span>
+
+          <h2 class="ng-services-title">
+            Digital Services to
+            <span>Move Your Business Forward.</span>
+          </h2>
+
+          <p class="ng-services-description">
+            Explore our range of digital services designed to help
+            businesses build, improve and strengthen their online presence.
+          </p>
+
+        </div>
+
+
+        <!-- Services Grid -->
+        <div class="ng-services-grid">
+
+          <!-- 01 Website Development -->
+          <div class="ng-service-card">
+
+            <div class="ng-service-top">
+              <span class="ng-service-icon">
+                <i class="bi bi-code-slash"></i>
+              </span>
+              <span class="ng-service-number">01</span>
+            </div>
+
+            <h3>Website Development</h3>
+
+            <p>
+              Modern, responsive and user-friendly websites
+              designed around your business requirements.
+            </p>
+
+            <a href="services/website-development.html" class="ng-service-link">
+              Explore Service
+              <i class="bi bi-arrow-up-right"></i>
+            </a>
+
+          </div>
+
+
+          <!-- 02 Digital Marketing -->
+          <div class="ng-service-card">
+
+            <div class="ng-service-top">
+              <span class="ng-service-icon">
+                <i class="bi bi-megaphone"></i>
+              </span>
+              <span class="ng-service-number">02</span>
+            </div>
+
+            <h3>Digital Marketing</h3>
+
+            <p>
+              Digital marketing solutions to improve brand
+              visibility and connect with your target audience.
+            </p>
+
+            <a href="services/digital-marketing.html" class="ng-service-link">
+              Explore Service
+              <i class="bi bi-arrow-up-right"></i>
+            </a>
+
+          </div>
+
+
+          <!-- 03 SEO Services -->
+          <div class="ng-service-card">
+
+            <div class="ng-service-top">
+              <span class="ng-service-icon">
+                <i class="bi bi-search"></i>
+              </span>
+              <span class="ng-service-number">03</span>
+            </div>
+
+            <h3>SEO Services</h3>
+
+            <p>
+              Search engine optimization solutions to improve
+              website structure, visibility and discoverability.
+            </p>
+
+            <a href="services/seo-services.html" class="ng-service-link">
+              Explore Service
+              <i class="bi bi-arrow-up-right"></i>
+            </a>
+
+          </div>
+
+
+          <!-- 04 E-commerce Solutions -->
+          <div class="ng-service-card">
+
+            <div class="ng-service-top">
+              <span class="ng-service-icon">
+                <i class="bi bi-cart3"></i>
+              </span>
+              <span class="ng-service-number">04</span>
+            </div>
+
+            <h3>E-commerce Solutions</h3>
+
+            <p>
+              Online store development with practical features
+              to manage products, orders and customers.
+            </p>
+
+            <a href="services/ecommerce-solutions.html" class="ng-service-link">
+              Explore Service
+              <i class="bi bi-arrow-up-right"></i>
+            </a>
+
+          </div>
+
+
+          <!-- 05 Branding & Graphics -->
+          <div class="ng-service-card">
+
+            <div class="ng-service-top">
+              <span class="ng-service-icon">
+                <i class="bi bi-palette"></i>
+              </span>
+              <span class="ng-service-number">05</span>
+            </div>
+
+            <h3>Branding & Graphics Design</h3>
+
+            <p>
+              Creative visual identity, graphic design and
+              branding materials for your business.
+            </p>
+
+            <a href="services/branding-graphics-design.html" class="ng-service-link">
+              Explore Service
+              <i class="bi bi-arrow-up-right"></i>
+            </a>
+
+          </div>
+
+
+          <!-- 06 Hosting & Domain -->
+          <div class="ng-service-card">
+
+            <div class="ng-service-top">
+              <span class="ng-service-icon">
+                <i class="bi bi-globe2"></i>
+              </span>
+              <span class="ng-service-number">06</span>
+            </div>
+
+            <h3>Hosting & Domain Services</h3>
+
+            <p>
+              Domain registration and hosting solutions
+              to help establish your website online.
+            </p>
+
+            <a href="services/hosting-domain-services.html" class="ng-service-link">
+              Explore Service
+              <i class="bi bi-arrow-up-right"></i>
+            </a>
+
+          </div>
+
+
+          <!-- 07 WiFi Plans -->
+          <div class="ng-service-card">
+
+            <div class="ng-service-top">
+              <span class="ng-service-icon">
+                <i class="bi bi-wifi"></i>
+              </span>
+              <span class="ng-service-number">07</span>
+            </div>
+
+            <h3>WiFi Plans</h3>
+
+            <p>
+              Explore available internet connectivity plans
+              for your home and business requirements.
+            </p>
+
+            <a href="services/wifi-plans.html" class="ng-service-link">
+              Explore Service
+              <i class="bi bi-arrow-up-right"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <!-- Bottom CTA -->
+        <div class="ng-services-bottom">
+
+          <div>
+            <span>LOOKING FOR A DIGITAL SOLUTION?</span>
+            <h3>Let's discuss your next project.</h3>
+          </div>
+
+          <a href="#contact" class="ng-services-btn">
+            Get in Touch
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================================
+     NEXTGEN DIGITAL SOLUTIONS
+     INDUSTRIES WE SERVE SECTION
+========================================= -->
+
+    <section class="ng-industries" id="industries">
+
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="ng-industries-header">
+
+          <span class="ng-industries-label">
+            <span></span>
+            INDUSTRIES WE SERVE
+          </span>
+
+          <h2 class="ng-industries-title">
+            Digital Solutions for
+            <span>Every Industry.</span>
+          </h2>
+
+          <p class="ng-industries-description">
+            We provide digital solutions designed to support
+            different industries, business models and customer needs.
+          </p>
+
+        </div>
+
+
+        <!-- Industries Grid -->
+        <div class="ng-industries-grid">
+
+          <!-- Education -->
+          <a href="industries/education.html" class="ng-industry-card">
+
+            <div class="ng-industry-icon">
+              <i class="bi bi-mortarboard"></i>
+            </div>
+
+            <span class="ng-industry-number">01</span>
+
+            <h3>Education</h3>
+
+            <p>
+              Digital solutions for schools, colleges, coaching
+              institutes and learning platforms.
+            </p>
+
+            <span class="ng-industry-link">
+              Explore Industry
+              <i class="bi bi-arrow-up-right"></i>
+            </span>
+
+          </a>
+
+
+          <!-- Healthcare -->
+          <a href="industries/healthcare.html" class="ng-industry-card">
+
+            <div class="ng-industry-icon">
+              <i class="bi bi-heart-pulse"></i>
+            </div>
+
+            <span class="ng-industry-number">02</span>
+
+            <h3>Healthcare</h3>
+
+            <p>
+              Digital experiences for clinics, hospitals,
+              healthcare providers and medical services.
+            </p>
+
+            <span class="ng-industry-link">
+              Explore Industry
+              <i class="bi bi-arrow-up-right"></i>
+            </span>
+
+          </a>
+
+
+          <!-- Real Estate -->
+          <a href="industries/real-estate.html" class="ng-industry-card">
+
+            <div class="ng-industry-icon">
+              <i class="bi bi-buildings"></i>
+            </div>
+
+            <span class="ng-industry-number">03</span>
+
+            <h3>Real Estate</h3>
+
+            <p>
+              Online property showcases and digital solutions
+              for real estate agencies and developers.
+            </p>
+
+            <span class="ng-industry-link">
+              Explore Industry
+              <i class="bi bi-arrow-up-right"></i>
+            </span>
+
+          </a>
+
+
+          <!-- Retail -->
+          <a href="industries/retail.html" class="ng-industry-card">
+
+            <div class="ng-industry-icon">
+              <i class="bi bi-shop"></i>
+            </div>
+
+            <span class="ng-industry-number">04</span>
+
+            <h3>Retail & E-commerce</h3>
+
+            <p>
+              Digital storefronts and online shopping solutions
+              for retailers and product-based businesses.
+            </p>
+
+            <span class="ng-industry-link">
+              Explore Industry
+              <i class="bi bi-arrow-up-right"></i>
+            </span>
+
+          </a>
+
+
+          <!-- Hospitality -->
+          <a href="industries/hospitality.html" class="ng-industry-card">
+
+            <div class="ng-industry-icon">
+              <i class="bi bi-cup-hot"></i>
+            </div>
+
+            <span class="ng-industry-number">05</span>
+
+            <h3>Hospitality</h3>
+
+            <p>
+              Digital solutions for hotels, restaurants,
+              cafes and hospitality businesses.
+            </p>
+
+            <span class="ng-industry-link">
+              Explore Industry
+              <i class="bi bi-arrow-up-right"></i>
+            </span>
+
+          </a>
+
+
+          <!-- Other Industries -->
+          <a href="industries/other-industries.html" class="ng-industry-card">
+
+            <div class="ng-industry-icon">
+              <i class="bi bi-grid"></i>
+            </div>
+
+            <span class="ng-industry-number">06</span>
+
+            <h3>Other Industries</h3>
+
+            <p>
+              Flexible digital solutions for startups,
+              professionals and other business sectors.
+            </p>
+
+            <span class="ng-industry-link">
+              Explore Industry
+              <i class="bi bi-arrow-up-right"></i>
+            </span>
+
+          </a>
+
+        </div>
+
+
+        <!-- Bottom CTA -->
+        <div class="ng-industries-bottom">
+
+          <div>
+            <span>YOUR INDUSTRY, OUR DIGITAL EXPERTISE</span>
+            <h3>Let's find the right digital solution for your business.</h3>
+          </div>
+
+          <a href="#contact" class="ng-industries-btn">
+            Discuss Your Requirements
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+     NEXTGEN DIGITAL SOLUTIONS
+     OUR PROCESS SECTION
+========================================= -->
+
+    <section class="ng-process" id="process">
+
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="ng-process-header">
+
+          <span class="ng-process-label">
+            <span></span>
+            HOW WE WORK
+          </span>
+
+          <h2 class="ng-process-title">
+            From Idea to Launch,
+            <span>Our Process.</span>
+          </h2>
+
+          <p class="ng-process-description">
+            We follow a structured approach to understand your
+            requirements, plan the work and deliver your digital project.
+          </p>
+
+        </div>
+
+
+        <!-- Process Timeline -->
+        <div class="ng-process-timeline">
+
+          <!-- Step 01 -->
+          <div class="ng-process-step">
+
+            <div class="ng-process-step-number">
+              <span>01</span>
+              <i class="bi bi-chat-dots"></i>
+            </div>
+
+            <div class="ng-process-step-content">
+              <span>STEP 01</span>
+              <h3>Discovery & Discussion</h3>
+              <p>
+                We understand your business, project goals,
+                requirements and expectations.
+              </p>
             </div>
 
           </div>
 
-          <div class="ng-cat-v2-visual-bottom">
-            <span>EXPLORE OUR SERVICES</span>
-            <span>01 / NEXTGEN</span>
+
+          <!-- Step 02 -->
+          <div class="ng-process-step">
+
+            <div class="ng-process-step-number">
+              <span>02</span>
+              <i class="bi bi-diagram-3"></i>
+            </div>
+
+            <div class="ng-process-step-content">
+              <span>STEP 02</span>
+              <h3>Planning & Strategy</h3>
+              <p>
+                We organize the project scope, structure,
+                features and development approach.
+              </p>
+            </div>
+
+          </div>
+
+
+          <!-- Step 03 -->
+          <div class="ng-process-step">
+
+            <div class="ng-process-step-number">
+              <span>03</span>
+              <i class="bi bi-palette"></i>
+            </div>
+
+            <div class="ng-process-step-content">
+              <span>STEP 03</span>
+              <h3>Design & Development</h3>
+              <p>
+                We create the design and develop the solution
+                according to the approved requirements.
+              </p>
+            </div>
+
+          </div>
+
+
+          <!-- Step 04 -->
+          <div class="ng-process-step">
+
+            <div class="ng-process-step-number">
+              <span>04</span>
+              <i class="bi bi-clipboard-check"></i>
+            </div>
+
+            <div class="ng-process-step-content">
+              <span>STEP 04</span>
+              <h3>Testing & Review</h3>
+              <p>
+                We review functionality, responsiveness
+                and the overall project experience.
+              </p>
+            </div>
+
+          </div>
+
+
+          <!-- Step 05 -->
+          <div class="ng-process-step">
+
+            <div class="ng-process-step-number">
+              <span>05</span>
+              <i class="bi bi-rocket-takeoff"></i>
+            </div>
+
+            <div class="ng-process-step-content">
+              <span>STEP 05</span>
+              <h3>Launch & Delivery</h3>
+              <p>
+                After final approval, we prepare and deliver
+                the completed digital solution.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- Bottom CTA -->
+        <div class="ng-process-bottom">
+
+          <div>
+            <span>READY TO GET STARTED?</span>
+            <h3>Let's turn your idea into reality.</h3>
+          </div>
+
+          <a href="#contact" class="ng-process-btn">
+            Start Your Project
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================================
+     PROJECTS SECTION
+========================================= -->
+    <section class="ng-projects" id="projects">
+
+      <div class="container">
+
+        <!-- Section Heading -->
+        <div class="ng-projects-header">
+
+          <span class="ng-projects-label">
+            <span></span>
+            OUR PORTFOLIO
+          </span>
+
+          <h2 class="ng-projects-title">
+            Explore Our
+            <span>Creative Projects.</span>
+          </h2>
+
+          <p class="ng-projects-description">
+            Discover some of our digital projects that reflect
+            creativity, modern technology and thoughtful design.
+          </p>
+
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="row g-4 ng-projects-grid">
+
+          <!-- Project 1 -->
+          <div class="col-lg-4 col-md-6">
+
+            <div class="ng-project-card">
+
+              <div class="ng-project-image ng-project-realestate">
+
+                <div class="ng-project-browser">
+                  <div class="ng-browser-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+
+                  <div class="ng-project-preview-content">
+                    <i class="bi bi-buildings"></i>
+                    <h3>LUXORA ESTATES</h3>
+                    <p>Luxury Real Estate Experience</p>
+                  </div>
+                </div>
+
+                <span class="ng-project-category">
+                  REAL ESTATE
+                </span>
+
+              </div>
+
+              <div class="ng-project-info">
+
+                <span class="ng-project-number">PROJECT 01</span>
+
+                <h3>Luxora Estates</h3>
+
+                <p>
+                  A modern real estate website concept
+                  with a premium visual experience.
+                </p>
+
+                <div class="ng-project-tech">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>Bootstrap</span>
+                  <span>JavaScript</span>
+                </div>
+
+                <a href="https://chandankumarpanda0820-code.github.io/luxora-estates/" target="_blank"
+                  rel="noopener noreferrer" class="ng-project-link">
+                  View Project
+                  <i class="bi bi-arrow-up-right"></i>
+                </a>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-lg-4 col-md-6">
+
+            <div class="ng-project-card">
+
+              <div class="ng-project-image ng-project-blood">
+
+                <div class="ng-project-browser">
+                  <div class="ng-browser-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+
+                  <div class="ng-project-preview-content">
+                    <i class="bi bi-heart-pulse"></i>
+                    <h3>LIFEDROP</h3>
+                    <p>Blood Support Network</p>
+                  </div>
+                </div>
+
+                <span class="ng-project-category">
+                  HEALTHCARE
+                </span>
+
+              </div>
+
+              <div class="ng-project-info">
+
+                <span class="ng-project-number">PROJECT 02</span>
+
+                <h3>LifeDrop</h3>
+
+                <p>
+                  A blood support network website concept
+                  designed to connect people and support patients.
+                </p>
+
+                <div class="ng-project-tech">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>Bootstrap</span>
+                  <span>JavaScript</span>
+                </div>
+
+                <a href="https://chandankumarpanda0820-code.github.io/LifeDrop/" target="_blank"
+                  rel="noopener noreferrer" class="ng-project-link">
+                  View Project
+                  <i class="bi bi-arrow-up-right"></i>
+                </a>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col-lg-4 col-md-6">
+
+            <div class="ng-project-card">
+
+              <div class="ng-project-image ng-project-portfolio">
+
+                <div class="ng-project-browser">
+                  <div class="ng-browser-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+
+                  <div class="ng-project-preview-content">
+                    <i class="bi bi-person-workspace"></i>
+                    <h3>MY PORTFOLIO</h3>
+                    <p>Personal Digital Portfolio</p>
+                  </div>
+                </div>
+
+                <span class="ng-project-category">
+                  PORTFOLIO
+                </span>
+
+              </div>
+
+              <div class="ng-project-info">
+
+                <span class="ng-project-number">PROJECT 03</span>
+
+                <h3>Personal Portfolio</h3>
+
+                <p>
+                  A personal portfolio website showcasing
+                  skills, projects and professional journey.
+                </p>
+
+                <div class="ng-project-tech">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+
+                <a href="https:/chandankumarpanda0820-code.github.io/Portfolio-chandan" target="_blank"
+                  rel="noopener noreferrer" class="ng-project-link">
+                  View Project
+                  <i class="bi bi-arrow-up-right"></i>
+                </a>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Bottom CTA -->
+        <div class="ng-projects-bottom">
+
+          <div>
+            <span>HAVE A PROJECT IN MIND?</span>
+            <h3>Let's build something amazing together.</h3>
+          </div>
+
+          <a href="#contact" class="ng-projects-btn">
+            Start Your Project
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+     CLIENT SERVICE CATALOGUE SECTION
+========================================= -->
+
+    <section class="ng-catalogue" id="catalogue">
+
+      <div class="container">
+
+        <div class="ng-catalogue-wrapper">
+
+          <!-- Left Content -->
+          <div class="ng-catalogue-content">
+
+            <span class="ng-catalogue-label">
+              <i class="bi bi-journal-richtext"></i>
+              COMPANY CATALOGUE
+            </span>
+
+            <h2>
+              Explore Our
+              <span>Service Catalogue.</span>
+            </h2>
+
+            <p>
+              Discover NextGen Digital Solutions and explore
+              our digital services, solutions and technology
+              capabilities in one place.
+            </p>
+
+            <!-- Catalogue Features -->
+            <div class="ng-catalogue-features">
+
+              <div class="ng-catalogue-feature">
+                <span class="ng-catalogue-feature-icon">
+                  <i class="bi bi-file-earmark-pdf"></i>
+                </span>
+                <div>
+                  <h4>Company Profile</h4>
+                  <p>Learn about our company and services.</p>
+                </div>
+              </div>
+
+              <div class="ng-catalogue-feature">
+                <span class="ng-catalogue-feature-icon">
+                  <i class="bi bi-grid-1x2"></i>
+                </span>
+                <div>
+                  <h4>Service Overview</h4>
+                  <p>Explore our digital service offerings.</p>
+                </div>
+              </div>
+
+              <div class="ng-catalogue-feature">
+                <span class="ng-catalogue-feature-icon">
+                  <i class="bi bi-download"></i>
+                </span>
+                <div>
+                  <h4>Easy Access</h4>
+                  <p>View or download the catalogue PDF.</p>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="ng-catalogue-actions">
+
+              <a href="NextGen_Digital_Solutions_Client_Service_Catalogue.pdf" target="_blank" rel="noopener noreferrer"
+                class="ng-catalogue-view-btn">
+                <i class="bi bi-eye"></i>
+                View Catalogue
+              </a>
+
+              <a href="NextGen_Digital_Solutions_Client_Service_Catalogue.pdf" download
+                class="ng-catalogue-download-btn">
+                <i class="bi bi-download"></i>
+                Download PDF
+              </a>
+
+            </div>
+
+          </div>
+
+          <!-- Right Catalogue Preview -->
+          <div class="ng-catalogue-visual">
+
+            <div class="ng-catalogue-glow"></div>
+
+            <div class="ng-catalogue-document">
+
+              <div class="ng-catalogue-document-top">
+                <img src="assets/images/logo/logo.png" alt="NextGen Digital Solutions Logo">
+
+                <span>COMPANY PROFILE</span>
+              </div>
+
+              <div class="ng-catalogue-document-body">
+
+                <span class="ng-document-small">
+                  NEXTGEN DIGITAL SOLUTIONS
+                </span>
+
+                <h3>
+                  DIGITAL<br>
+                  SOLUTIONS<br>
+                  <span>CATALOGUE</span>
+                </h3>
+
+                <div class="ng-document-line"></div>
+
+                <p>
+                  Transforming Ideas Into
+                  Powerful Digital Solutions.
+                </p>
+
+              </div>
+
+              <div class="ng-catalogue-document-footer">
+                <span>WWW.NEXTGENDIGITALSBP.SERVICES</span>
+                <i class="bi bi-arrow-up-right-circle-fill"></i>
+              </div>
+
+            </div>
+
+            <!-- Floating PDF Badge -->
+            <div class="ng-catalogue-floating-badge">
+              <i class="bi bi-file-earmark-pdf-fill"></i>
+              <div>
+                <strong>PDF Catalogue</strong>
+                <span>Ready to Explore</span>
+              </div>
+            </div>
+
           </div>
 
         </div>
 
       </div>
-    </div>
 
-  </section>
-  <!-- NEXTGEN PREMIUM CATALOGUE END -->
+    </section>
 
 
 
+    <!-- =========================================
+     FAQ SECTION
+========================================= -->
 
-  <!-- ==================================================
-     START: NEXTGEN EDITORIAL FAQ SECTION
-================================================== -->
+    <section class="ng-faq" id="faq">
 
-  <section class="ng-editorial-faq" id="faq">
+      <div class="container">
 
-    <div class="ng-faq-container">
+        <!-- FAQ Header -->
+        <div class="ng-faq-header">
 
-      <!-- TOP EDITORIAL LINE START -->
-      <div class="ng-faq-topline">
-        <span>NEXTGEN DIGITAL SOLUTIONS</span>
-        <span>COMMON QUESTIONS / 004</span>
-      </div>
-      <!-- TOP EDITORIAL LINE END -->
-
-
-      <!-- FAQ MAIN LAYOUT START -->
-      <div class="ng-faq-layout">
-
-        <!-- LEFT EDITORIAL PANEL START -->
-        <div class="ng-faq-sidebar">
-
-          <span class="ng-faq-kicker">
-            EVERYTHING YOU NEED TO KNOW
+          <span class="ng-faq-label">
+            <i class="bi bi-patch-question-fill"></i>
+            GOT QUESTIONS?
           </span>
 
           <h2>
-            QUESTIONS<span>?</span>
-            <span class="ng-faq-outline">WE HAVE</span>
-            ANSWERS.
+            Frequently Asked
+            <span>Questions.</span>
           </h2>
 
-          <div class="ng-faq-blue-line"></div>
-
           <p>
-            Starting a digital project can bring up a lot of
-            questions. Here are some helpful answers to guide
-            you before we get started.
+            Find answers to common questions about our
+            services, development process and support.
           </p>
 
-          <div class="ng-faq-sidebar-bottom">
-            <span>STILL CURIOUS?</span>
-
-            <a href="#contact">
-              TALK TO OUR TEAM
-              <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </div>
-
-          <div class="ng-faq-sidebar-mark">?</div>
-
-        </div>
-        <!-- LEFT EDITORIAL PANEL END -->
-
-
-        <!-- RIGHT QUESTIONS PANEL START -->
-        <div class="ng-faq-content">
-
-          <div class="ng-faq-content-heading">
-            <span>YOUR QUESTIONS, ANSWERED.</span>
-            <span>01 — 07</span>
-          </div>
-
-
-          <!-- QUESTION 01 START -->
-          <div class="ng-faq-entry is-open">
-
-            <button class="ng-faq-question" type="button" id="ngFaqQuestion1" aria-expanded="true"
-              aria-controls="ngFaqAnswer1">
-              <span class="ng-faq-q-number">01</span>
-
-              <span class="ng-faq-q-text">
-                What services does NextGen offer?
-              </span>
-
-              <span class="ng-faq-q-icon">
-                <i class="bi bi-plus-lg"></i>
-              </span>
-            </button>
-
-            <div class="ng-faq-answer" id="ngFaqAnswer1" role="region" aria-labelledby="ngFaqQuestion1">
-              <div class="ng-faq-answer-inner">
-                We offer website development, e-commerce
-                development, digital marketing, social media
-                management, SEO, branding and graphic design.
-              </div>
-            </div>
-
-          </div>
-          <!-- QUESTION 01 END -->
-
-
-          <!-- QUESTION 02 START -->
-          <div class="ng-faq-entry">
-
-            <button class="ng-faq-question" type="button" id="ngFaqQuestion2" aria-expanded="false"
-              aria-controls="ngFaqAnswer2">
-              <span class="ng-faq-q-number">02</span>
-
-              <span class="ng-faq-q-text">
-                How can I start a project?
-              </span>
-
-              <span class="ng-faq-q-icon">
-                <i class="bi bi-plus-lg"></i>
-              </span>
-            </button>
-
-            <div class="ng-faq-answer" id="ngFaqAnswer2" role="region" aria-labelledby="ngFaqQuestion2" hidden>
-              <div class="ng-faq-answer-inner">
-                You can contact us through WhatsApp, email or
-                our client inquiry form. Share your requirements
-                and we will discuss the next steps with you.
-              </div>
-            </div>
-
-          </div>
-          <!-- QUESTION 02 END -->
-
-
-          <!-- QUESTION 03 START -->
-          <div class="ng-faq-entry">
-
-            <button class="ng-faq-question" type="button" id="ngFaqQuestion3" aria-expanded="false"
-              aria-controls="ngFaqAnswer3">
-              <span class="ng-faq-q-number">03</span>
-
-              <span class="ng-faq-q-text">
-                How much does a website cost?
-              </span>
-
-              <span class="ng-faq-q-icon">
-                <i class="bi bi-plus-lg"></i>
-              </span>
-            </button>
-
-            <div class="ng-faq-answer" id="ngFaqAnswer3" role="region" aria-labelledby="ngFaqQuestion3" hidden>
-              <div class="ng-faq-answer-inner">
-                Pricing depends on the design, features,
-                functionality and overall project requirements.
-                Contact us to discuss your needs and receive
-                a project-specific quotation.
-              </div>
-            </div>
-
-          </div>
-          <!-- QUESTION 03 END -->
-
-
-          <!-- QUESTION 04 START -->
-          <div class="ng-faq-entry">
-
-            <button class="ng-faq-question" type="button" id="ngFaqQuestion4" aria-expanded="false"
-              aria-controls="ngFaqAnswer4">
-              <span class="ng-faq-q-number">04</span>
-
-              <span class="ng-faq-q-text">
-                How long does website development take?
-              </span>
-
-              <span class="ng-faq-q-icon">
-                <i class="bi bi-plus-lg"></i>
-              </span>
-            </button>
-
-            <div class="ng-faq-answer" id="ngFaqAnswer4" role="region" aria-labelledby="ngFaqQuestion4" hidden>
-              <div class="ng-faq-answer-inner">
-                The timeline depends on the project's size,
-                complexity and requirements. We discuss the
-                expected timeline before starting the work.
-              </div>
-            </div>
-
-          </div>
-          <!-- QUESTION 04 END -->
-
-
-          <!-- QUESTION 05 START -->
-          <div class="ng-faq-entry">
-
-            <button class="ng-faq-question" type="button" id="ngFaqQuestion5" aria-expanded="false"
-              aria-controls="ngFaqAnswer5">
-              <span class="ng-faq-q-number">05</span>
-
-              <span class="ng-faq-q-text">
-                Will my website work on mobile devices?
-              </span>
-
-              <span class="ng-faq-q-icon">
-                <i class="bi bi-plus-lg"></i>
-              </span>
-            </button>
-
-            <div class="ng-faq-answer" id="ngFaqAnswer5" role="region" aria-labelledby="ngFaqQuestion5" hidden>
-              <div class="ng-faq-answer-inner">
-                Yes. Our responsive design approach focuses
-                on making websites usable across mobile,
-                tablet and desktop screen sizes.
-              </div>
-            </div>
-
-          </div>
-          <!-- QUESTION 05 END -->
-
-
-          <!-- QUESTION 06 START -->
-          <div class="ng-faq-entry">
-
-            <button class="ng-faq-question" type="button" id="ngFaqQuestion6" aria-expanded="false"
-              aria-controls="ngFaqAnswer6">
-              <span class="ng-faq-q-number">06</span>
-
-              <span class="ng-faq-q-text">
-                Do you provide maintenance and support?
-              </span>
-
-              <span class="ng-faq-q-icon">
-                <i class="bi bi-plus-lg"></i>
-              </span>
-            </button>
-
-            <div class="ng-faq-answer" id="ngFaqAnswer6" role="region" aria-labelledby="ngFaqQuestion6" hidden>
-              <div class="ng-faq-answer-inner">
-                Maintenance and support requirements can be
-                discussed according to your project and the
-                services included in the agreed scope.
-              </div>
-            </div>
-
-          </div>
-          <!-- QUESTION 06 END -->
-
-
-          <!-- QUESTION 07 START -->
-          <div class="ng-faq-entry">
-
-            <button class="ng-faq-question" type="button" id="ngFaqQuestion7" aria-expanded="false"
-              aria-controls="ngFaqAnswer7">
-              <span class="ng-faq-q-number">07</span>
-
-              <span class="ng-faq-q-text">
-                Where is NextGen Digital Solutions located?
-              </span>
-
-              <span class="ng-faq-q-icon">
-                <i class="bi bi-plus-lg"></i>
-              </span>
-            </button>
-
-            <div class="ng-faq-answer" id="ngFaqAnswer7" role="region" aria-labelledby="ngFaqQuestion7" hidden>
-              <div class="ng-faq-answer-inner">
-                NextGen Digital Solutions is based in
-                Sambalpur, Odisha, India. You can reach us
-                through our website's contact section.
-              </div>
-            </div>
-
-          </div>
-          <!-- QUESTION 07 END -->
-
-
-          <div class="ng-faq-list-foot">
-            <span>THAT'S A GOOD PLACE TO START.</span>
-            <span>NGDS / FAQ</span>
-          </div>
-
-        </div>
-        <!-- RIGHT QUESTIONS PANEL END -->
-
-      </div>
-      <!-- FAQ MAIN LAYOUT END -->
-
-
-      <!-- BOTTOM SIGNATURE START -->
-      <div class="ng-faq-bottom">
-
-        <div>
-          <span>HAVE ANOTHER QUESTION?</span>
-          <h3>Let's talk about your next big idea.</h3>
         </div>
 
-        <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer">
-          CHAT WITH NEXTGEN
-          <i class="bi bi-whatsapp"></i>
-        </a>
+        <div class="row g-5 align-items-start">
 
-      </div>
-      <!-- BOTTOM SIGNATURE END -->
+          <!-- Left Side -->
+          <div class="col-lg-4">
 
+            <div class="ng-faq-info">
 
-      <!-- FOOTNOTE START -->
-      <div class="ng-faq-footnote">
-        <span>CLARITY BEFORE CREATIVITY.</span>
-        <span>NEXTGEN DIGITAL SOLUTIONS</span>
-      </div>
-      <!-- FOOTNOTE END -->
+              <div class="ng-faq-info-icon">
+                <i class="bi bi-headset"></i>
+              </div>
 
-    </div>
+              <h3>Still Have Questions?</h3>
 
-  </section>
+              <p>
+                Can't find the answer you're looking for?
+                Get in touch with our team.
+              </p>
 
-  <!-- ==================================================
-     END: NEXTGEN EDITORIAL FAQ SECTION
-================================================== -->
+              <a href="#contact" class="ng-faq-contact-btn">
+                Contact Us
+                <i class="bi bi-arrow-up-right"></i>
+              </a>
 
+              <div class="ng-faq-decoration">
+                <i class="bi bi-question-circle"></i>
+              </div>
 
-
-  <!-- =====================================================
-     START: NEXTGEN GET IN TOUCH SECTION
-===================================================== -->
-
-  <section class="ng-contact" id="contact">
-
-    <div class="container">
-
-      <!-- SECTION HEADER -->
-      <div class="ng-contact-header">
-
-        <span class="ng-contact-label">
-          LET'S CONNECT / 007
-        </span>
-
-        <h2>
-          LET'S START
-          <span>SOMETHING GREAT.</span>
-        </h2>
-
-        <p>
-          Have an idea, a project or a business goal?
-          Let's discuss how NextGen Digital Solutions
-          can help you bring it to life.
-        </p>
-
-      </div>
-
-      <div class="ng-contact-layout">
-
-        <!-- LEFT: CONTACT INFORMATION -->
-        <div class="ng-contact-info">
-
-          <span class="ng-contact-small-title">
-            GET IN TOUCH WITH US
-          </span>
-
-          <h3>
-            Let's Talk About
-            <span>Your Next Project.</span>
-          </h3>
-
-          <p class="ng-contact-description">
-            We're ready to understand your requirements
-            and help you find the right digital solution
-            for your business.
-          </p>
-
-          <!-- WHATSAPP -->
-          <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer" class="ng-contact-item">
-
-            <span class="ng-contact-icon">
-              <i class="bi bi-whatsapp"></i>
-            </span>
-
-            <span class="ng-contact-item-text">
-              <small>CHAT WITH US</small>
-              <strong>+91 89842 40820</strong>
-            </span>
-
-            <i class="bi bi-arrow-up-right ng-contact-arrow"></i>
-
-          </a>
-
-          <!-- PHONE -->
-          <a href="tel:+918984240820" class="ng-contact-item">
-
-            <span class="ng-contact-icon">
-              <i class="bi bi-telephone"></i>
-            </span>
-
-            <span class="ng-contact-item-text">
-              <small>CALL US</small>
-              <strong>+91 89842 40820</strong>
-            </span>
-
-            <i class="bi bi-arrow-up-right ng-contact-arrow"></i>
-
-          </a>
-
-          <!-- EMAIL -->
-          <a href="mailto:chandankumarpanda0820@gmail.com" class="ng-contact-item">
-
-            <span class="ng-contact-icon">
-              <i class="bi bi-envelope"></i>
-            </span>
-
-            <span class="ng-contact-item-text">
-              <small>EMAIL US</small>
-              <strong>chandankumarpanda0820@gmail.com</strong>
-            </span>
-
-            <i class="bi bi-arrow-up-right ng-contact-arrow"></i>
-
-          </a>
-
-          <!-- LOCATION -->
-          <div class="ng-contact-item ng-contact-location">
-
-            <span class="ng-contact-icon">
-              <i class="bi bi-geo-alt"></i>
-            </span>
-
-            <span class="ng-contact-item-text">
-              <small>OUR LOCATION</small>
-              <strong>Sambalpur, Odisha, India</strong>
-            </span>
-
-          </div>
-
-        </div>
-
-        <!-- RIGHT: INQUIRY CARD -->
-        <div class="ng-contact-card">
-
-          <div class="ng-contact-card-top">
-            <span>PROJECT INQUIRY</span>
-            <span class="ng-contact-card-number">NG / 007</span>
-          </div>
-
-          <div class="ng-contact-card-content">
-
-            <div class="ng-contact-card-icon">
-              <i class="bi bi-send"></i>
             </div>
 
-            <h3>
-              Have a Project
-              <span>in Mind?</span>
-            </h3>
-
-            <p>
-              Tell us about your business, project requirements
-              and goals. Submit your inquiry and our team
-              can get in touch with you.
-            </p>
-
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfsRbX1Iihn8zd1axw14-dt2F0qeviMpRTspT46f6vhUB4D2g/viewform?pli=1"
-              target="_blank" rel="noopener noreferrer" class="ng-contact-submit">
-
-              SEND YOUR INQUIRY
-              <i class="bi bi-arrow-up-right"></i>
-
-            </a>
-
-            <span class="ng-contact-card-note">
-              <i class="bi bi-shield-check"></i>
-              Let's build something meaningful together.
-            </span>
-
           </div>
 
-          <div class="ng-contact-card-bottom">
-            <span>NEXTGEN DIGITAL SOLUTIONS</span>
-            <span>POWERING YOUR DIGITAL FUTURE</span>
+          <!-- Right Side: FAQ Accordion -->
+          <div class="col-lg-8">
+
+            <div class="accordion ng-faq-accordion" id="ngFaqAccordion">
+
+              <!-- FAQ 1 -->
+              <div class="accordion-item ng-faq-item">
+
+                <h3 class="accordion-header">
+
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#ngFaqOne"
+                    aria-expanded="true" aria-controls="ngFaqOne">
+
+                    <span class="ng-faq-question-number">01</span>
+
+                    What services does NextGen Digital Solutions offer?
+
+                  </button>
+
+                </h3>
+
+                <div id="ngFaqOne" class="accordion-collapse collapse show" data-bs-parent="#ngFaqAccordion">
+
+                  <div class="accordion-body">
+
+                    We offer website development, digital marketing,
+                    SEO services, e-commerce solutions, branding and
+                    graphics design, hosting and domain services,
+                    and WiFi plans.
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <!-- FAQ 2 -->
+              <div class="accordion-item ng-faq-item">
+
+                <h3 class="accordion-header">
+
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#ngFaqTwo" aria-expanded="false" aria-controls="ngFaqTwo">
+
+                    <span class="ng-faq-question-number">02</span>
+
+                    How can I start a project with NextGen?
+
+                  </button>
+
+                </h3>
+
+                <div id="ngFaqTwo" class="accordion-collapse collapse" data-bs-parent="#ngFaqAccordion">
+
+                  <div class="accordion-body">
+
+                    You can contact us through our website,
+                    phone or email. Share your project requirements
+                    and our team can discuss the next steps with you.
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <!-- FAQ 3 -->
+              <div class="accordion-item ng-faq-item">
+
+                <h3 class="accordion-header">
+
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#ngFaqThree" aria-expanded="false" aria-controls="ngFaqThree">
+
+                    <span class="ng-faq-question-number">03</span>
+
+                    Do you develop mobile-friendly websites?
+
+                  </button>
+
+                </h3>
+
+                <div id="ngFaqThree" class="accordion-collapse collapse" data-bs-parent="#ngFaqAccordion">
+
+                  <div class="accordion-body">
+
+                    Yes. We design responsive websites that adapt
+                    to mobile phones, tablets, laptops and desktop
+                    screens.
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <!-- FAQ 4 -->
+              <div class="accordion-item ng-faq-item">
+
+                <h3 class="accordion-header">
+
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#ngFaqFour" aria-expanded="false" aria-controls="ngFaqFour">
+
+                    <span class="ng-faq-question-number">04</span>
+
+                    How much does website development cost?
+
+                  </button>
+
+                </h3>
+
+                <div id="ngFaqFour" class="accordion-collapse collapse" data-bs-parent="#ngFaqAccordion">
+
+                  <div class="accordion-body">
+
+                    Website development costs depend on the
+                    project requirements, design, features and
+                    technology. Contact us to discuss your project
+                    and get a suitable quotation.
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <!-- FAQ 5 -->
+              <div class="accordion-item ng-faq-item">
+
+                <h3 class="accordion-header">
+
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#ngFaqFive" aria-expanded="false" aria-controls="ngFaqFive">
+
+                    <span class="ng-faq-question-number">05</span>
+
+                    Do you provide domain and hosting services?
+
+                  </button>
+
+                </h3>
+
+                <div id="ngFaqFive" class="accordion-collapse collapse" data-bs-parent="#ngFaqAccordion">
+
+                  <div class="accordion-body">
+
+                    Yes. We offer hosting and domain-related
+                    services to help businesses establish their
+                    online presence.
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <!-- FAQ 6 -->
+              <div class="accordion-item ng-faq-item">
+
+                <h3 class="accordion-header">
+
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#ngFaqSix" aria-expanded="false" aria-controls="ngFaqSix">
+
+                    <span class="ng-faq-question-number">06</span>
+
+                    Can you redesign an existing website?
+
+                  </button>
+
+                </h3>
+
+                <div id="ngFaqSix" class="accordion-collapse collapse" data-bs-parent="#ngFaqAccordion">
+
+                  <div class="accordion-body">
+
+                    Yes. We can discuss redesigning an existing
+                    website to improve its visual appearance,
+                    responsiveness and user experience.
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <!-- FAQ 7 -->
+              <div class="accordion-item ng-faq-item">
+
+                <h3 class="accordion-header">
+
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#ngFaqSeven" aria-expanded="false" aria-controls="ngFaqSeven">
+
+                    <span class="ng-faq-question-number">07</span>
+
+                    Do you provide website maintenance and support?
+
+                  </button>
+
+                </h3>
+
+                <div id="ngFaqSeven" class="accordion-collapse collapse" data-bs-parent="#ngFaqAccordion">
+
+                  <div class="accordion-body">
+
+                    Website maintenance and support requirements
+                    can be discussed based on the project and
+                    agreed service scope.
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <!-- FAQ 8 -->
+              <div class="accordion-item ng-faq-item">
+
+                <h3 class="accordion-header">
+
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#ngFaqEight" aria-expanded="false" aria-controls="ngFaqEight">
+
+                    <span class="ng-faq-question-number">08</span>
+
+                    Which industries do you serve?
+
+                  </button>
+
+                </h3>
+
+                <div id="ngFaqEight" class="accordion-collapse collapse" data-bs-parent="#ngFaqAccordion">
+
+                  <div class="accordion-body">
+
+                    We work with businesses and organizations
+                    across education, healthcare, real estate,
+                    retail, hospitality and other industries.
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
           </div>
 
         </div>
 
       </div>
 
-      <!-- BOTTOM MESSAGE -->
-      <div class="ng-contact-bottom">
-        <span>HAVE AN IDEA?</span>
-        <strong>LET'S MAKE IT HAPPEN.</strong>
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- =====================================================
-     END: NEXTGEN GET IN TOUCH SECTION
-===================================================== -->
+    </section>
 
 
-  <!-- =====================================================
-     START: NEXTGEN DIGITAL SOLUTIONS FOOTER
-     SPLIT SIGNATURE DESIGN
-===================================================== -->
+    <!-- =========================================
+     CONTACT SECTION
+========================================= -->
 
-  <footer class="ng-split-footer" id="footer">
-
-    <!-- ================================
-       UPPER WHITE FOOTER
-  ================================= -->
-
-    <div class="ng-footer-main">
+    <section class="ng-contact" id="contact">
 
       <div class="container">
 
-        <!-- BRAND INTRO -->
-        <div class="ng-footer-brand">
+        <!-- Section Header -->
+        <div class="ng-contact-header">
 
-          <a href="#home" class="ng-footer-logo">
-            <img src="images/logo.png" alt="NextGen Digital Solutions Logo" width="160" height="auto" loading="lazy"
-              decoding="async">
-          </a>
+          <span class="ng-contact-label">
+            <i class="bi bi-chat-dots-fill"></i>
+            GET IN TOUCH
+          </span>
+
+          <h2>
+            Let's Build Something
+            <span>Great Together.</span>
+          </h2>
 
           <p>
-            NextGen Digital Solutions is committed to helping
-            businesses grow through modern websites, creative
-            design, digital marketing and innovative technology.
-            We turn ideas into meaningful digital experiences.
+            Have a project in mind? Tell us about your requirements.
+            Let's discuss how we can help your business grow digitally.
           </p>
-
-          <span class="ng-footer-tagline">
-            WHERE SKILLS MEET DIGITAL OPPORTUNITY.
-          </span>
 
         </div>
 
+        <div class="row g-4 align-items-stretch">
 
-        <!-- FOOTER COLUMNS -->
-        <div class="ng-footer-grid">
+          <!-- LEFT: Contact Information -->
+          <div class="col-lg-5">
 
+            <div class="ng-contact-info">
 
-          <!-- COLUMN 1: QUICK LINKS -->
-          <div class="ng-footer-column">
-
-            <span class="ng-footer-heading">
-              EXPLORE
-            </span>
-
-            <h3>Quick Links</h3>
-
-            <ul>
-              <li><a href="#home">Home</a></li>
-              <li><a href="#about">About Us</a></li>
-              <li><a href="#founder">Founder</a></li>
-              <li><a href="#services">Our Services</a></li>
-              <li><a href="#projects">Our Projects</a></li>
-              <li><a href="#catalogue">Digital Catalogue</a></li>
-              <li><a href="#contact">Get in Touch</a></li>
-            </ul>
-
-          </div>
-
-
-          <!-- COLUMN 2: SERVICES -->
-          <div class="ng-footer-column">
-
-            <span class="ng-footer-heading">
-              WHAT WE DO
-            </span>
-
-            <h3>Our Services</h3>
-
-            <ul>
-              <li>
-                <a href="#services">Website Development</a>
-              </li>
-
-              <li>
-                <a href="#services">E-Commerce Development</a>
-              </li>
-
-              <li>
-                <a href="#services">Digital Marketing</a>
-              </li>
-
-              <li>
-                <a href="#services">Social Media Management</a>
-              </li>
-
-              <li>
-                <a href="#services">SEO Services</a>
-              </li>
-
-              <li>
-                <a href="#services">Branding & Graphic Design</a>
-              </li>
-
-            </ul>
-
-          </div>
-
-
-          <!-- COLUMN 3: CONTACT & SOCIAL -->
-          <div class="ng-footer-column ng-footer-contact">
-
-            <span class="ng-footer-heading">
-              LET'S CONNECT
-            </span>
-
-            <h3>Contact Us</h3>
-
-
-            <!-- WHATSAPP -->
-            <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer"
-              class="ng-footer-contact-link">
-
-              <i class="bi bi-whatsapp"></i>
-              <span>+91 89842 40820</span>
-
-            </a>
-
-
-            <!-- CALL -->
-            <a href="tel:+918984240820" class="ng-footer-contact-link">
-
-              <i class="bi bi-telephone-fill"></i>
-              <span>Call Us</span>
-
-            </a>
-
-
-            <!-- EMAIL -->
-            <a href="mailto:chandankumarpanda0820@gmail.com" class="ng-footer-contact-link">
-
-              <i class="bi bi-envelope"></i>
-              <span>chandankumarpanda0820@gmail.com</span>
-
-            </a>
-
-
-            <!-- LOCATION -->
-            <div class="ng-footer-contact-link ng-footer-address">
-
-              <i class="bi bi-geo-alt"></i>
-
-              <span>
-                Sambalpur, Odisha, India
+              <span class="ng-contact-info-tag">
+                CONTACT INFORMATION
               </span>
 
-            </div>
+              <h3>Let's Start a Conversation.</h3>
 
+              <p>
+                Reach out to us for website development,
+                digital services and project enquiries.
+              </p>
 
-            <!-- SOCIAL MEDIA -->
-            <div class="ng-footer-social-area">
+              <!-- Phone -->
+              <a href="tel:+918984240820" class="ng-contact-detail">
 
-              <span class="ng-footer-social-title">
-                FOLLOW OUR JOURNEY
-              </span>
-
-              <div class="ng-footer-socials">
-
-
-                <!-- INSTAGRAM -->
-                <a href="https://www.instagram.com/nextgendigitalsolutions.sbp/" target="_blank"
-                  rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
-
-                  <i class="bi bi-instagram"></i>
-
-                </a>
-
-
-                <!-- TELEGRAM -->
-                <a href="https://t.me/nextgendigitalsolutionssbp" target="_blank" rel="noopener noreferrer"
-                  aria-label="Telegram" title="Telegram">
-
-                  <i class="bi bi-telegram"></i>
-
-                </a>
-
-
-                <!-- LINKEDIN -->
-                <a href="https://www.linkedin.com/in/chandan-kumar-panda/" target="_blank" rel="noopener noreferrer"
-                  aria-label="LinkedIn" title="LinkedIn">
-
-                  <i class="bi bi-linkedin"></i>
-
-                </a>
-
-
-                <!-- WHATSAPP -->
-                <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
-                  title="WhatsApp">
-
-                  <i class="bi bi-whatsapp"></i>
-
-                </a>
-
-
-                <!-- CALL -->
-                <a href="tel:+918984240820" aria-label="Call NextGen" title="Call Us">
-
+                <span class="ng-contact-detail-icon">
                   <i class="bi bi-telephone-fill"></i>
+                </span>
 
-                </a>
+                <span>
+                  <small>Call / WhatsApp</small>
+                  <strong>+91 89842 40820</strong>
+                </span>
 
+              </a>
 
-                <!-- FACEBOOK -->
-                <a href="https://www.facebook.com/share/18sdx9C7yx/" target="_blank" rel="noopener noreferrer"
-                  aria-label="Facebook" title="Facebook">
+              <!-- Email -->
+              <a href="mailto:infonextgendigitalsolution@gmail.com" class="ng-contact-detail">
 
-                  <i class="bi bi-facebook"></i>
+                <span class="ng-contact-detail-icon">
+                  <i class="bi bi-envelope-fill"></i>
+                </span>
 
-                </a>
+                <span>
+                  <small>Email Address</small>
+                  <strong>infonextgendigitalsolution@gmail.com</strong>
+                </span>
 
+              </a>
+
+              <!-- Address -->
+              <div class="ng-contact-detail">
+
+                <span class="ng-contact-detail-icon">
+                  <i class="bi bi-geo-alt-fill"></i>
+                </span>
+
+                <span>
+                  <small>Our Location</small>
+                  <strong>Dhanupali, Sambalpur, Odisha, India</strong>
+                </span>
 
               </div>
+
+              <!-- Website -->
+              <a href="https://nextgendigitalsbp.services" target="_blank" rel="noopener noreferrer"
+                class="ng-contact-detail">
+
+                <span class="ng-contact-detail-icon">
+                  <i class="bi bi-globe"></i>
+                </span>
+
+                <span>
+                  <small>Website</small>
+                  <strong>www.nextgendigitalsbp.services</strong>
+                </span>
+
+              </a>
+
+              <!-- WhatsApp Button -->
+              <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer"
+                class="ng-contact-whatsapp">
+
+                <i class="bi bi-whatsapp"></i>
+                Chat With Us on WhatsApp
+
+              </a>
+
+              <!-- Decorative Element -->
+              <div class="ng-contact-decoration">
+                <i class="bi bi-send-fill"></i>
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- RIGHT: Contact Form -->
+          <div class="col-lg-7">
+
+            <div class="ng-contact-form-card">
+
+              <div class="ng-contact-form-heading">
+
+                <span>PROJECT ENQUIRY</span>
+
+                <h3>Tell Us About Your Project</h3>
+
+                <p>
+                  Fill out the details below and send us your enquiry.
+                </p>
+
+              </div>
+
+
+              <form id="ngContactForm">
+
+                <div class="row g-3">
+
+                  <!-- Full Name -->
+                  <div class="col-md-6">
+                    <label for="ngContactName">Full Name *</label>
+                    <input type="text" id="ngContactName" name="name" placeholder="Enter your full name" required>
+                  </div>
+
+                  <!-- Email -->
+                  <div class="col-md-6">
+                    <label for="ngContactEmail">Email Address *</label>
+                    <input type="email" id="ngContactEmail" name="email" placeholder="Enter your email" required>
+                  </div>
+
+                  <!-- Phone -->
+                  <div class="col-md-6">
+                    <label for="ngContactPhone">Phone Number *</label>
+                    <input type="tel" id="ngContactPhone" name="phone" placeholder="Enter your phone number" required>
+                  </div>
+
+                  <!-- Service -->
+                  <div class="col-md-6">
+                    <label for="ngContactService">Interested Service *</label>
+                    <select id="ngContactService" name="service" required>
+                      <option value="" disabled selected>Select a service</option>
+                      <option value="Website Development">Website Development</option>
+                      <option value="Digital Marketing">Digital Marketing</option>
+                      <option value="SEO Services">SEO Services</option>
+                      <option value="E-commerce Solutions">E-commerce Solutions</option>
+                      <option value="Branding & Graphics Design">Branding & Graphics Design</option>
+                      <option value="Hosting & Domain Services">Hosting & Domain Services</option>
+                      <option value="WiFi Plans">WiFi Plans</option>
+                      <option value="Other">Other Enquiry</option>
+                    </select>
+                  </div>
+
+                  <!-- Subject -->
+                  <div class="col-12">
+                    <label for="ngContactSubject">Subject</label>
+                    <input type="text" id="ngContactSubject" name="subject" placeholder="Enter enquiry subject">
+                  </div>
+
+                  <!-- Message -->
+                  <div class="col-12">
+                    <label for="ngContactMessage">Project Details *</label>
+                    <textarea id="ngContactMessage" name="message" rows="5" placeholder="Tell us about your project..."
+                      required></textarea>
+                  </div>
+
+                  <!-- Submit -->
+                  <div class="col-12">
+                    <button type="submit" class="ng-contact-submit" id="ngContactSubmit">
+                      Send Enquiry
+                      <i class="bi bi-arrow-right"></i>
+                    </button>
+                  </div>
+
+                </div>
+
+              </form>
+
+
+
+              <p class="ng-contact-note">
+                <i class="bi bi-shield-check"></i>
+                Your enquiry details will be used to respond to your request.
+              </p>
 
             </div>
 
@@ -3093,115 +2348,26 @@
 
         </div>
 
-
-        <!-- PROJECT CTA -->
-        <div class="ng-footer-cta">
-
-          <div class="ng-footer-cta-text">
-
-            <span>HAVE A PROJECT IN MIND?</span>
-
-            <h3>
-              Let's create something extraordinary.
-            </h3>
-
-          </div>
-
-          <a href="#contact" class="ng-footer-cta-btn">
-
-            START YOUR PROJECT
-
-            <i class="bi bi-arrow-up-right"></i>
-
-          </a>
-
-        </div>
-
       </div>
 
-    </div>
+    </section>
 
+  </main>
 
-    <!-- ================================
-       LOWER BLACK SIGNATURE FOOTER
-  ================================= -->
-
-    <div class="ng-footer-signature">
-
-      <div class="container">
-
-
-        <!-- SIGNATURE TOP -->
-        <div class="ng-footer-signature-top">
-
-          <span>
-            THE DIGITAL FUTURE STARTS HERE.
-          </span>
-
-          <span>
-            NEXTGEN DIGITAL SOLUTIONS / INDIA
-          </span>
-
-        </div>
-
-
-        <!-- OVERSIZED BRAND NAME -->
-        <div class="ng-footer-big-text">
-
-          Next<span>Gen.</span>
-
-        </div>
-
-
-        <!-- BLUE SIGNATURE LINE -->
-        <div class="ng-footer-signature-line"></div>
-
-
-        <!-- FOOTER BOTTOM -->
-        <div class="ng-footer-bottom">
-
-          <p>
-            © <span id="ngFooterYear">2026</span>
-            NextGen Digital Solutions.
-            All Rights Reserved.
-          </p>
-
-
-          <span class="ng-footer-bottom-message">
-            WE BUILD. WE CREATE. WE POWER.
-          </span>
-
-
-          <a href="#home" class="ng-footer-back-top">
-
-            BACK TO TOP
-
-            <i class="bi bi-arrow-up"></i>
-
-          </a>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </footer>
-
-  <!-- =====================================================
-     END: NEXTGEN DIGITAL SOLUTIONS FOOTER
-===================================================== -->
-
-
-
-
+  <!-- Footer Component -->
+  <div id="footer-container"></div>
 
 
   <!-- Bootstrap JS -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
   <!-- Custom JS -->
-  <script src="script.js"></script>
+  <!-- Custom JavaScript Files -->
+  <script src="assets/js/script.js" defer></script>
+  <script src="assets/js/navbar.js" defer></script>
+  <script src="assets/js/animations.js" defer></script>
+  <script src="assets/js/form.js" defer></script>
+  <script src="assets/js/validation.js" defer></script>
 
 </body>
 

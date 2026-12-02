@@ -1,0 +1,601 @@
+/* =========================================
+   NEXTGEN DIGITAL SOLUTIONS
+   CONTACT SECTION - PREMIUM COLORFUL CSS
+========================================= */
+
+.ng-contact {
+  position: relative;
+  overflow: hidden;
+  padding: 100px 0;
+  background:
+    radial-gradient(circle at 5% 10%, rgba(21, 94, 239, 0.09), transparent 28%),
+    radial-gradient(circle at 95% 90%, rgba(0, 184, 255, 0.1), transparent 30%),
+    linear-gradient(135deg, #ffffff, #f2f7ff);
+}
+
+/* Section Header */
+
+.ng-contact-header {
+  max-width: 720px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.ng-contact-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 18px;
+  border: 1px solid #c8dcff;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #e5efff, #e8faff);
+  color: #155eef;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.ng-contact-label i {
+  font-size: 15px;
+}
+
+.ng-contact-header h2 {
+  margin: 22px 0 15px;
+  color: #102c55;
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.ng-contact-header h2 span {
+  display: block;
+  background: linear-gradient(90deg, #155eef, #00a6e8, #7258ed);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ng-contact-header > p {
+  max-width: 620px;
+  margin: auto;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Left Contact Information Card */
+
+.ng-contact-info {
+  position: relative;
+  height: 100%;
+  min-height: 540px;
+  padding: 38px 30px;
+  overflow: hidden;
+  border-radius: 22px;
+  background: linear-gradient(145deg, #102c55, #155eef 65%, #087fca);
+  box-shadow: 0 20px 45px rgba(21, 94, 239, 0.2);
+  color: #ffffff;
+}
+
+.ng-contact-info::before {
+  content: "";
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 260px;
+  height: 260px;
+  border: 35px solid rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.ng-contact-info::after {
+  content: "";
+  position: absolute;
+  bottom: -120px;
+  left: -100px;
+  width: 250px;
+  height: 250px;
+  border: 35px solid rgba(255, 255, 255, 0.07);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.ng-contact-info-tag {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #9bdcff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.ng-contact-info h3 {
+  position: relative;
+  z-index: 1;
+  max-width: 320px;
+  margin: 0 0 14px;
+  color: #ffffff;
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.ng-contact-info > p {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 30px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Contact Details */
+
+.ng-contact-detail {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 21px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.ng-contact-detail-icon {
+  flex: 0 0 45px;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.13);
+  color: #ffffff;
+  font-size: 19px;
+  transition: all 0.3s ease;
+}
+
+.ng-contact-detail:hover .ng-contact-detail-icon {
+  transform: translateY(-4px) rotate(-5deg);
+  background: #ffffff;
+  color: #155eef;
+}
+
+.ng-contact-detail small,
+.ng-contact-detail strong {
+  display: block;
+}
+
+.ng-contact-detail small {
+  margin-bottom: 5px;
+  color: #a8dcff;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.ng-contact-detail strong {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.ng-contact-whatsapp {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 32px;
+  padding: 14px 15px;
+  border-radius: 10px;
+  background: linear-gradient(100deg, #12b76a, #25d366);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 10px 22px rgba(18, 183, 106, 0.2);
+  transition: all 0.3s ease;
+}
+
+.ng-contact-whatsapp:hover {
+  transform: translateY(-4px);
+  color: #ffffff;
+  box-shadow: 0 15px 28px rgba(18, 183, 106, 0.3);
+}
+
+.ng-contact-whatsapp i {
+  font-size: 19px;
+}
+
+.ng-contact-decoration {
+  position: absolute;
+  right: 20px;
+  bottom: 15px;
+  color: rgba(255, 255, 255, 0.08);
+  font-size: 110px;
+  transform: rotate(-15deg);
+  pointer-events: none;
+}
+
+/* Right Form Card */
+
+.ng-contact-form-card {
+  height: 100%;
+  padding: 38px;
+  border: 1px solid #e2eaff;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 12px 38px rgba(16, 44, 85, 0.07);
+}
+
+.ng-contact-form-heading {
+  margin-bottom: 28px;
+}
+
+.ng-contact-form-heading > span {
+  color: #155eef;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.ng-contact-form-heading h3 {
+  margin: 10px 0;
+  color: #102c55;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.ng-contact-form-heading p {
+  margin: 0;
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Form Labels */
+
+.ng-contact-form-card form label {
+  display: block;
+  margin-bottom: 9px;
+  color: #263f60;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* Form Inputs */
+
+.ng-contact-form-card form input,
+.ng-contact-form-card form select,
+.ng-contact-form-card form textarea {
+  width: 100%;
+  padding: 13px 15px;
+  outline: none;
+  border: 1px solid #dfe8f5;
+  border-radius: 9px;
+  background: #f8faff;
+  color: #172b4d;
+  font-family: inherit;
+  font-size: 13px;
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.ng-contact-form-card form input,
+.ng-contact-form-card form select {
+  min-height: 48px;
+}
+
+.ng-contact-form-card form textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.ng-contact-form-card form input::placeholder,
+.ng-contact-form-card form textarea::placeholder {
+  color: #a0aec0;
+}
+
+.ng-contact-form-card form input:focus,
+.ng-contact-form-card form select:focus,
+.ng-contact-form-card form textarea:focus {
+  border-color: #5790ff;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(21, 94, 239, 0.09);
+}
+
+/* Submit Button */
+
+.ng-contact-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 52px;
+  margin-top: 7px;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(110deg, #155eef, #087fca, #7258ed);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 10px 23px rgba(21, 94, 239, 0.2);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ng-contact-submit:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(21, 94, 239, 0.3);
+}
+
+.ng-contact-submit i {
+  font-size: 17px;
+  transition: transform 0.3s ease;
+}
+
+.ng-contact-submit:hover i {
+  transform: translateX(5px);
+}
+
+.ng-contact-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 20px 0 0;
+  color: #8291a7;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.ng-contact-note i {
+  color: #12a66a;
+  font-size: 15px;
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+  .ng-contact {
+    padding: 80px 0;
+  }
+
+  .ng-contact-info {
+    min-height: auto;
+  }
+
+  .ng-contact-form-card {
+    padding: 30px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 575px) {
+  .ng-contact {
+    padding: 65px 0;
+  }
+
+  .ng-contact-header {
+    margin-bottom: 40px;
+  }
+
+  .ng-contact-header h2 {
+    font-size: 32px;
+  }
+
+  .ng-contact-header > p {
+    font-size: 13px;
+  }
+
+  .ng-contact-info {
+    padding: 30px 22px;
+    border-radius: 18px;
+  }
+
+  .ng-contact-info h3 {
+    font-size: 23px;
+  }
+
+  .ng-contact-detail {
+    gap: 12px;
+  }
+
+  .ng-contact-detail strong {
+    font-size: 11px;
+  }
+
+  .ng-contact-form-card {
+    padding: 25px 19px;
+    border-radius: 18px;
+  }
+
+  .ng-contact-form-heading h3 {
+    font-size: 21px;
+  }
+
+  .ng-contact-form-card form input,
+  .ng-contact-form-card form select,
+  .ng-contact-form-card form textarea {
+    font-size: 12px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .ng-contact *,
+  .ng-contact *::before,
+  .ng-contact *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* =========================================
+   NEXTGEN - CONTACT COLOR REDESIGN
+   CLEAN PREMIUM BLUE + SKY BLUE
+========================================= */
+
+.ng-contact {
+  background: linear-gradient(180deg, #f8fbff 0%, #edf5ff 100%);
+}
+
+/* Section Heading */
+
+.ng-contact-label {
+  background: #e8f2ff;
+  border-color: #cfe2ff;
+  color: #1764d8;
+}
+
+.ng-contact-header h2 {
+  color: #142c4e;
+}
+
+.ng-contact-header h2 span {
+  background: linear-gradient(90deg, #1764d8, #16a6d9);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Contact Information Card */
+
+.ng-contact-info {
+  background: linear-gradient(145deg, #e6f1ff, #d7ebff);
+  border: 1px solid #c8e0ff;
+  box-shadow: 0 15px 40px rgba(35, 100, 170, 0.09);
+  color: #17365d;
+}
+
+.ng-contact-info::before {
+  border-color: rgba(23, 100, 216, 0.07);
+}
+
+.ng-contact-info::after {
+  border-color: rgba(0, 166, 220, 0.08);
+}
+
+.ng-contact-info-tag {
+  color: #1764d8;
+}
+
+.ng-contact-info h3 {
+  color: #142c4e;
+}
+
+.ng-contact-info > p {
+  color: #536b88;
+}
+
+/* Contact Icons */
+
+.ng-contact-detail-icon {
+  background: #ffffff;
+  border: 1px solid #c9e0ff;
+  color: #1764d8;
+  box-shadow: 0 5px 15px rgba(35, 100, 170, 0.06);
+}
+
+.ng-contact-detail:hover .ng-contact-detail-icon {
+  background: #1764d8;
+  color: #ffffff;
+}
+
+.ng-contact-detail small {
+  color: #6682a3;
+}
+
+.ng-contact-detail strong {
+  color: #17365d;
+}
+
+/* WhatsApp */
+
+.ng-contact-whatsapp {
+  background: #20b96b;
+  box-shadow: 0 8px 20px rgba(32, 185, 107, 0.15);
+}
+
+.ng-contact-whatsapp:hover {
+  background: #159b58;
+}
+
+/* Decoration */
+
+.ng-contact-decoration {
+  color: rgba(23, 100, 216, 0.07);
+}
+
+/* Form Card */
+
+.ng-contact-form-card {
+  background: #ffffff;
+  border: 1px solid #e0ebf8;
+  box-shadow: 0 15px 40px rgba(35, 75, 125, 0.07);
+}
+
+.ng-contact-form-heading > span {
+  color: #1764d8;
+}
+
+.ng-contact-form-heading h3 {
+  color: #142c4e;
+}
+
+.ng-contact-form-heading p {
+  color: #70839d;
+}
+
+/* Form Inputs */
+
+.ng-contact-form-card form input,
+.ng-contact-form-card form select,
+.ng-contact-form-card form textarea {
+  background: #f7faff;
+  border-color: #dce8f6;
+  color: #17365d;
+}
+
+.ng-contact-form-card form input:focus,
+.ng-contact-form-card form select:focus,
+.ng-contact-form-card form textarea:focus {
+  border-color: #3285ed;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(50, 133, 237, 0.1);
+}
+
+/* Submit Button */
+
+.ng-contact-submit {
+  background: linear-gradient(100deg, #1764d8, #168fce);
+  box-shadow: 0 9px 22px rgba(23, 100, 216, 0.17);
+}
+
+.ng-contact-submit:hover {
+  background: linear-gradient(100deg, #1054bb, #087dbb);
+}
+
+/* Security Note */
+
+.ng-contact-note {
+  color: #8191a7;
+}
+
+.ng-contact-note i {
+  color: #20ad70;
+}

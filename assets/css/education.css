@@ -1,0 +1,1806 @@
+/* =========================================================
+   NEXTGEN DIGITAL SOLUTIONS
+   EDUCATION INDUSTRY PAGE
+   Theme: White + Royal Blue + Navy
+========================================================= */
+
+:root {
+  --edu-primary: #2563eb;
+  --edu-primary-dark: #1745b8;
+  --edu-navy: #101d3a;
+  --edu-text: #26344d;
+  --edu-muted: #718096;
+  --edu-light: #f4f7ff;
+  --edu-border: #e5ebf5;
+  --edu-white: #ffffff;
+  --edu-shadow: 0 18px 55px rgba(23, 55, 112, 0.09);
+  --edu-radius: 22px;
+}
+
+.ng-edu-hero,
+.ng-edu-section,
+.ng-edu-cta {
+  font-family: "Manrope", sans-serif;
+}
+
+.ng-edu-hero *,
+.ng-edu-section *,
+.ng-edu-cta * {
+  box-sizing: border-box;
+}
+
+.ng-edu-section {
+  position: relative;
+  padding: 105px 0;
+  overflow: hidden;
+}
+
+.ng-edu-section-title {
+  color: var(--edu-navy);
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -1.5px;
+  margin: 0 0 18px;
+}
+
+.ng-edu-section-title span {
+  color: var(--edu-primary);
+}
+
+.ng-edu-section-heading {
+  max-width: 760px;
+  margin: 0 auto 55px;
+}
+
+.ng-edu-section-heading > p {
+  color: var(--edu-muted);
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0 auto;
+  max-width: 640px;
+}
+
+.ng-edu-section-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--edu-primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+  margin-bottom: 17px;
+}
+
+.ng-edu-section-label > span {
+  width: 27px;
+  height: 3px;
+  background: var(--edu-primary);
+  border-radius: 10px;
+}
+
+.ng-edu-hero {
+  position: relative;
+  min-height: 690px;
+  display: flex;
+  align-items: center;
+  padding: 105px 0 100px;
+  background: linear-gradient(115deg, #f8faff 0%, #edf4ff 52%, #f8faff 100%);
+  overflow: hidden;
+}
+
+.ng-edu-hero-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.ng-edu-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(2px);
+}
+
+.ng-edu-orb-one {
+  width: 450px;
+  height: 450px;
+  right: -120px;
+  top: -180px;
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.13), transparent 70%);
+}
+
+.ng-edu-orb-two {
+  width: 400px;
+  height: 400px;
+  left: -170px;
+  bottom: -210px;
+  background: radial-gradient(
+    circle,
+    rgba(99, 102, 241, 0.11),
+    transparent 70%
+  );
+}
+
+.ng-edu-grid-pattern {
+  position: absolute;
+  inset: 0;
+  opacity: 0.25;
+  background-image:
+    linear-gradient(rgba(37, 99, 235, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 99, 235, 0.055) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to right, transparent, black, transparent);
+}
+
+.ng-edu-hero-container {
+  position: relative;
+  z-index: 2;
+}
+
+.ng-edu-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 15px 8px 9px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(37, 99, 235, 0.14);
+  border-radius: 50px;
+  color: #35517e;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 20px rgba(37, 99, 235, 0.05);
+}
+
+.ng-edu-badge-icon {
+  width: 29px;
+  height: 29px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--edu-primary);
+  color: white;
+  font-size: 14px;
+}
+
+.ng-edu-hero-content h1 {
+  max-width: 620px;
+  color: var(--edu-navy);
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 800;
+  letter-spacing: -2.7px;
+  line-height: 1.14;
+  margin-bottom: 23px;
+}
+
+.ng-edu-hero-content h1 span {
+  display: inline;
+  color: var(--edu-primary);
+}
+
+.ng-edu-hero-content > p {
+  max-width: 570px;
+  color: #66758d;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 29px;
+}
+
+.ng-edu-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  align-items: center;
+}
+
+.ng-edu-btn-primary,
+.ng-edu-btn-outline {
+  min-height: 53px;
+  padding: 0 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.ng-edu-btn-primary {
+  color: white;
+  background: linear-gradient(135deg, #3478ff, #174bc2);
+  box-shadow: 0 12px 26px rgba(37, 99, 235, 0.24);
+}
+
+.ng-edu-btn-primary:hover {
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 17px 30px rgba(37, 99, 235, 0.32);
+}
+
+.ng-edu-btn-outline {
+  color: var(--edu-navy);
+  border: 1px solid #d7e1f1;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.ng-edu-btn-outline:hover {
+  color: var(--edu-primary);
+  border-color: var(--edu-primary);
+  transform: translateY(-3px);
+}
+
+.ng-edu-hero-trust {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 40px;
+}
+
+.ng-edu-trust-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  color: #2563eb;
+  background: #dceaff;
+  font-size: 19px;
+}
+
+.ng-edu-hero-trust strong,
+.ng-edu-hero-trust span {
+  display: block;
+}
+
+.ng-edu-hero-trust strong {
+  color: var(--edu-navy);
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.ng-edu-hero-trust span {
+  color: var(--edu-muted);
+  font-size: 10px;
+}
+
+/* EDUCATION DASHBOARD */
+
+.ng-edu-visual {
+  position: relative;
+  min-height: 490px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ng-edu-dashboard {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 470px;
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 23px;
+  box-shadow: 0 30px 80px rgba(30, 64, 130, 0.15);
+  animation: eduDashboardFloat 5s ease-in-out infinite;
+}
+
+.ng-edu-dashboard-top,
+.ng-edu-dashboard-brand,
+.ng-edu-welcome,
+.ng-edu-progress-heading,
+.ng-edu-progress-footer,
+.ng-edu-dashboard-bottom {
+  display: flex;
+  align-items: center;
+}
+
+.ng-edu-dashboard-top {
+  justify-content: space-between;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #edf1f8;
+}
+
+.ng-edu-dashboard-brand {
+  gap: 10px;
+}
+
+.ng-edu-dashboard-logo {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #2563eb, #173da7);
+  color: white;
+  border-radius: 11px;
+  font-size: 19px;
+}
+
+.ng-edu-dashboard-brand strong,
+.ng-edu-dashboard-brand small {
+  display: block;
+}
+
+.ng-edu-dashboard-brand strong {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--edu-navy);
+}
+
+.ng-edu-dashboard-brand small {
+  color: #94a3b8;
+  font-size: 9px;
+  margin-top: 3px;
+}
+
+.ng-edu-live-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #16a36b;
+  background: #e9faf2;
+  padding: 7px 10px;
+  border-radius: 30px;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.ng-edu-live-status span {
+  width: 6px;
+  height: 6px;
+  background: #16a36b;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(22, 163, 107, 0.1);
+}
+
+.ng-edu-welcome {
+  justify-content: space-between;
+  margin: 25px 0 19px;
+}
+
+.ng-edu-welcome small {
+  display: block;
+  color: #8b9bb2;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  margin-bottom: 7px;
+}
+
+.ng-edu-welcome h4 {
+  color: var(--edu-navy);
+  font-size: 17px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.ng-edu-welcome-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  color: #8b5cf6;
+  background: #f0eaff;
+  border-radius: 12px;
+  font-size: 20px;
+}
+
+.ng-edu-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.ng-edu-stat-card {
+  position: relative;
+  padding: 15px;
+  background: #f8faff;
+  border: 1px solid #edf2fa;
+  border-radius: 14px;
+}
+
+.ng-edu-stat-icon {
+  width: 33px;
+  height: 33px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.stat-blue {
+  color: #2563eb;
+  background: #e1edff;
+}
+
+.stat-purple {
+  color: #8b5cf6;
+  background: #f0eaff;
+}
+
+.ng-edu-stat-card small {
+  display: block;
+  color: #8190a7;
+  font-size: 10px;
+  margin-bottom: 4px;
+}
+
+.ng-edu-stat-card > strong {
+  display: block;
+  color: var(--edu-navy);
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.ng-edu-stat-growth {
+  display: block;
+  margin-top: 7px;
+  color: #16a36b;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.ng-edu-stat-growth i {
+  margin-right: 3px;
+}
+
+.ng-edu-progress-box {
+  margin-top: 17px;
+  padding: 17px;
+  background: #f8faff;
+  border-radius: 14px;
+  border: 1px solid #edf2fa;
+}
+
+.ng-edu-progress-heading {
+  justify-content: space-between;
+  margin-bottom: 13px;
+}
+
+.ng-edu-progress-heading strong,
+.ng-edu-progress-heading small {
+  display: block;
+}
+
+.ng-edu-progress-heading strong {
+  color: var(--edu-navy);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.ng-edu-progress-heading small {
+  color: #94a3b8;
+  font-size: 8px;
+  margin-top: 4px;
+}
+
+.ng-edu-progress-heading > span {
+  color: var(--edu-primary);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.ng-edu-progress-track {
+  height: 7px;
+  background: #e4ebf7;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.ng-edu-progress-fill {
+  width: 85%;
+  height: 100%;
+  background: linear-gradient(90deg, #2563eb, #60a5fa);
+  border-radius: 20px;
+  animation: eduProgressLoad 1.8s ease-out both;
+}
+
+.ng-edu-progress-footer {
+  justify-content: space-between;
+  margin-top: 9px;
+  color: #94a3b8;
+  font-size: 8px;
+}
+
+.ng-edu-dashboard-bottom {
+  gap: 11px;
+  margin-top: 15px;
+  padding: 13px;
+  background: #eef4ff;
+  border-radius: 12px;
+}
+
+.ng-edu-bottom-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: var(--edu-primary);
+  border-radius: 9px;
+}
+
+.ng-edu-dashboard-bottom > div:nth-child(2) {
+  flex: 1;
+}
+
+.ng-edu-dashboard-bottom strong,
+.ng-edu-dashboard-bottom small {
+  display: block;
+}
+
+.ng-edu-dashboard-bottom strong {
+  color: var(--edu-navy);
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.ng-edu-dashboard-bottom small {
+  color: #8291a8;
+  font-size: 8px;
+  margin-top: 3px;
+}
+
+.ng-edu-dashboard-bottom > i {
+  color: var(--edu-primary);
+}
+
+.ng-edu-floating-card {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 15px;
+  background: white;
+  border: 1px solid #edf1f8;
+  border-radius: 13px;
+  box-shadow: 0 12px 30px rgba(30, 64, 130, 0.12);
+  animation: eduFloating 4s ease-in-out infinite;
+}
+
+.ng-edu-floating-card > span {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: linear-gradient(135deg, #2563eb, #1745b8);
+  border-radius: 9px;
+  font-size: 15px;
+}
+
+.ng-edu-floating-card strong,
+.ng-edu-floating-card small {
+  display: block;
+}
+
+.ng-edu-floating-card strong {
+  color: var(--edu-navy);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.ng-edu-floating-card small {
+  color: #94a3b8;
+  font-size: 8px;
+  margin-top: 3px;
+}
+
+.edu-float-one {
+  top: 25px;
+  left: -15px;
+}
+
+.edu-float-two {
+  bottom: 22px;
+  right: -18px;
+  animation-delay: 1.3s;
+}
+
+.edu-float-two > span {
+  background: linear-gradient(135deg, #8b5cf6, #6736cf);
+}
+
+.ng-edu-visual-decoration {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  top: 10px;
+  right: 8px;
+  display: grid;
+  place-items: center;
+  color: rgba(37, 99, 235, 0.1);
+  border: 1px solid rgba(37, 99, 235, 0.12);
+  border-radius: 25px;
+  font-size: 52px;
+  transform: rotate(12deg);
+}
+
+/* INTRODUCTION */
+
+.ng-edu-intro {
+  background: white;
+}
+
+.ng-edu-intro-visual {
+  position: relative;
+  min-height: 390px;
+  display: grid;
+  place-items: center;
+  border-radius: 28px;
+  background:
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(37, 99, 235, 0.13),
+      transparent 35%
+    ),
+    linear-gradient(145deg, #edf4ff, #f8faff);
+  overflow: hidden;
+}
+
+.ng-edu-intro-visual::before,
+.ng-edu-intro-visual::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(37, 99, 235, 0.12);
+  border-radius: 50%;
+}
+
+.ng-edu-intro-visual::before {
+  width: 280px;
+  height: 280px;
+}
+
+.ng-edu-intro-visual::after {
+  width: 370px;
+  height: 370px;
+}
+
+.ng-edu-intro-main {
+  position: relative;
+  z-index: 2;
+  width: 230px;
+  min-height: 235px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  text-align: center;
+  background: linear-gradient(145deg, #2563eb, #153d9b);
+  border-radius: 25px;
+  box-shadow: 0 25px 50px rgba(37, 99, 235, 0.25);
+}
+
+.ng-edu-intro-main > i {
+  color: white;
+  font-size: 52px;
+  margin-bottom: 16px;
+}
+
+.ng-edu-intro-main h3 {
+  color: white;
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 9px;
+}
+
+.ng-edu-intro-main p {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 10px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.ng-edu-intro-mini {
+  position: absolute;
+  z-index: 3;
+  width: 57px;
+  height: 57px;
+  display: grid;
+  place-items: center;
+  color: var(--edu-primary);
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.13);
+  font-size: 23px;
+  animation: eduFloating 4s ease-in-out infinite;
+}
+
+.mini-one {
+  top: 45px;
+  left: 45px;
+}
+
+.mini-two {
+  right: 40px;
+  top: 70px;
+  color: #8b5cf6;
+  animation-delay: 1s;
+}
+
+.mini-three {
+  right: 65px;
+  bottom: 38px;
+  color: #0d9c78;
+  animation-delay: 1.8s;
+}
+
+.ng-edu-intro-text {
+  color: var(--edu-muted);
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 14px;
+}
+
+.ng-edu-check-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin: 25px 0;
+}
+
+.ng-edu-check-list > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: var(--edu-text);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.ng-edu-check-list i {
+  color: #16a36b;
+  font-size: 15px;
+  flex-shrink: 0;
+}
+
+.ng-edu-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--edu-primary);
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: gap 0.25s ease;
+}
+
+.ng-edu-text-link:hover {
+  color: var(--edu-primary-dark);
+  gap: 15px;
+}
+
+/* SOLUTIONS */
+
+.ng-edu-solutions {
+  background: #f7f9fe;
+}
+
+.ng-edu-solution-card {
+  position: relative;
+  height: 100%;
+  padding: 30px 27px;
+  background: white;
+  border: 1px solid #e9eef7;
+  border-radius: 19px;
+  overflow: hidden;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.ng-edu-solution-card::after {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  right: -48px;
+  bottom: -48px;
+  background: rgba(37, 99, 235, 0.055);
+  border-radius: 50%;
+  transition: transform 0.35s ease;
+}
+
+.ng-edu-solution-card:hover {
+  transform: translateY(-7px);
+  border-color: #c9dbff;
+  box-shadow: var(--edu-shadow);
+}
+
+.ng-edu-solution-card:hover::after {
+  transform: scale(2);
+}
+
+.ng-edu-solution-icon {
+  position: relative;
+  z-index: 1;
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 23px;
+  border-radius: 16px;
+  font-size: 25px;
+  transition: transform 0.3s ease;
+}
+
+.ng-edu-solution-card:hover .ng-edu-solution-icon {
+  transform: rotate(-7deg) scale(1.08);
+}
+
+.edu-icon-website {
+  color: #2563eb;
+  background: #e6efff;
+}
+
+.edu-icon-lms {
+  color: #7c3aed;
+  background: #f0eaff;
+}
+
+.edu-icon-admission {
+  color: #0891b2;
+  background: #e0f7fc;
+}
+
+.edu-icon-coaching {
+  color: #d97706;
+  background: #fff3dc;
+}
+
+.edu-icon-exam {
+  color: #0d9c78;
+  background: #ddf8ed;
+}
+
+.edu-icon-management {
+  color: #e05284;
+  background: #ffe7ef;
+}
+
+.ng-edu-card-number {
+  position: absolute;
+  top: 30px;
+  right: 27px;
+  color: #e9eef8;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.ng-edu-solution-card h3 {
+  position: relative;
+  z-index: 1;
+  color: var(--edu-navy);
+  font-size: 17px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.ng-edu-solution-card p {
+  position: relative;
+  z-index: 1;
+  min-height: 75px;
+  color: var(--edu-muted);
+  font-size: 12px;
+  line-height: 1.85;
+  margin-bottom: 19px;
+}
+
+.ng-edu-solution-card > a {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--edu-primary);
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.ng-edu-solution-card > a i {
+  transition: transform 0.25s ease;
+}
+
+.ng-edu-solution-card > a:hover i {
+  transform: translate(3px, -3px);
+}
+
+/* FEATURES */
+
+.ng-edu-features {
+  background: white;
+}
+
+.ng-edu-features-heading-text {
+  color: var(--edu-muted);
+  font-size: 13px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+.ng-edu-feature-card {
+  height: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 25px 21px;
+  background: #fbfcff;
+  border: 1px solid #edf1f8;
+  border-radius: 17px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.ng-edu-feature-card:hover {
+  transform: translateY(-5px);
+  border-color: #d5e2fb;
+  box-shadow: 0 15px 35px rgba(23, 55, 112, 0.07);
+}
+
+.ng-edu-feature-icon {
+  width: 49px;
+  height: 49px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 14px;
+  font-size: 21px;
+}
+
+.feature-student {
+  color: #2563eb;
+  background: #e7efff;
+}
+
+.feature-course {
+  color: #8b5cf6;
+  background: #f0eaff;
+}
+
+.feature-payment {
+  color: #0d9488;
+  background: #def8f4;
+}
+
+.feature-result {
+  color: #d97706;
+  background: #fff2db;
+}
+
+.feature-notice {
+  color: #db477d;
+  background: #ffe8f0;
+}
+
+.feature-mobile {
+  color: #0e9f6e;
+  background: #def8eb;
+}
+
+.ng-edu-feature-card h3 {
+  color: var(--edu-navy);
+  font-size: 14px;
+  font-weight: 800;
+  margin: 2px 0 8px;
+}
+
+.ng-edu-feature-card p {
+  color: var(--edu-muted);
+  font-size: 11px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* AUDIENCE */
+
+.ng-edu-audience {
+  background: #f7f9fe;
+}
+
+.ng-edu-audience-card {
+  height: 100%;
+  min-height: 205px;
+  padding: 25px 19px;
+  text-align: center;
+  background: white;
+  border: 1px solid #eaf0fa;
+  border-radius: 18px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ng-edu-audience-card:hover {
+  transform: translateY(-7px);
+  box-shadow: var(--edu-shadow);
+}
+
+.ng-edu-audience-icon {
+  width: 60px;
+  height: 60px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 17px;
+  border-radius: 18px;
+  font-size: 25px;
+}
+
+.audience-school .ng-edu-audience-icon {
+  color: #2563eb;
+  background: #e6efff;
+}
+
+.audience-college .ng-edu-audience-icon {
+  color: #8b5cf6;
+  background: #f0eaff;
+}
+
+.audience-coaching .ng-edu-audience-icon {
+  color: #d97706;
+  background: #fff2db;
+}
+
+.audience-online .ng-edu-audience-icon {
+  color: #0d9488;
+  background: #ddf8f4;
+}
+
+.ng-edu-audience-card h3 {
+  color: var(--edu-navy);
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 9px;
+}
+
+.ng-edu-audience-card p {
+  color: var(--edu-muted);
+  font-size: 10px;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* TECHNOLOGY */
+
+.ng-edu-tech {
+  background: white;
+}
+
+.ng-edu-tech-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+}
+
+.ng-edu-tech-item {
+  min-height: 145px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #fafcff;
+  border: 1px solid #eaf0f8;
+  border-radius: 17px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ng-edu-tech-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(23, 55, 112, 0.08);
+}
+
+.ng-edu-tech-item > i {
+  font-size: 35px;
+  margin-bottom: 13px;
+}
+
+.ng-edu-tech-item strong {
+  color: var(--edu-navy);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.ng-edu-tech-item small {
+  color: #93a0b5;
+  font-size: 9px;
+  margin-top: 5px;
+}
+
+.tech-html > i {
+  color: #e65c27;
+}
+
+.tech-css > i {
+  color: #2676db;
+}
+
+.tech-js > i {
+  color: #d9a500;
+}
+
+.tech-bootstrap > i {
+  color: #7952b3;
+}
+
+.tech-react > i {
+  color: #28a9d6;
+}
+
+.tech-node > i {
+  color: #5a9c45;
+}
+
+.tech-mongo > i {
+  color: #3e9b62;
+}
+
+.tech-wordpress > i {
+  color: #28799d;
+}
+
+/* PROCESS */
+
+.ng-edu-process {
+  background: #f7f9fe;
+}
+
+.ng-edu-process-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 17px;
+}
+
+.ng-edu-process-card {
+  position: relative;
+  min-height: 235px;
+  padding: 25px 18px;
+  background: white;
+  border: 1px solid #eaf0f8;
+  border-radius: 17px;
+  text-align: center;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ng-edu-process-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--edu-shadow);
+}
+
+.ng-edu-process-number {
+  position: absolute;
+  top: 15px;
+  right: 17px;
+  color: #e9effa;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.ng-edu-process-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  margin: 18px auto 19px;
+  border-radius: 17px;
+  color: white;
+  background: linear-gradient(135deg, #3478ff, #1745b8);
+  font-size: 23px;
+  box-shadow: 0 9px 20px rgba(37, 99, 235, 0.2);
+}
+
+.ng-edu-process-card:nth-child(2) .ng-edu-process-icon {
+  background: linear-gradient(135deg, #a78bfa, #7040d5);
+}
+
+.ng-edu-process-card:nth-child(3) .ng-edu-process-icon {
+  background: linear-gradient(135deg, #28a7c9, #087d9f);
+}
+
+.ng-edu-process-card:nth-child(4) .ng-edu-process-icon {
+  background: linear-gradient(135deg, #19b58b, #087d64);
+}
+
+.ng-edu-process-card:nth-child(5) .ng-edu-process-icon {
+  background: linear-gradient(135deg, #f5a623, #d8790b);
+}
+
+.ng-edu-process-card h3 {
+  color: var(--edu-navy);
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.ng-edu-process-card p {
+  color: var(--edu-muted);
+  font-size: 10px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* FAQ */
+
+.ng-edu-faq {
+  background: white;
+}
+
+.ng-edu-faq-intro {
+  max-width: 390px;
+  color: var(--edu-muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.ng-edu-faq-help {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-top: 30px;
+  padding: 19px;
+  background: #f4f7ff;
+  border: 1px solid #e7eefc;
+  border-radius: 15px;
+}
+
+.ng-edu-faq-help > span {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: white;
+  background: var(--edu-primary);
+  border-radius: 12px;
+  font-size: 19px;
+}
+
+.ng-edu-faq-help strong {
+  color: var(--edu-navy);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.ng-edu-faq-help p {
+  color: var(--edu-muted);
+  font-size: 10px;
+  margin: 6px 0;
+}
+
+.ng-edu-faq-help a {
+  color: var(--edu-primary);
+  font-size: 10px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.ng-edu-accordion .accordion-item {
+  margin-bottom: 13px;
+  border: 1px solid #e8edf6 !important;
+  border-radius: 13px !important;
+  overflow: hidden;
+  background: white;
+}
+
+.ng-edu-accordion .accordion-button {
+  min-height: 65px;
+  padding: 17px 21px;
+  color: var(--edu-navy);
+  background: white;
+  box-shadow: none;
+  font-family: "Manrope", sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.ng-edu-accordion .accordion-button:not(.collapsed) {
+  color: var(--edu-primary);
+  background: #f5f8ff;
+}
+
+.ng-edu-accordion .accordion-button::after {
+  width: 16px;
+  height: 16px;
+  background-size: 16px;
+}
+
+.ng-edu-accordion .accordion-body {
+  padding: 0 21px 20px;
+  color: var(--edu-muted);
+  font-size: 11px;
+  line-height: 1.9;
+  background: #f5f8ff;
+}
+
+/* CTA */
+
+.ng-edu-cta {
+  padding: 35px 0 105px;
+  background: white;
+}
+
+.ng-edu-cta-box {
+  position: relative;
+  padding: 80px 25px;
+  overflow: hidden;
+  text-align: center;
+  border-radius: 27px;
+  background:
+    radial-gradient(
+      circle at 10% 20%,
+      rgba(255, 255, 255, 0.12),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 90% 80%,
+      rgba(255, 255, 255, 0.12),
+      transparent 25%
+    ),
+    linear-gradient(120deg, #102d70, #1d55c7 60%, #2563eb);
+}
+
+.ng-edu-cta-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.ng-edu-cta-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #c9dcff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 20px;
+}
+
+.ng-edu-cta-content h2 {
+  color: white;
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  line-height: 1.25;
+  margin-bottom: 17px;
+}
+
+.ng-edu-cta-content h2 span {
+  color: #a9d4ff;
+}
+
+.ng-edu-cta-content p {
+  max-width: 530px;
+  margin: 0 auto 28px;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.ng-edu-cta-content .ng-edu-btn-primary {
+  color: var(--edu-primary-dark);
+  background: white;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.13);
+}
+
+.ng-edu-cta-content .ng-edu-btn-primary:hover {
+  color: var(--edu-primary-dark);
+  background: #eef4ff;
+}
+
+.ng-edu-cta-decoration {
+  position: absolute;
+  color: rgba(255, 255, 255, 0.09);
+  font-size: 100px;
+}
+
+.cta-decoration-one {
+  top: 15px;
+  left: 7%;
+  transform: rotate(-15deg);
+}
+
+.cta-decoration-two {
+  right: 8%;
+  bottom: 10px;
+  font-size: 80px;
+  transform: rotate(15deg);
+}
+
+/* ANIMATIONS */
+
+@keyframes eduDashboardFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes eduFloating {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes eduProgressLoad {
+  from {
+    width: 0;
+  }
+  to {
+    width: 85%;
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1199.98px) {
+  .ng-edu-hero-content h1 {
+    font-size: 49px;
+  }
+
+  .ng-edu-dashboard {
+    max-width: 430px;
+  }
+
+  .ng-edu-process-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 991.98px) {
+  .ng-edu-section {
+    padding: 80px 0;
+  }
+
+  .ng-edu-hero {
+    padding: 85px 0 75px;
+  }
+
+  .ng-edu-hero-content {
+    text-align: center;
+  }
+
+  .ng-edu-hero-content h1,
+  .ng-edu-hero-content > p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .ng-edu-hero-actions,
+  .ng-edu-hero-trust {
+    justify-content: center;
+  }
+
+  .ng-edu-visual {
+    max-width: 550px;
+    margin: 15px auto 0;
+  }
+
+  .ng-edu-intro-visual {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .ng-edu-process-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 767.98px) {
+  .ng-edu-section {
+    padding: 70px 0;
+  }
+
+  .ng-edu-hero {
+    min-height: auto;
+    padding: 75px 0 65px;
+  }
+
+  .ng-edu-hero-content h1 {
+    font-size: clamp(36px, 8vw, 47px);
+    letter-spacing: -1.8px;
+  }
+
+  .ng-edu-hero-content > p {
+    font-size: 13px;
+  }
+
+  .ng-edu-visual {
+    min-height: 440px;
+  }
+
+  .ng-edu-dashboard {
+    max-width: 420px;
+    padding: 19px;
+  }
+
+  .edu-float-one {
+    left: -5px;
+  }
+
+  .edu-float-two {
+    right: -5px;
+  }
+
+  .ng-edu-section-title {
+    font-size: 32px;
+    letter-spacing: -1px;
+  }
+
+  .ng-edu-check-list {
+    grid-template-columns: 1fr;
+  }
+
+  .ng-edu-tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ng-edu-process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ng-edu-cta {
+    padding-bottom: 75px;
+  }
+
+  .ng-edu-cta-box {
+    padding: 65px 22px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .ng-edu-section {
+    padding: 60px 0;
+  }
+
+  .ng-edu-hero {
+    padding: 65px 0 55px;
+  }
+
+  .ng-edu-badge {
+    font-size: 10px;
+  }
+
+  .ng-edu-hero-content h1 {
+    font-size: 37px;
+    letter-spacing: -1.7px;
+  }
+
+  .ng-edu-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ng-edu-btn-primary,
+  .ng-edu-btn-outline {
+    width: 100%;
+  }
+
+  .ng-edu-hero-trust {
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .ng-edu-visual {
+    min-height: 390px;
+  }
+
+  .ng-edu-dashboard {
+    padding: 15px;
+    border-radius: 18px;
+  }
+
+  .ng-edu-welcome h4 {
+    font-size: 14px;
+  }
+
+  .ng-edu-stat-card {
+    padding: 11px;
+  }
+
+  .ng-edu-stat-card > strong {
+    font-size: 18px;
+  }
+
+  .ng-edu-floating-card {
+    padding: 9px 11px;
+    gap: 7px;
+  }
+
+  .ng-edu-floating-card > span {
+    width: 29px;
+    height: 29px;
+    font-size: 13px;
+  }
+
+  .ng-edu-floating-card strong {
+    font-size: 8px;
+  }
+
+  .ng-edu-floating-card small {
+    font-size: 7px;
+  }
+
+  .ng-edu-visual-decoration {
+    width: 65px;
+    height: 65px;
+    font-size: 35px;
+  }
+
+  .ng-edu-section-title {
+    font-size: 29px;
+  }
+
+  .ng-edu-section-heading {
+    margin-bottom: 35px;
+  }
+
+  .ng-edu-intro-visual {
+    min-height: 330px;
+  }
+
+  .ng-edu-intro-main {
+    width: 200px;
+    min-height: 210px;
+  }
+
+  .mini-one {
+    left: 18px;
+    top: 35px;
+  }
+
+  .mini-two {
+    right: 17px;
+    top: 45px;
+  }
+
+  .mini-three {
+    right: 25px;
+    bottom: 25px;
+  }
+
+  .ng-edu-solution-card {
+    padding: 23px 19px;
+  }
+
+  .ng-edu-solution-card h3 {
+    font-size: 15px;
+  }
+
+  .ng-edu-solution-card p {
+    font-size: 11px;
+  }
+
+  .ng-edu-feature-card {
+    padding: 20px 15px;
+    gap: 13px;
+  }
+
+  .ng-edu-feature-icon {
+    width: 43px;
+    height: 43px;
+    font-size: 18px;
+  }
+
+  .ng-edu-feature-card h3 {
+    font-size: 12px;
+  }
+
+  .ng-edu-audience-card {
+    min-height: 185px;
+    padding: 21px 11px;
+  }
+
+  .ng-edu-audience-card h3 {
+    font-size: 12px;
+  }
+
+  .ng-edu-tech-grid {
+    gap: 11px;
+  }
+
+  .ng-edu-tech-item {
+    min-height: 125px;
+    padding: 14px 8px;
+  }
+
+  .ng-edu-tech-item > i {
+    font-size: 29px;
+  }
+
+  .ng-edu-tech-item strong {
+    font-size: 11px;
+  }
+
+  .ng-edu-process-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 11px;
+  }
+
+  .ng-edu-process-card {
+    min-height: 205px;
+    padding: 19px 12px;
+  }
+
+  .ng-edu-process-icon {
+    width: 49px;
+    height: 49px;
+    font-size: 19px;
+  }
+
+  .ng-edu-process-card h3 {
+    font-size: 12px;
+  }
+
+  .ng-edu-process-card p {
+    font-size: 9px;
+  }
+
+  .ng-edu-accordion .accordion-button {
+    min-height: 60px;
+    padding: 15px;
+    font-size: 11px;
+  }
+
+  .ng-edu-accordion .accordion-body {
+    padding: 0 15px 17px;
+    font-size: 10px;
+  }
+
+  .ng-edu-cta-box {
+    padding: 55px 18px;
+    border-radius: 20px;
+  }
+
+  .ng-edu-cta-content h2 {
+    font-size: 30px;
+  }
+
+  .ng-edu-cta-content p {
+    font-size: 11px;
+  }
+
+  .ng-edu-cta-decoration {
+    font-size: 55px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .ng-edu-hero *,
+  .ng-edu-section *,
+  .ng-edu-cta * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,628 @@
+
+/* =========================================================
+   NEXTGEN DIGITAL SOLUTIONS
+   ABOUT SECTION STYLES
+   File: assets/css/about.css
+
+   Features:
+   1. Premium white and blue layout
+   2. About visual card
+   3. Floating decorative element
+   4. Content typography
+   5. Smooth hover effects
+   6. Responsive desktop and mobile layout
+========================================================= */
+
+
+/* =========================================================
+   1. ABOUT SECTION
+========================================================= */
+
+.ng-about {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: 105px 0;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.ng-about-wrapper {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: 75px;
+}
+
+
+/* =========================================================
+   2. LEFT VISUAL AREA
+========================================================= */
+
+.ng-about-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 430px;
+  isolation: isolate;
+}
+
+
+/* Main visual card */
+
+.ng-about-main-card {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 460px;
+  min-height: 345px;
+  padding: 28px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 19px;
+
+  color: #FFFFFF;
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(77, 145, 255, 0.55),
+      transparent 38%
+    ),
+    linear-gradient(
+      135deg,
+      #123B78 0%,
+      #155EEF 65%,
+      #347DF5 100%
+    );
+
+  box-shadow: 0 25px 55px rgba(18, 59, 120, 0.18);
+
+  animation: ngAboutCardFloat 6s ease-in-out infinite;
+}
+
+
+/* Decorative circle inside card */
+
+.ng-about-main-card::before {
+  content: "";
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 270px;
+  height: 270px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.ng-about-main-card::after {
+  content: "";
+  position: absolute;
+  right: -65px;
+  bottom: -125px;
+  width: 290px;
+  height: 290px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+
+/* Card header */
+
+.ng-about-card-header {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+
+.ng-about-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 39px;
+  height: 39px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 11px;
+
+  color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.13);
+  font-size: 19px;
+}
+
+
+/* Card content */
+
+.ng-about-visual-content {
+  position: relative;
+  z-index: 1;
+  max-width: 330px;
+  padding: 35px 0;
+}
+
+
+.ng-about-visual-label {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: #BBD5FF;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+
+.ng-about-visual-content h3 {
+  margin: 0 0 14px;
+  color: #FFFFFF;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(29px, 3.3vw, 39px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -1.3px;
+}
+
+
+.ng-about-visual-content p {
+  max-width: 290px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+
+/* Card footer */
+
+.ng-about-visual-footer {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 17px;
+
+  padding-top: 19px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+.ng-about-visual-footer span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+
+.ng-about-visual-footer i {
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   3. FLOATING INFORMATION CARD
+========================================================= */
+
+.ng-about-floating {
+  position: absolute;
+  right: -10px;
+  bottom: 35px;
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 15px 19px;
+  border: 1px solid #E5EFFF;
+  border-radius: 11px;
+
+  color: #123B78;
+  background: #FFFFFF;
+
+  box-shadow: 0 13px 30px rgba(18, 59, 120, 0.12);
+
+  font-size: 11px;
+  font-weight: 800;
+
+  animation: ngAboutFloatingCard 5s ease-in-out infinite;
+}
+
+
+.ng-about-floating i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 29px;
+  height: 29px;
+  border-radius: 8px;
+
+  color: #FFFFFF;
+  background: #155EEF;
+  font-size: 14px;
+}
+
+
+/* Decorative shape */
+
+.ng-about-decoration {
+  position: absolute;
+  top: 25px;
+  left: 8px;
+  z-index: -1;
+
+  width: 100px;
+  height: 100px;
+
+  border: 2px dashed rgba(21, 94, 239, 0.2);
+  border-radius: 22px;
+
+  transform: rotate(18deg);
+}
+
+
+/* =========================================================
+   4. RIGHT SIDE CONTENT
+========================================================= */
+
+.ng-about-content {
+  position: relative;
+  z-index: 2;
+}
+
+
+/* Section label */
+
+.ng-about-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-bottom: 20px;
+
+  color: #155EEF;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+
+.ng-about-label span {
+  width: 25px;
+  height: 2px;
+  border-radius: 5px;
+  background: #155EEF;
+}
+
+
+/* Heading */
+
+.ng-about-title {
+  max-width: 550px;
+  margin: 0 0 22px;
+
+  color: #172B4D;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(34px, 3.7vw, 48px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -1.8px;
+}
+
+
+.ng-about-title span {
+  color: #155EEF;
+}
+
+
+/* Description */
+
+.ng-about-description {
+  max-width: 570px;
+  margin: 0 0 15px;
+
+  color: #64748B;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+
+/* =========================================================
+   5. ABOUT HIGHLIGHTS
+========================================================= */
+
+.ng-about-highlights {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px 18px;
+
+  margin-top: 26px;
+  padding-top: 24px;
+  border-top: 1px solid #E5EFFF;
+}
+
+
+.ng-about-highlight {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: #263B5B;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+
+.ng-about-check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+
+  border-radius: 50%;
+  color: #155EEF;
+  background: #EFF6FF;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   6. ABOUT BUTTON
+========================================================= */
+
+.ng-about-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  min-height: 49px;
+  margin-top: 30px;
+  padding: 0 21px;
+
+  border: 1px solid #155EEF;
+  border-radius: 8px;
+
+  color: #FFFFFF;
+  background: #155EEF;
+
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+
+.ng-about-btn:hover {
+  color: #FFFFFF;
+  border-color: #123B78;
+  background: #123B78;
+  transform: translateY(-3px);
+  box-shadow: 0 9px 22px rgba(21, 94, 239, 0.2);
+}
+
+
+/* =========================================================
+   7. ANIMATIONS
+========================================================= */
+
+@keyframes ngAboutCardFloat {
+
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+
+}
+
+
+@keyframes ngAboutFloatingCard {
+
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-9px);
+  }
+
+}
+
+
+/* =========================================================
+   8. TABLET RESPONSIVE
+========================================================= */
+
+@media (max-width: 991.98px) {
+
+  .ng-about {
+    padding: 80px 0;
+  }
+
+  .ng-about-wrapper {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .ng-about-visual {
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto;
+  }
+
+  .ng-about-content {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .ng-about-title {
+    max-width: 650px;
+  }
+
+}
+
+
+/* =========================================================
+   9. MOBILE RESPONSIVE
+========================================================= */
+
+@media (max-width: 575.98px) {
+
+  .ng-about {
+    padding: 65px 0;
+  }
+
+  .ng-about-wrapper {
+    gap: 40px;
+  }
+
+  .ng-about-visual {
+    min-height: 340px;
+  }
+
+  .ng-about-main-card {
+    min-height: 295px;
+    padding: 21px;
+    border-radius: 14px;
+  }
+
+  .ng-about-card-icon {
+    width: 34px;
+    height: 34px;
+    font-size: 16px;
+  }
+
+  .ng-about-card-header {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .ng-about-visual-content {
+    padding: 25px 0;
+  }
+
+  .ng-about-visual-content h3 {
+    font-size: 29px;
+  }
+
+  .ng-about-visual-content p {
+    font-size: 10px;
+  }
+
+  .ng-about-visual-footer {
+    gap: 11px;
+    padding-top: 15px;
+  }
+
+  .ng-about-visual-footer span {
+    font-size: 7px;
+  }
+
+  .ng-about-floating {
+    right: -4px;
+    bottom: 12px;
+    gap: 7px;
+    padding: 10px 12px;
+    font-size: 9px;
+  }
+
+  .ng-about-floating i {
+    width: 25px;
+    height: 25px;
+    font-size: 12px;
+  }
+
+  .ng-about-decoration {
+    top: 12px;
+    left: 0;
+    width: 75px;
+    height: 75px;
+  }
+
+  .ng-about-label {
+    margin-bottom: 15px;
+    font-size: 9px;
+  }
+
+  .ng-about-title {
+    margin-bottom: 17px;
+    font-size: clamp(30px, 8vw, 38px);
+    letter-spacing: -1.3px;
+  }
+
+  .ng-about-description {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .ng-about-highlights {
+    grid-template-columns: 1fr;
+    gap: 13px;
+    margin-top: 21px;
+    padding-top: 20px;
+  }
+
+  .ng-about-highlight {
+    font-size: 10px;
+  }
+
+  .ng-about-btn {
+    min-height: 46px;
+    margin-top: 24px;
+    padding: 0 17px;
+    font-size: 11px;
+  }
+
+}
+
+
+/* =========================================================
+   10. REDUCED MOTION ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .ng-about *,
+  .ng-about *::before,
+  .ng-about *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+}
