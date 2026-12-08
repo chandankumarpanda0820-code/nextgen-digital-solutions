@@ -1,0 +1,2000 @@
+/* ==========================================
+   NGDS NAVBAR - RESPONSIVE
+========================================== */
+
+@media (max-width: 1100px) {
+  .ngds-navbar {
+    gap: 12px;
+    padding-left: 17px;
+  }
+
+  .ngds-nav-content {
+    gap: 9px;
+  }
+
+  .ngds-nav-link {
+    padding: 0 9px;
+    font-size: 11px;
+  }
+
+  .ngds-nav-cta {
+    padding: 0 15px;
+  }
+
+  .ngds-brand-text strong {
+    font-size: 12px;
+  }
+}
+
+/* Tablet and Mobile */
+
+@media (max-width: 900px) {
+  .ngds-header {
+    top: 14px;
+    padding: 0 16px;
+  }
+
+  .ngds-navbar {
+    min-height: 66px;
+    padding: 10px 13px 10px 17px;
+    border-radius: 25px;
+  }
+
+  .ngds-menu-toggle {
+    display: block;
+    flex-shrink: 0;
+  }
+
+  .ngds-nav-content {
+    position: absolute;
+    top: calc(100% + 12px);
+    left: 0;
+    right: 0;
+
+    display: none;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 15px;
+
+    padding: 18px;
+    background: rgba(13, 19, 29, 0.97);
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 23px;
+
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.3);
+  }
+
+  .ngds-nav-content.open {
+    display: flex;
+  }
+
+  .ngds-nav-links {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+  }
+
+  .ngds-nav-link {
+    width: 100%;
+    min-height: 43px;
+    justify-content: space-between;
+    padding: 0 14px;
+    font-size: 13px;
+    border-radius: 11px;
+  }
+
+  .ngds-dropdown {
+    width: 100%;
+  }
+
+  .ngds-dropdown-toggle {
+    display: flex;
+  }
+
+  .ngds-dropdown-menu {
+    position: static;
+    display: none;
+    width: 100%;
+    margin-top: 5px;
+    padding: 7px;
+
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 12px;
+
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    box-shadow: none;
+  }
+
+  .ngds-dropdown.open .ngds-dropdown-menu {
+    display: flex;
+  }
+
+  .ngds-dropdown-menu a {
+    padding: 11px 13px;
+    font-size: 12px;
+  }
+
+  .ngds-dropdown-menu a:hover {
+    padding-left: 18px;
+  }
+
+  .ngds-nav-cta {
+    width: 100%;
+    min-height: 45px;
+    justify-content: center;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+  .ngds-header {
+    top: 10px;
+    padding: 0 11px;
+  }
+
+  .ngds-navbar {
+    min-height: 61px;
+    padding: 8px 10px 8px 13px;
+    gap: 8px;
+  }
+
+  .ngds-brand {
+    gap: 8px;
+  }
+
+  .ngds-brand-logo {
+    width: 33px;
+    height: 33px;
+  }
+
+  .ngds-brand-text strong {
+    font-size: 11px;
+  }
+
+  .ngds-brand-text small {
+    font-size: 8px;
+  }
+
+  .ngds-menu-toggle {
+    width: 39px;
+    height: 39px;
+  }
+}
+/* ==========================================
+   NGDS WHITE NAVBAR RESPONSIVE
+========================================== */
+
+@media (max-width: 1250px) {
+  .ngds-navbar {
+    gap: 12px;
+    padding-left: 16px;
+  }
+
+  .ngds-nav-content {
+    gap: 7px;
+  }
+
+  .ngds-nav-link {
+    padding: 0 7px;
+    font-size: 11px;
+  }
+
+  .ngds-brand-info strong {
+    font-size: 12px;
+  }
+
+  .ngds-nav-cta {
+    padding-left: 14px;
+    gap: 8px;
+  }
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 1050px) {
+  .ngds-header {
+    top: 14px;
+    padding: 0 16px;
+  }
+
+  .ngds-navbar {
+    min-height: 68px;
+    padding: 9px 13px 9px 17px;
+    border-radius: 25px;
+  }
+
+  .ngds-menu-toggle {
+    display: block;
+    flex-shrink: 0;
+  }
+
+  .ngds-nav-content {
+    position: absolute;
+    top: calc(100% + 12px);
+    left: 0;
+    right: 0;
+
+    display: none;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 15px;
+
+    padding: 18px;
+
+    background: #ffffff;
+    border: 1px solid #e5eaf1;
+    border-radius: 22px;
+
+    box-shadow: 0 18px 45px rgba(15, 35, 65, 0.13);
+  }
+
+  .ngds-nav-content.open {
+    display: flex;
+  }
+
+  .ngds-nav-links {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    width: 100%;
+  }
+
+  .ngds-nav-link {
+    width: 100%;
+    min-height: 44px;
+    justify-content: space-between;
+    padding: 0 14px;
+    font-size: 13px;
+    border-radius: 10px;
+  }
+
+  .ngds-dropdown {
+    width: 100%;
+  }
+
+  .ngds-dropdown-toggle {
+    display: flex;
+  }
+
+  .ngds-dropdown-menu {
+    position: static;
+    display: none;
+    width: 100%;
+    margin-top: 5px;
+
+    padding: 7px;
+
+    background: #f8fbff;
+    border: 1px solid #e8eff8;
+    border-radius: 12px;
+
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    box-shadow: none;
+  }
+
+  .ngds-dropdown.open .ngds-dropdown-menu {
+    display: flex;
+  }
+
+  .ngds-dropdown-menu a {
+    padding: 11px 13px;
+  }
+
+  .ngds-nav-cta {
+    width: 100%;
+    min-height: 46px;
+    justify-content: center;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+  .ngds-header {
+    top: 10px;
+    padding: 0 11px;
+  }
+
+  .ngds-navbar {
+    min-height: 62px;
+    padding: 8px 10px 8px 13px;
+  }
+
+  .ngds-brand {
+    gap: 8px;
+  }
+
+  .ngds-logo {
+    width: 35px;
+    height: 35px;
+  }
+
+  .ngds-brand-info strong {
+    font-size: 11px;
+  }
+
+  .ngds-brand-info small {
+    font-size: 8px;
+  }
+
+  .ngds-menu-toggle {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* ==========================================
+   NGDS HOME RESPONSIVE
+========================================== */
+
+@media (max-width: 1100px) {
+  .ngds-home {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .ngds-home-grid {
+    gap: 35px;
+  }
+
+  .ngds-home-content h1 {
+    font-size: clamp(40px, 5vw, 57px);
+  }
+
+  .ngds-home-visual {
+    min-height: 420px;
+  }
+
+  .ngds-badge-top {
+    right: -5px;
+  }
+
+  .ngds-badge-bottom {
+    left: -10px;
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+  .ngds-home {
+    padding-top: 135px;
+    padding-bottom: 50px;
+  }
+
+  .ngds-home-grid {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .ngds-home-content {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .ngds-home-eyebrow {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .ngds-home-content h1 {
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .ngds-home-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .ngds-home-actions,
+  .ngds-home-highlights {
+    justify-content: center;
+  }
+
+  .ngds-home-location {
+    justify-content: center;
+  }
+
+  .ngds-home-visual {
+    width: min(100%, 570px);
+    min-height: 460px;
+    margin: 0 auto;
+  }
+
+  .ngds-dashboard {
+    transform: none;
+  }
+
+  .ngds-dashboard:hover {
+    transform: translateY(-4px);
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .ngds-home {
+    min-height: auto;
+    padding: 120px 5% 35px;
+  }
+
+  .ngds-home-grid {
+    gap: 42px;
+  }
+
+  .ngds-home-eyebrow {
+    font-size: 8px;
+    letter-spacing: 1px;
+    padding: 9px 12px;
+    margin-bottom: 20px;
+  }
+
+  .ngds-home-content h1 {
+    font-size: clamp(36px, 9vw, 48px);
+    letter-spacing: -1.8px;
+    line-height: 1.15;
+  }
+
+  .ngds-home-description {
+    font-size: 13px;
+    line-height: 1.85;
+  }
+
+  .ngds-home-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 11px;
+    margin-bottom: 28px;
+  }
+
+  .ngds-home-primary-btn,
+  .ngds-home-secondary-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .ngds-home-highlights {
+    gap: 13px;
+  }
+
+  .ngds-home-highlight {
+    font-size: 10px;
+  }
+
+  .ngds-home-location {
+    align-items: flex-start;
+    font-size: 10px;
+    line-height: 1.7;
+  }
+
+  .ngds-home-visual {
+    min-height: 390px;
+  }
+
+  .ngds-dashboard-header {
+    min-height: 60px;
+    padding: 10px 13px;
+  }
+
+  .ngds-dashboard-body {
+    padding: 17px 13px 14px;
+  }
+
+  .ngds-dashboard-welcome h3 {
+    font-size: 19px;
+  }
+
+  .ngds-dashboard-card {
+    min-height: 70px;
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .ngds-dashboard-card-icon {
+    width: 39px;
+    height: 39px;
+    font-size: 17px;
+  }
+
+  .ngds-dashboard-card strong {
+    font-size: 11px;
+  }
+
+  .ngds-dashboard-card small {
+    font-size: 9px;
+  }
+
+  .ngds-floating-badge {
+    padding: 9px 11px;
+    gap: 8px;
+  }
+
+  .ngds-floating-badge > span {
+    width: 31px;
+    height: 31px;
+    font-size: 14px;
+  }
+
+  .ngds-floating-badge strong {
+    font-size: 9px;
+  }
+
+  .ngds-floating-badge small {
+    font-size: 8px;
+  }
+
+  .ngds-badge-top {
+    top: 0;
+    right: -5px;
+  }
+
+  .ngds-badge-bottom {
+    bottom: 0;
+    left: -5px;
+  }
+
+  .ngds-home-bottom {
+    margin-top: 25px;
+    padding-top: 22px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .ngds-home-bottom-text {
+    font-size: 8px;
+  }
+}
+
+/* VERY SMALL DEVICES */
+
+@media (max-width: 380px) {
+  .ngds-home-content h1 {
+    font-size: 34px;
+  }
+
+  .ngds-home-visual {
+    min-height: 365px;
+  }
+
+  .ngds-dashboard-card strong {
+    font-size: 10px;
+  }
+
+  .ngds-dashboard-card small {
+    font-size: 8px;
+  }
+
+  .ngds-dashboard-status {
+    font-size: 9px;
+    padding: 6px 8px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .ngds-home *,
+  .ngds-home *::before,
+  .ngds-home *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ==========================================
+   NGDS ABOUT - RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 1050px) {
+  .ngds-about-intro {
+    gap: 35px;
+  }
+
+  .ngds-about-difference {
+    gap: 35px;
+    padding: 35px;
+  }
+
+  .ngds-about-identity {
+    min-height: 420px;
+  }
+
+  .ngds-identity-node {
+    padding: 9px 11px;
+    font-size: 9px;
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+  .ngds-about {
+    padding: 80px 5%;
+  }
+
+  .ngds-about-heading {
+    margin-bottom: 50px;
+  }
+
+  .ngds-about-intro {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-bottom: 85px;
+  }
+
+  .ngds-about-intro-content {
+    max-width: 720px;
+  }
+
+  .ngds-about-identity {
+    width: min(100%, 580px);
+    margin: 0 auto;
+  }
+
+  .ngds-purpose-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ngds-purpose-card {
+    min-height: auto;
+  }
+
+  .ngds-purpose-footer {
+    margin-top: 20px;
+  }
+
+  .ngds-values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ngds-values-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .ngds-about-difference {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .ngds-about-commitment {
+    flex-wrap: wrap;
+  }
+
+  .ngds-commitment-content {
+    flex-basis: calc(100% - 85px);
+  }
+
+  .ngds-commitment-btn {
+    margin-left: 80px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .ngds-about {
+    padding: 65px 5%;
+  }
+
+  .ngds-about-heading {
+    margin-bottom: 42px;
+  }
+
+  .ngds-about-heading h2 {
+    font-size: 34px;
+    letter-spacing: -1.2px;
+  }
+
+  .ngds-about-heading p {
+    font-size: 12px;
+  }
+
+  .ngds-about-intro {
+    gap: 30px;
+    margin-bottom: 70px;
+  }
+
+  .ngds-about-intro-content h3 {
+    font-size: 31px;
+    letter-spacing: -1px;
+  }
+
+  .ngds-about-intro-content p {
+    font-size: 12px;
+  }
+
+  .ngds-about-intro-note {
+    padding: 15px;
+  }
+
+  .ngds-about-identity {
+    min-height: 380px;
+    border-radius: 22px;
+  }
+
+  .ngds-orbit-a {
+    width: 220px;
+    height: 220px;
+  }
+
+  .ngds-orbit-b {
+    width: 300px;
+    height: 300px;
+  }
+
+  .ngds-identity-center {
+    width: 165px;
+    height: 165px;
+  }
+
+  .ngds-identity-symbol {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  .ngds-identity-name {
+    font-size: 11px;
+  }
+
+  .ngds-identity-center strong {
+    font-size: 9px;
+  }
+
+  .ngds-identity-center small {
+    font-size: 6px;
+  }
+
+  .ngds-identity-node {
+    gap: 6px;
+    padding: 8px 10px;
+    font-size: 8px;
+  }
+
+  .ngds-identity-node i {
+    font-size: 12px;
+  }
+
+  .ngds-node-right {
+    right: 7px;
+  }
+
+  .ngds-node-left {
+    left: 7px;
+  }
+
+  .ngds-identity-caption {
+    font-size: 7px;
+    letter-spacing: 0.7px;
+  }
+
+  .ngds-about-purpose,
+  .ngds-about-values {
+    margin-bottom: 75px;
+  }
+
+  .ngds-purpose-heading h3,
+  .ngds-values-heading h3 {
+    font-size: 32px;
+  }
+
+  .ngds-purpose-heading p,
+  .ngds-values-heading p {
+    font-size: 12px;
+  }
+
+  .ngds-purpose-card {
+    padding: 23px;
+    border-radius: 18px;
+  }
+
+  .ngds-purpose-card-top {
+    margin-bottom: 22px;
+  }
+
+  .ngds-purpose-card h4 {
+    font-size: 25px;
+  }
+
+  .ngds-purpose-card p {
+    font-size: 12px;
+  }
+
+  .ngds-values-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .ngds-value-card {
+    min-height: auto;
+    padding: 21px;
+  }
+
+  .ngds-value-card p {
+    font-size: 11px;
+  }
+
+  .ngds-about-difference {
+    padding: 24px 19px;
+    gap: 25px;
+    margin-bottom: 65px;
+    border-radius: 20px;
+  }
+
+  .ngds-difference-content h3 {
+    font-size: 31px;
+  }
+
+  .ngds-difference-content p {
+    font-size: 12px;
+  }
+
+  .ngds-difference-item {
+    gap: 10px;
+    padding: 13px 11px;
+  }
+
+  .ngds-difference-item > span {
+    width: 37px;
+    height: 37px;
+    font-size: 15px;
+  }
+
+  .ngds-difference-item strong {
+    font-size: 10px;
+  }
+
+  .ngds-difference-item small {
+    font-size: 9px;
+  }
+
+  .ngds-about-commitment {
+    padding: 23px 19px;
+    gap: 15px;
+    margin-bottom: 65px;
+    border-radius: 18px;
+  }
+
+  .ngds-commitment-icon {
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+  }
+
+  .ngds-commitment-content {
+    flex-basis: calc(100% - 65px);
+  }
+
+  .ngds-commitment-content h3 {
+    font-size: 21px;
+  }
+
+  .ngds-commitment-content p {
+    font-size: 10px;
+  }
+
+  .ngds-commitment-btn {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .ngds-about-ending h3 {
+    font-size: 32px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .ngds-about-heading h2 {
+    font-size: 30px;
+  }
+
+  .ngds-about-intro-content h3 {
+    font-size: 28px;
+  }
+
+  .ngds-identity-node {
+    padding: 7px 8px;
+    font-size: 7px;
+  }
+
+  .ngds-about-ending h3 {
+    font-size: 28px;
+  }
+}
+
+/* =========================================
+   NGDS SERVICES RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+  .ngds-services {
+    padding: 85px 0;
+  }
+
+  .ngds-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ngds-services-cta {
+    padding: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ngds-services {
+    padding: 70px 0;
+  }
+
+  .ngds-services-container {
+    width: calc(100% - 30px);
+  }
+
+  .ngds-services-heading {
+    margin-bottom: 38px;
+  }
+
+  .ngds-services-heading h2 {
+    font-size: 32px;
+    letter-spacing: -1px;
+  }
+
+  .ngds-services-heading p {
+    font-size: 13px;
+  }
+
+  .ngds-services-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .ngds-service-card {
+    min-height: auto;
+    padding: 25px 22px;
+  }
+
+  .ngds-services-cta {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-top: 35px;
+    padding: 27px 23px;
+  }
+
+  .ngds-services-cta-content h3 {
+    font-size: 21px;
+    line-height: 1.4;
+  }
+
+  .ngds-services-cta-content p {
+    font-size: 12px;
+  }
+
+  .ngds-services-cta-button {
+    width: 100%;
+  }
+}
+
+/* =========================================
+   NGDS INDUSTRIES RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+  .ngds-industries {
+    padding: 85px 0;
+  }
+
+  .ngds-industries-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ngds-industries-bottom {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .ngds-industries {
+    padding: 70px 0;
+  }
+
+  .ngds-industries-container {
+    width: calc(100% - 30px);
+  }
+
+  .ngds-industries-heading {
+    margin-bottom: 38px;
+  }
+
+  .ngds-industries-heading h2 {
+    font-size: 32px;
+    letter-spacing: -1px;
+  }
+
+  .ngds-industries-heading p {
+    font-size: 13px;
+  }
+
+  .ngds-industries-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .ngds-industry-visual {
+    min-height: 115px;
+  }
+
+  .ngds-industry-content {
+    min-height: auto;
+    padding: 23px;
+  }
+
+  .ngds-industries-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 17px;
+    margin-top: 35px;
+    padding: 25px 22px;
+  }
+
+  .ngds-industries-bottom-content h3 {
+    font-size: 19px;
+  }
+
+  .ngds-industries-cta {
+    width: 100%;
+  }
+}
+
+/* =========================================
+   NGDS WHY CHOOSE US RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+  .ngds-why {
+    padding: 85px 0;
+  }
+
+  .ngds-why-main {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .ngds-why-intro {
+    position: static;
+    max-width: 700px;
+  }
+
+  .ngds-why-benefits {
+    gap: 13px;
+  }
+
+  .ngds-why-highlight {
+    margin-top: 45px;
+    padding: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ngds-why {
+    padding: 70px 0;
+  }
+
+  .ngds-why-container {
+    width: calc(100% - 30px);
+  }
+
+  .ngds-why-heading {
+    margin-bottom: 40px;
+  }
+
+  .ngds-why-heading h2 {
+    font-size: 32px;
+    letter-spacing: -1px;
+  }
+
+  .ngds-why-heading p {
+    font-size: 13px;
+  }
+
+  .ngds-why-main {
+    gap: 28px;
+  }
+
+  .ngds-why-intro h3 {
+    font-size: 30px;
+  }
+
+  .ngds-why-intro > p {
+    font-size: 13px;
+  }
+
+  .ngds-why-card {
+    gap: 13px;
+    padding: 19px 16px;
+  }
+
+  .ngds-why-card-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 19px;
+  }
+
+  .ngds-why-card-content {
+    padding-right: 15px;
+  }
+
+  .ngds-why-card-content h4 {
+    font-size: 14px;
+  }
+
+  .ngds-why-card-content p {
+    font-size: 11px;
+  }
+
+  .ngds-why-highlight {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-top: 35px;
+    padding: 26px 22px;
+  }
+
+  .ngds-why-highlight-content h3 {
+    font-size: 21px;
+  }
+
+  .ngds-why-highlight-content p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .ngds-why-highlight-icon {
+    width: 52px;
+    height: 52px;
+    font-size: 29px;
+  }
+}
+
+/* =========================================
+   NGDS FOUNDER RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+  .ngds-founder {
+    padding: 85px 0;
+  }
+
+  .ngds-founder-banner {
+    grid-template-columns: 1fr 0.8fr;
+  }
+
+  .ngds-founder-message {
+    padding: 40px 30px;
+  }
+
+  .ngds-founder-intro {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 75px 0;
+  }
+
+  .ngds-founder-skill-groups {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ngds-founder-values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ngds-founder-contact {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ngds-founder {
+    padding: 70px 0;
+  }
+
+  .ngds-founder-container {
+    width: calc(100% - 30px);
+  }
+
+  .ngds-founder-heading {
+    margin-bottom: 38px;
+  }
+
+  .ngds-founder-heading h2 {
+    font-size: 34px;
+  }
+
+  .ngds-founder-heading > p {
+    font-size: 13px;
+  }
+
+  /* Banner */
+
+  .ngds-founder-banner {
+    grid-template-columns: 1fr;
+  }
+
+  .ngds-founder-message {
+    padding: 35px 24px;
+  }
+
+  .ngds-founder-message h3 {
+    font-size: 27px;
+  }
+
+  .ngds-founder-message > p {
+    font-size: 12px;
+  }
+
+  .ngds-founder-signature strong {
+    font-size: 16px;
+  }
+
+  .ngds-founder-portrait {
+    min-height: 350px;
+    padding: 10px 10px 0;
+  }
+
+  .ngds-founder-photo-frame {
+    min-height: 350px;
+  }
+
+  .ngds-founder-photo {
+    max-height: 380px;
+  }
+
+  /* Introduction */
+
+  .ngds-founder-intro {
+    gap: 28px;
+    padding: 65px 0;
+  }
+
+  .ngds-founder-intro-left h3 {
+    font-size: 30px;
+  }
+
+  .ngds-founder-intro-left > p {
+    font-size: 12px;
+  }
+
+  .ngds-founder-highlight {
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .ngds-founder-highlight-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 18px;
+  }
+
+  .ngds-founder-highlight h4 {
+    font-size: 13px;
+  }
+
+  .ngds-founder-highlight p {
+    font-size: 10px;
+  }
+
+  /* Skills */
+
+  .ngds-founder-skills {
+    padding: 28px 18px;
+  }
+
+  .ngds-founder-subheading h3 {
+    font-size: 24px;
+  }
+
+  .ngds-founder-subheading p {
+    font-size: 12px;
+  }
+
+  .ngds-founder-skill-groups {
+    grid-template-columns: 1fr;
+  }
+
+  /* Journey */
+
+  .ngds-founder-journey {
+    padding: 65px 0;
+  }
+
+  .ngds-founder-timeline {
+    gap: 17px;
+  }
+
+  .ngds-founder-timeline::before {
+    left: 44px;
+  }
+
+  .ngds-founder-timeline-item {
+    grid-template-columns: 57px 1fr;
+    gap: 13px;
+  }
+
+  .ngds-founder-timeline-year {
+    font-size: 9px;
+  }
+
+  .ngds-founder-timeline-content {
+    padding: 16px;
+  }
+
+  .ngds-founder-timeline-content h4 {
+    font-size: 13px;
+  }
+
+  .ngds-founder-timeline-content strong {
+    font-size: 10px;
+  }
+
+  .ngds-founder-timeline-content p {
+    font-size: 11px;
+  }
+
+  /* Values */
+
+  .ngds-founder-values {
+    padding: 20px 0 60px;
+  }
+
+  .ngds-founder-values-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 11px;
+  }
+
+  .ngds-founder-value-card {
+    padding: 19px 14px;
+  }
+
+  .ngds-founder-value-card h4 {
+    font-size: 12px;
+  }
+
+  .ngds-founder-value-card p {
+    font-size: 10px;
+  }
+
+  /* Contact */
+
+  .ngds-founder-contact {
+    gap: 22px;
+    padding: 23px 17px;
+  }
+
+  .ngds-founder-contact-info h3 {
+    font-size: 23px;
+  }
+
+  .ngds-founder-contact-links {
+    grid-template-columns: 1fr;
+  }
+
+  /* Closing */
+
+  .ngds-founder-closing {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 17px;
+    margin-top: 40px;
+    padding: 26px 21px;
+  }
+
+  .ngds-founder-closing h3 {
+    font-size: 18px;
+  }
+
+  .ngds-founder-closing span {
+    font-size: 10px;
+  }
+}
+
+/* =========================================
+   NGDS PROJECTS RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+  .ngds-projects {
+    padding: 85px 0;
+  }
+
+  .ngds-projects-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .ngds-projects-heading-right {
+    max-width: 650px;
+  }
+
+  .ngds-project-featured {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .ngds-project-featured-info {
+    padding: 25px 15px;
+  }
+
+  .ngds-projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ngds-projects-bottom {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .ngds-projects {
+    padding: 70px 0;
+  }
+
+  .ngds-projects-container {
+    width: calc(100% - 30px);
+  }
+
+  .ngds-projects-heading {
+    margin-bottom: 35px;
+  }
+
+  .ngds-projects-heading h2 {
+    font-size: 33px;
+    letter-spacing: -1px;
+  }
+
+  .ngds-projects-heading-right p {
+    font-size: 12px;
+  }
+
+  /* Featured Project */
+
+  .ngds-project-featured {
+    gap: 8px;
+    padding: 12px;
+    border-radius: 15px;
+  }
+
+  .ngds-project-featured-visual {
+    padding: 12px 12px 36px;
+  }
+
+  .ngds-luxora-screen {
+    min-height: 255px;
+    padding: 15px;
+  }
+
+  .ngds-luxora-nav > span {
+    display: none;
+  }
+
+  .ngds-luxora-content h3 {
+    font-size: 26px;
+  }
+
+  .ngds-project-featured-info {
+    padding: 20px 8px;
+  }
+
+  .ngds-project-featured-info h3 {
+    font-size: 34px;
+  }
+
+  .ngds-project-featured-info > p {
+    font-size: 12px;
+  }
+
+  .ngds-project-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  /* Other Projects */
+
+  .ngds-projects-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+    margin-top: 17px;
+  }
+
+  .ngds-project-card-visual {
+    min-height: 235px;
+  }
+
+  .ngds-project-card-content {
+    padding: 22px;
+  }
+
+  .ngds-project-card-content > p {
+    min-height: auto;
+  }
+
+  .ngds-nexora-preview,
+  .ngds-lifedrop-preview {
+    min-height: 170px;
+    padding: 12px;
+  }
+
+  .ngds-nexora-preview-nav > span,
+  .ngds-lifedrop-preview-nav > span {
+    font-size: 5px;
+  }
+
+  .ngds-nexora-preview-content h3,
+  .ngds-lifedrop-preview-content h3 {
+    font-size: 22px;
+  }
+
+  /* Bottom CTA */
+
+  .ngds-projects-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 17px;
+    margin-top: 35px;
+    padding: 25px 21px;
+  }
+
+  .ngds-projects-bottom-content h3 {
+    font-size: 19px;
+    line-height: 1.4;
+  }
+
+  .ngds-projects-bottom-content p {
+    font-size: 11px;
+  }
+
+  .ngds-projects-cta {
+    width: 100%;
+  }
+}
+
+/* =========================================
+   NGDS PROCESS RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+  .ngds-process {
+    padding: 85px 0;
+  }
+
+  .ngds-process-timeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ngds-process-timeline::before {
+    display: none;
+  }
+
+  .ngds-process-step > p {
+    min-height: 75px;
+  }
+
+  .ngds-process-principles-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ngds-process-bottom {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .ngds-process {
+    padding: 70px 0;
+  }
+
+  .ngds-process-container {
+    width: calc(100% - 30px);
+  }
+
+  .ngds-process-heading {
+    margin-bottom: 42px;
+  }
+
+  .ngds-process-heading h2 {
+    font-size: 32px;
+    letter-spacing: -1px;
+  }
+
+  .ngds-process-heading > p {
+    font-size: 12px;
+  }
+
+  .ngds-process-intro {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 27px;
+  }
+
+  .ngds-process-intro-left h3 {
+    font-size: 24px;
+  }
+
+  .ngds-process-intro-right p {
+    font-size: 11px;
+  }
+
+  .ngds-process-timeline {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .ngds-process-step {
+    padding: 20px;
+  }
+
+  .ngds-process-step-top {
+    margin-bottom: 19px;
+  }
+
+  .ngds-process-step h3 {
+    font-size: 17px;
+  }
+
+  .ngds-process-step > p {
+    min-height: auto;
+    font-size: 12px;
+  }
+
+  .ngds-process-principles {
+    margin-top: 50px;
+    padding: 23px 17px;
+  }
+
+  .ngds-process-principle-heading h3 {
+    font-size: 21px;
+  }
+
+  .ngds-process-principles-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .ngds-process-principle {
+    padding: 15px;
+  }
+
+  .ngds-process-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 17px;
+    margin-top: 35px;
+    padding: 25px 20px;
+  }
+
+  .ngds-process-bottom-content h3 {
+    font-size: 19px;
+    line-height: 1.4;
+  }
+
+  .ngds-process-bottom-content p {
+    font-size: 11px;
+  }
+
+  .ngds-process-cta {
+    width: 100%;
+  }
+}
+
+/* =========================================
+   NGDS FAQ RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+  .ngds-faq {
+    padding: 85px 0;
+  }
+
+  .ngds-faq-main {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .ngds-faq-sidebar {
+    position: static;
+  }
+
+  .ngds-faq-sidebar h3 {
+    font-size: 25px;
+  }
+
+  .ngds-faq-bottom {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .ngds-faq {
+    padding: 70px 0;
+  }
+
+  .ngds-faq-container {
+    width: calc(100% - 30px);
+  }
+
+  .ngds-faq-heading {
+    margin-bottom: 40px;
+  }
+
+  .ngds-faq-heading h2 {
+    font-size: 32px;
+    letter-spacing: -1px;
+  }
+
+  .ngds-faq-heading > p {
+    font-size: 12px;
+  }
+
+  .ngds-faq-main {
+    gap: 22px;
+  }
+
+  .ngds-faq-sidebar {
+    padding: 23px;
+  }
+
+  .ngds-faq-sidebar h3 {
+    font-size: 25px;
+  }
+
+  .ngds-faq-sidebar > p {
+    font-size: 11px;
+  }
+
+  .ngds-faq-category {
+    padding: 17px 15px;
+  }
+
+  .ngds-faq-category-heading {
+    gap: 9px;
+  }
+
+  .ngds-faq-category-heading h3 {
+    font-size: 12px;
+  }
+
+  .ngds-faq-question {
+    gap: 10px;
+    padding: 15px 0;
+    font-size: 11px;
+  }
+
+  .ngds-faq-toggle {
+    width: 27px;
+    height: 27px;
+  }
+
+  .ngds-faq-answer {
+    padding-right: 22px;
+  }
+
+  .ngds-faq-answer p {
+    font-size: 10px;
+  }
+
+  .ngds-faq-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 17px;
+    margin-top: 35px;
+    padding: 25px 20px;
+  }
+
+  .ngds-faq-bottom-content h3 {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  .ngds-faq-bottom-content p {
+    font-size: 10px;
+  }
+
+  .ngds-faq-bottom-btn {
+    width: 100%;
+  }
+}
+
+
+/* =========================
+   CONTACT RESPONSIVE
+========================= */
+
+@media (max-width: 991px) {
+  .ngds-contact {
+    padding: 80px 0;
+  }
+
+  .ngds-contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ngds-contact-info {
+    min-height: 530px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ngds-contact {
+    padding: 65px 0;
+  }
+
+  .ngds-contact-heading {
+    margin-bottom: 35px;
+  }
+
+  .ngds-contact-heading h2 {
+    font-size: 34px;
+    letter-spacing: -1px;
+  }
+
+  .ngds-contact-heading p {
+    font-size: 13px;
+  }
+
+  .ngds-contact-info,
+  .ngds-contact-form-wrap {
+    padding: 25px 20px;
+    border-radius: 18px;
+  }
+
+  .ngds-contact-info {
+    min-height: auto;
+  }
+
+  .ngds-contact-info-top h3 {
+    font-size: 26px;
+  }
+
+  .ngds-contact-info-card strong,
+  .ngds-contact-location strong {
+    font-size: 12px;
+  }
+
+  .ngds-form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .ngds-contact-form-heading h3 {
+    font-size: 23px;
+  }
+
+  .ngds-contact-submit {
+    font-size: 12px;
+  }
+
+  .ngds-contact-privacy {
+    align-items: flex-start;
+    line-height: 1.6;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ngds-contact *,
+  .ngds-contact *::before,
+  .ngds-contact *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}
+
+
+
+/* =========================
+   FOOTER RESPONSIVE
+========================= */
+
+@media (max-width: 1100px) {
+  .ngds-footer-grid {
+    grid-template-columns: 1.2fr 1fr;
+    gap: 45px 35px;
+  }
+
+  .ngds-footer-brand {
+    max-width: 420px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ngds-footer-main {
+    padding: 60px 0 45px;
+  }
+
+  .ngds-footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 38px 22px;
+  }
+
+  .ngds-footer-brand {
+    grid-column: 1 / -1;
+    max-width: 100%;
+  }
+
+  .ngds-footer-brand h3 {
+    font-size: 19px;
+  }
+
+  .ngds-footer-column h4 {
+    font-size: 14px;
+    margin-bottom: 22px;
+  }
+
+  .ngds-footer-column ul {
+    gap: 12px;
+  }
+
+  .ngds-footer-column ul a {
+    font-size: 12px;
+  }
+
+  .ngds-footer-contact {
+    grid-column: 1 / -1;
+  }
+
+  .ngds-footer-contact-item {
+    font-size: 12px;
+  }
+
+  .ngds-footer-bottom-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 23px 0;
+    gap: 17px;
+  }
+
+  .ngds-footer-legal {
+    justify-content: flex-start;
+    gap: 12px 18px;
+  }
+
+  .ngds-footer-legal a {
+    font-size: 11px;
+  }
+
+  .ngds-back-to-top {
+    align-self: flex-end;
+    margin-top: -48px;
+  }
+}
+
+@media (max-width: 380px) {
+  .ngds-footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ngds-footer-brand,
+  .ngds-footer-contact {
+    grid-column: auto;
+  }
+}
+

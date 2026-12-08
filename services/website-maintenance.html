@@ -1,0 +1,1711 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Website Maintenance & Support | NextGen Digital Solutions</title>
+  <meta name="description"
+    content="Keep your website updated, secure and performing smoothly with NextGen Digital Solutions. Explore website updates, technical support, security attention, performance reviews, backups and technical assistance.">
+  <meta name="keywords"
+    content="Website Maintenance, Website Support, Website Updates, Technical Support, Website Security, Website Backup, Performance Review, Website Maintenance Sambalpur">
+  <meta name="author" content="NextGen Digital Solutions">
+
+  <link rel="canonical" href="https://nextgendigitalsbp.services/services/website-maintenance.html">
+  <link rel="icon" href="../favicon.svg">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/navbar.css">
+  <link rel="stylesheet" href="../assets/css/services.css">
+  <link rel="stylesheet" href="../assets/css/footer.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+
+  <style>
+    .ng-maintenance {
+      --m-blue: #1769ff;
+      --m-cyan: #15b9df;
+      --m-dark: #10213e;
+      --m-muted: #64748b;
+      --m-border: #e5ebf4;
+      font-family: 'Manrope', sans-serif;
+      color: var(--m-dark);
+      overflow: hidden;
+    }
+
+    .ng-maintenance * {
+      box-sizing: border-box;
+    }
+
+    .ng-maintenance a {
+      text-decoration: none;
+    }
+
+    .ng-maintenance .m-container {
+      width: min(1160px, calc(100% - 40px));
+      margin: auto;
+    }
+
+    /* TOP BAR */
+
+    .ng-maintenance .m-topline {
+      padding: 10px 0;
+      color: #fff;
+      background: #10213e;
+      font-size: 11px;
+      text-align: center;
+      letter-spacing: .3px;
+    }
+
+    /* HERO */
+
+    .ng-maintenance .m-hero {
+      position: relative;
+      padding: 85px 0 90px;
+      background:
+        radial-gradient(circle at 85% 20%, rgba(21, 185, 223, .14), transparent 28%),
+        radial-gradient(circle at 10% 90%, rgba(23, 105, 255, .09), transparent 30%),
+        linear-gradient(135deg, #f3f8ff, #fff 65%);
+    }
+
+    .ng-maintenance .m-hero::after {
+      content: "";
+      position: absolute;
+      right: -150px;
+      bottom: -180px;
+      width: 380px;
+      height: 380px;
+      border: 1px solid rgba(23, 105, 255, .12);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .ng-maintenance .m-hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .ng-maintenance .m-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 15px;
+      border-radius: 50px;
+      color: var(--m-blue);
+      background: #eaf2ff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .ng-maintenance .m-hero h1 {
+      max-width: 740px;
+      margin: 23px 0 18px;
+      font-size: clamp(37px, 5.5vw, 62px);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -2.5px;
+    }
+
+    .ng-maintenance .m-gradient {
+      color: var(--m-blue);
+      background: linear-gradient(100deg, #1769ff, #14b8db);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .ng-maintenance .m-hero p {
+      max-width: 650px;
+      color: var(--m-muted);
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
+    .ng-maintenance .m-hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .ng-maintenance .m-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 14px 22px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 800;
+      transition: .25s;
+    }
+
+    .ng-maintenance .m-btn-primary {
+      color: #fff;
+      background: var(--m-blue);
+      box-shadow: 0 10px 25px rgba(23, 105, 255, .2);
+    }
+
+    .ng-maintenance .m-btn-primary:hover {
+      color: #fff;
+      background: #0e51ca;
+      transform: translateY(-3px);
+    }
+
+    .ng-maintenance .m-btn-outline {
+      color: var(--m-dark);
+      border: 1px solid #dbe5f3;
+      background: #fff;
+    }
+
+    .ng-maintenance .m-btn-outline:hover {
+      color: var(--m-blue);
+      border-color: var(--m-blue);
+    }
+
+    .ng-maintenance .m-hero-points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 26px;
+    }
+
+    .ng-maintenance .m-hero-points span {
+      color: #40516a;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .ng-maintenance .m-hero-points i {
+      margin-right: 5px;
+      color: #159d72;
+    }
+
+    /* DASHBOARD VISUAL */
+
+    .ng-maintenance .m-dashboard {
+      padding: 25px;
+      border: 1px solid #e3eaf5;
+      border-radius: 21px;
+      background: rgba(255, 255, 255, .94);
+      box-shadow: 0 25px 65px rgba(30, 67, 120, .11);
+    }
+
+    .ng-maintenance .m-dashboard-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #edf1f7;
+    }
+
+    .ng-maintenance .m-dashboard-top strong {
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .ng-maintenance .m-dashboard-top span {
+      color: #159d72;
+      font-size: 10px;
+      font-weight: 800;
+    }
+
+    .ng-maintenance .m-health-score {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin: 22px 0;
+      padding: 20px;
+      border-radius: 14px;
+      background: linear-gradient(120deg, #edf4ff, #eafcff);
+    }
+
+    .ng-maintenance .m-score-circle {
+      display: grid;
+      place-items: center;
+      width: 77px;
+      height: 77px;
+      flex-shrink: 0;
+      border: 6px solid #1769ff;
+      border-radius: 50%;
+      color: var(--m-blue);
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .ng-maintenance .m-health-score strong {
+      display: block;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .ng-maintenance .m-health-score small {
+      color: var(--m-muted);
+      font-size: 10px;
+    }
+
+    .ng-maintenance .m-monitor-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .ng-maintenance .m-monitor-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px;
+      border: 1px solid #edf1f7;
+      border-radius: 11px;
+    }
+
+    .ng-maintenance .m-monitor-item>i {
+      display: grid;
+      place-items: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      color: var(--m-blue);
+      background: #edf4ff;
+      font-size: 17px;
+    }
+
+    .ng-maintenance .m-monitor-item strong {
+      display: block;
+      font-size: 11px;
+    }
+
+    .ng-maintenance .m-monitor-item small {
+      color: var(--m-muted);
+      font-size: 10px;
+    }
+
+    .ng-maintenance .m-monitor-item .m-check {
+      margin-left: auto;
+      color: #159d72;
+    }
+
+    /* SECTION */
+
+    .ng-maintenance .m-section {
+      padding: 85px 0;
+    }
+
+    .ng-maintenance .m-section-light {
+      background: #f6f9ff;
+    }
+
+    .ng-maintenance .m-heading {
+      max-width: 730px;
+      margin: 0 auto 45px;
+      text-align: center;
+    }
+
+    .ng-maintenance .m-heading>span {
+      color: var(--m-blue);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .ng-maintenance .m-heading h2 {
+      margin: 13px 0;
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 800;
+      letter-spacing: -1.3px;
+    }
+
+    .ng-maintenance .m-heading p {
+      color: var(--m-muted);
+      font-size: 14px;
+      line-height: 1.85;
+    }
+
+    /* MAINTENANCE PLANS */
+
+    .ng-maintenance .m-plan-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      padding: 27px;
+      border: 1px solid #e0e8f4;
+      border-radius: 16px;
+      background: #fff;
+      transition: .25s;
+    }
+
+    .ng-maintenance .m-plan-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 17px 40px rgba(30, 67, 120, .09);
+    }
+
+    .ng-maintenance .m-plan-card.m-featured {
+      border: 2px solid var(--m-blue);
+      box-shadow: 0 12px 35px rgba(23, 105, 255, .08);
+    }
+
+    .ng-maintenance .m-popular {
+      position: absolute;
+      top: -13px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 6px 15px;
+      border-radius: 30px;
+      color: #fff;
+      background: var(--m-blue);
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: .8px;
+      white-space: nowrap;
+    }
+
+    .ng-maintenance .m-plan-type {
+      color: var(--m-blue);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .ng-maintenance .m-plan-card h3 {
+      margin: 12px 0 8px;
+      font-size: 22px;
+      font-weight: 800;
+    }
+
+    .ng-maintenance .m-plan-card .m-description {
+      min-height: 60px;
+      color: var(--m-muted);
+      font-size: 12px;
+      line-height: 1.7;
+    }
+
+    .ng-maintenance .m-plan-divider {
+      margin: 16px 0;
+      border-top: 1px solid #edf1f7;
+    }
+
+    .ng-maintenance .m-plan-card ul {
+      display: grid;
+      gap: 12px;
+      padding: 0;
+      margin: 0 0 25px;
+      list-style: none;
+    }
+
+    .ng-maintenance .m-plan-card li {
+      color: #40516a;
+      font-size: 11px;
+    }
+
+    .ng-maintenance .m-plan-card li i {
+      margin-right: 8px;
+      color: #159d72;
+    }
+
+    .ng-maintenance .m-plan-btn {
+      display: block;
+      width: 100%;
+      margin-top: auto;
+      padding: 13px;
+      border: 1px solid var(--m-blue);
+      border-radius: 8px;
+      color: var(--m-blue);
+      font-size: 11px;
+      font-weight: 800;
+      text-align: center;
+      transition: .2s;
+    }
+
+    .ng-maintenance .m-plan-btn:hover,
+    .ng-maintenance .m-featured .m-plan-btn {
+      color: #fff;
+      background: var(--m-blue);
+    }
+
+    .ng-maintenance .m-plan-note {
+      max-width: 850px;
+      margin: 25px auto 0;
+      color: #8793a5;
+      font-size: 10px;
+      line-height: 1.8;
+      text-align: center;
+    }
+
+    /* SERVICE CARDS */
+
+    .ng-maintenance .m-service-card {
+      height: 100%;
+      padding: 27px;
+      border: 1px solid var(--m-border);
+      border-radius: 15px;
+      background: #fff;
+      transition: .25s;
+    }
+
+    .ng-maintenance .m-service-card:hover {
+      transform: translateY(-5px);
+      border-color: #b8d1ff;
+      box-shadow: 0 15px 35px rgba(30, 67, 120, .08);
+    }
+
+    .ng-maintenance .m-service-icon {
+      display: grid;
+      place-items: center;
+      width: 52px;
+      height: 52px;
+      margin-bottom: 20px;
+      border-radius: 14px;
+      color: var(--m-blue);
+      background: #eaf2ff;
+      font-size: 23px;
+    }
+
+    .ng-maintenance .m-service-card h3 {
+      margin-bottom: 11px;
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .ng-maintenance .m-service-card p {
+      color: var(--m-muted);
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .ng-maintenance .m-service-card ul {
+      display: grid;
+      gap: 10px;
+      padding: 0;
+      margin: 16px 0 0;
+      list-style: none;
+    }
+
+    .ng-maintenance .m-service-card li {
+      color: #40516a;
+      font-size: 11px;
+    }
+
+    .ng-maintenance .m-service-card li i {
+      margin-right: 7px;
+      color: var(--m-blue);
+    }
+
+    /* SUPPORT CATEGORIES */
+
+    .ng-maintenance .m-support-item {
+      display: flex;
+      gap: 15px;
+      height: 100%;
+      padding: 22px;
+      border: 1px solid var(--m-border);
+      border-radius: 14px;
+      background: #fff;
+    }
+
+    .ng-maintenance .m-support-item>i {
+      flex-shrink: 0;
+      color: var(--m-blue);
+      font-size: 24px;
+    }
+
+    .ng-maintenance .m-support-item h3 {
+      margin-bottom: 7px;
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .ng-maintenance .m-support-item p {
+      margin: 0;
+      color: var(--m-muted);
+      font-size: 11px;
+      line-height: 1.8;
+    }
+
+    /* MAINTENANCE CYCLE */
+
+    .ng-maintenance .m-cycle-card {
+      height: 100%;
+      padding: 23px;
+      border: 1px solid var(--m-border);
+      border-radius: 14px;
+      background: #fff;
+    }
+
+    .ng-maintenance .m-cycle-number {
+      display: grid;
+      place-items: center;
+      width: 39px;
+      height: 39px;
+      border-radius: 11px;
+      color: #fff;
+      background: var(--m-blue);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .ng-maintenance .m-cycle-card h3 {
+      margin: 16px 0 8px;
+      font-size: 15px;
+      font-weight: 800;
+    }
+
+    .ng-maintenance .m-cycle-card p {
+      margin: 0;
+      color: var(--m-muted);
+      font-size: 11px;
+      line-height: 1.8;
+    }
+
+    /* FAQ */
+
+    .ng-maintenance .accordion-item {
+      margin-bottom: 11px;
+      overflow: hidden;
+      border: 1px solid var(--m-border) !important;
+      border-radius: 11px !important;
+    }
+
+    .ng-maintenance .accordion-button {
+      padding: 19px;
+      color: var(--m-dark);
+      background: #fff;
+      box-shadow: none !important;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .ng-maintenance .accordion-button:not(.collapsed) {
+      color: var(--m-blue);
+      background: #f3f7ff;
+    }
+
+    .ng-maintenance .accordion-body {
+      color: var(--m-muted);
+      font-size: 12px;
+      line-height: 1.85;
+    }
+
+    /* CTA */
+
+    .ng-maintenance .m-cta {
+      padding: 75px 0;
+      color: #fff;
+      background: linear-gradient(115deg, #10213e, #1769ff);
+    }
+
+    .ng-maintenance .m-cta h2 {
+      margin-bottom: 14px;
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .ng-maintenance .m-cta p {
+      max-width: 650px;
+      margin: auto;
+      color: rgba(255, 255, 255, .78);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .ng-maintenance .m-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 25px;
+      padding: 14px 24px;
+      border-radius: 8px;
+      color: var(--m-blue);
+      background: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      transition: .2s;
+    }
+
+    .ng-maintenance .m-cta-btn:hover {
+      transform: translateY(-3px);
+      color: var(--m-blue);
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 991px) {
+      .ng-maintenance .m-hero {
+        padding: 65px 0 75px;
+      }
+
+      .ng-maintenance .m-dashboard {
+        margin-top: 25px;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .ng-maintenance .m-container {
+        width: min(100% - 30px, 1160px);
+      }
+
+      .ng-maintenance .m-hero h1 {
+        letter-spacing: -1.5px;
+      }
+
+      .ng-maintenance .m-hero-actions {
+        flex-direction: column;
+      }
+
+      .ng-maintenance .m-btn {
+        width: 100%;
+      }
+
+      .ng-maintenance .m-section {
+        padding: 65px 0;
+      }
+
+      .ng-maintenance .m-dashboard {
+        padding: 19px;
+      }
+
+      .ng-maintenance .m-health-score {
+        gap: 12px;
+        padding: 14px;
+      }
+
+      .ng-maintenance .m-score-circle {
+        width: 65px;
+        height: 65px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .ng-maintenance *,
+      .ng-maintenance *::before,
+      .ng-maintenance *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Website Maintenance and Support",
+    "provider": {
+      "@type": "Organization",
+      "name": "NextGen Digital Solutions",
+      "url": "https://nextgendigitalsbp.services/"
+    },
+    "serviceType": [
+      "Website Updates",
+      "Technical Issue Support",
+      "Website Security Attention",
+      "Performance Review",
+      "Website Backup Assistance",
+      "Technical Assistance"
+    ],
+    "areaServed": "India"
+  }
+  </script>
+</head>
+
+<body>
+
+  <div id="preloader-container"></div>
+  <div id="navbar-container"></div>
+
+  <!-- =========================================
+       NGDS PREMIUM FLOATING NAVBAR
+  ========================================== -->
+
+  <header class="ngds-header" id="site-header">
+    <nav class="ngds-navbar" aria-label="Main Navigation">
+
+      <a href="../index.html#home" class="ngds-brand">
+        <img src="../assets/images/logo/Glossy Blue Lightning App Icon-2.png" alt="NextGen Digital Solutions Logo"
+          class="ngds-logo">
+
+        <span class="ngds-brand-info">
+          <strong>NextGen Digital Solutions</strong>
+          <small>NGDS</small>
+        </span>
+      </a>
+
+      <button class="ngds-menu-toggle" id="ngdsMenuToggle" type="button" aria-label="Open navigation"
+        aria-expanded="false" aria-controls="ngdsNavContent">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="ngds-nav-content" id="ngdsNavContent">
+
+        <div class="ngds-nav-links">
+
+          <a href="../index.html#home" class="ngds-nav-link">Home</a>
+          <a href="../index.html#about" class="ngds-nav-link">About</a>
+
+          <div class="ngds-dropdown">
+            <button class="ngds-nav-link ngds-dropdown-toggle active" type="button" aria-expanded="false"
+              aria-haspopup="true">
+              Services <i class="bi bi-chevron-down"></i>
+            </button>
+
+            <div class="ngds-dropdown-menu">
+              <a href="../index.html#services">All Services</a>
+              <a href="website-development.html">Website Development</a>
+              <a href="digital-marketing.html" class="active" aria-current="page">Digital Marketing</a>
+              <a href="seo-services.html">SEO Services</a>
+              <a href="ecommerce-solutions.html">E-commerce Solutions</a>
+              <a href="creative-branding.html">Creative & Branding</a>
+              <a href="hosting-domain.html">Hosting & Domain</a>
+              <a href="wifi-networking.html">WiFi & Networking</a>
+              <a href="website-maintenance.html">Website Maintenance</a>
+            </div>
+          </div>
+
+          <div class="ngds-dropdown">
+            <button class="ngds-nav-link ngds-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">
+              Industries <i class="bi bi-chevron-down"></i>
+            </button>
+
+            <div class="ngds-dropdown-menu">
+              <a href="../index.html#industries">All Industries</a>
+              <a href="../index.html#industries">Education</a>
+              <a href="../index.html#industries">Healthcare</a>
+              <a href="../index.html#industries">Real Estate</a>
+              <a href="../index.html#industries">Retail & E-commerce</a>
+              <a href="../index.html#industries">Hospitality</a>
+              <a href="../index.html#industries">Other Industries</a>
+            </div>
+          </div>
+
+          <a href="../index.html#why-choose-us" class="ngds-nav-link">Why Choose Us</a>
+          <a href="../index.html#founder" class="ngds-nav-link">Founder</a>
+          <a href="../index.html#projects" class="ngds-nav-link">Projects</a>
+          <a href="../index.html#process" class="ngds-nav-link">Process</a>
+          <a href="../index.html#faq" class="ngds-nav-link">FAQ</a>
+
+        </div>
+
+        <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20want%20to%20discuss%20digital%20marketing%20services."
+          target="_blank" rel="noopener noreferrer" class="ngds-nav-cta">
+          <span>Get Started</span>
+          <span class="ngds-cta-icon"><i class="bi bi-arrow-up-right"></i></span>
+        </a>
+
+      </div>
+    </nav>
+  </header>
+
+  <main class="ng-maintenance">
+
+    <!-- TOP BAR -->
+    <div class="m-topline">
+      <div class="m-container">
+        Your Website Deserves Continuous Care, Attention & Support.
+      </div>
+    </div>
+
+    <!-- HERO -->
+    <section class="m-hero">
+      <div class="m-container">
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-7 m-hero-content">
+
+            <span class="m-eyebrow">
+              <i class="bi bi-shield-check"></i>
+              Website Maintenance & Support
+            </span>
+
+            <h1>
+              Keep Your Website
+              <span class="m-gradient">Running Smoothly.</span>
+            </h1>
+
+            <p>
+              Your website needs regular care even after launch.
+              We help you maintain, update, secure and improve your
+              website with ongoing technical assistance and maintenance
+              services designed around your business requirements.
+            </p>
+
+            <div class="m-hero-actions">
+              <a href="#maintenance-plans" class="m-btn m-btn-primary">
+                Explore Maintenance Plans
+                <i class="bi bi-arrow-right"></i>
+              </a>
+
+              <a href="#maintenance-services" class="m-btn m-btn-outline">
+                Explore Services
+                <i class="bi bi-grid"></i>
+              </a>
+            </div>
+
+            <div class="m-hero-points">
+              <span><i class="bi bi-check-circle-fill"></i> Regular Updates</span>
+              <span><i class="bi bi-check-circle-fill"></i> Technical Assistance</span>
+              <span><i class="bi bi-check-circle-fill"></i> Website Care</span>
+            </div>
+
+          </div>
+
+          <div class="col-lg-5">
+
+            <div class="m-dashboard">
+
+              <div class="m-dashboard-top">
+                <strong><i class="bi bi-speedometer2 me-2 text-primary"></i>Website Health Overview</strong>
+                <span><i class="bi bi-circle-fill me-1"></i>Dashboard Concept</span>
+              </div>
+
+              <div class="m-health-score">
+                <div class="m-score-circle">OK</div>
+                <div>
+                  <strong>Website Maintenance</strong>
+                  <small>Illustrative maintenance overview</small>
+                </div>
+              </div>
+
+              <div class="m-monitor-list">
+
+                <div class="m-monitor-item">
+                  <i class="bi bi-arrow-repeat"></i>
+                  <div>
+                    <strong>Website Updates</strong>
+                    <small>Content and software updates</small>
+                  </div>
+                  <i class="bi bi-check-circle-fill m-check"></i>
+                </div>
+
+                <div class="m-monitor-item">
+                  <i class="bi bi-shield-lock"></i>
+                  <div>
+                    <strong>Security Attention</strong>
+                    <small>Security checks and configuration</small>
+                  </div>
+                  <i class="bi bi-check-circle-fill m-check"></i>
+                </div>
+
+                <div class="m-monitor-item">
+                  <i class="bi bi-speedometer2"></i>
+                  <div>
+                    <strong>Performance Review</strong>
+                    <small>Website performance assessment</small>
+                  </div>
+                  <i class="bi bi-check-circle-fill m-check"></i>
+                </div>
+
+                <div class="m-monitor-item">
+                  <i class="bi bi-database-check"></i>
+                  <div>
+                    <strong>Backup Requirements</strong>
+                    <small>Backup planning and assistance</small>
+                  </div>
+                  <i class="bi bi-check-circle-fill m-check"></i>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MAINTENANCE PLANS -->
+    <section class="m-section" id="maintenance-plans">
+      <div class="m-container">
+
+        <div class="m-heading">
+          <span>Website Care Plans</span>
+          <h2>Choose the Right Maintenance Support</h2>
+          <p>
+            Different websites have different maintenance needs.
+            Choose a service category according to your website size,
+            update requirements and technical support needs.
+          </p>
+        </div>
+
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-4">
+            <div class="m-plan-card">
+
+              <span class="m-plan-type">Starter</span>
+              <h3>Basic Care</h3>
+
+              <p class="m-description">
+                Suitable for personal websites, portfolios
+                and smaller business websites.
+              </p>
+
+              <div class="m-plan-divider"></div>
+
+              <ul>
+                <li><i class="bi bi-check-circle-fill"></i> Basic website updates</li>
+                <li><i class="bi bi-check-circle-fill"></i> Content and text changes</li>
+                <li><i class="bi bi-check-circle-fill"></i> Basic technical assistance</li>
+                <li><i class="bi bi-check-circle-fill"></i> Periodic website review</li>
+                <li><i class="bi bi-check-circle-fill"></i> Backup guidance</li>
+                <li><i class="bi bi-check-circle-fill"></i> Basic maintenance support</li>
+              </ul>
+
+              <a class="m-plan-btn"
+                href="https://wa.me/918984240820?text=Hello%2C%20I%20want%20details%20about%20Basic%20Website%20Care.">
+                Get Started
+              </a>
+
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="m-plan-card m-featured">
+
+              <span class="m-popular">POPULAR CHOICE</span>
+              <span class="m-plan-type">Business</span>
+              <h3>Standard Care</h3>
+
+              <p class="m-description">
+                Suitable for business websites that need
+                regular updates and technical attention.
+              </p>
+
+              <div class="m-plan-divider"></div>
+
+              <ul>
+                <li><i class="bi bi-check-circle-fill"></i> Regular website updates</li>
+                <li><i class="bi bi-check-circle-fill"></i> Technical issue assistance</li>
+                <li><i class="bi bi-check-circle-fill"></i> Security configuration checks</li>
+                <li><i class="bi bi-check-circle-fill"></i> Performance review</li>
+                <li><i class="bi bi-check-circle-fill"></i> Backup coordination</li>
+                <li><i class="bi bi-check-circle-fill"></i> Ongoing maintenance assistance</li>
+              </ul>
+
+              <a class="m-plan-btn"
+                href="https://wa.me/918984240820?text=Hello%2C%20I%20want%20details%20about%20Standard%20Website%20Care.">
+                Get Started
+              </a>
+
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="m-plan-card">
+
+              <span class="m-plan-type">Advanced</span>
+              <h3>Complete Care</h3>
+
+              <p class="m-description">
+                Suitable for larger websites and businesses
+                requiring more extensive technical assistance.
+              </p>
+
+              <div class="m-plan-divider"></div>
+
+              <ul>
+                <li><i class="bi bi-check-circle-fill"></i> Extended website maintenance</li>
+                <li><i class="bi bi-check-circle-fill"></i> Advanced issue investigation</li>
+                <li><i class="bi bi-check-circle-fill"></i> Security review assistance</li>
+                <li><i class="bi bi-check-circle-fill"></i> Performance assessment</li>
+                <li><i class="bi bi-check-circle-fill"></i> Backup and recovery planning</li>
+                <li><i class="bi bi-check-circle-fill"></i> Technical support coordination</li>
+              </ul>
+
+              <a class="m-plan-btn"
+                href="https://wa.me/918984240820?text=Hello%2C%20I%20want%20details%20about%20Complete%20Website%20Care.">
+                Contact Sales
+              </a>
+
+            </div>
+          </div>
+
+        </div>
+
+        <p class="m-plan-note">
+          These are indicative maintenance service categories, not fixed
+          subscription packages. Final pricing, frequency of checks,
+          update limits, response times, backup frequency, recovery scope
+          and support hours will be defined in the individual quotation
+          and service agreement.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- SIX SERVICES -->
+    <section class="m-section m-section-light" id="maintenance-services">
+      <div class="m-container">
+
+        <div class="m-heading">
+          <span>Our Maintenance Services</span>
+          <h2>Complete Website Care & Technical Support</h2>
+          <p>
+            Explore the services that help keep your website
+            updated, maintained and technically organized.
+          </p>
+        </div>
+
+        <div class="row g-4">
+
+          <!-- 01 WEBSITE UPDATES -->
+          <div class="col-md-6 col-lg-4">
+            <div class="m-service-card">
+
+              <div class="m-service-icon">
+                <i class="bi bi-arrow-repeat"></i>
+              </div>
+
+              <h3>Website Updates</h3>
+
+              <p>
+                Keep your website content and supported website
+                components up to date with regular changes
+                according to your requirements.
+              </p>
+
+              <ul>
+                <li><i class="bi bi-check2"></i> Text and content updates</li>
+                <li><i class="bi bi-check2"></i> Image and banner replacement</li>
+                <li><i class="bi bi-check2"></i> Page content modifications</li>
+                <li><i class="bi bi-check2"></i> Contact information updates</li>
+                <li><i class="bi bi-check2"></i> Supported software updates</li>
+              </ul>
+
+            </div>
+          </div>
+
+          <!-- 02 TECHNICAL ISSUE SUPPORT -->
+          <div class="col-md-6 col-lg-4">
+            <div class="m-service-card">
+
+              <div class="m-service-icon">
+                <i class="bi bi-tools"></i>
+              </div>
+
+              <h3>Technical Issue Support</h3>
+
+              <p>
+                Get assistance identifying and resolving technical
+                problems that affect website functionality
+                and user experience.
+              </p>
+
+              <ul>
+                <li><i class="bi bi-check2"></i> Website loading issues</li>
+                <li><i class="bi bi-check2"></i> Broken links and page errors</li>
+                <li><i class="bi bi-check2"></i> Form functionality checks</li>
+                <li><i class="bi bi-check2"></i> Display and layout problems</li>
+                <li><i class="bi bi-check2"></i> Technical troubleshooting</li>
+              </ul>
+
+            </div>
+          </div>
+
+          <!-- 03 SECURITY -->
+          <div class="col-md-6 col-lg-4">
+            <div class="m-service-card">
+
+              <div class="m-service-icon">
+                <i class="bi bi-shield-lock"></i>
+              </div>
+
+              <h3>Security Attention</h3>
+
+              <p>
+                Maintain awareness of website security requirements
+                through configuration reviews, supported updates
+                and security-related assistance.
+              </p>
+
+              <ul>
+                <li><i class="bi bi-check2"></i> Security configuration checks</li>
+                <li><i class="bi bi-check2"></i> SSL and HTTPS checks</li>
+                <li><i class="bi bi-check2"></i> Software update assistance</li>
+                <li><i class="bi bi-check2"></i> Access and permission review</li>
+                <li><i class="bi bi-check2"></i> Basic security troubleshooting</li>
+              </ul>
+
+            </div>
+          </div>
+
+          <!-- 04 PERFORMANCE -->
+          <div class="col-md-6 col-lg-4">
+            <div class="m-service-card">
+
+              <div class="m-service-icon">
+                <i class="bi bi-speedometer2"></i>
+              </div>
+
+              <h3>Performance Review</h3>
+
+              <p>
+                Review important website performance factors
+                and identify areas that may need improvement.
+              </p>
+
+              <ul>
+                <li><i class="bi bi-check2"></i> Website loading assessment</li>
+                <li><i class="bi bi-check2"></i> Image optimization review</li>
+                <li><i class="bi bi-check2"></i> Page performance analysis</li>
+                <li><i class="bi bi-check2"></i> Mobile responsiveness checks</li>
+                <li><i class="bi bi-check2"></i> Improvement recommendations</li>
+              </ul>
+
+            </div>
+          </div>
+
+          <!-- 05 BACKUP -->
+          <div class="col-md-6 col-lg-4">
+            <div class="m-service-card">
+
+              <div class="m-service-icon">
+                <i class="bi bi-database-check"></i>
+              </div>
+
+              <h3>Backup Requirements</h3>
+
+              <p>
+                Plan and coordinate website backup requirements
+                so important website files and supported databases
+                have a recovery option.
+              </p>
+
+              <ul>
+                <li><i class="bi bi-check2"></i> Website file backup planning</li>
+                <li><i class="bi bi-check2"></i> Database backup assistance</li>
+                <li><i class="bi bi-check2"></i> Backup frequency planning</li>
+                <li><i class="bi bi-check2"></i> Backup storage guidance</li>
+                <li><i class="bi bi-check2"></i> Restoration assistance</li>
+              </ul>
+
+            </div>
+          </div>
+
+          <!-- 06 TECHNICAL ASSISTANCE -->
+          <div class="col-md-6 col-lg-4">
+            <div class="m-service-card">
+
+              <div class="m-service-icon">
+                <i class="bi bi-headset"></i>
+              </div>
+
+              <h3>Technical Assistance</h3>
+
+              <p>
+                Get technical guidance and support for website-related
+                questions, configurations and routine maintenance needs.
+              </p>
+
+              <ul>
+                <li><i class="bi bi-check2"></i> Website administration guidance</li>
+                <li><i class="bi bi-check2"></i> Hosting-related assistance</li>
+                <li><i class="bi bi-check2"></i> Domain and DNS guidance</li>
+                <li><i class="bi bi-check2"></i> Website configuration help</li>
+                <li><i class="bi bi-check2"></i> Technical support enquiries</li>
+              </ul>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SUPPORT AREAS -->
+    <section class="m-section">
+      <div class="m-container">
+
+        <div class="m-heading">
+          <span>What We Look After</span>
+          <h2>Important Areas of Website Maintenance</h2>
+          <p>
+            A website contains several connected components.
+            Regular attention to these areas helps identify
+            potential problems and maintenance requirements.
+          </p>
+        </div>
+
+        <div class="row g-3">
+
+          <div class="col-md-6 col-lg-4">
+            <div class="m-support-item">
+              <i class="bi bi-window"></i>
+              <div>
+                <h3>Website Content</h3>
+                <p>Pages, text, images, banners, links and business information.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="m-support-item">
+              <i class="bi bi-code-slash"></i>
+              <div>
+                <h3>Website Functionality</h3>
+                <p>Forms, navigation, buttons, integrations and website features.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="m-support-item">
+              <i class="bi bi-shield-check"></i>
+              <div>
+                <h3>Security Configuration</h3>
+                <p>SSL, supported software updates and access permissions.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="m-support-item">
+              <i class="bi bi-speedometer"></i>
+              <div>
+                <h3>Website Performance</h3>
+                <p>Page loading, responsive behaviour and performance opportunities.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="m-support-item">
+              <i class="bi bi-cloud-arrow-up"></i>
+              <div>
+                <h3>Backup & Recovery</h3>
+                <p>Backup planning, storage arrangements and restoration requirements.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="m-support-item">
+              <i class="bi bi-server"></i>
+              <div>
+                <h3>Hosting & Domain</h3>
+                <p>Hosting configurations, DNS records and domain-related support.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MAINTENANCE PROCESS -->
+    <section class="m-section m-section-light">
+      <div class="m-container">
+
+        <div class="m-heading">
+          <span>Our Maintenance Process</span>
+          <h2>How We Maintain Your Website</h2>
+          <p>
+            Our maintenance workflow focuses on understanding,
+            reviewing and addressing the website requirements
+            agreed with each client.
+          </p>
+        </div>
+
+        <div class="row g-3">
+
+          <div class="col-md-6 col-lg-3">
+            <div class="m-cycle-card">
+              <div class="m-cycle-number">01</div>
+              <h3>Website Assessment</h3>
+              <p>Understand the existing website, technology, hosting and maintenance requirements.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="m-cycle-card">
+              <div class="m-cycle-number">02</div>
+              <h3>Maintenance Planning</h3>
+              <p>Define updates, checks, support requirements and the agreed service scope.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="m-cycle-card">
+              <div class="m-cycle-number">03</div>
+              <h3>Updates & Improvements</h3>
+              <p>Carry out approved updates, technical assistance and maintenance tasks.</p>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="m-cycle-card">
+              <div class="m-cycle-number">04</div>
+              <h3>Review & Reporting</h3>
+              <p>Review completed work and communicate relevant observations and recommendations.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="m-section">
+      <div class="m-container">
+
+        <div class="m-heading">
+          <span>Frequently Asked Questions</span>
+          <h2>Website Maintenance FAQs</h2>
+          <p>Common questions about website maintenance and ongoing support.</p>
+        </div>
+
+        <div class="accordion" id="maintenanceFAQ">
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#mf1">
+                1. What is website maintenance?
+              </button>
+            </h3>
+            <div id="mf1" class="accordion-collapse collapse show" data-bs-parent="#maintenanceFAQ">
+              <div class="accordion-body">
+                Website maintenance includes regular updates, technical
+                checks, security attention, backup planning and other
+                activities that help keep a website maintained.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mf2">
+                2. Why does my website need maintenance?
+              </button>
+            </h3>
+            <div id="mf2" class="accordion-collapse collapse" data-bs-parent="#maintenanceFAQ">
+              <div class="accordion-body">
+                Websites may need content changes, software updates,
+                security reviews, performance improvements and
+                troubleshooting as business requirements evolve.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mf3">
+                3. Can you update my website content?
+              </button>
+            </h3>
+            <div id="mf3" class="accordion-collapse collapse" data-bs-parent="#maintenanceFAQ">
+              <div class="accordion-body">
+                Yes. We can assist with agreed content changes,
+                text modifications, image replacements, banners
+                and other website updates.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mf4">
+                4. Do you provide technical issue support?
+              </button>
+            </h3>
+            <div id="mf4" class="accordion-collapse collapse" data-bs-parent="#maintenanceFAQ">
+              <div class="accordion-body">
+                Yes. We can investigate supported website issues
+                such as page errors, broken links, form problems
+                and display-related issues according to the service scope.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mf5">
+                5. Does website maintenance include security?
+              </button>
+            </h3>
+            <div id="mf5" class="accordion-collapse collapse" data-bs-parent="#maintenanceFAQ">
+              <div class="accordion-body">
+                Security-related maintenance can include supported
+                software updates, configuration reviews, SSL checks
+                and access permission reviews. No maintenance service
+                can guarantee complete protection against every attack.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mf6">
+                6. How often should a website be backed up?
+              </button>
+            </h3>
+            <div id="mf6" class="accordion-collapse collapse" data-bs-parent="#maintenanceFAQ">
+              <div class="accordion-body">
+                Backup frequency depends on how frequently your
+                website content and data change. Websites with frequent
+                updates may need more frequent backups than static sites.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mf7">
+                7. Can you improve my website loading speed?
+              </button>
+            </h3>
+            <div id="mf7" class="accordion-collapse collapse" data-bs-parent="#maintenanceFAQ">
+              <div class="accordion-body">
+                We can review website performance and recommend
+                improvements such as image optimization, resource
+                optimization and other technical changes. Actual
+                results depend on the website and hosting environment.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mf8">
+                8. Do you offer monthly maintenance services?
+              </button>
+            </h3>
+            <div id="mf8" class="accordion-collapse collapse" data-bs-parent="#maintenanceFAQ">
+              <div class="accordion-body">
+                Maintenance can be arranged as a recurring service
+                according to the agreed plan, task limits, frequency
+                and support conditions.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mf9">
+                9. Can you maintain a website built by another developer?
+              </button>
+            </h3>
+            <div id="mf9" class="accordion-collapse collapse" data-bs-parent="#maintenanceFAQ">
+              <div class="accordion-body">
+                Yes, subject to a technical assessment and access
+                to the required website files, hosting, domain and
+                other relevant systems.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mf10">
+                10. How can I request website maintenance support?
+              </button>
+            </h3>
+            <div id="mf10" class="accordion-collapse collapse" data-bs-parent="#maintenanceFAQ">
+              <div class="accordion-body">
+                Contact us through WhatsApp or email with your
+                website URL and the issue or maintenance service
+                you require. Our team can discuss the next steps.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="m-cta text-center">
+      <div class="m-container">
+
+        <h2>Let Us Take Care of Your Website.</h2>
+
+        <p>
+          Need regular website updates, technical support,
+          performance reviews or backup assistance?
+          Connect with NextGen Digital Solutions and discuss
+          a maintenance solution for your website.
+        </p>
+
+        <a href="https://wa.me/918984240820?text=Hello%20NextGen%20Digital%20Solutions%2C%20I%20need%20Website%20Maintenance%20and%20Support."
+          class="m-cta-btn" target="_blank" rel="noopener">
+          <i class="bi bi-whatsapp"></i>
+          Request Maintenance Support
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================
+       NGDS FOOTER
+  ========================================== -->
+
+  <footer class="ngds-footer">
+
+    <div class="ngds-footer-main">
+      <div class="container">
+
+        <div class="ngds-footer-grid">
+
+          <!-- COMPANY -->
+
+          <div class="ngds-footer-brand">
+
+            <a href="../index.html#home" class="ngds-footer-logo">
+              <img src="../assets/images/logo/Glossy Blue Lightning App Icon-2.png" alt="NextGen Digital Solutions Logo"
+                loading="lazy">
+            </a>
+
+            <h3>NextGen Digital Solutions</h3>
+
+            <p class="ngds-footer-description">
+              Empowering businesses with innovative digital solutions.
+              We combine technology, creativity and strategy to help
+              businesses build their digital presence and grow.
+            </p>
+
+            <div class="ngds-footer-socials">
+              <a href="https://www.instagram.com/nextgendigitalsolutions.sbp/" target="_blank" rel="noopener noreferrer"
+                aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+              </a>
+
+              <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <i class="bi bi-whatsapp"></i>
+              </a>
+
+              <a href="mailto:infonextgendigitalsolution@gmail.com" aria-label="Email">
+                <i class="bi bi-envelope"></i>
+              </a>
+            </div>
+
+          </div>
+
+
+          <!-- QUICK LINKS -->
+
+          <div class="ngds-footer-column">
+            <h4>Quick Links</h4>
+
+            <ul>
+              <li><a href="../index.html#home">Home</a></li>
+              <li><a href="../index.html#about">About Us</a></li>
+              <li><a href="../index.html#services">Our Services</a></li>
+              <li><a href="../index.html#industries">Industries We Serve</a></li>
+              <li><a href="../index.html#why-choose-us">Why Choose Us</a></li>
+              <li><a href="../index.html#projects">Our Projects</a></li>
+              <li><a href="../index.html#process">Our Process</a></li>
+              <li><a href="../index.html#founder">Founder</a></li>
+              <li><a href="../index.html#faq">FAQs</a></li>
+              <li><a href="../index.html#contact">Contact Us</a></li>
+            </ul>
+          </div>
+
+
+          <!-- SERVICES -->
+
+          <div class="ngds-footer-column">
+            <h4>Our Services</h4>
+
+            <ul>
+              <li><a href="website-development.html">Website Development</a></li>
+              <li><a href="digital-marketing.html">Digital Marketing</a></li>
+              <li><a href="seo-services.html">SEO Services</a></li>
+              <li><a href="ecommerce-solutions.html">E-commerce Solutions</a></li>
+              <li><a href="creative-branding.html">Creative & Branding</a></li>
+              <li><a href="hosting-domain.html">Hosting & Domain</a></li>
+              <li><a href="wifi-networking.html">WiFi & Networking</a></li>
+              <li><a href="website-maintenance.html">Website Maintenance</a></li>
+            </ul>
+          </div>
+
+
+          <!-- CONTACT -->
+
+          <div class="ngds-footer-column ngds-footer-contact">
+            <h4>Get In Touch</h4>
+
+            <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer"
+              class="ngds-footer-contact-item">
+              <i class="bi bi-whatsapp"></i>
+              <span>+91 89842 40820</span>
+            </a>
+
+            <a href="mailto:infonextgendigitalsolution@gmail.com" class="ngds-footer-contact-item">
+              <i class="bi bi-envelope"></i>
+              <span>infonextgendigitalsolution@gmail.com</span>
+            </a>
+
+            <a href="tel:+918984240820" class="ngds-footer-contact-item">
+              <i class="bi bi-telephone"></i>
+              <span>+91 89842 40820</span>
+            </a>
+
+            <div class="ngds-footer-contact-item">
+              <i class="bi bi-geo-alt"></i>
+              <span>Sambalpur, Odisha, India</span>
+            </div>
+
+            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20want%20to%20discuss%20digital%20marketing%20services."
+              target="_blank" rel="noopener noreferrer" class="ngds-footer-cta">
+              Let's Discuss Your Project
+              <i class="bi bi-arrow-up-right"></i>
+            </a>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+
+    <!-- FOOTER BOTTOM -->
+
+    <div class="ngds-footer-bottom">
+      <div class="container">
+
+        <div class="ngds-footer-bottom-inner">
+
+          <p>
+            © <span id="ngdsCopyrightYear">2026</span>
+            NextGen Digital Solutions. All Rights Reserved.
+          </p>
+
+          <div class="ngds-footer-legal">
+            <a href="../legal/privacy-policy.html">Privacy Policy</a>
+            <a href="../legal/terms-and-conditions.html">Terms & Conditions</a>
+            <a href="../legal/refund-policy.html">Refund Policy</a>
+          </div>
+
+          <a href="#page-top" class="ngds-back-to-top" aria-label="Back to top">
+            <i class="bi bi-arrow-up"></i>
+          </a>
+
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/script.js"></script>
+  <script src="../assets/js/navbar.js"></script>
+  <script src="../assets/js/animations.js"></script>
+
+</body>
+
+</html>

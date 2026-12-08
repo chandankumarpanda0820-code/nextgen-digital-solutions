@@ -1,0 +1,2495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>E-Commerce Solutions | NextGen Digital Solutions</title>
+
+  <meta name="description"
+    content="NextGen Digital Solutions provides e-commerce solutions including online store development, shopping cart integration, payment gateway integration, product management, order management and admin dashboards.">
+
+  <meta name="keywords"
+    content="E-Commerce Development, Online Store Development, Shopping Cart Integration, Payment Gateway Integration, Product Management, Order Management System, Admin Dashboard, E-Commerce Solutions Sambalpur">
+
+  <meta name="author" content="NextGen Digital Solutions">
+  <meta name="robots" content="index, follow">
+
+  <link rel="canonical" href="https://nextgendigitalsbp.services/services/e-commerce-solutions.html">
+
+  <meta property="og:title" content="E-Commerce Solutions | NextGen Digital Solutions">
+  <meta property="og:description"
+    content="Build and manage your online store with complete e-commerce development solutions.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nextgendigitalsbp.services/services/e-commerce-solutions.html">
+
+  <link rel="icon" href="../favicon.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+  <!-- Main Website CSS -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/navbar.css">
+  <link rel="stylesheet" href="../assets/css/services.css">
+  <link rel="stylesheet" href="../assets/css/footer.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+
+  <!-- E-Commerce Page CSS -->
+  <style>
+    /* ==========================================
+       NEXTGEN DIGITAL SOLUTIONS
+       E-COMMERCE SOLUTIONS PAGE
+    ========================================== */
+
+    .ng-ecommerce {
+      --ec-blue: #1769ff;
+      --ec-cyan: #19b8d8;
+      --ec-dark: #101d35;
+      --ec-text: #68758a;
+      --ec-light: #f4f8ff;
+      --ec-border: #e5ebf4;
+
+      color: var(--ec-dark);
+      overflow: hidden;
+    }
+
+    .ng-ecommerce section {
+      position: relative;
+    }
+
+    .ng-ecommerce .ec-container {
+      width: min(1180px, 92%);
+      margin: 0 auto;
+    }
+
+    .ng-ecommerce .ec-section {
+      padding: 90px 0;
+    }
+
+    .ng-ecommerce .ec-heading {
+      max-width: 760px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .ng-ecommerce .ec-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 15px;
+      border-radius: 30px;
+      color: var(--ec-blue);
+      background: #edf4ff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .ng-ecommerce .ec-heading h2 {
+      margin: 18px 0 12px;
+      font-size: clamp(29px, 4vw, 43px);
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -1.5px;
+    }
+
+    .ng-ecommerce .ec-heading h2 span {
+      color: var(--ec-blue);
+      background: linear-gradient(100deg, #1769ff, #18b9d9);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .ng-ecommerce .ec-heading p {
+      max-width: 700px;
+      margin: 0 auto;
+      color: var(--ec-text);
+      font-size: 14px;
+      line-height: 1.9;
+    }
+
+    /* BUTTONS */
+
+    .ng-ecommerce .ec-btn-primary,
+    .ng-ecommerce .ec-btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 48px;
+      padding: 13px 21px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 800;
+      text-decoration: none;
+      transition: .25s ease;
+    }
+
+    .ng-ecommerce .ec-btn-primary {
+      color: #fff;
+      background: linear-gradient(110deg, #1769ff, #17b9dc);
+      border: 1px solid transparent;
+    }
+
+    .ng-ecommerce .ec-btn-primary:hover {
+      color: #fff;
+      transform: translateY(-3px);
+      box-shadow: 0 12px 25px rgba(23, 105, 255, .2);
+    }
+
+    .ng-ecommerce .ec-btn-outline {
+      color: var(--ec-dark);
+      background: #fff;
+      border: 1px solid #dce6f5;
+    }
+
+    .ng-ecommerce .ec-btn-outline:hover {
+      color: var(--ec-blue);
+      border-color: var(--ec-blue);
+      transform: translateY(-3px);
+    }
+
+    /* HERO */
+
+    .ng-ec-hero {
+      padding: 125px 0 90px;
+      background:
+        radial-gradient(circle at 85% 20%, rgba(25, 184, 216, .12), transparent 30%),
+        radial-gradient(circle at 10% 80%, rgba(23, 105, 255, .09), transparent 30%),
+        #f7faff;
+    }
+
+    .ng-ec-hero .ec-hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 15px;
+      border-radius: 30px;
+      color: var(--ec-blue);
+      background: #eaf2ff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .8px;
+      text-transform: uppercase;
+    }
+
+    .ng-ec-hero h1 {
+      max-width: 700px;
+      margin: 22px 0 18px;
+      font-size: clamp(37px, 5.4vw, 62px);
+      font-weight: 800;
+      line-height: 1.13;
+      letter-spacing: -2.5px;
+    }
+
+    .ng-ec-hero h1 span {
+      display: block;
+      color: var(--ec-blue);
+      background: linear-gradient(100deg, #1769ff, #19b8d8);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .ng-ec-hero .ec-hero-description {
+      max-width: 610px;
+      color: var(--ec-text);
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
+    .ng-ec-hero .ec-hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-top: 28px;
+    }
+
+    /* HERO VISUAL */
+
+    .ng-ecommerce .ec-hero-visual {
+      max-width: 440px;
+      margin: 25px auto;
+      padding: 25px;
+      border: 1px solid #fff;
+      border-radius: 23px;
+      background: rgba(255, 255, 255, .94);
+      box-shadow: 0 22px 65px rgba(35, 74, 130, .12);
+    }
+
+    .ng-ecommerce .ec-visual-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 23px;
+    }
+
+    .ng-ecommerce .ec-visual-top strong {
+      font-size: 14px;
+    }
+
+    .ng-ecommerce .ec-visual-status {
+      padding: 6px 10px;
+      border-radius: 30px;
+      color: #15965c;
+      background: #e8f9f1;
+      font-size: 10px;
+      font-weight: 800;
+    }
+
+    .ng-ecommerce .ec-store-preview {
+      padding: 20px;
+      border: 1px solid var(--ec-border);
+      border-radius: 15px;
+      background: #f8faff;
+    }
+
+    .ng-ecommerce .ec-store-brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 17px;
+    }
+
+    .ng-ecommerce .ec-store-brand strong {
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .ng-ecommerce .ec-store-brand i {
+      color: var(--ec-blue);
+      font-size: 18px;
+    }
+
+    .ng-ecommerce .ec-store-banner {
+      padding: 20px 14px;
+      border-radius: 11px;
+      color: #fff;
+      background: linear-gradient(120deg, #1769ff, #19b8d8);
+      text-align: center;
+    }
+
+    .ng-ecommerce .ec-store-banner h3 {
+      margin: 0 0 5px;
+      font-size: 19px;
+      font-weight: 800;
+    }
+
+    .ng-ecommerce .ec-store-banner p {
+      margin: 0;
+      font-size: 10px;
+    }
+
+    .ng-ecommerce .ec-store-products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 9px;
+      margin-top: 15px;
+    }
+
+    .ng-ecommerce .ec-product-box {
+      padding: 12px 5px;
+      border: 1px solid var(--ec-border);
+      border-radius: 9px;
+      background: #fff;
+      text-align: center;
+    }
+
+    .ng-ecommerce .ec-product-box i {
+      display: block;
+      margin-bottom: 7px;
+      color: var(--ec-blue);
+      font-size: 23px;
+    }
+
+    .ng-ecommerce .ec-product-box span {
+      color: var(--ec-text);
+      font-size: 9px;
+      font-weight: 700;
+    }
+
+    .ng-ecommerce .ec-visual-footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 17px;
+      padding-top: 14px;
+      border-top: 1px solid var(--ec-border);
+      color: var(--ec-text);
+      font-size: 10px;
+    }
+
+    /* INTRO */
+
+    .ng-ec-intro {
+      background: #fff;
+    }
+
+    .ng-ecommerce .ec-intro-text {
+      max-width: 850px;
+      margin: 25px auto 0;
+      color: var(--ec-text);
+      text-align: center;
+      font-size: 14px;
+      line-height: 2;
+    }
+
+    .ng-ecommerce .ec-intro-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 42px;
+    }
+
+    .ng-ecommerce .ec-intro-card {
+      padding: 26px;
+      border: 1px solid var(--ec-border);
+      border-radius: 17px;
+      background: #fff;
+    }
+
+    .ng-ecommerce .ec-intro-card>i {
+      color: var(--ec-blue);
+      font-size: 27px;
+    }
+
+    .ng-ecommerce .ec-intro-card h3 {
+      margin: 15px 0 9px;
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .ng-ecommerce .ec-intro-card p {
+      margin: 0;
+      color: var(--ec-text);
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    /* SERVICE OVERVIEW */
+
+    .ng-ec-overview {
+      background: #f4f8ff;
+    }
+
+    .ng-ecommerce .ec-service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 45px;
+    }
+
+    .ng-ecommerce .ec-service-card {
+      height: 100%;
+      padding: 27px;
+      border: 1px solid #e4eaf3;
+      border-radius: 19px;
+      background: #fff;
+      transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+    }
+
+    .ng-ecommerce .ec-service-card:hover {
+      transform: translateY(-5px);
+      border-color: #b6d0ff;
+      box-shadow: 0 15px 35px rgba(23, 105, 255, .08);
+    }
+
+    .ng-ecommerce .ec-service-icon {
+      width: 53px;
+      height: 53px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      color: var(--ec-blue);
+      background: #edf4ff;
+      font-size: 24px;
+    }
+
+    .ng-ecommerce .ec-service-card h3 {
+      margin: 19px 0 10px;
+      font-size: 17px;
+      font-weight: 800;
+    }
+
+    .ng-ecommerce .ec-service-card p {
+      margin: 0;
+      color: var(--ec-text);
+      font-size: 12px;
+      line-height: 1.85;
+    }
+
+    .ng-ecommerce .ec-service-card a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 17px;
+      color: var(--ec-blue);
+      font-size: 12px;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .ng-ecommerce .ec-service-card a:hover {
+      gap: 13px;
+    }
+
+    /* DETAILED SERVICE SECTIONS */
+
+    .ng-ecommerce .ec-detail-section {
+      padding: 85px 0;
+      background: #fff;
+      scroll-margin-top: 90px;
+    }
+
+    .ng-ecommerce .ec-detail-section:nth-of-type(even) {
+      background: #f7faff;
+    }
+
+    .ng-ecommerce .ec-detail-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 55px;
+    }
+
+    .ng-ecommerce .ec-detail-layout.ec-reverse {
+      direction: rtl;
+    }
+
+    .ng-ecommerce .ec-detail-layout.ec-reverse>* {
+      direction: ltr;
+    }
+
+    .ng-ecommerce .ec-detail-content .ec-detail-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 17px;
+      color: var(--ec-blue);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .ng-ecommerce .ec-detail-content h2 {
+      margin: 0 0 17px;
+      font-size: clamp(27px, 3.5vw, 39px);
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -1.2px;
+    }
+
+    .ng-ecommerce .ec-detail-content h2 span {
+      color: var(--ec-blue);
+    }
+
+    .ng-ecommerce .ec-detail-content>p {
+      color: var(--ec-text);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    .ng-ecommerce .ec-detail-list {
+      padding: 0;
+      margin: 22px 0 0;
+      list-style: none;
+    }
+
+    .ng-ecommerce .ec-detail-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin: 13px 0;
+      color: #5f6e84;
+      font-size: 12px;
+      line-height: 1.7;
+    }
+
+    .ng-ecommerce .ec-detail-list li i {
+      margin-top: 2px;
+      color: #19a8c5;
+    }
+
+    .ng-ecommerce .ec-detail-visual {
+      padding: 30px;
+      border: 1px solid var(--ec-border);
+      border-radius: 22px;
+      background: #f7faff;
+      box-shadow: 0 15px 40px rgba(35, 74, 130, .06);
+    }
+
+    .ng-ecommerce .ec-detail-visual-icon {
+      width: 70px;
+      height: 70px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 20px;
+      border-radius: 18px;
+      color: #fff;
+      background: linear-gradient(135deg, #1769ff, #18b9d8);
+      font-size: 30px;
+    }
+
+    .ng-ecommerce .ec-detail-visual h3 {
+      margin-bottom: 10px;
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .ng-ecommerce .ec-detail-visual>p {
+      color: var(--ec-text);
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .ng-ecommerce .ec-feature-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 12px;
+      padding: 13px;
+      border: 1px solid var(--ec-border);
+      border-radius: 10px;
+      background: #fff;
+      color: #56657b;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .ng-ecommerce .ec-feature-row i {
+      color: var(--ec-blue);
+      font-size: 17px;
+    }
+
+    /* BENEFITS */
+
+    .ng-ec-benefits {
+      background: #f4f8ff;
+    }
+
+    .ng-ecommerce .ec-benefit-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 17px;
+      margin-top: 42px;
+    }
+
+    .ng-ecommerce .ec-benefit-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      padding: 22px;
+      border: 1px solid var(--ec-border);
+      border-radius: 15px;
+      background: #fff;
+    }
+
+    .ng-ecommerce .ec-benefit-card>i {
+      width: 43px;
+      height: 43px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      border-radius: 12px;
+      color: var(--ec-blue);
+      background: #edf4ff;
+      font-size: 20px;
+    }
+
+    .ng-ecommerce .ec-benefit-card h3 {
+      margin: 2px 0 7px;
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .ng-ecommerce .ec-benefit-card p {
+      margin: 0;
+      color: var(--ec-text);
+      font-size: 11px;
+      line-height: 1.8;
+    }
+
+    /* TECHNOLOGY */
+
+    .ng-ec-tech {
+      background: #fff;
+    }
+
+    .ng-ecommerce .ec-tech-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+      margin-top: 40px;
+    }
+
+    .ng-ecommerce .ec-tech-item {
+      padding: 22px 15px;
+      border: 1px solid var(--ec-border);
+      border-radius: 13px;
+      background: #fff;
+      text-align: center;
+    }
+
+    .ng-ecommerce .ec-tech-item i {
+      display: block;
+      margin-bottom: 10px;
+      color: var(--ec-blue);
+      font-size: 26px;
+    }
+
+    .ng-ecommerce .ec-tech-item span {
+      color: var(--ec-dark);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    /* PROCESS */
+
+    .ng-ec-process {
+      background: #f4f8ff;
+    }
+
+    .ng-ecommerce .ec-process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 17px;
+      margin-top: 42px;
+    }
+
+    .ng-ecommerce .ec-process-card {
+      height: 100%;
+      padding: 22px;
+      border: 1px solid var(--ec-border);
+      border-radius: 15px;
+      background: #fff;
+    }
+
+    .ng-ecommerce .ec-process-number {
+      color: #b8d0fa;
+      font-size: 29px;
+      font-weight: 800;
+    }
+
+    .ng-ecommerce .ec-process-card h3 {
+      margin: 13px 0 8px;
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .ng-ecommerce .ec-process-card p {
+      margin: 0;
+      color: var(--ec-text);
+      font-size: 11px;
+      line-height: 1.8;
+    }
+
+    /* FAQ */
+
+    .ng-ec-faq {
+      background: #fff;
+    }
+
+    .ng-ecommerce .ec-faq-list {
+      max-width: 850px;
+      margin: 40px auto 0;
+    }
+
+    .ng-ecommerce .ec-faq-item {
+      margin-bottom: 12px;
+      border: 1px solid var(--ec-border);
+      border-radius: 12px;
+      background: #fff;
+      overflow: hidden;
+    }
+
+    .ng-ecommerce .ec-faq-question {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      padding: 18px 20px;
+      border: 0;
+      background: transparent;
+      color: var(--ec-dark);
+      text-align: left;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .ng-ecommerce .ec-faq-question i {
+      color: var(--ec-blue);
+      transition: transform .2s ease;
+    }
+
+    .ng-ecommerce .ec-faq-question[aria-expanded="true"] i {
+      transform: rotate(180deg);
+    }
+
+    .ng-ecommerce .ec-faq-answer {
+      display: none;
+      padding: 0 20px 18px;
+      color: var(--ec-text);
+      font-size: 12px;
+      line-height: 1.9;
+    }
+
+    .ng-ecommerce .ec-faq-answer.open {
+      display: block;
+    }
+
+    /* CTA */
+
+    .ng-ec-cta {
+      padding: 80px 0;
+      color: #fff;
+      background: linear-gradient(115deg, #102d5c, #1769ff);
+      text-align: center;
+    }
+
+    .ng-ecommerce .ec-cta-label {
+      display: inline-block;
+      margin-bottom: 18px;
+      padding: 8px 14px;
+      border: 1px solid rgba(255, 255, 255, .25);
+      border-radius: 30px;
+      color: #fff;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .ng-ecommerce .ec-cta-content h2 {
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: clamp(29px, 4vw, 43px);
+      line-height: 1.25;
+      font-weight: 800;
+    }
+
+    .ng-ecommerce .ec-cta-content p {
+      max-width: 620px;
+      margin: 17px auto 25px;
+      color: rgba(255, 255, 255, .8);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    .ng-ecommerce .ec-cta-content .ec-btn-primary {
+      color: var(--ec-blue);
+      background: #fff;
+    }
+
+    .ng-ecommerce .ec-cta-content .ec-btn-primary:hover {
+      color: var(--ec-blue);
+      background: #edf4ff;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 991px) {
+      .ng-ecommerce .ec-service-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .ng-ecommerce .ec-process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .ng-ecommerce .ec-tech-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .ng-ec-hero {
+        padding-top: 110px;
+      }
+
+      .ng-ecommerce .ec-detail-layout {
+        gap: 30px;
+      }
+    }
+
+    @media (max-width: 767px) {
+
+      .ng-ecommerce .ec-section,
+      .ng-ecommerce .ec-detail-section {
+        padding: 65px 0;
+      }
+
+      .ng-ec-hero {
+        padding: 105px 0 65px;
+        text-align: center;
+      }
+
+      .ng-ec-hero h1 {
+        letter-spacing: -1.5px;
+      }
+
+      .ng-ec-hero .ec-hero-description {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 13px;
+      }
+
+      .ng-ec-hero .ec-hero-actions {
+        justify-content: center;
+      }
+
+      .ng-ecommerce .ec-intro-grid,
+      .ng-ecommerce .ec-service-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .ng-ecommerce .ec-detail-layout,
+      .ng-ecommerce .ec-detail-layout.ec-reverse {
+        grid-template-columns: 1fr;
+        direction: ltr;
+      }
+
+      .ng-ecommerce .ec-benefit-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .ng-ecommerce .ec-tech-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .ng-ecommerce .ec-process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .ng-ec-cta {
+        padding: 65px 0;
+      }
+    }
+
+    @media (max-width: 430px) {
+      .ng-ecommerce .ec-process-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .ng-ecommerce .ec-tech-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .ng-ec-hero h1 {
+        font-size: 37px;
+      }
+
+      .ng-ecommerce .ec-hero-visual {
+        padding: 17px;
+      }
+
+      .ng-ecommerce .ec-btn-primary,
+      .ng-ecommerce .ec-btn-outline {
+        width: 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .ng-ecommerce *,
+      .ng-ecommerce *::before,
+      .ng-ecommerce *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "E-Commerce Solutions",
+    "serviceType": "E-Commerce Development",
+    "url": "https://nextgendigitalsbp.services/services/e-commerce-solutions.html",
+    "provider": {
+      "@type": "Organization",
+      "name": "NextGen Digital Solutions",
+      "url": "https://nextgendigitalsbp.services/"
+    },
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Sambalpur"
+      },
+      {
+        "@type": "Country",
+        "name": "India"
+      }
+    ],
+    "description": "Online store development, shopping cart integration, payment gateway integration, product management, order management system and admin dashboard development."
+  }
+  </script>
+
+</head>
+
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader-container"></div>
+
+  <!-- Existing Navbar -->
+  <div id="navbar-container"></div>
+
+
+  <!-- =========================================
+       NGDS PREMIUM FLOATING NAVBAR
+  ========================================== -->
+
+  <header class="ngds-header" id="site-header">
+    <nav class="ngds-navbar" aria-label="Main Navigation">
+
+      <a href="../index.html#home" class="ngds-brand">
+        <img src="../assets/images/logo/Glossy Blue Lightning App Icon-2.png" alt="NextGen Digital Solutions Logo"
+          class="ngds-logo">
+
+        <span class="ngds-brand-info">
+          <strong>NextGen Digital Solutions</strong>
+          <small>NGDS</small>
+        </span>
+      </a>
+
+      <button class="ngds-menu-toggle" id="ngdsMenuToggle" type="button" aria-label="Open navigation"
+        aria-expanded="false" aria-controls="ngdsNavContent">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="ngds-nav-content" id="ngdsNavContent">
+
+        <div class="ngds-nav-links">
+
+          <a href="../index.html#home" class="ngds-nav-link">Home</a>
+          <a href="../index.html#about" class="ngds-nav-link">About</a>
+
+          <div class="ngds-dropdown">
+            <button class="ngds-nav-link ngds-dropdown-toggle active" type="button" aria-expanded="false"
+              aria-haspopup="true">
+              Services <i class="bi bi-chevron-down"></i>
+            </button>
+
+            <div class="ngds-dropdown-menu">
+              <a href="../index.html#services">All Services</a>
+              <a href="website-development.html">Website Development</a>
+              <a href="digital-marketing.html" class="active" aria-current="page">Digital Marketing</a>
+              <a href="seo-services.html">SEO Services</a>
+              <a href="ecommerce-solutions.html">E-commerce Solutions</a>
+              <a href="creative-branding.html">Creative & Branding</a>
+              <a href="hosting-domain.html">Hosting & Domain</a>
+              <a href="wifi-networking.html">WiFi & Networking</a>
+              <a href="website-maintenance.html">Website Maintenance</a>
+            </div>
+          </div>
+
+          <div class="ngds-dropdown">
+            <button class="ngds-nav-link ngds-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">
+              Industries <i class="bi bi-chevron-down"></i>
+            </button>
+
+            <div class="ngds-dropdown-menu">
+              <a href="../index.html#industries">All Industries</a>
+              <a href="../index.html#industries">Education</a>
+              <a href="../index.html#industries">Healthcare</a>
+              <a href="../index.html#industries">Real Estate</a>
+              <a href="../index.html#industries">Retail & E-commerce</a>
+              <a href="../index.html#industries">Hospitality</a>
+              <a href="../index.html#industries">Other Industries</a>
+            </div>
+          </div>
+
+          <a href="../index.html#why-choose-us" class="ngds-nav-link">Why Choose Us</a>
+          <a href="../index.html#founder" class="ngds-nav-link">Founder</a>
+          <a href="../index.html#projects" class="ngds-nav-link">Projects</a>
+          <a href="../index.html#process" class="ngds-nav-link">Process</a>
+          <a href="../index.html#faq" class="ngds-nav-link">FAQ</a>
+
+        </div>
+
+        <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20want%20to%20discuss%20digital%20marketing%20services."
+          target="_blank" rel="noopener noreferrer" class="ngds-nav-cta">
+          <span>Get Started</span>
+          <span class="ngds-cta-icon"><i class="bi bi-arrow-up-right"></i></span>
+        </a>
+
+      </div>
+    </nav>
+  </header>
+
+
+  <main class="ng-ecommerce">
+
+    <!-- ==========================================
+         HERO SECTION
+    =========================================== -->
+
+    <section class="ng-ec-hero">
+
+      <div class="container">
+
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-7">
+
+            <span class="ec-hero-badge">
+              <i class="bi bi-cart-check"></i>
+              E-Commerce Solutions
+            </span>
+
+            <h1>
+              Build Your Online Store.
+              <span>Sell Without Limits.</span>
+            </h1>
+
+            <p class="ec-hero-description">
+              Take your business online with a professional e-commerce
+              platform. We develop online stores with shopping cart
+              functionality, secure payment integration, product
+              management, order management and powerful admin dashboards.
+            </p>
+
+            <div class="ec-hero-actions">
+
+              <a href="#ec-services" class="ec-btn-primary">
+                Explore Our Solutions
+                <i class="bi bi-arrow-right"></i>
+              </a>
+
+              <a href="/#contact" class="ec-btn-outline">
+                Discuss Your Project
+                <i class="bi bi-chat-dots"></i>
+              </a>
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-5">
+
+            <div class="ec-hero-visual">
+
+              <div class="ec-visual-top">
+                <strong>Online Store Preview</strong>
+                <span class="ec-visual-status">Store Concept</span>
+              </div>
+
+              <div class="ec-store-preview">
+
+                <div class="ec-store-brand">
+                  <strong>YOUR ONLINE STORE</strong>
+                  <i class="bi bi-bag-check"></i>
+                </div>
+
+                <div class="ec-store-banner">
+                  <h3>Shop Online</h3>
+                  <p>Discover products and enjoy convenient shopping</p>
+                </div>
+
+                <div class="ec-store-products">
+
+                  <div class="ec-product-box">
+                    <i class="bi bi-box-seam"></i>
+                    <span>Products</span>
+                  </div>
+
+                  <div class="ec-product-box">
+                    <i class="bi bi-cart3"></i>
+                    <span>Shopping Cart</span>
+                  </div>
+
+                  <div class="ec-product-box">
+                    <i class="bi bi-credit-card"></i>
+                    <span>Checkout</span>
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="ec-visual-footer">
+                <span><i class="bi bi-shield-check"></i> Secure Checkout</span>
+                <span><i class="bi bi-phone"></i> Responsive Store</span>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         ABOUT E-COMMERCE
+    =========================================== -->
+
+    <section class="ec-section ng-ec-intro">
+
+      <div class="ec-container">
+
+        <div class="ec-heading">
+
+          <span class="ec-eyebrow">ABOUT OUR E-COMMERCE SERVICE</span>
+
+          <h2>
+            Complete E-Commerce Solutions
+            <span>For Your Business</span>
+          </h2>
+
+          <p>
+            An e-commerce website allows your business to showcase
+            products, accept online orders and manage the shopping
+            experience through one digital platform. We build
+            customized online stores based on your business model,
+            product requirements and operational needs.
+          </p>
+
+        </div>
+
+        <div class="ec-intro-grid">
+
+          <div class="ec-intro-card">
+            <i class="bi bi-shop"></i>
+            <h3>Sell Online</h3>
+            <p>
+              Create a digital storefront where customers can
+              explore your products and place orders online.
+            </p>
+          </div>
+
+          <div class="ec-intro-card">
+            <i class="bi bi-gear-wide-connected"></i>
+            <h3>Manage Operations</h3>
+            <p>
+              Organize products, inventory, customers and orders
+              through a structured management system.
+            </p>
+          </div>
+
+          <div class="ec-intro-card">
+            <i class="bi bi-graph-up-arrow"></i>
+            <h3>Support Business Growth</h3>
+            <p>
+              Build an online shopping experience that can be
+              extended as your business requirements grow.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         SIX SERVICE OVERVIEW
+    =========================================== -->
+
+    <section class="ec-section ng-ec-overview" id="ec-services">
+
+      <div class="ec-container">
+
+        <div class="ec-heading">
+
+          <span class="ec-eyebrow">WHAT WE OFFER</span>
+
+          <h2>
+            Our <span>E-Commerce Services</span>
+          </h2>
+
+          <p>
+            From creating your online store to managing orders,
+            we provide the essential components required for
+            an e-commerce platform.
+          </p>
+
+        </div>
+
+        <div class="ec-service-grid">
+
+          <article class="ec-service-card">
+            <div class="ec-service-icon">
+              <i class="bi bi-shop"></i>
+            </div>
+            <h3>Online Store Development</h3>
+            <p>
+              Custom online shopping websites with product pages,
+              categories, search, responsive layouts and customer-friendly
+              navigation.
+            </p>
+            <a href="#online-store">
+              Explore Service <i class="bi bi-arrow-right"></i>
+            </a>
+          </article>
+
+          <article class="ec-service-card">
+            <div class="ec-service-icon">
+              <i class="bi bi-cart3"></i>
+            </div>
+            <h3>Shopping Cart Integration</h3>
+            <p>
+              Shopping cart functionality that allows customers
+              to add products, update quantities, review totals
+              and proceed to checkout.
+            </p>
+            <a href="#shopping-cart">
+              Explore Service <i class="bi bi-arrow-right"></i>
+            </a>
+          </article>
+
+          <article class="ec-service-card">
+            <div class="ec-service-icon">
+              <i class="bi bi-credit-card"></i>
+            </div>
+            <h3>Payment Gateway Integration</h3>
+            <p>
+              Integration with supported payment providers to
+              enable customers to complete online payments
+              through available payment methods.
+            </p>
+            <a href="#payment-gateway">
+              Explore Service <i class="bi bi-arrow-right"></i>
+            </a>
+          </article>
+
+          <article class="ec-service-card">
+            <div class="ec-service-icon">
+              <i class="bi bi-box-seam"></i>
+            </div>
+            <h3>Product Management</h3>
+            <p>
+              Manage product listings, descriptions, images,
+              categories, pricing, stock information and product
+              availability.
+            </p>
+            <a href="#product-management">
+              Explore Service <i class="bi bi-arrow-right"></i>
+            </a>
+          </article>
+
+          <article class="ec-service-card">
+            <div class="ec-service-icon">
+              <i class="bi bi-clipboard-check"></i>
+            </div>
+            <h3>Order Management System</h3>
+            <p>
+              Organize customer orders, payment status, order
+              processing, shipping information and delivery updates.
+            </p>
+            <a href="#order-management">
+              Explore Service <i class="bi bi-arrow-right"></i>
+            </a>
+          </article>
+
+          <article class="ec-service-card">
+            <div class="ec-service-icon">
+              <i class="bi bi-speedometer2"></i>
+            </div>
+            <h3>Admin Dashboard</h3>
+            <p>
+              A centralized dashboard for managing products,
+              orders, customers, inventory and store information.
+            </p>
+            <a href="#admin-dashboard">
+              Explore Service <i class="bi bi-arrow-right"></i>
+            </a>
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         01. ONLINE STORE DEVELOPMENT
+    =========================================== -->
+
+    <section class="ec-detail-section" id="online-store">
+
+      <div class="ec-container">
+
+        <div class="ec-detail-layout">
+
+          <div class="ec-detail-content">
+
+            <span class="ec-detail-label">
+              <i class="bi bi-shop"></i>
+              SERVICE 01
+            </span>
+
+            <h2>
+              Online Store <span>Development</span>
+            </h2>
+
+            <p>
+              We create professional online shopping websites that
+              help businesses display and sell products through
+              a digital storefront. Your online store can be designed
+              around your brand identity, product categories and
+              customer shopping requirements.
+            </p>
+
+            <p>
+              The focus is on clear navigation, responsive layouts,
+              attractive product presentation and a smooth shopping
+              experience across mobile, tablet and desktop devices.
+            </p>
+
+            <ul class="ec-detail-list">
+              <li><i class="bi bi-check-circle-fill"></i> Custom storefront design and branding</li>
+              <li><i class="bi bi-check-circle-fill"></i> Homepage and product category pages</li>
+              <li><i class="bi bi-check-circle-fill"></i> Product detail pages</li>
+              <li><i class="bi bi-check-circle-fill"></i> Product search and filtering options</li>
+              <li><i class="bi bi-check-circle-fill"></i> Responsive mobile-friendly design</li>
+              <li><i class="bi bi-check-circle-fill"></i> Customer registration and login options</li>
+              <li><i class="bi bi-check-circle-fill"></i> Basic SEO-friendly page structure</li>
+            </ul>
+
+          </div>
+
+          <div class="ec-detail-visual">
+
+            <div class="ec-detail-visual-icon">
+              <i class="bi bi-shop"></i>
+            </div>
+
+            <h3>Your Digital Storefront</h3>
+
+            <p>
+              A structured online shopping experience where
+              customers can browse your store, discover products
+              and access product information.
+            </p>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-grid"></i>
+              Product Categories
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-search"></i>
+              Product Search
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-phone"></i>
+              Responsive Store Design
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-person-circle"></i>
+              Customer Accounts
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         02. SHOPPING CART INTEGRATION
+    =========================================== -->
+
+    <section class="ec-detail-section" id="shopping-cart">
+
+      <div class="ec-container">
+
+        <div class="ec-detail-layout ec-reverse">
+
+          <div class="ec-detail-content">
+
+            <span class="ec-detail-label">
+              <i class="bi bi-cart3"></i>
+              SERVICE 02
+            </span>
+
+            <h2>
+              Shopping Cart <span>Integration</span>
+            </h2>
+
+            <p>
+              Shopping cart functionality allows customers to
+              collect their selected products before completing
+              a purchase. We integrate cart features that help
+              users review their selections and move through
+              the checkout process.
+            </p>
+
+            <p>
+              The cart can be connected with product information,
+              pricing, quantity and checkout functionality according
+              to the selected e-commerce platform.
+            </p>
+
+            <ul class="ec-detail-list">
+              <li><i class="bi bi-check-circle-fill"></i> Add to Cart functionality</li>
+              <li><i class="bi bi-check-circle-fill"></i> Remove products from cart</li>
+              <li><i class="bi bi-check-circle-fill"></i> Update product quantities</li>
+              <li><i class="bi bi-check-circle-fill"></i> Automatic subtotal calculation</li>
+              <li><i class="bi bi-check-circle-fill"></i> Cart summary and order total</li>
+              <li><i class="bi bi-check-circle-fill"></i> Cart persistence where supported</li>
+              <li><i class="bi bi-check-circle-fill"></i> Checkout navigation</li>
+            </ul>
+
+          </div>
+
+          <div class="ec-detail-visual">
+
+            <div class="ec-detail-visual-icon">
+              <i class="bi bi-cart-check"></i>
+            </div>
+
+            <h3>Smart Shopping Cart</h3>
+
+            <p>
+              Give customers a convenient way to review their
+              selected products before placing an order.
+            </p>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-plus-circle"></i>
+              Add Products
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-arrow-repeat"></i>
+              Update Quantity
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-calculator"></i>
+              Calculate Total
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-bag-check"></i>
+              Proceed to Checkout
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         03. PAYMENT GATEWAY INTEGRATION
+    =========================================== -->
+
+    <section class="ec-detail-section" id="payment-gateway">
+
+      <div class="ec-container">
+
+        <div class="ec-detail-layout">
+
+          <div class="ec-detail-content">
+
+            <span class="ec-detail-label">
+              <i class="bi bi-credit-card"></i>
+              SERVICE 03
+            </span>
+
+            <h2>
+              Payment Gateway <span>Integration</span>
+            </h2>
+
+            <p>
+              Enable online payments on your e-commerce website
+              through supported payment gateway providers.
+              Customers can select an available payment method
+              during checkout and complete their transactions.
+            </p>
+
+            <p>
+              We integrate the selected payment gateway according
+              to its technical requirements, merchant account
+              configuration and supported payment methods.
+            </p>
+
+            <ul class="ec-detail-list">
+              <li><i class="bi bi-check-circle-fill"></i> Payment gateway API integration</li>
+              <li><i class="bi bi-check-circle-fill"></i> Checkout payment flow</li>
+              <li><i class="bi bi-check-circle-fill"></i> Payment success and failure handling</li>
+              <li><i class="bi bi-check-circle-fill"></i> Transaction status verification</li>
+              <li><i class="bi bi-check-circle-fill"></i> Order payment status updates</li>
+              <li><i class="bi bi-check-circle-fill"></i> Payment confirmation handling</li>
+              <li><i class="bi bi-check-circle-fill"></i> Sandbox and live environment setup support</li>
+            </ul>
+
+            <p>
+              Payment gateway approval, merchant onboarding,
+              transaction charges and provider-specific requirements
+              are subject to the selected payment provider.
+            </p>
+
+          </div>
+
+          <div class="ec-detail-visual">
+
+            <div class="ec-detail-visual-icon">
+              <i class="bi bi-shield-lock"></i>
+            </div>
+
+            <h3>Online Payment Integration</h3>
+
+            <p>
+              Connect your store with a supported payment provider
+              to process online transactions.
+            </p>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-credit-card"></i>
+              Card Payments
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-phone"></i>
+              UPI and Supported Methods
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-arrow-left-right"></i>
+              Transaction Status
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-shield-check"></i>
+              Secure Provider Checkout
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         04. PRODUCT MANAGEMENT
+    =========================================== -->
+
+    <section class="ec-detail-section" id="product-management">
+
+      <div class="ec-container">
+
+        <div class="ec-detail-layout ec-reverse">
+
+          <div class="ec-detail-content">
+
+            <span class="ec-detail-label">
+              <i class="bi bi-box-seam"></i>
+              SERVICE 04
+            </span>
+
+            <h2>
+              Product <span>Management</span>
+            </h2>
+
+            <p>
+              Product management functionality helps store owners
+              organize and maintain their online product catalogue.
+              Products can be created, updated, categorized and
+              managed through the store's administration system.
+            </p>
+
+            <p>
+              We build product management features based on your
+              product range, inventory requirements and business
+              operations.
+            </p>
+
+            <ul class="ec-detail-list">
+              <li><i class="bi bi-check-circle-fill"></i> Add, edit and delete products</li>
+              <li><i class="bi bi-check-circle-fill"></i> Product names and descriptions</li>
+              <li><i class="bi bi-check-circle-fill"></i> Product image management</li>
+              <li><i class="bi bi-check-circle-fill"></i> Product categories and subcategories</li>
+              <li><i class="bi bi-check-circle-fill"></i> Product pricing and sale prices</li>
+              <li><i class="bi bi-check-circle-fill"></i> Stock and availability management</li>
+              <li><i class="bi bi-check-circle-fill"></i> Product status management</li>
+            </ul>
+
+          </div>
+
+          <div class="ec-detail-visual">
+
+            <div class="ec-detail-visual-icon">
+              <i class="bi bi-box-seam"></i>
+            </div>
+
+            <h3>Product Catalogue Management</h3>
+
+            <p>
+              Keep product information organized and updated
+              through a centralized product management system.
+            </p>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-plus-square"></i>
+              Add New Products
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-images"></i>
+              Manage Product Images
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-tags"></i>
+              Manage Categories and Prices
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-boxes"></i>
+              Track Stock Availability
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         05. ORDER MANAGEMENT SYSTEM
+    =========================================== -->
+
+    <section class="ec-detail-section" id="order-management">
+
+      <div class="ec-container">
+
+        <div class="ec-detail-layout">
+
+          <div class="ec-detail-content">
+
+            <span class="ec-detail-label">
+              <i class="bi bi-clipboard-check"></i>
+              SERVICE 05
+            </span>
+
+            <h2>
+              Order Management <span>System</span>
+            </h2>
+
+            <p>
+              An Order Management System helps store owners manage
+              customer orders from placement to fulfilment.
+              It organizes order details, payment information
+              and delivery status in one place.
+            </p>
+
+            <p>
+              The system can be configured around your order
+              processing workflow, shipping requirements and
+              business operations.
+            </p>
+
+            <ul class="ec-detail-list">
+              <li><i class="bi bi-check-circle-fill"></i> View and manage customer orders</li>
+              <li><i class="bi bi-check-circle-fill"></i> Order details and item summaries</li>
+              <li><i class="bi bi-check-circle-fill"></i> Order status management</li>
+              <li><i class="bi bi-check-circle-fill"></i> Payment status tracking</li>
+              <li><i class="bi bi-check-circle-fill"></i> Customer and shipping details</li>
+              <li><i class="bi bi-check-circle-fill"></i> Order cancellation handling</li>
+              <li><i class="bi bi-check-circle-fill"></i> Order history and records</li>
+            </ul>
+
+          </div>
+
+          <div class="ec-detail-visual">
+
+            <div class="ec-detail-visual-icon">
+              <i class="bi bi-clipboard-data"></i>
+            </div>
+
+            <h3>Order Processing Workflow</h3>
+
+            <p>
+              Organize customer orders through clearly defined
+              order processing stages.
+            </p>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-cart-check"></i>
+              Order Placed
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-box-seam"></i>
+              Order Processing
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-truck"></i>
+              Shipped
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-check-circle"></i>
+              Delivered
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         06. ADMIN DASHBOARD
+    =========================================== -->
+
+    <section class="ec-detail-section" id="admin-dashboard">
+
+      <div class="ec-container">
+
+        <div class="ec-detail-layout ec-reverse">
+
+          <div class="ec-detail-content">
+
+            <span class="ec-detail-label">
+              <i class="bi bi-speedometer2"></i>
+              SERVICE 06
+            </span>
+
+            <h2>
+              E-Commerce <span>Admin Dashboard</span>
+            </h2>
+
+            <p>
+              An admin dashboard provides store owners with a
+              centralized interface to manage their e-commerce
+              website. It brings important store operations
+              together in one management area.
+            </p>
+
+            <p>
+              We develop customized dashboards based on your
+              business requirements, including administrative
+              access, product operations, order handling and
+              customer management.
+            </p>
+
+            <ul class="ec-detail-list">
+              <li><i class="bi bi-check-circle-fill"></i> Admin login and authentication</li>
+              <li><i class="bi bi-check-circle-fill"></i> Dashboard overview and summary</li>
+              <li><i class="bi bi-check-circle-fill"></i> Product management panel</li>
+              <li><i class="bi bi-check-circle-fill"></i> Order management panel</li>
+              <li><i class="bi bi-check-circle-fill"></i> Customer information management</li>
+              <li><i class="bi bi-check-circle-fill"></i> Inventory and stock overview</li>
+              <li><i class="bi bi-check-circle-fill"></i> Sales and order reports</li>
+              <li><i class="bi bi-check-circle-fill"></i> Admin access and role management where required</li>
+            </ul>
+
+          </div>
+
+          <div class="ec-detail-visual">
+
+            <div class="ec-detail-visual-icon">
+              <i class="bi bi-speedometer2"></i>
+            </div>
+
+            <h3>Centralized Admin Panel</h3>
+
+            <p>
+              Manage important store activities through a
+              single administration interface.
+            </p>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-graph-up"></i>
+              Store Overview
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-box"></i>
+              Product Control
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-receipt"></i>
+              Order Management
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-people"></i>
+              Customer Management
+            </div>
+
+            <div class="ec-feature-row">
+              <i class="bi bi-bar-chart"></i>
+              Reports and Analytics
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         BENEFITS
+    =========================================== -->
+
+    <section class="ec-section ng-ec-benefits">
+
+      <div class="ec-container">
+
+        <div class="ec-heading">
+
+          <span class="ec-eyebrow">WHY CHOOSE E-COMMERCE</span>
+
+          <h2>
+            Benefits of an <span>Online Store</span>
+          </h2>
+
+          <p>
+            A well-planned e-commerce platform can help organize
+            your online sales operations and make shopping more
+            convenient for customers.
+          </p>
+
+        </div>
+
+        <div class="ec-benefit-grid">
+
+          <div class="ec-benefit-card">
+            <i class="bi bi-globe"></i>
+            <div>
+              <h3>Online Business Presence</h3>
+              <p>
+                Make your products available through your own
+                online storefront.
+              </p>
+            </div>
+          </div>
+
+          <div class="ec-benefit-card">
+            <i class="bi bi-clock"></i>
+            <div>
+              <h3>Convenient Shopping</h3>
+              <p>
+                Allow customers to browse products and place
+                orders online at their convenience.
+              </p>
+            </div>
+          </div>
+
+          <div class="ec-benefit-card">
+            <i class="bi bi-boxes"></i>
+            <div>
+              <h3>Organized Product Management</h3>
+              <p>
+                Maintain product information, categories,
+                pricing and stock records.
+              </p>
+            </div>
+          </div>
+
+          <div class="ec-benefit-card">
+            <i class="bi bi-clipboard-data"></i>
+            <div>
+              <h3>Order Tracking</h3>
+              <p>
+                Organize order information and monitor
+                fulfilment status.
+              </p>
+            </div>
+          </div>
+
+          <div class="ec-benefit-card">
+            <i class="bi bi-credit-card"></i>
+            <div>
+              <h3>Online Payment Options</h3>
+              <p>
+                Accept supported digital payment methods
+                through an integrated payment provider.
+              </p>
+            </div>
+          </div>
+
+          <div class="ec-benefit-card">
+            <i class="bi bi-speedometer2"></i>
+            <div>
+              <h3>Centralized Management</h3>
+              <p>
+                Manage important store operations through
+                one administration dashboard.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         TECHNOLOGY STACK
+    =========================================== -->
+
+    <section class="ec-section ng-ec-tech">
+
+      <div class="ec-container">
+
+        <div class="ec-heading">
+
+          <span class="ec-eyebrow">OUR TECHNOLOGY STACK</span>
+
+          <h2>
+            Technologies We <span>Work With</span>
+          </h2>
+
+          <p>
+            We select suitable technologies according to the
+            project's complexity, business requirements and
+            expected functionality.
+          </p>
+
+        </div>
+
+        <div class="ec-tech-grid">
+
+          <div class="ec-tech-item">
+            <i class="bi bi-filetype-html"></i>
+            <span>HTML5</span>
+          </div>
+
+          <div class="ec-tech-item">
+            <i class="bi bi-filetype-css"></i>
+            <span>CSS3</span>
+          </div>
+
+          <div class="ec-tech-item">
+            <i class="bi bi-filetype-js"></i>
+            <span>JavaScript</span>
+          </div>
+
+          <div class="ec-tech-item">
+            <i class="bi bi-bootstrap"></i>
+            <span>Bootstrap</span>
+          </div>
+
+          <div class="ec-tech-item">
+            <i class="bi bi-code-square"></i>
+            <span>React.js</span>
+          </div>
+
+          <div class="ec-tech-item">
+            <i class="bi bi-server"></i>
+            <span>Node.js</span>
+          </div>
+
+          <div class="ec-tech-item">
+            <i class="bi bi-database"></i>
+            <span>MongoDB</span>
+          </div>
+
+          <div class="ec-tech-item">
+            <i class="bi bi-credit-card"></i>
+            <span>Payment APIs</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         DEVELOPMENT PROCESS
+    =========================================== -->
+
+    <section class="ec-section ng-ec-process">
+
+      <div class="ec-container">
+
+        <div class="ec-heading">
+
+          <span class="ec-eyebrow">HOW WE WORK</span>
+
+          <h2>
+            Our E-Commerce <span>Development Process</span>
+          </h2>
+
+          <p>
+            We follow a structured development process to
+            understand your business requirements and build
+            an appropriate e-commerce solution.
+          </p>
+
+        </div>
+
+        <div class="ec-process-grid">
+
+          <div class="ec-process-card">
+            <div class="ec-process-number">01</div>
+            <h3>Requirement Discussion</h3>
+            <p>
+              Understand your products, business model,
+              customers and store requirements.
+            </p>
+          </div>
+
+          <div class="ec-process-card">
+            <div class="ec-process-number">02</div>
+            <h3>Planning & Design</h3>
+            <p>
+              Plan the store structure, user experience,
+              product layout and required functionality.
+            </p>
+          </div>
+
+          <div class="ec-process-card">
+            <div class="ec-process-number">03</div>
+            <h3>Development</h3>
+            <p>
+              Develop the storefront, backend features,
+              admin panel and required integrations.
+            </p>
+          </div>
+
+          <div class="ec-process-card">
+            <div class="ec-process-number">04</div>
+            <h3>Testing & Launch</h3>
+            <p>
+              Test the agreed functionality, review the
+              website and prepare it for deployment.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         FAQ SECTION
+    =========================================== -->
+
+    <section class="ec-section ng-ec-faq" id="ec-faq">
+
+      <div class="ec-container">
+
+        <div class="ec-heading">
+
+          <span class="ec-eyebrow">FREQUENTLY ASKED QUESTIONS</span>
+
+          <h2>
+            E-Commerce <span>Questions & Answers</span>
+          </h2>
+
+          <p>
+            Find answers to common questions about online store
+            development and e-commerce functionality.
+          </p>
+
+        </div>
+
+        <div class="ec-faq-list">
+
+          <div class="ec-faq-item">
+            <button class="ec-faq-question" type="button" aria-expanded="false">
+              What is an e-commerce website?
+              <i class="bi bi-chevron-down"></i>
+            </button>
+            <div class="ec-faq-answer">
+              An e-commerce website is an online platform where
+              businesses can display products, accept customer
+              orders and sell products or services through the internet.
+            </div>
+          </div>
+
+          <div class="ec-faq-item">
+            <button class="ec-faq-question" type="button" aria-expanded="false">
+              Can you develop a custom online shopping website?
+              <i class="bi bi-chevron-down"></i>
+            </button>
+            <div class="ec-faq-answer">
+              Yes. We can develop a customized online store based
+              on your business requirements, product catalogue,
+              design preferences and required functionality.
+            </div>
+          </div>
+
+          <div class="ec-faq-item">
+            <button class="ec-faq-question" type="button" aria-expanded="false">
+              Will my e-commerce website work on mobile devices?
+              <i class="bi bi-chevron-down"></i>
+            </button>
+            <div class="ec-faq-answer">
+              We develop responsive layouts designed to adapt
+              to mobile phones, tablets and desktop screens.
+            </div>
+          </div>
+
+          <div class="ec-faq-item">
+            <button class="ec-faq-question" type="button" aria-expanded="false">
+              Can you integrate online payment gateways?
+              <i class="bi bi-chevron-down"></i>
+            </button>
+            <div class="ec-faq-answer">
+              Yes. We can integrate a supported payment gateway.
+              Merchant onboarding, provider approval, account
+              verification and transaction charges are subject
+              to the payment provider.
+            </div>
+          </div>
+
+          <div class="ec-faq-item">
+            <button class="ec-faq-question" type="button" aria-expanded="false">
+              Can I manage products myself?
+              <i class="bi bi-chevron-down"></i>
+            </button>
+            <div class="ec-faq-answer">
+              Yes. An admin panel can be developed to allow
+              authorized users to add, edit and remove products,
+              update prices and manage product availability.
+            </div>
+          </div>
+
+          <div class="ec-faq-item">
+            <button class="ec-faq-question" type="button" aria-expanded="false">
+              Can I manage customer orders through an admin dashboard?
+              <i class="bi bi-chevron-down"></i>
+            </button>
+            <div class="ec-faq-answer">
+              Yes. The order management system can provide
+              order details, customer information, payment
+              status and order processing status.
+            </div>
+          </div>
+
+          <div class="ec-faq-item">
+            <button class="ec-faq-question" type="button" aria-expanded="false">
+              Can you develop a complete admin dashboard?
+              <i class="bi bi-chevron-down"></i>
+            </button>
+            <div class="ec-faq-answer">
+              Yes. Depending on the project scope, the dashboard
+              can include product management, order management,
+              customer management, inventory information and
+              sales summaries.
+            </div>
+          </div>
+
+          <div class="ec-faq-item">
+            <button class="ec-faq-question" type="button" aria-expanded="false">
+              Can I add more features to my store later?
+              <i class="bi bi-chevron-down"></i>
+            </button>
+            <div class="ec-faq-answer">
+              Additional features can be planned and developed
+              according to the existing architecture and
+              project requirements.
+            </div>
+          </div>
+
+          <div class="ec-faq-item">
+            <button class="ec-faq-question" type="button" aria-expanded="false">
+              How much does an e-commerce website cost?
+              <i class="bi bi-chevron-down"></i>
+            </button>
+            <div class="ec-faq-answer">
+              The cost depends on the design, number of features,
+              integrations, product catalogue, backend complexity
+              and project scope. Contact us for a customized quotation.
+            </div>
+          </div>
+
+          <div class="ec-faq-item">
+            <button class="ec-faq-question" type="button" aria-expanded="false">
+              Do you provide hosting and domain services?
+              <i class="bi bi-chevron-down"></i>
+            </button>
+            <div class="ec-faq-answer">
+              Hosting and domain requirements can be discussed
+              separately according to your selected platform,
+              traffic expectations and technical requirements.
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         FINAL CTA
+    =========================================== -->
+
+    <section class="ng-ec-cta">
+
+      <div class="ec-container">
+
+        <div class="ec-cta-content">
+
+          <span class="ec-cta-label">
+            <i class="bi bi-rocket-takeoff"></i>
+            &nbsp; START YOUR ONLINE STORE
+          </span>
+
+          <h2>
+            Ready to Take Your Business Online?
+          </h2>
+
+          <p>
+            Let's discuss your e-commerce requirements and
+            build an online store that fits your business.
+            Get in touch with NextGen Digital Solutions.
+          </p>
+
+          <a href="https://wa.me/918984240820?text=Hello%20NextGen%20Digital%20Solutions%2C%20I%20want%20to%20discuss%20an%20E-Commerce%20website%20project."
+            target="_blank" rel="noopener" class="ec-btn-primary">
+            Discuss Your E-Commerce Project
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+
+  <!-- =========================================
+       NGDS FOOTER
+  ========================================== -->
+
+  <footer class="ngds-footer">
+
+    <div class="ngds-footer-main">
+      <div class="container">
+
+        <div class="ngds-footer-grid">
+
+          <!-- COMPANY -->
+
+          <div class="ngds-footer-brand">
+
+            <a href="../index.html#home" class="ngds-footer-logo">
+              <img src="../assets/images/logo/Glossy Blue Lightning App Icon-2.png" alt="NextGen Digital Solutions Logo"
+                loading="lazy">
+            </a>
+
+            <h3>NextGen Digital Solutions</h3>
+
+            <p class="ngds-footer-description">
+              Empowering businesses with innovative digital solutions.
+              We combine technology, creativity and strategy to help
+              businesses build their digital presence and grow.
+            </p>
+
+            <div class="ngds-footer-socials">
+              <a href="https://www.instagram.com/nextgendigitalsolutions.sbp/" target="_blank" rel="noopener noreferrer"
+                aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+              </a>
+
+              <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <i class="bi bi-whatsapp"></i>
+              </a>
+
+              <a href="mailto:infonextgendigitalsolution@gmail.com" aria-label="Email">
+                <i class="bi bi-envelope"></i>
+              </a>
+            </div>
+
+          </div>
+
+
+          <!-- QUICK LINKS -->
+
+          <div class="ngds-footer-column">
+            <h4>Quick Links</h4>
+
+            <ul>
+              <li><a href="../index.html#home">Home</a></li>
+              <li><a href="../index.html#about">About Us</a></li>
+              <li><a href="../index.html#services">Our Services</a></li>
+              <li><a href="../index.html#industries">Industries We Serve</a></li>
+              <li><a href="../index.html#why-choose-us">Why Choose Us</a></li>
+              <li><a href="../index.html#projects">Our Projects</a></li>
+              <li><a href="../index.html#process">Our Process</a></li>
+              <li><a href="../index.html#founder">Founder</a></li>
+              <li><a href="../index.html#faq">FAQs</a></li>
+              <li><a href="../index.html#contact">Contact Us</a></li>
+            </ul>
+          </div>
+
+
+          <!-- SERVICES -->
+
+          <div class="ngds-footer-column">
+            <h4>Our Services</h4>
+
+            <ul>
+              <li><a href="website-development.html">Website Development</a></li>
+              <li><a href="digital-marketing.html">Digital Marketing</a></li>
+              <li><a href="seo-services.html">SEO Services</a></li>
+              <li><a href="ecommerce-solutions.html">E-commerce Solutions</a></li>
+              <li><a href="creative-branding.html">Creative & Branding</a></li>
+              <li><a href="hosting-domain.html">Hosting & Domain</a></li>
+              <li><a href="wifi-networking.html">WiFi & Networking</a></li>
+              <li><a href="website-maintenance.html">Website Maintenance</a></li>
+            </ul>
+          </div>
+
+
+          <!-- CONTACT -->
+
+          <div class="ngds-footer-column ngds-footer-contact">
+            <h4>Get In Touch</h4>
+
+            <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer"
+              class="ngds-footer-contact-item">
+              <i class="bi bi-whatsapp"></i>
+              <span>+91 89842 40820</span>
+            </a>
+
+            <a href="mailto:infonextgendigitalsolution@gmail.com" class="ngds-footer-contact-item">
+              <i class="bi bi-envelope"></i>
+              <span>infonextgendigitalsolution@gmail.com</span>
+            </a>
+
+            <a href="tel:+918984240820" class="ngds-footer-contact-item">
+              <i class="bi bi-telephone"></i>
+              <span>+91 89842 40820</span>
+            </a>
+
+            <div class="ngds-footer-contact-item">
+              <i class="bi bi-geo-alt"></i>
+              <span>Sambalpur, Odisha, India</span>
+            </div>
+
+            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20want%20to%20discuss%20digital%20marketing%20services."
+              target="_blank" rel="noopener noreferrer" class="ngds-footer-cta">
+              Let's Discuss Your Project
+              <i class="bi bi-arrow-up-right"></i>
+            </a>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+
+    <!-- FOOTER BOTTOM -->
+
+    <div class="ngds-footer-bottom">
+      <div class="container">
+
+        <div class="ngds-footer-bottom-inner">
+
+          <p>
+            © <span id="ngdsCopyrightYear">2026</span>
+            NextGen Digital Solutions. All Rights Reserved.
+          </p>
+
+          <div class="ngds-footer-legal">
+            <a href="../legal/privacy-policy.html">Privacy Policy</a>
+            <a href="../legal/terms-and-conditions.html">Terms & Conditions</a>
+            <a href="../legal/refund-policy.html">Refund Policy</a>
+          </div>
+
+          <a href="#page-top" class="ngds-back-to-top" aria-label="Back to top">
+            <i class="bi bi-arrow-up"></i>
+          </a>
+
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+
+  <!-- Bootstrap JS -->
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Existing Website JavaScript -->
+  <script defer src="../assets/js/script.js"></script>
+  <script defer src="../assets/js/navbar.js"></script>
+  <script defer src="../assets/js/animations.js"></script>
+
+  <!-- E-Commerce FAQ Script -->
+  <script>
+    document.querySelectorAll(".ng-ecommerce .ec-faq-question").forEach((button) => {
+
+      button.addEventListener("click", () => {
+
+        const answer = button.nextElementSibling;
+        const isOpen = button.getAttribute("aria-expanded") === "true";
+
+        document.querySelectorAll(".ng-ecommerce .ec-faq-question").forEach((item) => {
+          item.setAttribute("aria-expanded", "false");
+          item.nextElementSibling.classList.remove("open");
+        });
+
+        if (!isOpen) {
+          button.setAttribute("aria-expanded", "true");
+          answer.classList.add("open");
+        }
+
+      });
+
+    });
+  </script>
+
+</body>
+
+</html>
