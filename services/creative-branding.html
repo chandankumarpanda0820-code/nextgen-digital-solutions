@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Creative & Branding Services | NextGen Digital Solutions</title>
+  <title>Creative & Branding Services | NextGen Digital Solutions (NGDS)</title>
   <meta name="description"
     content="Build a memorable brand with NextGen Digital Solutions. Get professional logo design, brand identity, social media graphics, print design, banners, posters and packaging design.">
   <meta name="keywords"
@@ -24,1767 +24,525 @@
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="../assets/css/style.css">
-  <link rel="stylesheet" href="../assets/css/navbar.css">
-  <link rel="stylesheet" href="../assets/css/services.css">
-  <link rel="stylesheet" href="../assets/css/footer.css">
-  <link rel="stylesheet" href="../assets/css/responsive.css">
+  <link rel="stylesheet" href="../assets/css/creative-branding.css">
 
-  <style>
-    .ng-branding {
-      --brand-blue: #1769ff;
-      --brand-cyan: #19c5e8;
-      --brand-dark: #10213e;
-      --brand-muted: #66758c;
-      font-family: 'Manrope', sans-serif;
-      color: var(--brand-dark);
-      overflow: hidden;
-    }
-
-    .ng-branding * {
-      box-sizing: border-box;
-    }
-
-    .ng-branding .brand-container {
-      width: min(1160px, calc(100% - 40px));
-      margin: auto;
-    }
-
-    .ng-branding .brand-hero {
-      position: relative;
-      padding: 150px 0 95px;
-      background:
-        radial-gradient(circle at 85% 20%, rgba(25, 197, 232, .13), transparent 28%),
-        radial-gradient(circle at 10% 85%, rgba(23, 105, 255, .10), transparent 30%),
-        #f7faff;
-    }
-
-    .ng-branding .brand-hero::before {
-      content: "";
-      position: absolute;
-      width: 330px;
-      height: 330px;
-      border: 1px solid rgba(23, 105, 255, .10);
-      border-radius: 50%;
-      top: 55px;
-      right: -120px;
-      pointer-events: none;
-    }
-
-    .ng-branding .brand-hero-content {
-      position: relative;
-      z-index: 1;
-    }
-
-    .ng-branding .brand-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      padding: 9px 15px;
-      border-radius: 50px;
-      background: #eaf2ff;
-      color: var(--brand-blue);
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 1.2px;
-      text-transform: uppercase;
-    }
-
-    .ng-branding .brand-eyebrow i {
-      font-size: 15px;
-    }
-
-    .ng-branding .brand-hero h1 {
-      max-width: 760px;
-      margin: 24px 0 20px;
-      font-size: clamp(38px, 6vw, 66px);
-      font-weight: 800;
-      line-height: 1.12;
-      letter-spacing: -2.5px;
-    }
-
-    .ng-branding .brand-gradient-text {
-      background: linear-gradient(100deg, #1769ff, #17b8d9);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    .ng-branding .brand-hero p {
-      max-width: 680px;
-      color: var(--brand-muted);
-      font-size: 16px;
-      line-height: 1.9;
-    }
-
-    .ng-branding .brand-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 13px;
-      margin-top: 30px;
-    }
-
-    .ng-branding .brand-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      padding: 14px 23px;
-      border-radius: 9px;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 800;
-      transition: .25s ease;
-    }
-
-    .ng-branding .brand-btn-primary {
-      color: #fff;
-      background: linear-gradient(110deg, #1769ff, #158de9);
-      box-shadow: 0 10px 25px rgba(23, 105, 255, .20);
-    }
-
-    .ng-branding .brand-btn-primary:hover {
-      color: #fff;
-      transform: translateY(-3px);
-      box-shadow: 0 15px 30px rgba(23, 105, 255, .28);
-    }
-
-    .ng-branding .brand-btn-outline {
-      color: var(--brand-dark);
-      border: 1px solid #d9e4f3;
-      background: #fff;
-    }
-
-    .ng-branding .brand-btn-outline:hover {
-      color: var(--brand-blue);
-      border-color: var(--brand-blue);
-    }
-
-    .ng-branding .brand-hero-visual {
-      position: relative;
-      min-height: 350px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .ng-branding .brand-artboard {
-      width: min(100%, 420px);
-      padding: 27px;
-      border: 1px solid #e7edf7;
-      border-radius: 24px;
-      background: rgba(255, 255, 255, .88);
-      box-shadow: 0 25px 70px rgba(30, 67, 120, .12);
-      transform: rotate(-2deg);
-    }
-
-    .ng-branding .artboard-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      color: #75849b;
-      font-size: 11px;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-    }
-
-    .ng-branding .artboard-logo {
-      display: grid;
-      place-items: center;
-      min-height: 165px;
-      margin: 22px 0;
-      border-radius: 17px;
-      background: linear-gradient(135deg, #edf4ff, #e6fbff);
-    }
-
-    .ng-branding .artboard-logo i {
-      font-size: 76px;
-      color: var(--brand-blue);
-    }
-
-    .ng-branding .artboard-logo strong {
-      margin-top: 8px;
-      font-size: 22px;
-      font-weight: 800;
-      letter-spacing: 2px;
-    }
-
-    .ng-branding .artboard-colors {
-      display: flex;
-      gap: 9px;
-    }
-
-    .ng-branding .artboard-colors span {
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-    }
-
-    .ng-branding .artboard-colors span:nth-child(1) {
-      background: #1769ff;
-    }
-
-    .ng-branding .artboard-colors span:nth-child(2) {
-      background: #19c5e8;
-    }
-
-    .ng-branding .artboard-colors span:nth-child(3) {
-      background: #10213e;
-    }
-
-    .ng-branding .artboard-colors span:nth-child(4) {
-      background: #eaf2ff;
-    }
-
-    .ng-branding .artboard-caption {
-      margin-top: 17px;
-      color: #64748b;
-      font-size: 12px;
-      font-weight: 700;
-    }
-
-    .ng-branding .brand-floating-note {
-      position: absolute;
-      right: 0;
-      bottom: 18px;
-      padding: 13px 17px;
-      border: 1px solid #e7edf7;
-      border-radius: 12px;
-      background: #fff;
-      box-shadow: 0 12px 30px rgba(30, 67, 120, .10);
-      font-size: 12px;
-      font-weight: 800;
-    }
-
-    .ng-branding .brand-floating-note i {
-      color: #1769ff;
-      margin-right: 7px;
-    }
-
-    .ng-branding .brand-intro {
-      padding: 85px 0;
-    }
-
-    .ng-branding .brand-section-heading {
-      max-width: 730px;
-      margin: 0 auto 45px;
-      text-align: center;
-    }
-
-    .ng-branding .brand-section-heading span {
-      color: var(--brand-blue);
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-    }
-
-    .ng-branding .brand-section-heading h2 {
-      margin: 14px 0;
-      font-size: clamp(28px, 4vw, 43px);
-      font-weight: 800;
-      letter-spacing: -1.4px;
-    }
-
-    .ng-branding .brand-section-heading p {
-      color: var(--brand-muted);
-      font-size: 15px;
-      line-height: 1.8;
-    }
-
-    .ng-branding .brand-intro-box {
-      padding: 32px;
-      border: 1px solid #e8eef8;
-      border-radius: 18px;
-      background: #fff;
-      box-shadow: 0 12px 35px rgba(30, 67, 120, .05);
-    }
-
-    .ng-branding .brand-intro-box p {
-      margin: 0;
-      color: var(--brand-muted);
-      font-size: 15px;
-      line-height: 1.95;
-    }
-
-    .ng-branding .brand-services {
-      padding: 85px 0;
-      background: #f7faff;
-    }
-
-    .ng-branding .brand-service-card {
-      height: 100%;
-      padding: 27px;
-      border: 1px solid #e5edf8;
-      border-radius: 17px;
-      background: #fff;
-      transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
-    }
-
-    .ng-branding .brand-service-card:hover {
-      transform: translateY(-6px);
-      border-color: #b8d1ff;
-      box-shadow: 0 18px 40px rgba(30, 67, 120, .09);
-    }
-
-    .ng-branding .brand-icon {
-      display: grid;
-      place-items: center;
-      width: 54px;
-      height: 54px;
-      margin-bottom: 20px;
-      border-radius: 14px;
-      color: var(--brand-blue);
-      background: #eaf2ff;
-      font-size: 25px;
-    }
-
-    .ng-branding .brand-service-card h3 {
-      margin-bottom: 12px;
-      font-size: 19px;
-      font-weight: 800;
-    }
-
-    .ng-branding .brand-service-card p {
-      margin: 0;
-      color: var(--brand-muted);
-      font-size: 13px;
-      line-height: 1.8;
-    }
-
-    .ng-branding .brand-detail-section {
-      padding: 85px 0;
-      border-bottom: 1px solid #edf1f7;
-    }
-
-    .ng-branding .brand-detail-section:nth-of-type(even) {
-      background: #f8fbff;
-    }
-
-    .ng-branding .brand-detail-number {
-      color: #dce9ff;
-      font-size: 55px;
-      font-weight: 800;
-      line-height: 1;
-    }
-
-    .ng-branding .brand-detail-content h2 {
-      margin: 14px 0;
-      font-size: clamp(27px, 3.5vw, 39px);
-      font-weight: 800;
-      letter-spacing: -1.2px;
-    }
-
-    .ng-branding .brand-detail-content>p {
-      color: var(--brand-muted);
-      font-size: 14px;
-      line-height: 1.9;
-    }
-
-    .ng-branding .brand-feature-list {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 13px;
-      margin-top: 23px;
-    }
-
-    .ng-branding .brand-feature-list div {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      color: #34445c;
-      font-size: 13px;
-      font-weight: 700;
-    }
-
-    .ng-branding .brand-feature-list i {
-      color: #1769ff;
-      font-size: 16px;
-    }
-
-    .ng-branding .brand-detail-visual {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 260px;
-      padding: 25px;
-      border: 1px solid #e6edf8;
-      border-radius: 20px;
-      background: linear-gradient(135deg, #edf4ff, #f4fcff);
-    }
-
-    .ng-branding .brand-visual-inner {
-      width: 100%;
-      max-width: 320px;
-      padding: 23px;
-      border: 1px solid #e8eef8;
-      border-radius: 15px;
-      background: #fff;
-      box-shadow: 0 15px 35px rgba(30, 67, 120, .08);
-    }
-
-    .ng-branding .brand-visual-inner h4 {
-      font-size: 14px;
-      font-weight: 800;
-    }
-
-    .ng-branding .brand-visual-inner p {
-      color: var(--brand-muted);
-      font-size: 11px;
-    }
-
-    .ng-branding .visual-shapes {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      min-height: 115px;
-    }
-
-    .ng-branding .visual-shapes span {
-      display: grid;
-      place-items: center;
-      width: 65px;
-      height: 65px;
-      border-radius: 16px;
-      color: #fff;
-      background: #1769ff;
-      font-size: 24px;
-    }
-
-    .ng-branding .visual-shapes span:nth-child(2) {
-      border-radius: 50%;
-      background: #19c5e8;
-    }
-
-    .ng-branding .visual-shapes span:nth-child(3) {
-      background: #10213e;
-    }
-
-    .ng-branding .brand-benefits {
-      padding: 85px 0;
-    }
-
-    .ng-branding .brand-benefit {
-      display: flex;
-      gap: 15px;
-      height: 100%;
-      padding: 22px;
-      border: 1px solid #e8eef8;
-      border-radius: 15px;
-      background: #fff;
-    }
-
-    .ng-branding .brand-benefit i {
-      flex-shrink: 0;
-      color: var(--brand-blue);
-      font-size: 24px;
-    }
-
-    .ng-branding .brand-benefit h3 {
-      margin-bottom: 7px;
-      font-size: 15px;
-      font-weight: 800;
-    }
-
-    .ng-branding .brand-benefit p {
-      margin: 0;
-      color: var(--brand-muted);
-      font-size: 12px;
-      line-height: 1.7;
-    }
-
-    .ng-branding .brand-process {
-      padding: 85px 0;
-      background: #f7faff;
-    }
-
-    .ng-branding .brand-process-card {
-      height: 100%;
-      padding: 23px;
-      border: 1px solid #e5edf8;
-      border-radius: 15px;
-      background: #fff;
-    }
-
-    .ng-branding .brand-process-card .step {
-      color: #1769ff;
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 1px;
-    }
-
-    .ng-branding .brand-process-card h3 {
-      margin: 12px 0 8px;
-      font-size: 16px;
-      font-weight: 800;
-    }
-
-    .ng-branding .brand-process-card p {
-      margin: 0;
-      color: var(--brand-muted);
-      font-size: 12px;
-      line-height: 1.8;
-    }
-
-    .ng-branding .brand-faq {
-      padding: 85px 0;
-    }
-
-    .ng-branding .accordion-item {
-      margin-bottom: 12px;
-      overflow: hidden;
-      border: 1px solid #e5edf8 !important;
-      border-radius: 12px !important;
-    }
-
-    .ng-branding .accordion-button {
-      padding: 19px 21px;
-      color: var(--brand-dark);
-      background: #fff;
-      box-shadow: none !important;
-      font-size: 14px;
-      font-weight: 800;
-    }
-
-    .ng-branding .accordion-button:not(.collapsed) {
-      color: var(--brand-blue);
-      background: #f4f8ff;
-    }
-
-    .ng-branding .accordion-body {
-      color: var(--brand-muted);
-      font-size: 13px;
-      line-height: 1.85;
-    }
-
-    .ng-branding .brand-cta {
-      padding: 75px 0;
-      color: #fff;
-      background: linear-gradient(115deg, #102b57, #1769ff);
-    }
-
-    .ng-branding .brand-cta h2 {
-      margin-bottom: 15px;
-      font-size: clamp(29px, 4vw, 43px);
-      font-weight: 800;
-      letter-spacing: -1.3px;
-    }
-
-    .ng-branding .brand-cta p {
-      max-width: 650px;
-      margin: auto;
-      color: rgba(255, 255, 255, .78);
-      font-size: 14px;
-      line-height: 1.8;
-    }
-
-    .ng-branding .brand-cta .brand-btn {
-      margin-top: 25px;
-      color: #1769ff;
-      background: #fff;
-    }
-
-    .ng-branding .brand-cta .brand-btn:hover {
-      transform: translateY(-3px);
-    }
-
-    @media (max-width: 991px) {
-      .ng-branding .brand-hero {
-        padding: 125px 0 70px;
-      }
-
-      .ng-branding .brand-hero-visual {
-        margin-top: 35px;
-      }
-
-      .ng-branding .brand-detail-visual {
-        margin-top: 25px;
-      }
-    }
-
-    @media (max-width: 576px) {
-      .ng-branding .brand-container {
-        width: min(100% - 30px, 1160px);
-      }
-
-      .ng-branding .brand-hero h1 {
-        letter-spacing: -1.5px;
-      }
-
-      .ng-branding .brand-actions {
-        flex-direction: column;
-      }
-
-      .ng-branding .brand-btn {
-        width: 100%;
-      }
-
-      .ng-branding .brand-artboard {
-        padding: 19px;
-      }
-
-      .ng-branding .brand-floating-note {
-        right: -5px;
-        bottom: -8px;
-      }
-
-      .ng-branding .brand-intro,
-      .ng-branding .brand-services,
-      .ng-branding .brand-detail-section,
-      .ng-branding .brand-benefits,
-      .ng-branding .brand-process,
-      .ng-branding .brand-faq {
-        padding: 65px 0;
-      }
-
-      .ng-branding .brand-feature-list {
-        grid-template-columns: 1fr;
-      }
-
-      .ng-branding .brand-intro-box {
-        padding: 23px;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-
-      .ng-branding *,
-      .ng-branding *::before,
-      .ng-branding *::after {
-        scroll-behavior: auto !important;
-        transition-duration: .01ms !important;
-        animation-duration: .01ms !important;
-      }
-    }
-  </style>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "name": "Creative & Branding Services",
-    "provider": {
-      "@type": "Organization",
-      "name": "NextGen Digital Solutions",
-      "url": "https://nextgendigitalsbp.services/"
-    },
-    "serviceType": [
-      "Logo Design",
-      "Brand Identity Design",
-      "Social Media Graphics",
-      "Print Design",
-      "Banner and Poster Design",
-      "Packaging Design"
-    ],
-    "areaServed": "India"
-  }
-  </script>
 </head>
 
 <body>
 
-  <!-- Shared Website Components -->
-  <div id="preloader-container"></div>
-  <div id="navbar-container"></div>
+    <!-- =========================================
+     NEXTGEN DIGITAL SOLUTIONS NAVBAR
+========================================= -->
 
-  <!-- =========================================
-       NGDS PREMIUM FLOATING NAVBAR
-  ========================================== -->
+  <header class="ngds-header" id="ngdsHeader">
 
-  <header class="ngds-header" id="site-header">
-    <nav class="ngds-navbar" aria-label="Main Navigation">
+    <nav class="ngds-navbar" aria-label="Main navigation">
 
-      <a href="../index.html#home" class="ngds-brand">
-        <img src="../assets/images/logo/Glossy Blue Lightning App Icon-2.png" alt="NextGen Digital Solutions Logo"
-          class="ngds-logo">
+      <!-- BRAND -->
+      <a href="/index.html#home" class="ngds-brand" aria-label="NextGen Digital Solutions Home">
+
+        <span class="ngds-logo-box">
+          <img src="/assets/images/logo/Glossy Blue Lightning App Icon-2.png" alt="NextGen Digital Solutions Logo"
+            class="ngds-logo">
+        </span>
 
         <span class="ngds-brand-info">
-          <strong>NextGen Digital Solutions</strong>
-          <small>NGDS</small>
+          <strong>NextGen</strong>
+
+          <span class="ngds-brand-subtitle">
+            Digital Solutions
+            <span class="ngds-brand-mark">NGDS</span>
+          </span>
         </span>
+
       </a>
 
+
+      <!-- MOBILE MENU BUTTON -->
       <button class="ngds-menu-toggle" id="ngdsMenuToggle" type="button" aria-label="Open navigation"
-        aria-expanded="false" aria-controls="ngdsNavContent">
+        aria-expanded="false" aria-controls="ngdsNavMenu">
         <span></span>
         <span></span>
         <span></span>
       </button>
 
-      <div class="ngds-nav-content" id="ngdsNavContent">
+
+      <!-- NAVIGATION MENU -->
+      <div class="ngds-nav-menu" id="ngdsNavMenu">
 
         <div class="ngds-nav-links">
 
-          <a href="../index.html#home" class="ngds-nav-link">Home</a>
-          <a href="../index.html#about" class="ngds-nav-link">About</a>
+          <!-- HOME -->
+          <a href="/index.html#home" class="ngds-nav-link">
+            <i class="bi bi-house-door-fill"></i>
+            <span>Home</span>
+          </a>
 
-          <div class="ngds-dropdown">
-            <button class="ngds-nav-link ngds-dropdown-toggle active" type="button" aria-expanded="false"
-              aria-haspopup="true">
-              Services <i class="bi bi-chevron-down"></i>
+
+          <!-- ABOUT -->
+          <a href="/index.html#about" class="ngds-nav-link">
+            <i class="bi bi-building"></i>
+            <span>About</span>
+          </a>
+
+
+          <!-- SERVICES DROPDOWN -->
+          <div class="ngds-nav-dropdown" id="ngdsServicesDropdown">
+
+            <button class="ngds-nav-link ngds-dropdown-toggle" id="ngdsServicesToggle" type="button"
+              aria-expanded="false" aria-controls="ngdsServicesMenu">
+              <i class="bi bi-grid-fill"></i>
+              <span>Services</span>
+              <i class="bi bi-chevron-down ngds-chevron"></i>
             </button>
 
-            <div class="ngds-dropdown-menu">
-              <a href="../index.html#services">All Services</a>
-              <a href="website-development.html">Website Development</a>
-              <a href="digital-marketing.html" class="active" aria-current="page">Digital Marketing</a>
-              <a href="seo-services.html">SEO Services</a>
-              <a href="ecommerce-solutions.html">E-commerce Solutions</a>
-              <a href="creative-branding.html">Creative & Branding</a>
-              <a href="hosting-domain.html">Hosting & Domain</a>
-              <a href="wifi-networking.html">WiFi & Networking</a>
-              <a href="website-maintenance.html">Website Maintenance</a>
-            </div>
-          </div>
 
-          <div class="ngds-dropdown">
-            <button class="ngds-nav-link ngds-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">
-              Industries <i class="bi bi-chevron-down"></i>
-            </button>
+            <!-- SERVICES MENU -->
+            <div class="ngds-dropdown-menu" id="ngdsServicesMenu">
 
-            <div class="ngds-dropdown-menu">
-              <a href="../index.html#industries">All Industries</a>
-              <a href="../index.html#industries">Education</a>
-              <a href="../index.html#industries">Healthcare</a>
-              <a href="../index.html#industries">Real Estate</a>
-              <a href="../index.html#industries">Retail & E-commerce</a>
-              <a href="../index.html#industries">Hospitality</a>
-              <a href="../index.html#industries">Other Industries</a>
-            </div>
-          </div>
+              <div class="ngds-dropdown-heading">
+                <span>WHAT WE OFFER</span>
+                <small>Our Digital Solutions</small>
+              </div>
 
-          <a href="../index.html#why-choose-us" class="ngds-nav-link">Why Choose Us</a>
-          <a href="../index.html#founder" class="ngds-nav-link">Founder</a>
-          <a href="../index.html#projects" class="ngds-nav-link">Projects</a>
-          <a href="../index.html#process" class="ngds-nav-link">Process</a>
-          <a href="../index.html#faq" class="ngds-nav-link">FAQ</a>
 
-        </div>
-
-        <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20want%20to%20discuss%20digital%20marketing%20services."
-          target="_blank" rel="noopener noreferrer" class="ngds-nav-cta">
-          <span>Get Started</span>
-          <span class="ngds-cta-icon"><i class="bi bi-arrow-up-right"></i></span>
-        </a>
-
-      </div>
-    </nav>
-  </header>
-
-  <main class="ng-branding">
-
-    <!-- HERO SECTION -->
-    <section class="brand-hero">
-      <div class="brand-container">
-        <div class="row align-items-center g-5">
-
-          <div class="col-lg-7 brand-hero-content">
-            <span class="brand-eyebrow">
-              <i class="bi bi-palette2"></i>
-              Creative & Branding Solutions
-            </span>
-
-            <h1>
-              Build a Brand That
-              <span class="brand-gradient-text">People Remember.</span>
-            </h1>
-
-            <p>
-              Your brand is more than just a logo. It is the identity,
-              personality and visual experience of your business.
-              We create meaningful designs that help your business
-              communicate professionally, stand out and connect with
-              the right audience.
-            </p>
-
-            <div class="brand-actions">
-              <a href="https://wa.me/918984240820?text=Hello%20NextGen%20Digital%20Solutions%2C%20I%20want%20to%20discuss%20Creative%20%26%20Branding%20services."
-                class="brand-btn brand-btn-primary" target="_blank" rel="noopener">
-                Start Your Branding Project
-                <i class="bi bi-arrow-up-right"></i>
+              <!-- WEBSITE DEVELOPMENT -->
+              <a href="/services/website-development.html">
+                <i class="bi bi-code-slash"></i>
+                <span>
+                  <b>Website Development</b>
+                  <small>Websites & Web Applications</small>
+                </span>
               </a>
 
-              <a href="#branding-services" class="brand-btn brand-btn-outline">
-                Explore Our Services
-                <i class="bi bi-arrow-down"></i>
-              </a>
-            </div>
-          </div>
 
-          <div class="col-lg-5">
-            <div class="brand-hero-visual">
-              <div class="brand-artboard">
-                <div class="artboard-top">
-                  <span>Brand Concept</span>
-                  <i class="bi bi-three-dots"></i>
-                </div>
-
-                <div class="artboard-logo">
-                  <div class="text-center">
-                    <i class="bi bi-gem d-block"></i>
-                    <strong>YOUR BRAND</strong>
-                  </div>
-                </div>
-
-                <div class="artboard-top mb-3">
-                  <span>Brand Colour Palette</span>
-                  <span>04 Colours</span>
-                </div>
-
-                <div class="artboard-colors">
-                  <span></span>
-                  <span></span>
-                  <span></span>
-                  <span></span>
-                </div>
-
-                <div class="artboard-caption">
-                  Creative thinking. Consistent identity.
-                </div>
-              </div>
-
-              <div class="brand-floating-note">
-                <i class="bi bi-stars"></i>
-                Designed to make an impact
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- INTRODUCTION -->
-    <section class="brand-intro">
-      <div class="brand-container">
-
-        <div class="brand-section-heading">
-          <span>Our Creative Approach</span>
-          <h2>Design That Gives Your Business an Identity</h2>
-          <p>
-            From the first impression to the complete brand experience,
-            we help transform your ideas into professional visual designs.
-          </p>
-        </div>
-
-        <div class="brand-intro-box">
-          <p>
-            At NextGen Digital Solutions, we believe every business deserves
-            a strong and recognizable visual identity. Whether you are
-            launching a new business, building a startup or refreshing an
-            existing brand, our creative and branding services help you
-            present your business with clarity and consistency. We focus
-            on thoughtful design, meaningful visuals, suitable colour
-            combinations and professional presentation across digital
-            and print platforms.
-          </p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- SERVICE OVERVIEW -->
-    <section class="brand-services" id="branding-services">
-      <div class="brand-container">
-
-        <div class="brand-section-heading">
-          <span>What We Create</span>
-          <h2>Our Creative & Branding Services</h2>
-          <p>
-            Complete visual design solutions to help your brand look
-            professional, consistent and memorable.
-          </p>
-        </div>
-
-        <div class="row g-4">
-
-          <div class="col-md-6 col-lg-4">
-            <div class="brand-service-card">
-              <div class="brand-icon"><i class="bi bi-vector-pen"></i></div>
-              <h3>Logo Design</h3>
-              <p>
-                Unique and professional logos that represent your
-                business identity, values and personality.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="brand-service-card">
-              <div class="brand-icon"><i class="bi bi-gem"></i></div>
-              <h3>Brand Identity Design</h3>
-              <p>
-                Consistent visual identity systems with colours,
-                typography and brand elements.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="brand-service-card">
-              <div class="brand-icon"><i class="bi bi-instagram"></i></div>
-              <h3>Social Media Graphics</h3>
-              <p>
-                Engaging social media creatives, posts, stories
-                and promotional graphics.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="brand-service-card">
-              <div class="brand-icon"><i class="bi bi-printer"></i></div>
-              <h3>Print Design</h3>
-              <p>
-                Professional print-ready designs for business cards,
-                brochures, flyers and stationery.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="brand-service-card">
-              <div class="brand-icon"><i class="bi bi-easel"></i></div>
-              <h3>Banner & Poster Design</h3>
-              <p>
-                Attractive promotional banners and posters for
-                campaigns, events and business promotions.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="brand-service-card">
-              <div class="brand-icon"><i class="bi bi-box-seam"></i></div>
-              <h3>Packaging Design</h3>
-              <p>
-                Creative packaging and label designs that make
-                your products visually appealing and recognizable.
-              </p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- 01 LOGO DESIGN -->
-    <section class="brand-detail-section">
-      <div class="brand-container">
-        <div class="row align-items-center g-5">
-
-          <div class="col-lg-7 brand-detail-content">
-            <div class="brand-detail-number">01</div>
-            <h2>Professional Logo Design</h2>
-
-            <p>
-              A logo is one of the most important elements of your brand.
-              It creates the first visual impression and helps customers
-              recognize your business. We design creative, meaningful and
-              professional logos that reflect your brand personality.
-            </p>
-
-            <p>
-              Whether you need a modern startup logo, a corporate identity
-              or a refresh of your existing logo, we focus on simplicity,
-              originality, readability and versatility.
-            </p>
-
-            <div class="brand-feature-list">
-              <div><i class="bi bi-check-circle-fill"></i> Minimal & Modern Logos</div>
-              <div><i class="bi bi-check-circle-fill"></i> Business & Corporate Logos</div>
-              <div><i class="bi bi-check-circle-fill"></i> Icon & Symbol Design</div>
-              <div><i class="bi bi-check-circle-fill"></i> Typography-Based Logos</div>
-              <div><i class="bi bi-check-circle-fill"></i> Logo Colour Variations</div>
-              <div><i class="bi bi-check-circle-fill"></i> Digital-Ready Logo Files</div>
-            </div>
-          </div>
-
-          <div class="col-lg-5">
-            <div class="brand-detail-visual">
-              <div class="brand-visual-inner text-center">
-                <div class="visual-shapes">
-                  <span><i class="bi bi-lightning-charge-fill"></i></span>
-                  <span><i class="bi bi-circle-fill"></i></span>
-                  <span><i class="bi bi-gem"></i></span>
-                </div>
-                <h4>Logo Concepts</h4>
-                <p>Simple. Unique. Recognizable.</p>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- 02 BRAND IDENTITY -->
-    <section class="brand-detail-section">
-      <div class="brand-container">
-        <div class="row align-items-center g-5">
-
-          <div class="col-lg-7 brand-detail-content">
-            <div class="brand-detail-number">02</div>
-            <h2>Complete Brand Identity Design</h2>
-
-            <p>
-              Brand identity is the complete visual language of your
-              business. It ensures that your brand looks consistent
-              across your website, social media, marketing materials
-              and customer communication.
-            </p>
-
-            <p>
-              We develop visual brand elements that communicate your
-              business personality and help create a consistent
-              experience wherever customers interact with your brand.
-            </p>
-
-            <div class="brand-feature-list">
-              <div><i class="bi bi-check-circle-fill"></i> Brand Colour Palette</div>
-              <div><i class="bi bi-check-circle-fill"></i> Typography Selection</div>
-              <div><i class="bi bi-check-circle-fill"></i> Brand Guidelines</div>
-              <div><i class="bi bi-check-circle-fill"></i> Business Stationery</div>
-              <div><i class="bi bi-check-circle-fill"></i> Visual Brand Elements</div>
-              <div><i class="bi bi-check-circle-fill"></i> Consistent Brand Styling</div>
-            </div>
-          </div>
-
-          <div class="col-lg-5">
-            <div class="brand-detail-visual">
-              <div class="brand-visual-inner">
-                <h4>Brand Identity Board</h4>
-                <p>Colours, fonts and visual language</p>
-                <div class="brand-artboard-colors d-flex gap-2 my-3">
-                  <span style="height:48px;flex:1;border-radius:8px;background:#1769ff;"></span>
-                  <span style="height:48px;flex:1;border-radius:8px;background:#19c5e8;"></span>
-                  <span style="height:48px;flex:1;border-radius:8px;background:#10213e;"></span>
-                </div>
-                <h4 class="mt-3">Aa Bb Cc</h4>
-                <p>Typography & brand consistency</p>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- 03 SOCIAL MEDIA GRAPHICS -->
-    <section class="brand-detail-section">
-      <div class="brand-container">
-        <div class="row align-items-center g-5">
-
-          <div class="col-lg-7 brand-detail-content">
-            <div class="brand-detail-number">03</div>
-            <h2>Social Media Graphics</h2>
-
-            <p>
-              Strong social media visuals help your business capture
-              attention and communicate messages effectively. We create
-              attractive, platform-appropriate graphics that maintain
-              your brand identity and support your marketing campaigns.
-            </p>
-
-            <p>
-              From regular content creatives to product promotions
-              and announcement posts, we design graphics that make
-              your social media presence more professional.
-            </p>
-
-            <div class="brand-feature-list">
-              <div><i class="bi bi-check-circle-fill"></i> Instagram Post Design</div>
-              <div><i class="bi bi-check-circle-fill"></i> Instagram Story Design</div>
-              <div><i class="bi bi-check-circle-fill"></i> Facebook Post Graphics</div>
-              <div><i class="bi bi-check-circle-fill"></i> LinkedIn Creatives</div>
-              <div><i class="bi bi-check-circle-fill"></i> Promotional Post Design</div>
-              <div><i class="bi bi-check-circle-fill"></i> Festival & Offer Creatives</div>
-            </div>
-          </div>
-
-          <div class="col-lg-5">
-            <div class="brand-detail-visual">
-              <div class="brand-visual-inner">
-                <h4>Social Media Creative</h4>
-                <p>Sample promotional layout</p>
-                <div class="p-3 rounded-3 my-3 text-white" style="background:linear-gradient(130deg,#1769ff,#19c5e8);">
-                  <small class="fw-bold">YOUR BRAND</small>
-                  <h4 class="text-white mt-3 mb-2">MAKE IT<br>MEMORABLE.</h4>
-                  <small>Creative social media design</small>
-                </div>
-                <p class="mb-0">Designed for digital engagement</p>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- 04 PRINT DESIGN -->
-    <section class="brand-detail-section">
-      <div class="brand-container">
-        <div class="row align-items-center g-5">
-
-          <div class="col-lg-7 brand-detail-content">
-            <div class="brand-detail-number">04</div>
-            <h2>Professional Print Design</h2>
-
-            <p>
-              Printed marketing materials continue to play an important
-              role in business communication. We create professional
-              print designs that present your business information
-              clearly and maintain your brand's visual consistency.
-            </p>
-
-            <p>
-              Our designs are prepared with attention to layout,
-              typography, readability, dimensions and print requirements.
-            </p>
-
-            <div class="brand-feature-list">
-              <div><i class="bi bi-check-circle-fill"></i> Business Card Design</div>
-              <div><i class="bi bi-check-circle-fill"></i> Brochure Design</div>
-              <div><i class="bi bi-check-circle-fill"></i> Flyer Design</div>
-              <div><i class="bi bi-check-circle-fill"></i> Letterhead Design</div>
-              <div><i class="bi bi-check-circle-fill"></i> Company Profile Design</div>
-              <div><i class="bi bi-check-circle-fill"></i> Print-Ready File Preparation</div>
-            </div>
-          </div>
-
-          <div class="col-lg-5">
-            <div class="brand-detail-visual">
-              <div class="brand-visual-inner text-center">
-                <div class="p-3 rounded-3 mb-3" style="background:#10213e;color:white;text-align:left;">
-                  <small>YOUR COMPANY</small>
-                  <h4 class="text-white mt-3">BUSINESS<br>IDENTITY</h4>
-                  <small>Professional print design</small>
-                </div>
-                <div class="d-flex gap-2">
-                  <div class="p-3 flex-fill rounded-3" style="background:#eaf2ff;color:#1769ff;">
-                    <i class="bi bi-card-text fs-3"></i>
-                  </div>
-                  <div class="p-3 flex-fill rounded-3" style="background:#e6fbff;color:#087f9a;">
-                    <i class="bi bi-file-earmark-richtext fs-3"></i>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- 05 BANNER AND POSTER -->
-    <section class="brand-detail-section">
-      <div class="brand-container">
-        <div class="row align-items-center g-5">
-
-          <div class="col-lg-7 brand-detail-content">
-            <div class="brand-detail-number">05</div>
-            <h2>Banner & Poster Design</h2>
-
-            <p>
-              Promote your products, services, events and special
-              offers with visually attractive banners and posters.
-              We create designs that communicate your message clearly
-              while keeping your brand identity consistent.
-            </p>
-
-            <p>
-              Whether you need digital promotional artwork or a
-              large-format print banner, we focus on visual hierarchy,
-              readability and impactful presentation.
-            </p>
-
-            <div class="brand-feature-list">
-              <div><i class="bi bi-check-circle-fill"></i> Business Promotion Banners</div>
-              <div><i class="bi bi-check-circle-fill"></i> Event Posters</div>
-              <div><i class="bi bi-check-circle-fill"></i> Offer & Discount Posters</div>
-              <div><i class="bi bi-check-circle-fill"></i> Digital Advertising Banners</div>
-              <div><i class="bi bi-check-circle-fill"></i> Flex Banner Layouts</div>
-              <div><i class="bi bi-check-circle-fill"></i> Custom Size Designs</div>
-            </div>
-          </div>
-
-          <div class="col-lg-5">
-            <div class="brand-detail-visual">
-              <div class="brand-visual-inner">
-                <div class="p-4 rounded-3 text-center text-white"
-                  style="background:linear-gradient(140deg,#10213e,#1769ff);">
-                  <small class="fw-bold">SPECIAL PROMOTION</small>
-                  <h3 class="text-white fw-bold my-3">BIG IDEAS.<br>BOLD DESIGNS.</h3>
-                  <span class="badge bg-light text-primary px-3 py-2">YOUR BRAND</span>
-                </div>
-                <p class="mt-3 mb-0">Promotional banner concept</p>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- 06 PACKAGING DESIGN -->
-    <section class="brand-detail-section">
-      <div class="brand-container">
-        <div class="row align-items-center g-5">
-
-          <div class="col-lg-7 brand-detail-content">
-            <div class="brand-detail-number">06</div>
-            <h2>Creative Packaging Design</h2>
-
-            <p>
-              Packaging is an important part of the product experience.
-              A well-designed package helps your product stand out,
-              communicates essential information and creates a
-              recognizable visual identity.
-            </p>
-
-            <p>
-              We create packaging concepts and label designs suitable
-              for different products and business categories, with
-              attention to visual appeal, layout and brand consistency.
-            </p>
-
-            <div class="brand-feature-list">
-              <div><i class="bi bi-check-circle-fill"></i> Product Packaging Concepts</div>
-              <div><i class="bi bi-check-circle-fill"></i> Product Label Design</div>
-              <div><i class="bi bi-check-circle-fill"></i> Box & Pouch Design</div>
-              <div><i class="bi bi-check-circle-fill"></i> Bottle & Jar Labels</div>
-              <div><i class="bi bi-check-circle-fill"></i> Brand Packaging Elements</div>
-              <div><i class="bi bi-check-circle-fill"></i> Packaging Artwork Layouts</div>
-            </div>
-          </div>
-
-          <div class="col-lg-5">
-            <div class="brand-detail-visual">
-              <div class="brand-visual-inner text-center">
-                <div class="d-flex justify-content-center align-items-end gap-3 py-3">
-                  <div class="rounded-3 d-flex align-items-center justify-content-center"
-                    style="height:105px;width:75px;background:#1769ff;color:white;">
-                    <i class="bi bi-box-seam fs-2"></i>
-                  </div>
-                  <div class="rounded-3 d-flex align-items-center justify-content-center"
-                    style="height:125px;width:65px;background:#19c5e8;color:#10213e;">
-                    <i class="bi bi-droplet fs-2"></i>
-                  </div>
-                  <div class="rounded-3 d-flex align-items-center justify-content-center"
-                    style="height:95px;width:85px;background:#10213e;color:white;">
-                    <i class="bi bi-bag fs-2"></i>
-                  </div>
-                </div>
-                <h4>Product Packaging</h4>
-                <p class="mb-0">Creative packaging concepts</p>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- BENEFITS -->
-    <section class="brand-benefits">
-      <div class="brand-container">
-
-        <div class="brand-section-heading">
-          <span>Why Creative Branding Matters</span>
-          <h2>Give Your Business a Strong Visual Presence</h2>
-          <p>
-            Good design is not just about appearance. It helps
-            communicate your business values and create consistency.
-          </p>
-        </div>
-
-        <div class="row g-3">
-
-          <div class="col-md-6 col-lg-4">
-            <div class="brand-benefit">
-              <i class="bi bi-eye"></i>
-              <div>
-                <h3>Strong First Impression</h3>
-                <p>Present your business with professional and attractive visuals.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="brand-benefit">
-              <i class="bi bi-fingerprint"></i>
-              <div>
-                <h3>Brand Recognition</h3>
-                <p>Build a recognizable identity through consistent design elements.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="brand-benefit">
-              <i class="bi bi-shield-check"></i>
-              <div>
-                <h3>Professional Image</h3>
-                <p>Communicate trust and professionalism across customer touchpoints.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="brand-benefit">
-              <i class="bi bi-grid"></i>
-              <div>
-                <h3>Visual Consistency</h3>
-                <p>Maintain a unified look across digital and printed materials.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="brand-benefit">
-              <i class="bi bi-megaphone"></i>
-              <div>
-                <h3>Better Communication</h3>
-                <p>Present offers, products and messages with clear visual design.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="brand-benefit">
-              <i class="bi bi-stars"></i>
-              <div>
-                <h3>Unique Brand Personality</h3>
-                <p>Give your business a distinctive visual style and character.</p>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- PROCESS -->
-    <section class="brand-process">
-      <div class="brand-container">
-
-        <div class="brand-section-heading">
-          <span>How We Work</span>
-          <h2>Our Creative Design Process</h2>
-          <p>
-            A structured approach to understanding your requirements
-            and delivering suitable creative solutions.
-          </p>
-        </div>
-
-        <div class="row g-3">
-
-          <div class="col-md-6 col-lg-4">
-            <div class="brand-process-card">
-              <span class="step">STEP 01</span>
-              <h3>Understanding Your Brand</h3>
-              <p>We understand your business, target audience, goals and design requirements.</p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="brand-process-card">
-              <span class="step">STEP 02</span>
-              <h3>Research & Creative Direction</h3>
-              <p>We explore relevant visual directions, references and design concepts.</p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="brand-process-card">
-              <span class="step">STEP 03</span>
-              <h3>Design Development</h3>
-              <p>We create the design according to the agreed project scope and requirements.</p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="brand-process-card">
-              <span class="step">STEP 04</span>
-              <h3>Review & Feedback</h3>
-              <p>You review the design and share feedback within the agreed revision scope.</p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="brand-process-card">
-              <span class="step">STEP 05</span>
-              <h3>Final Refinement</h3>
-              <p>We apply the approved changes and prepare the final design files.</p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="brand-process-card">
-              <span class="step">STEP 06</span>
-              <h3>Final Delivery</h3>
-              <p>We deliver the agreed formats and design assets according to the project scope.</p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="brand-faq">
-      <div class="brand-container">
-
-        <div class="brand-section-heading">
-          <span>Frequently Asked Questions</span>
-          <h2>Creative & Branding FAQs</h2>
-          <p>Some common questions about our creative and branding services.</p>
-        </div>
-
-        <div class="accordion" id="brandingFAQ">
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#brandFaq1">
-                1. What creative and branding services do you offer?
-              </button>
-            </h3>
-            <div id="brandFaq1" class="accordion-collapse collapse show" data-bs-parent="#brandingFAQ">
-              <div class="accordion-body">
-                We offer logo design, brand identity design, social media
-                graphics, print design, banner and poster design, and
-                packaging design.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                data-bs-target="#brandFaq2">
-                2. Can you design a logo for a new business?
-              </button>
-            </h3>
-            <div id="brandFaq2" class="accordion-collapse collapse" data-bs-parent="#brandingFAQ">
-              <div class="accordion-body">
-                Yes. We can create a logo based on your business name,
-                industry, target audience, preferences and brand direction.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                data-bs-target="#brandFaq3">
-                3. What is included in brand identity design?
-              </button>
-            </h3>
-            <div id="brandFaq3" class="accordion-collapse collapse" data-bs-parent="#brandingFAQ">
-              <div class="accordion-body">
-                Depending on the agreed scope, brand identity can include
-                logo applications, colour palette, typography, visual
-                elements and brand guidelines.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                data-bs-target="#brandFaq4">
-                4. Can you create social media post designs?
-              </button>
-            </h3>
-            <div id="brandFaq4" class="accordion-collapse collapse" data-bs-parent="#brandingFAQ">
-              <div class="accordion-body">
-                Yes. We create social media graphics for platforms such
-                as Instagram, Facebook and LinkedIn according to your
-                content and campaign requirements.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                data-bs-target="#brandFaq5">
-                5. Do you provide print-ready design files?
-              </button>
-            </h3>
-            <div id="brandFaq5" class="accordion-collapse collapse" data-bs-parent="#brandingFAQ">
-              <div class="accordion-body">
-                Yes. Print-ready files can be provided according to
-                the selected design, required dimensions and printer
-                specifications included in the project scope.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                data-bs-target="#brandFaq6">
-                6. Can you design banners and posters for events?
-              </button>
-            </h3>
-            <div id="brandFaq6" class="accordion-collapse collapse" data-bs-parent="#brandingFAQ">
-              <div class="accordion-body">
-                Yes. We design promotional banners and posters for
-                business campaigns, events, product promotions and
-                special announcements.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                data-bs-target="#brandFaq7">
-                7. Do you offer product packaging design?
-              </button>
-            </h3>
-            <div id="brandFaq7" class="accordion-collapse collapse" data-bs-parent="#brandingFAQ">
-              <div class="accordion-body">
-                Yes. We provide packaging concepts and product label
-                designs for different types of products. Final
-                production and printing are subject to separate scope
-                and arrangements.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                data-bs-target="#brandFaq8">
-                8. How much do creative design services cost?
-              </button>
-            </h3>
-            <div id="brandFaq8" class="accordion-collapse collapse" data-bs-parent="#brandingFAQ">
-              <div class="accordion-body">
-                Pricing depends on design complexity, number of
-                deliverables, project requirements and timeline.
-                Contact us for a project-specific quotation.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                data-bs-target="#brandFaq9">
-                9. Can I request changes to the design?
-              </button>
-            </h3>
-            <div id="brandFaq9" class="accordion-collapse collapse" data-bs-parent="#brandingFAQ">
-              <div class="accordion-body">
-                Yes. Revisions can be requested according to the
-                revision limits and conditions agreed in your
-                project quotation.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                data-bs-target="#brandFaq10">
-                10. How can I start a branding project?
-              </button>
-            </h3>
-            <div id="brandFaq10" class="accordion-collapse collapse" data-bs-parent="#brandingFAQ">
-              <div class="accordion-body">
-                Contact our team through WhatsApp or email with your
-                business details and design requirements. We will
-                discuss the project scope and quotation with you.
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="brand-cta text-center">
-      <div class="brand-container">
-        <h2>Let's Build Your Brand Together.</h2>
-        <p>
-          Ready to give your business a professional visual identity?
-          Share your ideas with us and let's create something meaningful
-          for your brand.
-        </p>
-
-        <a href="https://wa.me/918984240820?text=Hello%20NextGen%20Digital%20Solutions%2C%20I%20am%20interested%20in%20Creative%20%26%20Branding%20services."
-          class="brand-btn" target="_blank" rel="noopener">
-          <i class="bi bi-whatsapp"></i>
-          Discuss Your Project
-        </a>
-      </div>
-    </section>
-
-  </main>
-
-
-  <!-- =========================================
-       NGDS FOOTER
-  ========================================== -->
-
-  <footer class="ngds-footer">
-
-    <div class="ngds-footer-main">
-      <div class="container">
-
-        <div class="ngds-footer-grid">
-
-          <!-- COMPANY -->
-
-          <div class="ngds-footer-brand">
-
-            <a href="../index.html#home" class="ngds-footer-logo">
-              <img src="../assets/images/logo/Glossy Blue Lightning App Icon-2.png" alt="NextGen Digital Solutions Logo"
-                loading="lazy">
-            </a>
-
-            <h3>NextGen Digital Solutions</h3>
-
-            <p class="ngds-footer-description">
-              Empowering businesses with innovative digital solutions.
-              We combine technology, creativity and strategy to help
-              businesses build their digital presence and grow.
-            </p>
-
-            <div class="ngds-footer-socials">
-              <a href="https://www.instagram.com/nextgendigitalsolutions.sbp/" target="_blank" rel="noopener noreferrer"
-                aria-label="Instagram">
-                <i class="bi bi-instagram"></i>
+              <!-- WEBSITE MAINTENANCE -->
+              <a href="/services/website-maintenance.html">
+                <i class="bi bi-gear-wide-connected"></i>
+                <span>
+                  <b>Website Maintenance</b>
+                  <small>Updates & Technical Support</small>
+                </span>
               </a>
 
-              <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-                <i class="bi bi-whatsapp"></i>
+
+              <!-- DIGITAL MARKETING -->
+              <a href="/services/digital-marketing.html">
+                <i class="bi bi-megaphone-fill"></i>
+                <span>
+                  <b>Digital Marketing</b>
+                  <small>Grow Your Online Presence</small>
+                </span>
               </a>
 
-              <a href="mailto:infonextgendigitalsolution@gmail.com" aria-label="Email">
-                <i class="bi bi-envelope"></i>
+
+              <!-- SEO SERVICES -->
+              <a href="/services/seo-services.html">
+                <i class="bi bi-search"></i>
+                <span>
+                  <b>SEO Services</b>
+                  <small>Improve Search Visibility</small>
+                </span>
               </a>
+
+
+              <!-- CREATIVE BRANDING -->
+              <a href="/services/creative-branding.html">
+                <i class="bi bi-palette-fill"></i>
+                <span>
+                  <b>Creative Branding</b>
+                  <small>Build Your Brand Identity</small>
+                </span>
+              </a>
+
+
+              <!-- E-COMMERCE SOLUTIONS -->
+              <a href="/services/ecommerce-solutions.html">
+                <i class="bi bi-cart-check-fill"></i>
+                <span>
+                  <b>E-Commerce Solutions</b>
+                  <small>Sell Online With Confidence</small>
+                </span>
+              </a>
+
+
+              <!-- HOSTING & DOMAIN -->
+              <a href="/services/hosting-domain.html">
+                <i class="bi bi-globe2"></i>
+                <span>
+                  <b>Hosting & Domain</b>
+                  <small>Reliable Online Infrastructure</small>
+                </span>
+              </a>
+
+
+              <!-- WIFI NETWORKING -->
+              <a href="/services/wifi-networking.html">
+                <i class="bi bi-wifi"></i>
+                <span>
+                  <b>WiFi Networking</b>
+                  <small>Connectivity Solutions</small>
+                </span>
+              </a>
+
             </div>
 
           </div>
 
 
-          <!-- QUICK LINKS -->
-
-          <div class="ngds-footer-column">
-            <h4>Quick Links</h4>
-
-            <ul>
-              <li><a href="../index.html#home">Home</a></li>
-              <li><a href="../index.html#about">About Us</a></li>
-              <li><a href="../index.html#services">Our Services</a></li>
-              <li><a href="../index.html#industries">Industries We Serve</a></li>
-              <li><a href="../index.html#why-choose-us">Why Choose Us</a></li>
-              <li><a href="../index.html#projects">Our Projects</a></li>
-              <li><a href="../index.html#process">Our Process</a></li>
-              <li><a href="../index.html#founder">Founder</a></li>
-              <li><a href="../index.html#faq">FAQs</a></li>
-              <li><a href="../index.html#contact">Contact Us</a></li>
-            </ul>
-          </div>
+          <!-- WHY CHOOSE US -->
+          <a href="/index.html#why-choose-us" class="ngds-nav-link">
+            <i class="bi bi-patch-check-fill"></i>
+            <span>Why Choose Us</span>
+          </a>
 
 
-          <!-- SERVICES -->
+          <!-- FOUNDER -->
+          <a href="/index.html#founder" class="ngds-nav-link">
+            <i class="bi bi-person-badge-fill"></i>
+            <span>Founder</span>
+          </a>
 
-          <div class="ngds-footer-column">
-            <h4>Our Services</h4>
 
-            <ul>
-              <li><a href="website-development.html">Website Development</a></li>
-              <li><a href="digital-marketing.html">Digital Marketing</a></li>
-              <li><a href="seo-services.html">SEO Services</a></li>
-              <li><a href="ecommerce-solutions.html">E-commerce Solutions</a></li>
-              <li><a href="creative-branding.html">Creative & Branding</a></li>
-              <li><a href="hosting-domain.html">Hosting & Domain</a></li>
-              <li><a href="wifi-networking.html">WiFi & Networking</a></li>
-              <li><a href="website-maintenance.html">Website Maintenance</a></li>
-            </ul>
-          </div>
+          <!-- PROJECTS -->
+          <a href="/index.html#projects" class="ngds-nav-link">
+            <i class="bi bi-images"></i>
+            <span>Projects</span>
+          </a>
+
+
+          <!-- OUR PROCESS -->
+          <a href="/index.html#our-process" class="ngds-nav-link">
+            <i class="bi bi-diagram-3-fill"></i>
+            <span>Our Process</span>
+          </a>
+
+
+          <!-- FAQ -->
+          <a href="/index.html#faq" class="ngds-nav-link">
+            <i class="bi bi-question-circle-fill"></i>
+            <span>FAQ</span>
+          </a>
 
 
           <!-- CONTACT -->
-
-          <div class="ngds-footer-column ngds-footer-contact">
-            <h4>Get In Touch</h4>
-
-            <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer"
-              class="ngds-footer-contact-item">
-              <i class="bi bi-whatsapp"></i>
-              <span>+91 89842 40820</span>
-            </a>
-
-            <a href="mailto:infonextgendigitalsolution@gmail.com" class="ngds-footer-contact-item">
-              <i class="bi bi-envelope"></i>
-              <span>infonextgendigitalsolution@gmail.com</span>
-            </a>
-
-            <a href="tel:+918984240820" class="ngds-footer-contact-item">
-              <i class="bi bi-telephone"></i>
-              <span>+91 89842 40820</span>
-            </a>
-
-            <div class="ngds-footer-contact-item">
-              <i class="bi bi-geo-alt"></i>
-              <span>Sambalpur, Odisha, India</span>
-            </div>
-
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20want%20to%20discuss%20digital%20marketing%20services."
-              target="_blank" rel="noopener noreferrer" class="ngds-footer-cta">
-              Let's Discuss Your Project
-              <i class="bi bi-arrow-up-right"></i>
-            </a>
-
-          </div>
-
-        </div>
-      </div>
-    </div>
-
-
-    <!-- FOOTER BOTTOM -->
-
-    <div class="ngds-footer-bottom">
-      <div class="container">
-
-        <div class="ngds-footer-bottom-inner">
-
-          <p>
-            © <span id="ngdsCopyrightYear">2026</span>
-            NextGen Digital Solutions. All Rights Reserved.
-          </p>
-
-          <div class="ngds-footer-legal">
-            <a href="../legal/privacy-policy.html">Privacy Policy</a>
-            <a href="../legal/terms-and-conditions.html">Terms & Conditions</a>
-            <a href="../legal/refund-policy.html">Refund Policy</a>
-          </div>
-
-          <a href="#page-top" class="ngds-back-to-top" aria-label="Back to top">
-            <i class="bi bi-arrow-up"></i>
+          <a href="/index.html#contact" class="ngds-nav-link">
+            <i class="bi bi-envelope-fill"></i>
+            <span>Contact</span>
           </a>
 
         </div>
+
+
+        <!-- RIGHT ACTIONS -->
+        <div class="ngds-nav-actions">
+
+          <a href="/index.html#contact" class="ngds-nav-cta">
+            <span>Let's Talk</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </div>
+
       </div>
+
+    </nav>
+
+    <div class="ngds-header-line"></div>
+
+  </header>
+
+
+  <!-- MOBILE OVERLAY -->
+  <div class="ngds-mobile-overlay" id="ngdsMobileOverlay"></div>
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+
+
+
+
+
+
+  <!-- ================= NGDS FOOTER ================= -->
+
+  <footer class="ng-footer">
+
+    <!-- TOP CTA -->
+    <div class="ng-footer-cta">
+
+      <div class="ng-footer-logo">
+        <img src="/assets/images/logo/Glossy Blue Lightning App Icon-2.png" alt="NextGen Digital Solutions Logo">
+      </div>
+
+      <h2>
+        Build Your Digital Future<br>
+        <span>With NextGen.</span>
+      </h2>
+
+      <p>
+        From creative ideas to powerful digital experiences,
+        let's grow your business together.
+      </p>
+
+      <a href="/index.html#contact" class="ng-footer-main-btn">
+        Let's Get Started
+        <i class="bi bi-arrow-up-right"></i>
+      </a>
+
+    </div>
+
+
+    <!-- FOOTER LINKS -->
+    <div class="ng-footer-links">
+
+      <!-- COLUMN 1: SERVICES -->
+      <div class="ng-footer-column">
+
+        <span class="ng-footer-column-title">// SERVICES</span>
+
+        <a href="/services/website-development.html">
+          Website Development
+        </a>
+
+        <a href="/services/website-maintenance.html">
+          Website Maintenance
+        </a>
+
+        <a href="/services/digital-marketing.html">
+          Digital Marketing
+        </a>
+
+        <a href="/services/seo-services.html">
+          SEO Services
+        </a>
+
+        <a href="/services/creative-branding.html">
+          Branding & Graphics
+        </a>
+
+        <a href="/services/ecommerce-solutions.html">
+          E-Commerce Solutions
+        </a>
+
+        <a href="/services/hosting-domain.html">
+          Hosting & Domain
+        </a>
+
+        <a href="/services/wifi-networking.html">
+          WiFi Networking
+        </a>
+
+      </div>
+
+
+      <!-- COLUMN 2: EXPLORE -->
+      <div class="ng-footer-column">
+
+        <span class="ng-footer-column-title">// EXPLORE</span>
+
+        <a href="/index.html#home">Home</a>
+
+        <a href="/index.html#about">About Us</a>
+
+        <a href="/index.html#why-choose-us">Why Choose Us</a>
+
+        <a href="/index.html#founder">Our Founder</a>
+
+        <a href="/index.html#projects">Our Projects</a>
+
+        <a href="/index.html#our-process">Our Process</a>
+
+        <a href="/index.html#faq">FAQs</a>
+
+      </div>
+
+
+      <!-- COLUMN 3: CONNECT -->
+      <div class="ng-footer-column">
+
+        <span class="ng-footer-column-title">// CONNECT</span>
+
+        <a href="https://www.facebook.com/share/18sdx9C7yx/" target="_blank" rel="noopener noreferrer">
+          Facebook
+        </a>
+
+        <a href="https://www.instagram.com/nextgendigitalsolutions.sbp/" target="_blank" rel="noopener noreferrer">
+          Instagram
+        </a>
+
+        <a href="https://t.me/nextgendigitalsolutionssbp" target="_blank" rel="noopener noreferrer">
+          Telegram
+        </a>
+
+        <a href="https://g.page/r/CSrxVehpvmEiECE/review" target="_blank" rel="noopener noreferrer">
+          Google Reviews
+        </a>
+
+        <a href="mailto:infonextgendigitalsolution@gmail.com">
+          Email Us
+        </a>
+
+        <a href="tel:+918984240820">
+          Call Us
+        </a>
+
+      </div>
+
+
+      <!-- COLUMN 4: ABOUT -->
+      <div class="ng-footer-column">
+
+        <span class="ng-footer-column-title">// ABOUT NDS</span>
+
+        <a href="/index.html#about">Our Company</a>
+
+        <a href="/index.html#contact">Contact Us</a>
+
+        <a href="/index.html#our-process">How We Work</a>
+
+        <a href="/index.html#projects">Our Portfolio</a>
+
+        <a href="/index.html#faq">Help & Support</a>
+
+      </div>
+
+    </div>
+
+
+    <!-- SOCIAL / COMMUNITY AREA -->
+    <div class="ng-footer-community">
+
+      <!-- SOCIAL -->
+      <div class="ng-footer-community-text">
+
+        <h3>Stay Connected With Us</h3>
+
+        <p>
+          Follow our journey, explore our latest work
+          and stay updated with our digital services.
+        </p>
+
+        <div class="ng-footer-socials">
+
+          <a href="https://www.facebook.com/share/18sdx9C7yx/" target="_blank" rel="noopener noreferrer"
+            aria-label="Facebook">
+            <i class="bi bi-facebook"></i>
+          </a>
+
+          <a href="https://www.instagram.com/nextgendigitalsolutions.sbp/" target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram">
+            <i class="bi bi-instagram"></i>
+          </a>
+
+          <a href="https://t.me/nextgendigitalsolutionssbp" target="_blank" rel="noopener noreferrer"
+            aria-label="Telegram">
+            <i class="bi bi-telegram"></i>
+          </a>
+
+          <a href="https://g.page/r/CSrxVehpvmEiECE/review" target="_blank" rel="noopener noreferrer"
+            aria-label="Google Reviews">
+            <i class="bi bi-google"></i>
+          </a>
+
+          <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <i class="bi bi-whatsapp"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- TELEGRAM COMMUNITY -->
+      <div class="ng-footer-join">
+
+        <span class="ng-footer-join-label">
+          JOIN OUR COMMUNITY
+        </span>
+
+        <h3>Be Part of NextGen.</h3>
+
+        <p>
+          Join our Telegram community for updates,
+          announcements and digital insights.
+        </p>
+
+        <a href="https://t.me/nextgendigitalsolutionssbp" target="_blank" rel="noopener noreferrer"
+          class="ng-footer-join-btn">
+
+          <i class="bi bi-telegram"></i>
+          Join Telegram
+          <i class="bi bi-arrow-up-right"></i>
+
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <!-- BOTTOM FOOTER -->
+    <div class="ng-footer-bottom">
+
+      <p>
+        © <span id="ngFooterYear">2026</span>
+        NextGen Digital Solutions. All Rights Reserved.
+      </p>
+
+      <span class="ng-footer-credit">
+        Designed & Developed by <strong>NGDS</strong>
+      </span>
+
+      <div class="ng-footer-bottom-links">
+
+        <a href="/index.html#contact">Contact</a>
+
+        <a href="/index.html#home">Back to Top ↑</a>
+
+      </div>
+
     </div>
 
   </footer>
 
+
+
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
   <script src="../assets/js/script.js"></script>
-  <script src="../assets/js/navbar.js"></script>
-  <script src="../assets/js/animations.js"></script>
-
 </body>
 
 </html>
