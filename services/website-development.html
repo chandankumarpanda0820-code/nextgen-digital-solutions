@@ -98,7 +98,7 @@
   <!-- =========================================
        BOOTSTRAP ICONS
   ========================================== -->
-
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
 
 
@@ -108,14 +108,8 @@
 
   <link rel="stylesheet" href="../assets/css/style.css">
 
-  <link rel="stylesheet" href="../assets/css/navbar.css">
-
-  <link rel="stylesheet" href="../assets/css/responsive.css">
-
-  <link rel="stylesheet" href="../assets/css/animations.css">
-
-  <link rel="stylesheet" href="../assets/css/website-development.css">
-  <link rel="stylesheet" href="../assets/css/website-development-responsive.css">
+  <!-- Website Development CSS -->
+  <link rel="stylesheet" href="/assets/css/website-development.css">
 
 
   <!-- =========================================
@@ -228,25 +222,29 @@
 <body>
 
 
-
   <!-- =========================================
-     NGDS PREMIUM FLOATING NAVBAR
-     WEBSITE DEVELOPMENT PAGE
-========================================== -->
+     NEXTGEN DIGITAL SOLUTIONS NAVBAR
+========================================= -->
 
-  <header class="ngds-header" id="site-header">
+  <header class="ngds-header" id="ngdsHeader">
 
-    <nav class="ngds-navbar" aria-label="Main Navigation">
+    <nav class="ngds-navbar" aria-label="Main navigation">
 
       <!-- BRAND -->
-      <a href="../index.html#home" class="ngds-brand">
+      <a href="/index.html#home" class="ngds-brand" aria-label="NextGen Digital Solutions Home">
 
-        <img src="../assets/images/logo/Glossy Blue Lightning App Icon-2.png" alt="NextGen Digital Solutions Logo"
-          class="ngds-logo">
+        <span class="ngds-logo-box">
+          <img src="/assets/images/logo/Glossy Blue Lightning App Icon-2.png" alt="NextGen Digital Solutions Logo"
+            class="ngds-logo">
+        </span>
 
         <span class="ngds-brand-info">
-          <strong>NextGen Digital Solutions</strong>
-          <small>NGDS</small>
+          <strong>NextGen</strong>
+
+          <span class="ngds-brand-subtitle">
+            Digital Solutions
+            <span class="ngds-brand-mark">NGDS</span>
+          </span>
         </span>
 
       </a>
@@ -254,1865 +252,2267 @@
 
       <!-- MOBILE MENU BUTTON -->
       <button class="ngds-menu-toggle" id="ngdsMenuToggle" type="button" aria-label="Open navigation"
-        aria-expanded="false" aria-controls="ngdsNavContent">
+        aria-expanded="false" aria-controls="ngdsNavMenu">
         <span></span>
         <span></span>
         <span></span>
       </button>
 
 
-      <!-- NAVIGATION CONTENT -->
-      <div class="ngds-nav-content" id="ngdsNavContent">
+      <!-- NAVIGATION MENU -->
+      <div class="ngds-nav-menu" id="ngdsNavMenu">
 
         <div class="ngds-nav-links">
 
           <!-- HOME -->
-          <a href="../index.html#home" class="ngds-nav-link">
-            Home
+          <a href="/index.html#home" class="ngds-nav-link">
+            <i class="bi bi-house-door-fill"></i>
+            <span>Home</span>
           </a>
 
 
           <!-- ABOUT -->
-          <a href="../index.html#about" class="ngds-nav-link">
-            About
+          <a href="/index.html#about" class="ngds-nav-link">
+            <i class="bi bi-building"></i>
+            <span>About</span>
           </a>
 
 
           <!-- SERVICES DROPDOWN -->
-          <div class="ngds-dropdown">
+          <div class="ngds-nav-dropdown" id="ngdsServicesDropdown">
 
-            <button class="ngds-nav-link ngds-dropdown-toggle active" type="button" aria-expanded="false"
-              aria-haspopup="true">
-              Services
-              <i class="bi bi-chevron-down"></i>
+            <button class="ngds-nav-link ngds-dropdown-toggle" id="ngdsServicesToggle" type="button"
+              aria-expanded="false" aria-controls="ngdsServicesMenu">
+              <i class="bi bi-grid-fill"></i>
+              <span>Services</span>
+              <i class="bi bi-chevron-down ngds-chevron"></i>
             </button>
 
-            <div class="ngds-dropdown-menu">
 
-              <a href="../index.html#services">
-                All Services
+            <!-- SERVICES MENU -->
+            <div class="ngds-dropdown-menu" id="ngdsServicesMenu">
+
+              <div class="ngds-dropdown-heading">
+                <span>WHAT WE OFFER</span>
+                <small>Our Digital Solutions</small>
+              </div>
+
+
+              <!-- WEBSITE DEVELOPMENT -->
+              <a href="/services/website-development.html">
+                <i class="bi bi-code-slash"></i>
+                <span>
+                  <b>Website Development</b>
+                  <small>Websites & Web Applications</small>
+                </span>
               </a>
 
-              <a href="website-development.html" class="active" aria-current="page">
-                Website Development
+
+              <!-- WEBSITE MAINTENANCE -->
+              <a href="/services/website-maintenance.html">
+                <i class="bi bi-gear-wide-connected"></i>
+                <span>
+                  <b>Website Maintenance</b>
+                  <small>Updates & Technical Support</small>
+                </span>
               </a>
 
-              <a href="digital-marketing.html">
-                Digital Marketing
+
+              <!-- DIGITAL MARKETING -->
+              <a href="/services/digital-marketing.html">
+                <i class="bi bi-megaphone-fill"></i>
+                <span>
+                  <b>Digital Marketing</b>
+                  <small>Grow Your Online Presence</small>
+                </span>
               </a>
 
-              <a href="seo-services.html">
-                SEO Services
+
+              <!-- SEO SERVICES -->
+              <a href="/services/seo-services.html">
+                <i class="bi bi-search"></i>
+                <span>
+                  <b>SEO Services</b>
+                  <small>Improve Search Visibility</small>
+                </span>
               </a>
 
-              <a href="ecommerce-solutions.html">
-                E-commerce Solutions
+
+              <!-- CREATIVE BRANDING -->
+              <a href="/services/creative-branding.html">
+                <i class="bi bi-palette-fill"></i>
+                <span>
+                  <b>Creative Branding</b>
+                  <small>Build Your Brand Identity</small>
+                </span>
               </a>
 
-              <a href="creative-branding.html">
-                Creative & Branding
+
+              <!-- E-COMMERCE SOLUTIONS -->
+              <a href="/services/ecommerce-solutions.html">
+                <i class="bi bi-cart-check-fill"></i>
+                <span>
+                  <b>E-Commerce Solutions</b>
+                  <small>Sell Online With Confidence</small>
+                </span>
               </a>
 
-              <a href="hosting-domain.html">
-                Hosting & Domain
+
+              <!-- HOSTING & DOMAIN -->
+              <a href="/services/hosting-domain.html">
+                <i class="bi bi-globe2"></i>
+                <span>
+                  <b>Hosting & Domain</b>
+                  <small>Reliable Online Infrastructure</small>
+                </span>
               </a>
 
-              <a href="wifi-networking.html">
-                WiFi & Networking
-              </a>
 
-              <a href="website-maintenance.html">
-                Website Maintenance
+              <!-- WIFI NETWORKING -->
+              <a href="/services/wifi-networking.html">
+                <i class="bi bi-wifi"></i>
+                <span>
+                  <b>WiFi Networking</b>
+                  <small>Connectivity Solutions</small>
+                </span>
               </a>
 
             </div>
-          </div>
 
-
-          <!-- INDUSTRIES DROPDOWN -->
-          <div class="ngds-dropdown">
-
-            <button class="ngds-nav-link ngds-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">
-              Industries
-              <i class="bi bi-chevron-down"></i>
-            </button>
-
-            <div class="ngds-dropdown-menu">
-
-              <a href="../index.html#industries">
-                All Industries
-              </a>
-
-              <a href="../index.html#industries">
-                Education
-              </a>
-
-              <a href="../index.html#industries">
-                Healthcare
-              </a>
-
-              <a href="../index.html#industries">
-                Real Estate
-              </a>
-
-              <a href="../index.html#industries">
-                Retail & E-commerce
-              </a>
-
-              <a href="../index.html#industries">
-                Hospitality
-              </a>
-
-              <a href="../index.html#industries">
-                Other Industries
-              </a>
-
-            </div>
           </div>
 
 
           <!-- WHY CHOOSE US -->
-          <a href="../index.html#why-choose-us" class="ngds-nav-link">
-            Why Choose Us
+          <a href="/index.html#why-choose-us" class="ngds-nav-link">
+            <i class="bi bi-patch-check-fill"></i>
+            <span>Why Choose Us</span>
           </a>
 
 
           <!-- FOUNDER -->
-          <a href="../index.html#founder" class="ngds-nav-link">
-            Founder
+          <a href="/index.html#founder" class="ngds-nav-link">
+            <i class="bi bi-person-badge-fill"></i>
+            <span>Founder</span>
           </a>
 
 
           <!-- PROJECTS -->
-          <a href="../index.html#projects" class="ngds-nav-link">
-            Projects
+          <a href="/index.html#projects" class="ngds-nav-link">
+            <i class="bi bi-images"></i>
+            <span>Projects</span>
           </a>
 
 
-          <!-- PROCESS -->
-          <a href="../index.html#process" class="ngds-nav-link">
-            Process
+          <!-- OUR PROCESS -->
+          <a href="/index.html#our-process" class="ngds-nav-link">
+            <i class="bi bi-diagram-3-fill"></i>
+            <span>Our Process</span>
           </a>
 
 
           <!-- FAQ -->
-          <a href="../index.html#faq" class="ngds-nav-link">
-            FAQ
+          <a href="/index.html#faq" class="ngds-nav-link">
+            <i class="bi bi-question-circle-fill"></i>
+            <span>FAQ</span>
+          </a>
+
+
+          <!-- CONTACT -->
+          <a href="/index.html#contact" class="ngds-nav-link">
+            <i class="bi bi-envelope-fill"></i>
+            <span>Contact</span>
           </a>
 
         </div>
 
 
-        <!-- GET STARTED -->
-        <a href="../index.html#contact" class="ngds-nav-cta">
+        <!-- RIGHT ACTIONS -->
+        <div class="ngds-nav-actions">
 
-          <span>Get Started</span>
-
-          <span class="ngds-cta-icon">
+          <a href="/index.html#contact" class="ngds-nav-cta">
+            <span>Let's Talk</span>
             <i class="bi bi-arrow-up-right"></i>
-          </span>
+          </a>
 
-        </a>
+        </div>
 
       </div>
 
     </nav>
 
+    <div class="ngds-header-line"></div>
+
   </header>
 
 
+  <!-- MOBILE OVERLAY -->
+  <div class="ngds-mobile-overlay" id="ngdsMobileOverlay"></div>
 
 
 
+  <!-- WEBSITE DEVELOPMENT HERO SECTION -->
+  <section class="wd-hero" id="home">
 
+    <div class="wd-hero-grid"></div>
+    <div class="wd-hero-glow"></div>
 
-  <!-- =========================================
-     NGDS WEBSITE DEVELOPMENT PAGE CONTENT
-========================================== -->
+    <div class="container wd-hero-container">
 
-  <main class="ngds-webdev-page">
+      <!-- LEFT CONTENT -->
+      <div class="wd-hero-content">
 
-    <!-- =====================================
-       01. HERO SECTION
-  ====================================== -->
+        <div class="wd-hero-eyebrow">
+          <span class="wd-status-dot"></span>
+          <span>WEBSITE DEVELOPMENT</span>
+          <span class="wd-eyebrow-line"></span>
+          <span class="wd-eyebrow-number">01 / 08</span>
+        </div>
 
-    <section class="wd-hero" id="website-development-top">
-      <div class="container">
-        <div class="wd-hero-grid">
+        <h1>
+          We Build
+          <span class="wd-heading-highlight">Digital</span>
+          Experiences
+          <span class="wd-heading-outline">That Matter.</span>
+        </h1>
 
-          <div class="wd-hero-content">
+        <p class="wd-hero-description">
+          From business websites to powerful e-commerce platforms,
+          we create modern digital experiences that help your brand
+          stand out, connect with customers and grow online.
+        </p>
 
-            <div class="wd-eyebrow">
-              <span class="wd-eyebrow-dot"></span>
-              WEBSITE DESIGN & DEVELOPMENT
+        <!-- BUTTONS -->
+        <div class="wd-hero-buttons">
+
+          <a href="/index.html#contact" class="wd-primary-btn">
+            <span>Start Your Project</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+          <a href="#solutions" class="wd-secondary-btn">
+            Explore Our Solutions
+            <i class="bi bi-arrow-down-right"></i>
+          </a>
+
+        </div>
+
+        <!-- TRUST POINTS -->
+        <div class="wd-hero-trust">
+
+          <div class="wd-trust-item">
+            <i class="bi bi-phone"></i>
+            <span>Responsive Design</span>
+          </div>
+
+          <div class="wd-trust-item">
+            <i class="bi bi-lightning-charge"></i>
+            <span>Performance Focus</span>
+          </div>
+
+          <div class="wd-trust-item">
+            <i class="bi bi-shield-check"></i>
+            <span>Modern Development</span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT VISUAL -->
+      <div class="wd-hero-visual">
+
+        <div class="wd-visual-orbit wd-orbit-one"></div>
+        <div class="wd-visual-orbit wd-orbit-two"></div>
+
+        <!-- MAIN GLASS PANEL -->
+        <div class="wd-browser-card">
+
+          <div class="wd-browser-top">
+            <div class="wd-browser-dots">
+              <span></span>
+              <span></span>
+              <span></span>
             </div>
 
-            <h1>
-              Build Your Digital Presence.
-              <span>Grow Your Business.</span>
-            </h1>
+            <div class="wd-browser-address">
+              <i class="bi bi-lock-fill"></i>
+              yourbusiness.com
+            </div>
 
-            <p>
-              Your website is more than just an online address.
-              It is your digital identity, your business representative
-              and a powerful way to connect with your audience.
-              We create modern, responsive and purpose-driven websites
-              designed around your goals.
-            </p>
+            <i class="bi bi-three-dots"></i>
+          </div>
 
-            <div class="wd-hero-actions">
-              <a href="#website-categories" class="wd-btn wd-btn-primary">
-                Explore Our Services
+          <div class="wd-browser-content">
+
+            <div class="wd-browser-nav">
+              <div class="wd-mini-logo">
+                <span></span>
+                BRAND.
+              </div>
+
+              <div class="wd-mini-links">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+
+            <div class="wd-browser-hero">
+
+              <div class="wd-mini-label">
+                <span></span>
+                YOUR DIGITAL PRESENCE
+              </div>
+
+              <div class="wd-mini-heading">
+                Build Something<br>
+                <strong>Amazing.</strong>
+              </div>
+
+              <div class="wd-mini-text">
+                <span></span>
+                <span></span>
+              </div>
+
+              <div class="wd-mini-button">
+                Explore More
                 <i class="bi bi-arrow-right"></i>
-              </a>
+              </div>
 
-              <a href="#website-packages" class="wd-btn wd-btn-outline">
-                Explore Packages
-              </a>
             </div>
 
-            <div class="wd-hero-points">
-              <span><i class="bi bi-check-circle-fill"></i> Responsive Design</span>
-              <span><i class="bi bi-check-circle-fill"></i> Modern Technology</span>
-              <span><i class="bi bi-check-circle-fill"></i> Business Focused</span>
+            <div class="wd-browser-bottom">
+              <div class="wd-mini-block"></div>
+              <div class="wd-mini-block"></div>
+              <div class="wd-mini-block"></div>
             </div>
 
           </div>
 
-          <div class="wd-hero-visual">
+        </div>
 
-            <div class="wd-visual-glow"></div>
+        <!-- FLOATING ICONS -->
+        <div class="wd-floating-card wd-float-code">
+          <i class="bi bi-code-slash"></i>
+          <span>Clean Code</span>
+        </div>
 
-            <div class="wd-browser-card">
+        <div class="wd-floating-card wd-float-mobile">
+          <i class="bi bi-phone"></i>
+          <span>Mobile Ready</span>
+        </div>
 
-              <div class="wd-browser-top">
-                <div class="wd-browser-dots">
-                  <span></span><span></span><span></span>
+        <div class="wd-floating-card wd-float-design">
+          <i class="bi bi-palette2"></i>
+          <span>Modern UI</span>
+        </div>
+
+        <!-- BOTTOM LABEL -->
+        <div class="wd-visual-caption">
+          <span class="wd-caption-line"></span>
+          <span>DESIGN. DEVELOP. DELIVER.</span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- BOTTOM SCROLL INDICATOR -->
+    <div class="wd-hero-scroll">
+      <span>SCROLL TO EXPLORE</span>
+      <i class="bi bi-arrow-down"></i>
+    </div>
+
+  </section>
+
+
+  <!-- WHAT IS WEBSITE DEVELOPMENT SECTION -->
+  <section class="wd-about-section" id="what-is-website-development">
+
+    <div class="wd-about-container">
+
+      <!-- SECTION HEADER -->
+      <div class="wd-about-header">
+
+        <span class="wd-about-label">
+          <span class="wd-about-label-dot"></span>
+          UNDERSTANDING THE DIGITAL WORLD
+        </span>
+
+        <h2>
+          What is
+          <span>Website Development?</span>
+        </h2>
+
+        <p>
+          Building your digital identity, one experience at a time.
+        </p>
+
+      </div>
+
+
+      <!-- MAIN CONTENT -->
+      <div class="wd-about-grid">
+
+        <!-- LEFT CONTENT -->
+        <div class="wd-about-content">
+
+          <h3>
+            Your Website Is More Than Just
+            <span>An Online Presence.</span>
+          </h3>
+
+          <p>
+            Website development is the process of creating,
+            designing and maintaining websites that help
+            businesses establish their presence on the internet.
+            It combines creativity, technology and functionality
+            to deliver meaningful digital experiences.
+          </p>
+
+          <p>
+            From a simple business website to a powerful
+            e-commerce platform, a professionally developed
+            website helps you showcase your services, connect
+            with customers, build trust and grow your business
+            online.
+          </p>
+
+          <a href="/index.html#contact" class="wd-about-link">
+            Build Your Digital Presence
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </div>
+
+
+        <!-- RIGHT CONTENT -->
+        <div class="wd-about-visual">
+
+          <div class="wd-about-visual-card">
+
+            <div class="wd-about-card-top">
+              <span class="wd-about-card-icon">
+                <i class="bi bi-globe2"></i>
+              </span>
+
+              <span class="wd-about-card-status">
+                <span></span>
+                YOUR DIGITAL SPACE
+              </span>
+            </div>
+
+
+            <div class="wd-about-browser">
+
+              <div class="wd-about-browser-bar">
+                <div class="wd-about-browser-dots">
+                  <span></span>
+                  <span></span>
+                  <span></span>
                 </div>
-                <div class="wd-browser-address">
+
+                <div class="wd-about-browser-url">
                   yourbusiness.com
                 </div>
               </div>
 
-              <div class="wd-browser-content">
 
-                <div class="wd-preview-nav">
-                  <div class="wd-preview-logo"></div>
-                  <div class="wd-preview-nav-lines">
-                    <span></span><span></span><span></span>
+              <div class="wd-about-browser-content">
+
+                <div class="wd-about-mini-nav">
+                  <span>YOUR BRAND</span>
+
+                  <div>
+                    <i class="bi bi-list"></i>
                   </div>
                 </div>
 
-                <div class="wd-preview-hero">
-                  <div class="wd-preview-copy">
-                    <span></span>
-                    <strong></strong>
-                    <strong></strong>
-                    <small></small>
-                    <div></div>
-                  </div>
-                  <div class="wd-preview-image">
-                    <i class="bi bi-laptop"></i>
-                  </div>
-                </div>
+                <div class="wd-about-mini-hero">
 
-                <div class="wd-preview-cards">
-                  <span><i class="bi bi-grid"></i></span>
-                  <span><i class="bi bi-cart3"></i></span>
-                  <span><i class="bi bi-graph-up-arrow"></i></span>
+                  <span>WELCOME TO YOUR WEBSITE</span>
+
+                  <h4>
+                    Your Business.
+                    <br>
+                    Your Digital Identity.
+                  </h4>
+
+                  <p>
+                    Connecting your ideas with the world.
+                  </p>
+
+                  <div class="wd-about-mini-button">
+                    Explore More
+                    <i class="bi bi-arrow-right"></i>
+                  </div>
+
                 </div>
 
               </div>
+
             </div>
 
-            <div class="wd-floating-tag wd-tag-top">
-              <i class="bi bi-phone"></i>
-              Responsive Design
+
+            <div class="wd-about-card-footer">
+
+              <div>
+                <i class="bi bi-shield-check"></i>
+                <span>Professional Presence</span>
+              </div>
+
+              <div>
+                <i class="bi bi-phone"></i>
+                <span>Responsive Design</span>
+              </div>
+
             </div>
 
-            <div class="wd-floating-tag wd-tag-bottom">
+          </div>
+
+
+          <!-- FLOATING NOTE -->
+          <div class="wd-about-floating-note">
+            <span class="wd-about-note-icon">
               <i class="bi bi-lightning-charge-fill"></i>
-              Digital Growth
+            </span>
+
+            <div>
+              <strong>Ideas Into Reality</strong>
+              <small>Designed for digital growth</small>
             </div>
-
           </div>
 
         </div>
+
       </div>
-    </section>
 
 
-    <!-- =====================================
-       02. INTRODUCTION / SERVICE OVERVIEW
-  ====================================== -->
+      <!-- BOTTOM BENEFITS -->
+      <div class="wd-about-benefits">
 
-    <section class="wd-intro section-padding">
-      <div class="container">
+        <div class="wd-about-benefit">
+          <i class="bi bi-eye"></i>
+          <div>
+            <strong>Online Visibility</strong>
+            <span>Be discoverable online.</span>
+          </div>
+        </div>
 
-        <div class="wd-section-heading">
-          <span class="wd-section-label">OUR WEBSITE SOLUTIONS</span>
-          <h2>Websites Designed Around <span>Your Goals</span></h2>
+        <div class="wd-about-benefit">
+          <i class="bi bi-patch-check"></i>
+          <div>
+            <strong>Build Trust</strong>
+            <span>Create a professional impression.</span>
+          </div>
+        </div>
+
+        <div class="wd-about-benefit">
+          <i class="bi bi-people"></i>
+          <div>
+            <strong>Reach Customers</strong>
+            <span>Connect with your target audience.</span>
+          </div>
+        </div>
+
+        <div class="wd-about-benefit">
+          <i class="bi bi-graph-up-arrow"></i>
+          <div>
+            <strong>Business Growth</strong>
+            <span>Grow beyond physical boundaries.</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- WHY WEBSITE IS IMPORTANT SECTION -->
+
+  <section class="wd-why-section" id="why-website">
+    <div class="wd-why-container">
+
+      <div class="wd-why-header">
+        <span class="wd-why-eyebrow">
+          <span></span>
+          THE POWER OF BEING ONLINE
+        </span>
+
+        <h2>
+          Why Does Your Business
+          <span>Need a Website?</span>
+        </h2>
+
+        <p>
+          Your website works as your digital identity,
+          helping customers discover, trust and connect with your business.
+        </p>
+      </div>
+
+      <div class="wd-why-grid">
+
+        <div class="wd-why-card">
+          <div class="wd-why-icon">
+            <i class="bi bi-globe2"></i>
+          </div>
+          <span class="wd-why-number">01</span>
+          <h3>Online Visibility</h3>
           <p>
-            Every business has different needs. That's why we offer
-            different website development solutions instead of
-            a one-size-fits-all approach.
+            Help more people discover your business and
+            explore your services from anywhere.
           </p>
         </div>
 
-        <div class="wd-intro-grid">
-
-          <div class="wd-intro-card">
-            <div class="wd-intro-icon"><i class="bi bi-laptop"></i></div>
-            <h3>Professional Design</h3>
-            <p>Clean, modern and brand-focused website experiences.</p>
+        <div class="wd-why-card">
+          <div class="wd-why-icon">
+            <i class="bi bi-shield-check"></i>
           </div>
-
-          <div class="wd-intro-card">
-            <div class="wd-intro-icon"><i class="bi bi-phone"></i></div>
-            <h3>Responsive Experience</h3>
-            <p>Layouts designed for mobile, tablet and desktop screens.</p>
-          </div>
-
-          <div class="wd-intro-card">
-            <div class="wd-intro-icon"><i class="bi bi-speedometer2"></i></div>
-            <h3>Performance Focus</h3>
-            <p>Thoughtful development with attention to loading speed.</p>
-          </div>
-
-          <div class="wd-intro-card">
-            <div class="wd-intro-icon"><i class="bi bi-search"></i></div>
-            <h3>SEO-Friendly Foundation</h3>
-            <p>Structured pages and essential on-page SEO foundations.</p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-
-    <!-- =====================================
-       03. WEBSITE CATEGORIES
-  ====================================== -->
-
-    <section class="wd-categories section-padding" id="website-categories">
-      <div class="container">
-
-        <div class="wd-section-heading">
-          <span class="wd-section-label">WHAT WE DEVELOP</span>
-          <h2>Explore Our Website <span>Development Services</span></h2>
+          <span class="wd-why-number">02</span>
+          <h3>Build Customer Trust</h3>
           <p>
-            Choose a website solution that matches your business,
-            organisation, personal brand or digital idea.
+            Create a professional first impression and
+            give customers confidence in your brand.
           </p>
         </div>
 
-        <div class="wd-category-grid">
-
-          <a href="#business-packages" class="wd-category-card">
-            <div class="wd-category-number">01</div>
-            <div class="wd-category-icon"><i class="bi bi-building"></i></div>
-            <h3>Business Website Development</h3>
-            <p>
-              Professional websites for companies, startups,
-              agencies, shops and service providers.
-            </p>
-            <span>Explore Packages <i class="bi bi-arrow-up-right"></i></span>
-          </a>
-
-          <a href="#ecommerce-packages" class="wd-category-card">
-            <div class="wd-category-number">02</div>
-            <div class="wd-category-icon"><i class="bi bi-cart3"></i></div>
-            <h3>E-commerce Website Development</h3>
-            <p>
-              Online shopping platforms with product catalogues,
-              cart functionality and order management.
-            </p>
-            <span>Explore Packages <i class="bi bi-arrow-up-right"></i></span>
-          </a>
-
-          <a href="#education-packages" class="wd-category-card">
-            <div class="wd-category-number">03</div>
-            <div class="wd-category-icon"><i class="bi bi-mortarboard"></i></div>
-            <h3>Educational Website Development</h3>
-            <p>
-              Websites for schools, colleges, coaching centres,
-              institutes and learning platforms.
-            </p>
-            <span>Explore Packages <i class="bi bi-arrow-up-right"></i></span>
-          </a>
-
-          <a href="#portfolio-packages" class="wd-category-card">
-            <div class="wd-category-number">04</div>
-            <div class="wd-category-icon"><i class="bi bi-person-workspace"></i></div>
-            <h3>Portfolio Website Development</h3>
-            <p>
-              Personal portfolio websites to showcase skills,
-              professional achievements and creative work.
-            </p>
-            <span>Explore Packages <i class="bi bi-arrow-up-right"></i></span>
-          </a>
-
-          <a href="#blog-packages" class="wd-category-card">
-            <div class="wd-category-number">05</div>
-            <div class="wd-category-icon"><i class="bi bi-newspaper"></i></div>
-            <h3>Blog & News Website Development</h3>
-            <p>
-              Content-driven websites for bloggers, publishers,
-              news platforms and online magazines.
-            </p>
-            <span>Explore Packages <i class="bi bi-arrow-up-right"></i></span>
-          </a>
-
-          <a href="#custom-packages" class="wd-category-card">
-            <div class="wd-category-number">06</div>
-            <div class="wd-category-icon"><i class="bi bi-code-slash"></i></div>
-            <h3>Custom Web Solutions</h3>
-            <p>
-              Tailored web applications, dashboards,
-              portals and business-specific digital systems.
-            </p>
-            <span>Explore Packages <i class="bi bi-arrow-up-right"></i></span>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-
-    <!-- =====================================
-       04. PACKAGE INTRODUCTION
-  ====================================== -->
-
-    <section class="wd-package-intro section-padding" id="website-packages">
-      <div class="container">
-
-        <div class="wd-section-heading">
-          <span class="wd-section-label">FLEXIBLE WEBSITE PACKAGES</span>
-          <h2>Choose the Right <span>Development Plan</span></h2>
+        <div class="wd-why-card">
+          <div class="wd-why-icon">
+            <i class="bi bi-clock-history"></i>
+          </div>
+          <span class="wd-why-number">03</span>
+          <h3>Available 24/7</h3>
           <p>
-            Explore our Starter, Growth and Premium packages.
-            Each plan is designed with a different level of features,
-            functionality and project requirements.
+            Let customers explore your business,
+            services and information anytime.
           </p>
         </div>
 
-        <div class="wd-package-levels">
-
-          <div class="wd-level-card">
-            <span class="wd-level-icon"><i class="bi bi-rocket-takeoff"></i></span>
-            <h3>Starter</h3>
-            <p>Essential features to establish your digital presence.</p>
+        <div class="wd-why-card">
+          <div class="wd-why-icon">
+            <i class="bi bi-graph-up-arrow"></i>
           </div>
-
-          <div class="wd-level-card wd-level-featured">
-            <span class="wd-level-icon"><i class="bi bi-graph-up-arrow"></i></span>
-            <h3>Growth</h3>
-            <p>More functionality to support your growing requirements.</p>
-            <span class="wd-level-tag">ADVANCED SOLUTION</span>
-          </div>
-
-          <div class="wd-level-card">
-            <span class="wd-level-icon"><i class="bi bi-gem"></i></span>
-            <h3>Premium</h3>
-            <p>Comprehensive solutions for advanced digital needs.</p>
-          </div>
-
+          <span class="wd-why-number">04</span>
+          <h3>Grow Your Business</h3>
+          <p>
+            Reach new audiences, generate enquiries
+            and create more opportunities online.
+          </p>
         </div>
 
-        <p class="wd-package-note">
-          <i class="bi bi-info-circle"></i>
-          Pricing is shared through a customised quotation after
-          understanding your project requirements.
+      </div>
+
+      <div class="wd-why-bottom">
+        <i class="bi bi-lightbulb"></i>
+        <p>
+          Your business deserves more than just a social media page.
+          <strong>Give it a digital home.</strong>
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <!-- TYPES OF WEBSITES SECTION -->
+  <section class="wd-types-section" id="website-types">
+
+    <div class="wd-types-container">
+
+      <!-- SECTION HEADING -->
+      <div class="wd-types-heading">
+
+        <span class="wd-types-eyebrow">
+          <span class="wd-types-dot"></span>
+          WHAT WE BUILD
+        </span>
+
+        <h2>
+          Website Development
+          <span>Services We Offer.</span>
+        </h2>
+
+        <p>
+          From professional business websites to advanced web applications,
+          we create digital experiences designed around your goals.
         </p>
 
       </div>
-    </section>
 
 
-    <!-- =====================================
-       05. BUSINESS WEBSITE PACKAGES
-  ====================================== -->
+      <!-- WEBSITE CATEGORY GRID -->
+      <div class="wd-types-grid">
 
-    <section class="wd-package-section section-padding" id="business-packages">
-      <div class="container">
-
-        <div class="wd-category-heading">
-          <span class="wd-section-label">01 / BUSINESS WEBSITES</span>
-          <div class="wd-category-title-row">
-            <div>
-              <h2>Business Website <span>Development</span></h2>
-              <p>
-                Establish your company's online identity with a
-                professional website that presents your services,
-                builds credibility and helps customers contact you.
-              </p>
-            </div>
-            <div class="wd-heading-icon"><i class="bi bi-building"></i></div>
-          </div>
+        <div class="wd-type-card">
+          <div class="wd-type-icon"><i class="bi bi-building"></i></div>
+          <span class="wd-type-number">01</span>
+          <h3>Business Website</h3>
+          <p>Professional websites for companies, startups and growing businesses.</p>
+          <a href="/index.html#contact">Explore Service <i class="bi bi-arrow-up-right"></i></a>
         </div>
 
-        <div class="wd-package-grid">
-
-          <article class="wd-package-card">
-            <div class="wd-package-card-top">
-              <span class="wd-plan-name">STARTER</span>
-              <h3>Business Essential</h3>
-              <p>A professional starting point for small businesses.</p>
-            </div>
-            <ul>
-              <li>Up to 5 standard pages</li>
-              <li>Business-focused website design</li>
-              <li>About and Services sections</li>
-              <li>Contact information section</li>
-              <li>WhatsApp contact integration</li>
-              <li>Mobile-responsive layout</li>
-              <li>Basic on-page SEO setup</li>
-              <li>Social media links</li>
-            </ul>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20the%20Starter%20Business%20Website%20package."
-              target="_blank" rel="noopener noreferrer" class="wd-package-btn">
-              Get Quote <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </article>
-
-          <article class="wd-package-card wd-package-growth">
-            <div class="wd-package-card-top">
-              <span class="wd-plan-name">GROWTH</span>
-              <h3>Business Growth</h3>
-              <p>For businesses that need a stronger online presence.</p>
-            </div>
-            <ul>
-              <li>Up to 10 standard pages</li>
-              <li>Customised multi-section design</li>
-              <li>Dedicated service detail pages</li>
-              <li>Enquiry and lead generation form</li>
-              <li>WhatsApp and email integration</li>
-              <li>Google Maps integration</li>
-              <li>Enhanced on-page SEO setup</li>
-              <li>Google Analytics integration</li>
-              <li>Testimonials and FAQ sections</li>
-              <li>Basic website performance optimisation</li>
-            </ul>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20the%20Growth%20Business%20Website%20package."
-              target="_blank" rel="noopener noreferrer" class="wd-package-btn">
-              Get Quote <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </article>
-
-          <article class="wd-package-card">
-            <div class="wd-package-card-top">
-              <span class="wd-plan-name">PREMIUM</span>
-              <h3>Business Premium</h3>
-              <p>A comprehensive digital platform for established businesses.</p>
-            </div>
-            <ul>
-              <li>Up to 15 standard pages</li>
-              <li>Advanced custom UI/UX design</li>
-              <li>Dedicated service and landing pages</li>
-              <li>Advanced enquiry forms</li>
-              <li>Custom interactive website sections</li>
-              <li>Blog or news integration</li>
-              <li>Advanced on-page SEO setup</li>
-              <li>Analytics and Search Console setup</li>
-              <li>Performance and accessibility review</li>
-              <li>Advanced third-party integrations</li>
-              <li>Deployment and launch assistance</li>
-            </ul>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20the%20Premium%20Business%20Website%20package."
-              target="_blank" rel="noopener noreferrer" class="wd-package-btn">
-              Get Quote <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </article>
-
+        <div class="wd-type-card">
+          <div class="wd-type-icon"><i class="bi bi-cart3"></i></div>
+          <span class="wd-type-number">02</span>
+          <h3>E-Commerce Website</h3>
+          <p>Powerful online stores with products, carts, payments and order management.</p>
+          <a href="/index.html#contact">Explore Service <i class="bi bi-arrow-up-right"></i></a>
         </div>
+
+        <div class="wd-type-card">
+          <div class="wd-type-icon"><i class="bi bi-hospital"></i></div>
+          <span class="wd-type-number">03</span>
+          <h3>Hotel & Hospitality</h3>
+          <p>Websites for hotels, resorts, restaurants, cafés and hospitality businesses.</p>
+          <a href="/index.html#contact">Explore Service <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+
+        <div class="wd-type-card">
+          <div class="wd-type-icon"><i class="bi bi-mortarboard"></i></div>
+          <span class="wd-type-number">04</span>
+          <h3>Education Website</h3>
+          <p>Websites for schools, colleges, coaching institutes and online learning platforms.</p>
+          <a href="/index.html#contact">Explore Service <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+
+        <div class="wd-type-card">
+          <div class="wd-type-icon"><i class="bi bi-house-door"></i></div>
+          <span class="wd-type-number">05</span>
+          <h3>Real Estate Website</h3>
+          <p>Property listings, project showcases and real estate inquiry platforms.</p>
+          <a href="/index.html#contact">Explore Service <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+
+        <div class="wd-type-card">
+          <div class="wd-type-icon"><i class="bi bi-heart-pulse"></i></div>
+          <span class="wd-type-number">06</span>
+          <h3>Healthcare Website</h3>
+          <p>Websites for hospitals, clinics, doctors and diagnostic centers.</p>
+          <a href="/index.html#contact">Explore Service <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+
+        <div class="wd-type-card">
+          <div class="wd-type-icon"><i class="bi bi-person-badge"></i></div>
+          <span class="wd-type-number">07</span>
+          <h3>Portfolio Website</h3>
+          <p>Personal portfolios for developers, freelancers, designers and professionals.</p>
+          <a href="/index.html#contact">Explore Service <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+
+        <div class="wd-type-card">
+          <div class="wd-type-icon"><i class="bi bi-window-stack"></i></div>
+          <span class="wd-type-number">08</span>
+          <h3>Web Applications</h3>
+          <p>Custom dashboards, CRM, ERP and business management applications.</p>
+          <a href="/index.html#contact">Explore Service <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+
+        <div class="wd-type-card">
+          <div class="wd-type-icon"><i class="bi bi-layout-text-window"></i></div>
+          <span class="wd-type-number">09</span>
+          <h3>Landing Pages</h3>
+          <p>Conversion-focused pages for campaigns, products and lead generation.</p>
+          <a href="/index.html#contact">Explore Service <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+
+        <div class="wd-type-card">
+          <div class="wd-type-icon"><i class="bi bi-airplane"></i></div>
+          <span class="wd-type-number">10</span>
+          <h3>Travel & Tourism</h3>
+          <p>Travel agency websites, tour packages and booking platforms.</p>
+          <a href="/index.html#contact">Explore Service <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+
+        <div class="wd-type-card">
+          <div class="wd-type-icon"><i class="bi bi-newspaper"></i></div>
+          <span class="wd-type-number">11</span>
+          <h3>Blog & News Portal</h3>
+          <p>Content publishing platforms, online magazines and news portals.</p>
+          <a href="/index.html#contact">Explore Service <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+
+        <div class="wd-type-card">
+          <div class="wd-type-icon"><i class="bi bi-calendar-event"></i></div>
+          <span class="wd-type-number">12</span>
+          <h3>Event & Wedding</h3>
+          <p>Event management, wedding planning and event registration websites.</p>
+          <a href="/index.html#contact">Explore Service <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+
       </div>
-    </section>
 
 
-    <!-- =====================================
-       06. E-COMMERCE WEBSITE PACKAGES
-  ====================================== -->
+      <!-- BOTTOM CTA -->
+      <div class="wd-types-cta">
 
-    <section class="wd-package-section wd-package-alt section-padding" id="ecommerce-packages">
-      <div class="container">
-
-        <div class="wd-category-heading">
-          <span class="wd-section-label">02 / ONLINE STORES</span>
-          <div class="wd-category-title-row">
-            <div>
-              <h2>E-commerce Website <span>Development</span></h2>
-              <p>
-                Take your products online with a shopping experience
-                that helps customers explore products, add items to
-                their cart and place orders.
-              </p>
-            </div>
-            <div class="wd-heading-icon"><i class="bi bi-cart3"></i></div>
-          </div>
+        <div>
+          <span>HAVE A UNIQUE PROJECT?</span>
+          <h3>Let's Build Something Great Together.</h3>
         </div>
 
-        <div class="wd-package-grid">
+        <a href="/index.html#contact">
+          Discuss Your Project
+          <i class="bi bi-arrow-up-right"></i>
+        </a>
 
-          <article class="wd-package-card">
-            <div class="wd-package-card-top">
-              <span class="wd-plan-name">STARTER</span>
-              <h3>Online Store Starter</h3>
-              <p>For small sellers starting their online store.</p>
-            </div>
-            <ul>
-              <li>Product catalogue setup</li>
-              <li>Up to 25 initial products</li>
-              <li>Product detail pages</li>
-              <li>Shopping cart functionality</li>
-              <li>Basic checkout or order enquiry flow</li>
-              <li>WhatsApp order enquiry option</li>
-              <li>Responsive shopping layout</li>
-              <li>Basic store information pages</li>
-            </ul>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20the%20Starter%20E-commerce%20Website%20package."
-              target="_blank" rel="noopener noreferrer" class="wd-package-btn">
-              Get Quote <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </article>
-
-          <article class="wd-package-card wd-package-growth">
-            <div class="wd-package-card-top">
-              <span class="wd-plan-name">GROWTH</span>
-              <h3>E-commerce Growth</h3>
-              <p>For stores ready for more products and order management.</p>
-            </div>
-            <ul>
-              <li>Up to 100 initial products</li>
-              <li>Product categories and filters</li>
-              <li>Product search functionality</li>
-              <li>Shopping cart and checkout</li>
-              <li>Customer registration and login</li>
-              <li>Order management dashboard</li>
-              <li>Payment gateway integration</li>
-              <li>Order confirmation notifications</li>
-              <li>Basic inventory management</li>
-              <li>Store SEO foundation</li>
-            </ul>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20the%20Growth%20E-commerce%20Website%20package."
-              target="_blank" rel="noopener noreferrer" class="wd-package-btn">
-              Get Quote <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </article>
-
-          <article class="wd-package-card">
-            <div class="wd-package-card-top">
-              <span class="wd-plan-name">PREMIUM</span>
-              <h3>E-commerce Premium</h3>
-              <p>Advanced store functionality for expanding businesses.</p>
-            </div>
-            <ul>
-              <li>Extended product catalogue setup</li>
-              <li>Advanced product filters and search</li>
-              <li>Customer account dashboard</li>
-              <li>Advanced order management</li>
-              <li>Payment and shipping integrations</li>
-              <li>Coupon and discount functionality</li>
-              <li>Inventory and stock management</li>
-              <li>Sales and order reporting</li>
-              <li>Product reviews and ratings</li>
-              <li>Advanced store SEO foundation</li>
-              <li>Custom store features and integrations</li>
-            </ul>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20the%20Premium%20E-commerce%20Website%20package."
-              target="_blank" rel="noopener noreferrer" class="wd-package-btn">
-              Get Quote <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </article>
-
-        </div>
       </div>
-    </section>
+
+    </div>
+
+  </section>
 
 
-    <!-- =====================================
-       07. EDUCATIONAL WEBSITE PACKAGES
-  ====================================== -->
+  <!-- =========================================
+     INDUSTRIES WE SERVE SECTION
+========================================= -->
 
-    <section class="wd-package-section section-padding" id="education-packages">
-      <div class="container">
+  <section class="ngds-industries" id="industries">
 
-        <div class="wd-category-heading">
-          <span class="wd-section-label">03 / EDUCATION PLATFORMS</span>
-          <div class="wd-category-title-row">
-            <div>
-              <h2>Educational Website <span>Development</span></h2>
-              <p>
-                Digital platforms for schools, colleges, coaching
-                institutes and educational organisations to share
-                information and manage learning-related activities.
-              </p>
-            </div>
-            <div class="wd-heading-icon"><i class="bi bi-mortarboard"></i></div>
-          </div>
-        </div>
+    <div class="ngds-industries-container">
 
-        <div class="wd-package-grid">
+      <!-- SECTION HEADER -->
+      <div class="ngds-industries-header">
 
-          <article class="wd-package-card">
-            <div class="wd-package-card-top">
-              <span class="wd-plan-name">STARTER</span>
-              <h3>Institute Starter</h3>
-              <p>For institutes that need a professional information website.</p>
-            </div>
-            <ul>
-              <li>Institute homepage</li>
-              <li>About and institution profile</li>
-              <li>Courses and programmes section</li>
-              <li>Faculty introduction section</li>
-              <li>Admission enquiry form</li>
-              <li>Notice and announcement section</li>
-              <li>Contact and location information</li>
-              <li>Mobile-responsive design</li>
-            </ul>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20the%20Starter%20Educational%20Website%20package."
-              target="_blank" rel="noopener noreferrer" class="wd-package-btn">
-              Get Quote <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </article>
+        <span class="ngds-industries-eyebrow">
+          <span class="ngds-industries-dot"></span>
+          INDUSTRIES WE SERVE
+        </span>
 
-          <article class="wd-package-card wd-package-growth">
-            <div class="wd-package-card-top">
-              <span class="wd-plan-name">GROWTH</span>
-              <h3>Institute Growth</h3>
-              <p>For institutes that need more student engagement.</p>
-            </div>
-            <ul>
-              <li>All Starter features</li>
-              <li>Online admission enquiry system</li>
-              <li>Downloadable study materials</li>
-              <li>Events and academic calendar</li>
-              <li>Faculty and department pages</li>
-              <li>Student registration forms</li>
-              <li>Gallery and achievement showcase</li>
-              <li>Admin-managed content sections</li>
-              <li>WhatsApp and email notifications</li>
-              <li>Enhanced SEO setup</li>
-            </ul>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20the%20Growth%20Educational%20Website%20package."
-              target="_blank" rel="noopener noreferrer" class="wd-package-btn">
-              Get Quote <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </article>
+        <h2>
+          Empowering Businesses
+          <span>Across Every Industry.</span>
+        </h2>
 
-          <article class="wd-package-card">
-            <div class="wd-package-card-top">
-              <span class="wd-plan-name">PREMIUM</span>
-              <h3>Education Premium</h3>
-              <p>For organisations requiring an advanced learning platform.</p>
-            </div>
-            <ul>
-              <li>All Growth features</li>
-              <li>Student login and dashboard</li>
-              <li>Course and batch management</li>
-              <li>Learning management functionality</li>
-              <li>Online assignment submission</li>
-              <li>Learning material management</li>
-              <li>Online assessment modules</li>
-              <li>Role-based user access</li>
-              <li>Payment integration if required</li>
-              <li>Admin and student management</li>
-              <li>Custom educational modules</li>
-            </ul>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20the%20Premium%20Educational%20Website%20package."
-              target="_blank" rel="noopener noreferrer" class="wd-package-btn">
-              Get Quote <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </article>
+        <p>
+          Every industry has unique challenges and opportunities.
+          We create digital solutions that help businesses connect,
+          grow and succeed in an evolving digital world.
+        </p>
 
-        </div>
       </div>
-    </section>
 
 
-    <!-- =====================================
-       08. PORTFOLIO WEBSITE PACKAGES
-  ====================================== -->
+      <!-- INDUSTRIES GRID -->
+      <div class="ngds-industries-grid">
 
-    <section class="wd-package-section wd-package-alt section-padding" id="portfolio-packages">
-      <div class="container">
+        <!-- 01 CORPORATE -->
+        <div class="ngds-industry-card">
 
-        <div class="wd-category-heading">
-          <span class="wd-section-label">04 / PERSONAL BRANDING</span>
-          <div class="wd-category-title-row">
-            <div>
-              <h2>Portfolio Website <span>Development</span></h2>
-              <p>
-                Showcase your work, skills, achievements and professional
-                identity with a personal website designed to make a
-                strong first impression.
-              </p>
+          <div class="ngds-industry-top">
+            <div class="ngds-industry-icon">
+              <i class="bi bi-buildings"></i>
             </div>
-            <div class="wd-heading-icon"><i class="bi bi-person-workspace"></i></div>
+
+            <span class="ngds-industry-number">01</span>
           </div>
-        </div>
 
-        <div class="wd-package-grid">
+          <h3>Corporate & Business</h3>
 
-          <article class="wd-package-card">
-            <div class="wd-package-card-top">
-              <span class="wd-plan-name">STARTER</span>
-              <h3>Personal Portfolio</h3>
-              <p>A simple online identity for students and beginners.</p>
-            </div>
-            <ul>
-              <li>Single-page portfolio website</li>
-              <li>Personal introduction section</li>
-              <li>Skills and expertise section</li>
-              <li>Education information</li>
-              <li>Basic project showcase</li>
-              <li>Contact information</li>
-              <li>Social profile links</li>
-              <li>Responsive design</li>
-            </ul>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20the%20Starter%20Portfolio%20Website%20package."
-              target="_blank" rel="noopener noreferrer" class="wd-package-btn">
-              Get Quote <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </article>
-
-          <article class="wd-package-card wd-package-growth">
-            <div class="wd-package-card-top">
-              <span class="wd-plan-name">GROWTH</span>
-              <h3>Professional Portfolio</h3>
-              <p>For professionals, freelancers and active creators.</p>
-            </div>
-            <ul>
-              <li>Multi-section portfolio website</li>
-              <li>Customised personal branding</li>
-              <li>Detailed skills and experience</li>
-              <li>Advanced project gallery</li>
-              <li>Resume download option</li>
-              <li>Testimonials section</li>
-              <li>Contact enquiry form</li>
-              <li>Social media integration</li>
-              <li>Professional animations</li>
-              <li>Basic portfolio SEO setup</li>
-            </ul>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20the%20Growth%20Portfolio%20Website%20package."
-              target="_blank" rel="noopener noreferrer" class="wd-package-btn">
-              Get Quote <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </article>
-
-          <article class="wd-package-card">
-            <div class="wd-package-card-top">
-              <span class="wd-plan-name">PREMIUM</span>
-              <h3>Portfolio Premium</h3>
-              <p>A distinctive digital brand experience for professionals.</p>
-            </div>
-            <ul>
-              <li>Advanced custom portfolio design</li>
-              <li>Premium interactive UI/UX</li>
-              <li>Detailed case study pages</li>
-              <li>Advanced project filtering</li>
-              <li>Blog or insights integration</li>
-              <li>Custom animations and interactions</li>
-              <li>Advanced contact functionality</li>
-              <li>Personal brand SEO foundation</li>
-              <li>Analytics integration</li>
-              <li>Custom third-party integrations</li>
-              <li>Performance optimisation review</li>
-            </ul>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20the%20Premium%20Portfolio%20Website%20package."
-              target="_blank" rel="noopener noreferrer" class="wd-package-btn">
-              Get Quote <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-
-    <!-- =====================================
-       09. BLOG & NEWS WEBSITE PACKAGES
-  ====================================== -->
-
-    <section class="wd-package-section section-padding" id="blog-packages">
-      <div class="container">
-
-        <div class="wd-category-heading">
-          <span class="wd-section-label">05 / CONTENT PLATFORMS</span>
-          <div class="wd-category-title-row">
-            <div>
-              <h2>Blog & News Website <span>Development</span></h2>
-              <p>
-                Publish articles, share updates and build an organised
-                content platform for your readers and audience.
-              </p>
-            </div>
-            <div class="wd-heading-icon"><i class="bi bi-newspaper"></i></div>
-          </div>
-        </div>
-
-        <div class="wd-package-grid">
-
-          <article class="wd-package-card">
-            <div class="wd-package-card-top">
-              <span class="wd-plan-name">STARTER</span>
-              <h3>Blog Starter</h3>
-              <p>For individuals beginning their content publishing journey.</p>
-            </div>
-            <ul>
-              <li>Blog homepage layout</li>
-              <li>Article listing page</li>
-              <li>Individual article pages</li>
-              <li>Basic content categories</li>
-              <li>Author information section</li>
-              <li>Social sharing links</li>
-              <li>Responsive reading experience</li>
-              <li>Basic SEO-friendly structure</li>
-            </ul>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20the%20Starter%20Blog%20Website%20package."
-              target="_blank" rel="noopener noreferrer" class="wd-package-btn">
-              Get Quote <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </article>
-
-          <article class="wd-package-card wd-package-growth">
-            <div class="wd-package-card-top">
-              <span class="wd-plan-name">GROWTH</span>
-              <h3>Publishing Growth</h3>
-              <p>For creators and publishers managing regular content.</p>
-            </div>
-            <ul>
-              <li>All Starter features</li>
-              <li>Content management dashboard</li>
-              <li>Multiple content categories</li>
-              <li>Search and article filtering</li>
-              <li>Featured and trending articles</li>
-              <li>Author profiles</li>
-              <li>Image and media management</li>
-              <li>Newsletter subscription integration</li>
-              <li>Comment functionality if required</li>
-              <li>Enhanced content SEO setup</li>
-            </ul>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20the%20Growth%20Blog%20Website%20package."
-              target="_blank" rel="noopener noreferrer" class="wd-package-btn">
-              Get Quote <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </article>
-
-          <article class="wd-package-card">
-            <div class="wd-package-card-top">
-              <span class="wd-plan-name">PREMIUM</span>
-              <h3>News Platform Premium</h3>
-              <p>For advanced publishers and news organisations.</p>
-            </div>
-            <ul>
-              <li>Advanced news portal interface</li>
-              <li>Multiple author and editor roles</li>
-              <li>Advanced content management</li>
-              <li>Breaking news and featured stories</li>
-              <li>Advanced category management</li>
-              <li>Scheduled article publishing</li>
-              <li>Advanced search and filtering</li>
-              <li>Advertisement placement areas</li>
-              <li>Newsletter and subscription integration</li>
-              <li>Advanced content SEO foundation</li>
-              <li>Custom publishing functionality</li>
-            </ul>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20the%20Premium%20News%20Website%20package."
-              target="_blank" rel="noopener noreferrer" class="wd-package-btn">
-              Get Quote <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-
-    <!-- =====================================
-       10. CUSTOM WEB SOLUTIONS PACKAGES
-  ====================================== -->
-
-    <section class="wd-package-section wd-package-alt section-padding" id="custom-packages">
-      <div class="container">
-
-        <div class="wd-category-heading">
-          <span class="wd-section-label">06 / CUSTOM DEVELOPMENT</span>
-          <div class="wd-category-title-row">
-            <div>
-              <h2>Custom Web <span>Solutions</span></h2>
-              <p>
-                Have an idea that needs more than a standard website?
-                We can plan and develop tailored web applications,
-                dashboards and digital platforms around your requirements.
-              </p>
-            </div>
-            <div class="wd-heading-icon"><i class="bi bi-code-slash"></i></div>
-          </div>
-        </div>
-
-        <div class="wd-package-grid">
-
-          <article class="wd-package-card">
-            <div class="wd-package-card-top">
-              <span class="wd-plan-name">STARTER</span>
-              <h3>Custom Starter</h3>
-              <p>For simple custom web tools and focused requirements.</p>
-            </div>
-            <ul>
-              <li>Requirement discussion and planning</li>
-              <li>Custom single-purpose web interface</li>
-              <li>Basic form and data collection</li>
-              <li>Responsive user interface</li>
-              <li>Basic data display functionality</li>
-              <li>Simple third-party integration</li>
-              <li>Basic testing and deployment</li>
-              <li>Project handover</li>
-            </ul>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20the%20Starter%20Custom%20Web%20Solution."
-              target="_blank" rel="noopener noreferrer" class="wd-package-btn">
-              Get Quote <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </article>
-
-          <article class="wd-package-card wd-package-growth">
-            <div class="wd-package-card-top">
-              <span class="wd-plan-name">GROWTH</span>
-              <h3>Custom Growth</h3>
-              <p>For multi-feature applications and business workflows.</p>
-            </div>
-            <ul>
-              <li>Detailed requirement planning</li>
-              <li>Multi-page web application</li>
-              <li>User registration and login</li>
-              <li>Database integration</li>
-              <li>Custom admin dashboard</li>
-              <li>Data management functionality</li>
-              <li>Role-based access where required</li>
-              <li>API integration</li>
-              <li>Application testing</li>
-              <li>Deployment assistance</li>
-            </ul>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20the%20Growth%20Custom%20Web%20Solution."
-              target="_blank" rel="noopener noreferrer" class="wd-package-btn">
-              Get Quote <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </article>
-
-          <article class="wd-package-card">
-            <div class="wd-package-card-top">
-              <span class="wd-plan-name">PREMIUM</span>
-              <h3>Custom Premium</h3>
-              <p>For complex platforms and advanced business applications.</p>
-            </div>
-            <ul>
-              <li>Detailed solution architecture</li>
-              <li>Advanced custom UI/UX</li>
-              <li>Full-stack application development</li>
-              <li>Advanced database architecture</li>
-              <li>Multi-role user management</li>
-              <li>Advanced admin dashboard</li>
-              <li>Payment and external API integrations</li>
-              <li>Advanced workflow automation</li>
-              <li>Security-focused development practices</li>
-              <li>Comprehensive testing and deployment</li>
-              <li>Custom feature development</li>
-            </ul>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20the%20Premium%20Custom%20Web%20Solution."
-              target="_blank" rel="noopener noreferrer" class="wd-package-btn">
-              Get Quote <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-
-    <!-- =====================================
-       11. WHY DO YOU NEED A WEBSITE?
-  ====================================== -->
-
-    <section class="wd-why section-padding" id="why-website">
-      <div class="container">
-
-        <div class="wd-section-heading">
-          <span class="wd-section-label">WHY YOUR BUSINESS NEEDS A WEBSITE</span>
-          <h2>Your Business Deserves a <span>Digital Identity</span></h2>
           <p>
-            Customers often search online before choosing a business.
-            A professional website helps them discover your brand,
-            understand your services and connect with you.
+            Professional digital solutions for companies,
+            enterprises, consultants and growing businesses.
           </p>
-        </div>
 
-        <div class="wd-why-grid">
-
-          <div class="wd-why-card">
-            <span><i class="bi bi-globe2"></i></span>
-            <h3>Online Presence</h3>
-            <p>Make your business discoverable online and provide customers with a central place to learn about you.</p>
-          </div>
-
-          <div class="wd-why-card">
-            <span><i class="bi bi-patch-check"></i></span>
-            <h3>Build Credibility</h3>
-            <p>Present your services, experience, business information and work in a professional way.</p>
-          </div>
-
-          <div class="wd-why-card">
-            <span><i class="bi bi-people"></i></span>
-            <h3>Reach More Customers</h3>
-            <p>Help people from different locations discover your business and explore your offerings.</p>
-          </div>
-
-          <div class="wd-why-card">
-            <span><i class="bi bi-clock-history"></i></span>
-            <h3>Information Anytime</h3>
-            <p>Let visitors explore your business information even when your physical office is closed.</p>
-          </div>
-
-          <div class="wd-why-card">
-            <span><i class="bi bi-megaphone"></i></span>
-            <h3>Promote Your Services</h3>
-            <p>Showcase your products, services, offers, projects and important business updates.</p>
-          </div>
-
-          <div class="wd-why-card">
-            <span><i class="bi bi-chat-square-dots"></i></span>
-            <h3>Connect With Customers</h3>
-            <p>Make it easier for visitors to contact you through forms, email, phone and WhatsApp.</p>
-          </div>
-
-          <div class="wd-why-card">
-            <span><i class="bi bi-graph-up-arrow"></i></span>
-            <h3>Support Business Growth</h3>
-            <p>Create a foundation for digital marketing, customer enquiries and future online expansion.</p>
-          </div>
-
-          <div class="wd-why-card">
-            <span><i class="bi bi-window-stack"></i></span>
-            <h3>Showcase Your Work</h3>
-            <p>Display your portfolio, completed projects, testimonials and achievements in one place.</p>
-          </div>
+          <a href="/index.html#contact">
+            Explore Solutions
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
 
         </div>
-      </div>
-    </section>
 
 
-    <!-- =====================================
-       12. WHAT IS WEBSITE DESIGNING?
-  ====================================== -->
+        <!-- 02 EDUCATION -->
+        <div class="ngds-industry-card">
 
-    <section class="wd-design-info section-padding" id="website-designing">
-      <div class="container">
-
-        <div class="wd-design-grid">
-
-          <div class="wd-design-visual">
-            <div class="wd-design-window">
-
-              <div class="wd-design-window-top">
-                <span></span><span></span><span></span>
-                <small>Website Design Workspace</small>
-              </div>
-
-              <div class="wd-design-window-body">
-                <div class="wd-design-side"></div>
-                <div class="wd-design-canvas">
-                  <div class="wd-canvas-nav"></div>
-                  <div class="wd-canvas-banner"></div>
-                  <div class="wd-canvas-lines"></div>
-                  <div class="wd-canvas-cards">
-                    <span></span><span></span><span></span>
-                  </div>
-                </div>
-              </div>
-
+          <div class="ngds-industry-top">
+            <div class="ngds-industry-icon">
+              <i class="bi bi-mortarboard"></i>
             </div>
+
+            <span class="ngds-industry-number">02</span>
           </div>
 
-          <div class="wd-design-content">
+          <h3>Education & E-Learning</h3>
 
-            <span class="wd-section-label">UNDERSTANDING WEBSITE DESIGN</span>
-
-            <h2>What Is <span>Website Designing?</span></h2>
-
-            <p>
-              Website designing is the process of planning and creating
-              the visual appearance, layout and user experience of a
-              website. It focuses on how information is presented and
-              how visitors interact with different elements.
-            </p>
-
-            <p>
-              A well-designed website combines visual presentation,
-              clear navigation, readable content, responsive layouts
-              and useful functionality to create a smooth experience
-              across different devices.
-            </p>
-
-            <h3>Important Elements of Website Designing</h3>
-
-            <ul class="wd-design-list">
-              <li><i class="bi bi-check-circle-fill"></i> Layout and visual hierarchy</li>
-              <li><i class="bi bi-check-circle-fill"></i> Colours, typography and branding</li>
-              <li><i class="bi bi-check-circle-fill"></i> Navigation and user experience</li>
-              <li><i class="bi bi-check-circle-fill"></i> Mobile and tablet responsiveness</li>
-              <li><i class="bi bi-check-circle-fill"></i> Images, graphics and visual content</li>
-              <li><i class="bi bi-check-circle-fill"></i> Accessibility and readability</li>
-            </ul>
-
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-
-    <!-- =====================================
-       13. WEBSITE DESIGN TOOLS
-  ====================================== -->
-
-    <section class="wd-tools section-padding" id="website-design-tools">
-      <div class="container">
-
-        <div class="wd-section-heading">
-          <span class="wd-section-label">OUR DIGITAL TOOLKIT</span>
-          <h2>What Are the Design Tools Used for <span>Website Design?</span></h2>
           <p>
-            Website projects can involve different tools for planning,
-            designing, developing, testing and managing digital experiences.
-            The tools selected depend on the project's requirements.
+            Digital platforms for schools, colleges, coaching
+            institutes and online learning businesses.
           </p>
-        </div>
 
-        <div class="wd-tools-grid">
-
-          <div class="wd-tool-card">
-            <div class="wd-tool-icon"><i class="bi bi-vector-pen"></i></div>
-            <div>
-              <h3>Figma</h3>
-              <p>Interface design, wireframes, prototypes and design collaboration.</p>
-              <span>UI/UX Design</span>
-            </div>
-          </div>
-
-          <div class="wd-tool-card">
-            <div class="wd-tool-icon"><i class="bi bi-palette"></i></div>
-            <div>
-              <h3>Adobe Photoshop</h3>
-              <p>Image editing, visual assets and website graphics preparation.</p>
-              <span>Graphic Design</span>
-            </div>
-          </div>
-
-          <div class="wd-tool-card">
-            <div class="wd-tool-icon"><i class="bi bi-code-slash"></i></div>
-            <div>
-              <h3>Visual Studio Code</h3>
-              <p>Code editing and development across different web technologies.</p>
-              <span>Code Editor</span>
-            </div>
-          </div>
-
-          <div class="wd-tool-card">
-            <div class="wd-tool-icon"><i class="bi bi-filetype-html"></i></div>
-            <div>
-              <h3>HTML5 & CSS3</h3>
-              <p>Website structure, styling, layouts and responsive presentation.</p>
-              <span>Frontend Foundation</span>
-            </div>
-          </div>
-
-          <div class="wd-tool-card">
-            <div class="wd-tool-icon"><i class="bi bi-braces"></i></div>
-            <div>
-              <h3>JavaScript</h3>
-              <p>Interactive elements, dynamic behaviour and frontend functionality.</p>
-              <span>Programming</span>
-            </div>
-          </div>
-
-          <div class="wd-tool-card">
-            <div class="wd-tool-icon"><i class="bi bi-bootstrap"></i></div>
-            <div>
-              <h3>Bootstrap</h3>
-              <p>Responsive layouts and reusable interface components.</p>
-              <span>CSS Framework</span>
-            </div>
-          </div>
-
-          <div class="wd-tool-card">
-            <div class="wd-tool-icon"><i class="bi bi-filetype-js"></i></div>
-            <div>
-              <h3>React.js</h3>
-              <p>Component-based development for interactive web applications.</p>
-              <span>Frontend Library</span>
-            </div>
-          </div>
-
-          <div class="wd-tool-card">
-            <div class="wd-tool-icon"><i class="bi bi-git"></i></div>
-            <div>
-              <h3>Git & GitHub</h3>
-              <p>Version control, source code management and collaboration.</p>
-              <span>Development Tools</span>
-            </div>
-          </div>
+          <a href="/index.html#contact">
+            Explore Solutions
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
 
         </div>
 
-        <div class="wd-tools-note">
-          <i class="bi bi-info-circle"></i>
+
+        <!-- 03 HEALTHCARE -->
+        <div class="ngds-industry-card">
+
+          <div class="ngds-industry-top">
+            <div class="ngds-industry-icon">
+              <i class="bi bi-heart-pulse"></i>
+            </div>
+
+            <span class="ngds-industry-number">03</span>
+          </div>
+
+          <h3>Healthcare & Medical</h3>
+
           <p>
-            We select suitable technologies and tools based on the
-            website type, functionality, scalability and project scope.
-            Not every project requires every tool listed above.
+            Modern digital experiences for hospitals, clinics,
+            doctors, laboratories and healthcare providers.
           </p>
+
+          <a href="/index.html#contact">
+            Explore Solutions
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </div>
+
+
+        <!-- 04 REAL ESTATE -->
+        <div class="ngds-industry-card">
+
+          <div class="ngds-industry-top">
+            <div class="ngds-industry-icon">
+              <i class="bi bi-houses"></i>
+            </div>
+
+            <span class="ngds-industry-number">04</span>
+          </div>
+
+          <h3>Real Estate & Construction</h3>
+
+          <p>
+            Digital solutions for property dealers, builders,
+            architects and construction companies.
+          </p>
+
+          <a href="/index.html#contact">
+            Explore Solutions
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </div>
+
+
+        <!-- 05 HOSPITALITY -->
+        <div class="ngds-industry-card">
+
+          <div class="ngds-industry-top">
+            <div class="ngds-industry-icon">
+              <i class="bi bi-buildings-fill"></i>
+            </div>
+
+            <span class="ngds-industry-number">05</span>
+          </div>
+
+          <h3>Hotels & Hospitality</h3>
+
+          <p>
+            Websites and digital solutions for hotels, resorts,
+            guest houses and hospitality businesses.
+          </p>
+
+          <a href="/index.html#contact">
+            Explore Solutions
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </div>
+
+
+        <!-- 06 FOOD -->
+        <div class="ngds-industry-card">
+
+          <div class="ngds-industry-top">
+            <div class="ngds-industry-icon">
+              <i class="bi bi-cup-hot"></i>
+            </div>
+
+            <span class="ngds-industry-number">06</span>
+          </div>
+
+          <h3>Food & Restaurants</h3>
+
+          <p>
+            Digital experiences for restaurants, cafés,
+            bakeries, cloud kitchens and food brands.
+          </p>
+
+          <a href="/index.html#contact">
+            Explore Solutions
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </div>
+
+
+        <!-- 07 ECOMMERCE -->
+        <div class="ngds-industry-card">
+
+          <div class="ngds-industry-top">
+            <div class="ngds-industry-icon">
+              <i class="bi bi-cart3"></i>
+            </div>
+
+            <span class="ngds-industry-number">07</span>
+          </div>
+
+          <h3>Retail & E-Commerce</h3>
+
+          <p>
+            Online stores and digital solutions for retailers,
+            product brands and growing online businesses.
+          </p>
+
+          <a href="/index.html#contact">
+            Explore Solutions
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </div>
+
+
+        <!-- 08 TRAVEL -->
+        <div class="ngds-industry-card">
+
+          <div class="ngds-industry-top">
+            <div class="ngds-industry-icon">
+              <i class="bi bi-airplane"></i>
+            </div>
+
+            <span class="ngds-industry-number">08</span>
+          </div>
+
+          <h3>Travel & Tourism</h3>
+
+          <p>
+            Digital platforms for travel agencies, tour operators,
+            holiday planners and tourism businesses.
+          </p>
+
+          <a href="/index.html#contact">
+            Explore Solutions
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </div>
+
+
+        <!-- 09 STARTUPS -->
+        <div class="ngds-industry-card">
+
+          <div class="ngds-industry-top">
+            <div class="ngds-industry-icon">
+              <i class="bi bi-rocket-takeoff"></i>
+            </div>
+
+            <span class="ngds-industry-number">09</span>
+          </div>
+
+          <h3>Startups & Entrepreneurs</h3>
+
+          <p>
+            Creative branding, websites and digital solutions
+            for founders, startups and new ventures.
+          </p>
+
+          <a href="/index.html#contact">
+            Explore Solutions
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </div>
+
+
+        <!-- 10 FINANCE -->
+        <div class="ngds-industry-card">
+
+          <div class="ngds-industry-top">
+            <div class="ngds-industry-icon">
+              <i class="bi bi-currency-rupee"></i>
+            </div>
+
+            <span class="ngds-industry-number">10</span>
+          </div>
+
+          <h3>Finance & Professional Services</h3>
+
+          <p>
+            Digital presence for financial consultants,
+            accountants, legal professionals and service firms.
+          </p>
+
+          <a href="/index.html#contact">
+            Explore Solutions
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </div>
+
+
+        <!-- 11 EVENTS -->
+        <div class="ngds-industry-card">
+
+          <div class="ngds-industry-top">
+            <div class="ngds-industry-icon">
+              <i class="bi bi-calendar-event"></i>
+            </div>
+
+            <span class="ngds-industry-number">11</span>
+          </div>
+
+          <h3>Events & Weddings</h3>
+
+          <p>
+            Websites and digital experiences for event planners,
+            wedding organizers and creative professionals.
+          </p>
+
+          <a href="/index.html#contact">
+            Explore Solutions
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </div>
+
+
+        <!-- 12 CREATIVE -->
+        <div class="ngds-industry-card">
+
+          <div class="ngds-industry-top">
+            <div class="ngds-industry-icon">
+              <i class="bi bi-palette2"></i>
+            </div>
+
+            <span class="ngds-industry-number">12</span>
+          </div>
+
+          <h3>Media & Creative Agencies</h3>
+
+          <p>
+            Branding, websites and digital marketing solutions
+            for creators, media companies and creative studios.
+          </p>
+
+          <a href="/index.html#contact">
+            Explore Solutions
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
         </div>
 
       </div>
-    </section>
 
 
-    <!-- =====================================
-       14. WEBSITE DEVELOPMENT PROCESS
-  ====================================== -->
+      <!-- BOTTOM CTA -->
+      <div class="ngds-industries-cta">
 
-    <section class="wd-process section-padding">
-      <div class="container">
+        <div class="ngds-industries-cta-content">
 
-        <div class="wd-section-heading">
-          <span class="wd-section-label">HOW WE WORK</span>
-          <h2>From Idea to <span>Website Launch</span></h2>
+          <span>YOUR INDUSTRY. OUR DIGITAL EXPERTISE.</span>
+
+          <h3>
+            Have a Business Idea?
+            <br>
+            Let's Make It Digital.
+          </h3>
+
           <p>
-            We follow a structured process to understand your
-            requirements and turn them into a functional website.
+            Tell us about your business and let's build
+            the right digital solution for your goals.
           </p>
-        </div>
-
-        <div class="wd-process-grid">
-
-          <div class="wd-process-step">
-            <span>01</span>
-            <i class="bi bi-chat-square-text"></i>
-            <h3>Understanding</h3>
-            <p>Discuss your business, audience, goals and website requirements.</p>
-          </div>
-
-          <div class="wd-process-step">
-            <span>02</span>
-            <i class="bi bi-diagram-3"></i>
-            <h3>Planning</h3>
-            <p>Define website structure, features, scope and project approach.</p>
-          </div>
-
-          <div class="wd-process-step">
-            <span>03</span>
-            <i class="bi bi-pencil-square"></i>
-            <h3>Design</h3>
-            <p>Prepare layouts and visual experiences for your website.</p>
-          </div>
-
-          <div class="wd-process-step">
-            <span>04</span>
-            <i class="bi bi-code-square"></i>
-            <h3>Development</h3>
-            <p>Build the website and implement the agreed functionality.</p>
-          </div>
-
-          <div class="wd-process-step">
-            <span>05</span>
-            <i class="bi bi-bug"></i>
-            <h3>Testing</h3>
-            <p>Review responsive behaviour, forms, links and functionality.</p>
-          </div>
-
-          <div class="wd-process-step">
-            <span>06</span>
-            <i class="bi bi-rocket-takeoff"></i>
-            <h3>Launch</h3>
-            <p>Deploy the completed website according to the agreed scope.</p>
-          </div>
 
         </div>
+
+        <a href="/index.html#contact" class="ngds-industries-cta-btn">
+          Let's Discuss Your Project
+          <i class="bi bi-arrow-up-right"></i>
+        </a>
+
       </div>
-    </section>
 
+    </div>
 
-    <!-- =====================================
-       15. WEBSITE DEVELOPMENT FAQ
-  ====================================== -->
+  </section>
 
-    <section class="wd-faq section-padding" id="website-development-faq">
-      <div class="container">
+  <!-- =========================================
+     TECHNOLOGIES WE USE SECTION
+========================================= -->
 
-        <div class="wd-section-heading">
-          <span class="wd-section-label">HAVE QUESTIONS?</span>
-          <h2>Frequently Asked <span>Questions (FAQs)</span></h2>
-          <p>
-            Find answers to common questions about our website
-            development services and packages.
-          </p>
-        </div>
+  <section class="ngds-tech-section" id="technologies">
 
-        <div class="wd-faq-layout">
+    <div class="ngds-tech-container">
 
-          <div class="wd-faq-sidebar">
-            <div class="wd-faq-help-icon">
-              <i class="bi bi-question-circle"></i>
-            </div>
-            <h3>Still Have Questions?</h3>
-            <p>
-              Tell us what you are planning to build.
-              Our team can help you understand the suitable solution.
-            </p>
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20have%20some%20questions%20about%20website%20development."
-              target="_blank" rel="noopener noreferrer" class="wd-btn wd-btn-primary">
-              Ask on WhatsApp
-              <i class="bi bi-whatsapp"></i>
-            </a>
-          </div>
+      <!-- SECTION HEADER -->
+      <div class="ngds-tech-header">
 
-          <div class="accordion wd-faq-accordion" id="wdFaqAccordion">
+        <span class="ngds-tech-eyebrow">
+          <span class="ngds-tech-dot"></span>
+          OUR TECHNOLOGY STACK
+        </span>
 
-            <div class="accordion-item">
-              <h3 class="accordion-header">
-                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#wdFaq1"
-                  aria-expanded="true" aria-controls="wdFaq1">
-                  1. What types of websites do you develop?
-                </button>
-              </h3>
-              <div id="wdFaq1" class="accordion-collapse collapse show" data-bs-parent="#wdFaqAccordion">
-                <div class="accordion-body">
-                  We develop business websites, e-commerce websites,
-                  educational websites, portfolio websites, blog and news
-                  websites, and custom web solutions.
-                </div>
-              </div>
-            </div>
+        <h2>
+          Technologies We
+          <span>Use & Trust.</span>
+        </h2>
 
-            <div class="accordion-item">
-              <h3 class="accordion-header">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                  data-bs-target="#wdFaq2" aria-expanded="false" aria-controls="wdFaq2">
-                  2. What is the difference between Starter, Growth and Premium?
-                </button>
-              </h3>
-              <div id="wdFaq2" class="accordion-collapse collapse" data-bs-parent="#wdFaqAccordion">
-                <div class="accordion-body">
-                  Starter covers essential website requirements.
-                  Growth adds more pages and functionality, while Premium
-                  is designed for advanced features and more comprehensive
-                  project requirements. Exact deliverables depend on the
-                  selected website category and agreed scope.
-                </div>
-              </div>
-            </div>
+        <p>
+          We combine modern technologies, powerful tools and
+          innovative platforms to build reliable digital
+          experiences for businesses.
+        </p>
 
-            <div class="accordion-item">
-              <h3 class="accordion-header">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                  data-bs-target="#wdFaq3" aria-expanded="false" aria-controls="wdFaq3">
-                  3. How much does website development cost?
-                </button>
-              </h3>
-              <div id="wdFaq3" class="accordion-collapse collapse" data-bs-parent="#wdFaqAccordion">
-                <div class="accordion-body">
-                  Website development cost depends on the website type,
-                  design requirements, features, integrations and overall
-                  project scope. Contact us for a customised quotation.
-                </div>
-              </div>
-            </div>
-
-            <div class="accordion-item">
-              <h3 class="accordion-header">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                  data-bs-target="#wdFaq4" aria-expanded="false" aria-controls="wdFaq4">
-                  4. Will my website work on mobile phones?
-                </button>
-              </h3>
-              <div id="wdFaq4" class="accordion-collapse collapse" data-bs-parent="#wdFaqAccordion">
-                <div class="accordion-body">
-                  Yes. Responsive layouts are included in our website
-                  development approach so that pages adapt to mobile,
-                  tablet and desktop screen sizes.
-                </div>
-              </div>
-            </div>
-
-            <div class="accordion-item">
-              <h3 class="accordion-header">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                  data-bs-target="#wdFaq5" aria-expanded="false" aria-controls="wdFaq5">
-                  5. Do you provide domain and hosting?
-                </button>
-              </h3>
-              <div id="wdFaq5" class="accordion-collapse collapse" data-bs-parent="#wdFaqAccordion">
-                <div class="accordion-body">
-                  Domain and hosting assistance can be discussed as part
-                  of your project. Registration and hosting charges,
-                  where applicable, are quoted separately.
-                </div>
-              </div>
-            </div>
-
-            <div class="accordion-item">
-              <h3 class="accordion-header">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                  data-bs-target="#wdFaq6" aria-expanded="false" aria-controls="wdFaq6">
-                  6. Can you redesign my existing website?
-                </button>
-              </h3>
-              <div id="wdFaq6" class="accordion-collapse collapse" data-bs-parent="#wdFaqAccordion">
-                <div class="accordion-body">
-                  Yes. We can discuss redesigning your existing website,
-                  including its layout, visual identity, responsiveness
-                  and functionality.
-                </div>
-              </div>
-            </div>
-
-            <div class="accordion-item">
-              <h3 class="accordion-header">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                  data-bs-target="#wdFaq7" aria-expanded="false" aria-controls="wdFaq7">
-                  7. Can I request custom features?
-                </button>
-              </h3>
-              <div id="wdFaq7" class="accordion-collapse collapse" data-bs-parent="#wdFaqAccordion">
-                <div class="accordion-body">
-                  Yes. Custom functionality can be discussed during
-                  requirement planning. Additional features may affect
-                  the project timeline and quotation.
-                </div>
-              </div>
-            </div>
-
-            <div class="accordion-item">
-              <h3 class="accordion-header">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                  data-bs-target="#wdFaq8" aria-expanded="false" aria-controls="wdFaq8">
-                  8. How long does it take to develop a website?
-                </button>
-              </h3>
-              <div id="wdFaq8" class="accordion-collapse collapse" data-bs-parent="#wdFaqAccordion">
-                <div class="accordion-body">
-                  The timeline depends on the website category, number
-                  of pages, functionality, content availability and
-                  project complexity. We share an estimated timeline
-                  after reviewing your requirements.
-                </div>
-              </div>
-            </div>
-
-            <div class="accordion-item">
-              <h3 class="accordion-header">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                  data-bs-target="#wdFaq9" aria-expanded="false" aria-controls="wdFaq9">
-                  9. Do you provide SEO with website development?
-                </button>
-              </h3>
-              <div id="wdFaq9" class="accordion-collapse collapse" data-bs-parent="#wdFaqAccordion">
-                <div class="accordion-body">
-                  Basic or enhanced on-page SEO setup is included in
-                  selected packages. Ongoing SEO campaigns and advanced
-                  optimisation can be discussed separately. Search ranking
-                  positions are not guaranteed.
-                </div>
-              </div>
-            </div>
-
-            <div class="accordion-item">
-              <h3 class="accordion-header">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                  data-bs-target="#wdFaq10" aria-expanded="false" aria-controls="wdFaq10">
-                  10. Will I be able to update my website content?
-                </button>
-              </h3>
-              <div id="wdFaq10" class="accordion-collapse collapse" data-bs-parent="#wdFaqAccordion">
-                <div class="accordion-body">
-                  Content management functionality can be included
-                  depending on your selected package and website type.
-                  We will clarify available editing options before
-                  the project begins.
-                </div>
-              </div>
-            </div>
-
-            <div class="accordion-item">
-              <h3 class="accordion-header">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                  data-bs-target="#wdFaq11" aria-expanded="false" aria-controls="wdFaq11">
-                  11. Do you provide website maintenance?
-                </button>
-              </h3>
-              <div id="wdFaq11" class="accordion-collapse collapse" data-bs-parent="#wdFaqAccordion">
-                <div class="accordion-body">
-                  Website maintenance can be discussed separately or
-                  according to the support terms agreed for your project.
-                </div>
-              </div>
-            </div>
-
-            <div class="accordion-item">
-              <h3 class="accordion-header">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                  data-bs-target="#wdFaq12" aria-expanded="false" aria-controls="wdFaq12">
-                  12. How can I start a website development project?
-                </button>
-              </h3>
-              <div id="wdFaq12" class="accordion-collapse collapse" data-bs-parent="#wdFaqAccordion">
-                <div class="accordion-body">
-                  Contact us through WhatsApp or email and share your
-                  website requirements. We will discuss the suitable
-                  solution, project scope, quotation and next steps.
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
       </div>
-    </section>
 
 
-    <!-- =====================================
-       16. FINAL CALL TO ACTION
-  ====================================== -->
+      <!-- TECHNOLOGY CATEGORIES -->
+      <div class="ngds-tech-grid">
 
-    <section class="wd-final-cta">
-      <div class="container">
 
-        <div class="wd-final-cta-inner">
+        <!-- 01 FRONTEND -->
+        <div class="ngds-tech-category">
+
+          <div class="ngds-tech-category-header">
+
+            <div class="ngds-tech-category-icon">
+              <i class="bi bi-window-stack"></i>
+            </div>
+
+            <div>
+              <span>01 / DEVELOPMENT</span>
+              <h3>Frontend Development</h3>
+            </div>
+
+          </div>
+
+          <div class="ngds-tech-items">
+
+            <div class="ngds-tech-item">
+              <i class="devicon-html5-plain colored"></i>
+              <span>HTML5</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="devicon-css3-plain colored"></i>
+              <span>CSS3</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="devicon-javascript-plain colored"></i>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="devicon-react-original colored"></i>
+              <span>React.js</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="devicon-bootstrap-plain colored"></i>
+              <span>Bootstrap</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="devicon-tailwindcss-original colored"></i>
+              <span>Tailwind CSS</span>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- 02 BACKEND -->
+        <div class="ngds-tech-category">
+
+          <div class="ngds-tech-category-header">
+
+            <div class="ngds-tech-category-icon">
+              <i class="bi bi-code-slash"></i>
+            </div>
+
+            <div>
+              <span>02 / DEVELOPMENT</span>
+              <h3>Backend Development</h3>
+            </div>
+
+          </div>
+
+          <div class="ngds-tech-items">
+
+            <div class="ngds-tech-item">
+              <i class="devicon-nodejs-plain colored"></i>
+              <span>Node.js</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="devicon-express-original"></i>
+              <span>Express.js</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="devicon-php-plain colored"></i>
+              <span>PHP</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="bi bi-braces"></i>
+              <span>REST API</span>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- 03 DATABASE -->
+        <div class="ngds-tech-category">
+
+          <div class="ngds-tech-category-header">
+
+            <div class="ngds-tech-category-icon">
+              <i class="bi bi-database"></i>
+            </div>
+
+            <div>
+              <span>03 / DATA MANAGEMENT</span>
+              <h3>Database Technologies</h3>
+            </div>
+
+          </div>
+
+          <div class="ngds-tech-items">
+
+            <div class="ngds-tech-item">
+              <i class="devicon-mongodb-plain colored"></i>
+              <span>MongoDB</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="devicon-mysql-original colored"></i>
+              <span>MySQL</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="devicon-postgresql-plain colored"></i>
+              <span>PostgreSQL</span>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- 04 DESIGN -->
+        <div class="ngds-tech-category">
+
+          <div class="ngds-tech-category-header">
+
+            <div class="ngds-tech-category-icon">
+              <i class="bi bi-palette2"></i>
+            </div>
+
+            <div>
+              <span>04 / CREATIVE</span>
+              <h3>Design & Graphics</h3>
+            </div>
+
+          </div>
+
+          <div class="ngds-tech-items">
+
+            <div class="ngds-tech-item">
+              <i class="devicon-figma-plain colored"></i>
+              <span>Figma</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="devicon-photoshop-plain colored"></i>
+              <span>Photoshop</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="devicon-illustrator-plain colored"></i>
+              <span>Illustrator</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="bi bi-brush"></i>
+              <span>Canva</span>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- 05 DEVELOPMENT TOOLS -->
+        <div class="ngds-tech-category">
+
+          <div class="ngds-tech-category-header">
+
+            <div class="ngds-tech-category-icon">
+              <i class="bi bi-terminal"></i>
+            </div>
+
+            <div>
+              <span>05 / WORKFLOW</span>
+              <h3>Development Tools</h3>
+            </div>
+
+          </div>
+
+          <div class="ngds-tech-items">
+
+            <div class="ngds-tech-item">
+              <i class="devicon-vscode-plain colored"></i>
+              <span>VS Code</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="devicon-git-plain colored"></i>
+              <span>Git</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="devicon-github-original"></i>
+              <span>GitHub</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="devicon-postman-plain colored"></i>
+              <span>Postman</span>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- 06 HOSTING -->
+        <div class="ngds-tech-category">
+
+          <div class="ngds-tech-category-header">
+
+            <div class="ngds-tech-category-icon">
+              <i class="bi bi-cloud-arrow-up"></i>
+            </div>
+
+            <div>
+              <span>06 / DEPLOYMENT</span>
+              <h3>Hosting & Deployment</h3>
+            </div>
+
+          </div>
+
+          <div class="ngds-tech-items">
+
+            <div class="ngds-tech-item">
+              <i class="devicon-vercel-original"></i>
+              <span>Vercel</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="devicon-netlify-plain colored"></i>
+              <span>Netlify</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="devicon-github-original"></i>
+              <span>GitHub Pages</span>
+            </div>
+
+            <div class="ngds-tech-item">
+              <i class="devicon-mongodb-plain colored"></i>
+              <span>MongoDB Atlas</span>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- BOTTOM TECHNOLOGY STRIP -->
+      <div class="ngds-tech-bottom">
+
+        <div class="ngds-tech-bottom-content">
+
+          <div class="ngds-tech-bottom-icon">
+            <i class="bi bi-cpu"></i>
+          </div>
 
           <div>
-            <span class="wd-section-label">YOUR IDEA. OUR DIGITAL EXPERTISE.</span>
-            <h2>Ready to Build Your <span>Website?</span></h2>
+            <span>OUR DIGITAL PHILOSOPHY</span>
+
+            <h3>
+              Powered By Technology.
+              <span>Driven By Innovation.</span>
+            </h3>
+
             <p>
-              Tell us about your business, project or idea.
-              Let's discuss the right website solution for you.
+              Choosing the right tools to create meaningful
+              digital experiences and long-term business value.
             </p>
-          </div>
-
-          <div class="wd-final-actions">
-            <a href="https://wa.me/918984240820?text=Hello%20NextGen%20Digital%20Solutions%2C%20I%20want%20to%20discuss%20a%20website%20development%20project."
-              target="_blank" rel="noopener noreferrer" class="wd-btn wd-btn-light">
-              Start Your Project
-              <i class="bi bi-whatsapp"></i>
-            </a>
-
-            <a href="mailto:infonextdigitalsolution@gmail.com" class="wd-final-email">
-              Contact Us by Email
-            </a>
           </div>
 
         </div>
 
+        <a href="/index.html#contact" class="ngds-tech-cta">
+          Build With Us
+          <i class="bi bi-arrow-up-right"></i>
+        </a>
+
       </div>
-    </section>
 
-  </main>
+    </div>
 
-
-
+  </section>
 
 
 
   <!-- =========================================
-     NGDS FOOTER - WEBSITE DEVELOPMENT PAGE
-========================================== -->
+     WEBSITE DEVELOPMENT FAQ SECTION
+========================================= -->
 
-  <footer class="ngds-footer">
+  <section class="wd-faq-section" id="faqs">
 
-    <div class="ngds-footer-main">
-      <div class="container">
+    <div class="wd-faq-container">
 
-        <div class="ngds-footer-grid">
+      <!-- SECTION HEADER -->
+      <div class="wd-faq-header">
 
-          <!-- COMPANY INFORMATION -->
-          <div class="ngds-footer-brand">
+        <span class="wd-faq-eyebrow">
+          <span class="wd-faq-dot"></span>
+          GOT QUESTIONS?
+        </span>
 
-            <a href="../index.html#home" class="ngds-footer-logo">
-              <img src="../assets/images/logo/Glossy Blue Lightning App Icon-2.png" alt="NextGen Digital Solutions Logo"
-                loading="lazy">
-            </a>
+        <h2>
+          Frequently Asked
+          <span>Questions.</span>
+        </h2>
 
-            <h3>NextGen Digital Solutions</h3>
+        <p>
+          Everything you need to know about our website
+          development services, process and solutions.
+        </p>
 
-            <p class="ngds-footer-description">
-              Empowering businesses with innovative digital solutions.
-              We combine technology, creativity and strategy to help
-              businesses build their digital presence and grow.
-            </p>
-
-            <div class="ngds-footer-socials">
-
-              <a href="https://www.instagram.com/nextgendigitalsolutions.sbp/" target="_blank" rel="noopener noreferrer"
-                aria-label="Instagram">
-                <i class="bi bi-instagram"></i>
-              </a>
-
-              <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-                <i class="bi bi-whatsapp"></i>
-              </a>
-
-              <a href="mailto:infonextgendigitalsolution@gmail.com" aria-label="Email">
-                <i class="bi bi-envelope"></i>
-              </a>
-
-            </div>
-          </div>
+      </div>
 
 
-          <!-- QUICK LINKS -->
-          <div class="ngds-footer-column">
-
-            <h4>Quick Links</h4>
-
-            <ul>
-              <li><a href="../index.html#home">Home</a></li>
-              <li><a href="../index.html#about">About Us</a></li>
-              <li><a href="../index.html#services">Our Services</a></li>
-              <li><a href="../index.html#industries">Industries We Serve</a></li>
-              <li><a href="../index.html#why-choose-us">Why Choose Us</a></li>
-              <li><a href="../index.html#projects">Our Projects</a></li>
-              <li><a href="../index.html#process">Our Process</a></li>
-              <li><a href="../index.html#founder">Founder</a></li>
-              <li><a href="../index.html#faq">FAQs</a></li>
-              <li><a href="../index.html#contact">Contact Us</a></li>
-            </ul>
-
-          </div>
+      <!-- FAQ MAIN LAYOUT -->
+      <div class="wd-faq-layout">
 
 
-          <!-- OUR SERVICES -->
-          <div class="ngds-footer-column">
+        <!-- LEFT INFORMATION PANEL -->
+        <div class="wd-faq-info">
 
-            <h4>Our Services</h4>
+          <div class="wd-faq-info-top">
 
-            <ul>
-              <li>
-                <a href="website-development.html">
-                  Website Development
-                </a>
-              </li>
-
-              <li>
-                <a href="digital-marketing.html">
-                  Digital Marketing
-                </a>
-              </li>
-
-              <li>
-                <a href="seo-services.html">
-                  SEO Services
-                </a>
-              </li>
-
-              <li>
-                <a href="ecommerce-solutions.html">
-                  E-Commerce Solutions
-                </a>
-              </li>
-
-              <li>
-                <a href="creative-branding.html">
-                  Creative & Branding
-                </a>
-              </li>
-
-              <li>
-                <a href="hosting-domain.html">
-                  Hosting & Domain
-                </a>
-              </li>
-
-              <li>
-                <a href="wifi-networking.html">
-                  WiFi & Networking
-                </a>
-              </li>
-
-              <li>
-                <a href="website-maintenance.html">
-                  Website Maintenance
-                </a>
-              </li>
-            </ul>
-
-          </div>
-
-
-          <!-- CONTACT INFORMATION -->
-          <div class="ngds-footer-column ngds-footer-contact">
-
-            <h4>Get In Touch</h4>
-
-            <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer"
-              class="ngds-footer-contact-item">
-              <i class="bi bi-whatsapp"></i>
-              <span>+91 89842 40820</span>
-            </a>
-
-            <a href="mailto:infonextgendigitalsolution@gmail.com" class="ngds-footer-contact-item">
-              <i class="bi bi-envelope"></i>
-              <span>infonextgendigitalsolution@gmail.com</span>
-            </a>
-
-            <a href="tel:+918984240820" class="ngds-footer-contact-item">
-              <i class="bi bi-telephone"></i>
-              <span>+91 89842 40820</span>
-            </a>
-
-            <div class="ngds-footer-contact-item">
-              <i class="bi bi-geo-alt"></i>
-              <span>Sambalpur, Odisha, India</span>
+            <div class="wd-faq-info-icon">
+              <i class="bi bi-chat-square-dots"></i>
             </div>
 
-            <a href="https://wa.me/918984240820?text=Hello%20NextGen%20Digital%20Solutions%2C%20I%20need%20a%20website%20development%20service."
-              target="_blank" rel="noopener noreferrer" class="ngds-footer-cta">
-              Let's Discuss Your Project
-              <i class="bi bi-arrow-up-right"></i>
-            </a>
+            <span>NEED CLARITY?</span>
 
+          </div>
+
+          <h3>
+            Have Questions?
+            <span>We've Got Answers.</span>
+          </h3>
+
+          <p>
+            Choosing the right website solution can feel
+            confusing. We're here to make the process
+            simple, clear and transparent.
+          </p>
+
+
+          <!-- SUPPORT DETAILS -->
+          <div class="wd-faq-support">
+
+            <div class="wd-faq-support-icon">
+              <i class="bi bi-headset"></i>
+            </div>
+
+            <div>
+              <span>STILL NEED HELP?</span>
+              <strong>Let's Talk About Your Project.</strong>
+            </div>
+
+          </div>
+
+
+          <a href="/index.html#contact" class="wd-faq-contact-btn">
+            Contact Our Team
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+
+          <!-- DECORATIVE BOTTOM -->
+          <div class="wd-faq-info-footer">
+            <span>NGDS / WEBSITE DEVELOPMENT</span>
+            <span>01 — 08</span>
           </div>
 
         </div>
+
+
+        <!-- RIGHT FAQ ACCORDION -->
+        <div class="wd-faq-list">
+
+
+          <!-- FAQ 01 -->
+          <details class="wd-faq-item" open>
+
+            <summary>
+
+              <span class="wd-faq-question-number">01</span>
+
+              <span class="wd-faq-question">
+                Why does my business need a website?
+              </span>
+
+              <span class="wd-faq-toggle">
+                <i class="bi bi-plus-lg"></i>
+              </span>
+
+            </summary>
+
+            <div class="wd-faq-answer">
+
+              <p>
+                A professional website helps your business
+                establish an online presence, showcase
+                products and services, build customer trust
+                and reach potential customers beyond your
+                local area.
+              </p>
+
+            </div>
+
+          </details>
+
+
+          <!-- FAQ 02 -->
+          <details class="wd-faq-item">
+
+            <summary>
+
+              <span class="wd-faq-question-number">02</span>
+
+              <span class="wd-faq-question">
+                How much does website development cost?
+              </span>
+
+              <span class="wd-faq-toggle">
+                <i class="bi bi-plus-lg"></i>
+              </span>
+
+            </summary>
+
+            <div class="wd-faq-answer">
+
+              <p>
+                The cost depends on your website type,
+                design requirements, features and overall
+                project complexity. Contact us with your
+                requirements to receive a suitable quotation.
+              </p>
+
+            </div>
+
+          </details>
+
+
+          <!-- FAQ 03 -->
+          <details class="wd-faq-item">
+
+            <summary>
+
+              <span class="wd-faq-question-number">03</span>
+
+              <span class="wd-faq-question">
+                How long does it take to build a website?
+              </span>
+
+              <span class="wd-faq-toggle">
+                <i class="bi bi-plus-lg"></i>
+              </span>
+
+            </summary>
+
+            <div class="wd-faq-answer">
+
+              <p>
+                The timeline depends on the size and
+                functionality of the project. A simple
+                website generally takes less time than a
+                complex e-commerce platform or web application.
+                We discuss the estimated timeline before starting.
+              </p>
+
+            </div>
+
+          </details>
+
+
+          <!-- FAQ 04 -->
+          <details class="wd-faq-item">
+
+            <summary>
+
+              <span class="wd-faq-question-number">04</span>
+
+              <span class="wd-faq-question">
+                Will my website work on mobile devices?
+              </span>
+
+              <span class="wd-faq-toggle">
+                <i class="bi bi-plus-lg"></i>
+              </span>
+
+            </summary>
+
+            <div class="wd-faq-answer">
+
+              <p>
+                Yes. We develop responsive websites that
+                adapt to different screen sizes, including
+                smartphones, tablets, laptops and desktops.
+              </p>
+
+            </div>
+
+          </details>
+
+
+          <!-- FAQ 05 -->
+          <details class="wd-faq-item">
+
+            <summary>
+
+              <span class="wd-faq-question-number">05</span>
+
+              <span class="wd-faq-question">
+                Can you develop an e-commerce website?
+              </span>
+
+              <span class="wd-faq-toggle">
+                <i class="bi bi-plus-lg"></i>
+              </span>
+
+            </summary>
+
+            <div class="wd-faq-answer">
+
+              <p>
+                Yes. We can develop e-commerce websites
+                with product listings, shopping carts,
+                order management and payment gateway
+                integration according to your requirements.
+              </p>
+
+            </div>
+
+          </details>
+
+
+          <!-- FAQ 06 -->
+          <details class="wd-faq-item">
+
+            <summary>
+
+              <span class="wd-faq-question-number">06</span>
+
+              <span class="wd-faq-question">
+                Will I be able to update my website later?
+              </span>
+
+              <span class="wd-faq-toggle">
+                <i class="bi bi-plus-lg"></i>
+              </span>
+
+            </summary>
+
+            <div class="wd-faq-answer">
+
+              <p>
+                Yes. Depending on the website setup, we can
+                provide an admin panel or content management
+                functionality so you can manage website
+                content, products and other information.
+              </p>
+
+            </div>
+
+          </details>
+
+
+          <!-- FAQ 07 -->
+          <details class="wd-faq-item">
+
+            <summary>
+
+              <span class="wd-faq-question-number">07</span>
+
+              <span class="wd-faq-question">
+                Do you provide domain and hosting services?
+              </span>
+
+              <span class="wd-faq-toggle">
+                <i class="bi bi-plus-lg"></i>
+              </span>
+
+            </summary>
+
+            <div class="wd-faq-answer">
+
+              <p>
+                Yes. We provide domain and hosting-related
+                assistance. The domain name and hosting
+                requirements can be discussed as part of
+                your project quotation.
+              </p>
+
+            </div>
+
+          </details>
+
+
+          <!-- FAQ 08 -->
+          <details class="wd-faq-item">
+
+            <summary>
+
+              <span class="wd-faq-question-number">08</span>
+
+              <span class="wd-faq-question">
+                Do you provide website maintenance and support?
+              </span>
+
+              <span class="wd-faq-toggle">
+                <i class="bi bi-plus-lg"></i>
+              </span>
+
+            </summary>
+
+            <div class="wd-faq-answer">
+
+              <p>
+                Yes. Website maintenance, updates,
+                troubleshooting and technical support
+                can be arranged according to your
+                selected service plan.
+              </p>
+
+            </div>
+
+          </details>
+
+
+          <!-- FAQ 09 -->
+          <details class="wd-faq-item">
+
+            <summary>
+
+              <span class="wd-faq-question-number">09</span>
+
+              <span class="wd-faq-question">
+                Will my website be SEO-friendly?
+              </span>
+
+              <span class="wd-faq-toggle">
+                <i class="bi bi-plus-lg"></i>
+              </span>
+
+            </summary>
+
+            <div class="wd-faq-answer">
+
+              <p>
+                We can implement SEO-friendly foundations
+                such as proper page structure, metadata,
+                responsive layouts and performance
+                optimization. Search ranking results
+                cannot be guaranteed.
+              </p>
+
+            </div>
+
+          </details>
+
+
+          <!-- FAQ 10 -->
+          <details class="wd-faq-item">
+
+            <summary>
+
+              <span class="wd-faq-question-number">10</span>
+
+              <span class="wd-faq-question">
+                How can I get started with my project?
+              </span>
+
+              <span class="wd-faq-toggle">
+                <i class="bi bi-plus-lg"></i>
+              </span>
+
+            </summary>
+
+            <div class="wd-faq-answer">
+
+              <p>
+                Simply contact NextGen Digital Solutions
+                and share your business details, website
+                requirements and project goals. Our team
+                will discuss the next steps with you.
+              </p>
+
+            </div>
+
+          </details>
+
+
+        </div>
+
       </div>
+
+
+      <!-- BOTTOM MESSAGE -->
+      <div class="wd-faq-bottom">
+
+        <span class="wd-faq-bottom-icon">
+          <i class="bi bi-lightbulb"></i>
+        </span>
+
+        <p>
+          Didn't find what you're looking for?
+          <a href="/index.html#contact">
+            Ask us your question.
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ===============================
+     WEBSITE DEVELOPMENT CTA
+================================ -->
+
+  <section class="wd-final-cta">
+    <div class="wd-final-cta-container">
+
+      <div class="wd-final-cta-content">
+        <span class="wd-final-cta-label">
+          <span></span>
+          LET'S BUILD SOMETHING GREAT
+        </span>
+
+        <h2>
+          Ready to Take Your Business
+          <span>Online?</span>
+        </h2>
+
+        <p>
+          Let's create a professional website that represents
+          your brand and helps your business grow.
+        </p>
+
+        <div class="wd-final-cta-actions">
+          <a href="/index.html#contact" class="wd-final-cta-btn">
+            Start Your Project
+            <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+          <span class="wd-final-cta-note">
+            <i class="bi bi-check-circle-fill"></i>
+            Let's discuss your idea
+          </span>
+        </div>
+      </div>
+
+      <div class="wd-final-cta-visual">
+        <div class="wd-final-cta-icon">
+          <i class="bi bi-rocket-takeoff"></i>
+        </div>
+        <span class="wd-final-cta-orbit orbit-one"></span>
+        <span class="wd-final-cta-orbit orbit-two"></span>
+        <span class="wd-final-cta-star star-one">✦</span>
+        <span class="wd-final-cta-star star-two">✧</span>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ================= NGDS FOOTER ================= -->
+
+  <footer class="ng-footer">
+
+    <!-- TOP CTA -->
+    <div class="ng-footer-cta">
+
+      <div class="ng-footer-logo">
+        <img src="/assets/images/logo/Glossy Blue Lightning App Icon-2.png" alt="NextGen Digital Solutions Logo">
+      </div>
+
+      <h2>
+        Build Your Digital Future<br>
+        <span>With NextGen.</span>
+      </h2>
+
+      <p>
+        From creative ideas to powerful digital experiences,
+        let's grow your business together.
+      </p>
+
+      <a href="/index.html#contact" class="ng-footer-main-btn">
+        Let's Get Started
+        <i class="bi bi-arrow-up-right"></i>
+      </a>
+
     </div>
 
 
-    <!-- FOOTER BOTTOM -->
-    <div class="ngds-footer-bottom">
+    <!-- FOOTER LINKS -->
+    <div class="ng-footer-links">
 
-      <div class="container">
+      <!-- COLUMN 1: SERVICES -->
+      <div class="ng-footer-column">
 
-        <div class="ngds-footer-bottom-inner">
+        <span class="ng-footer-column-title">// SERVICES</span>
 
-          <p>
-            © <span id="ngdsCopyrightYear">2026</span>
-            NextGen Digital Solutions. All Rights Reserved.
-          </p>
+        <a href="/services/website-development.html">
+          Website Development
+        </a>
 
-          <div class="ngds-footer-legal">
-            <a href="../legal/privacy-policy.html">Privacy Policy</a>
-            <a href="../legal/terms-and-conditions.html">Terms & Conditions</a>
-            <a href="../legal/refund-policy.html">Refund Policy</a>
-          </div>
+        <a href="/services/website-maintenance.html">
+          Website Maintenance
+        </a>
 
-          <a href="#page-top" class="ngds-back-to-top" aria-label="Back to top">
-            <i class="bi bi-arrow-up"></i>
+        <a href="/services/digital-marketing.html">
+          Digital Marketing
+        </a>
+
+        <a href="/services/seo-services.html">
+          SEO Services
+        </a>
+
+        <a href="/services/creative-branding.html">
+          Branding & Graphics
+        </a>
+
+        <a href="/services/ecommerce-solutions.html">
+          E-Commerce Solutions
+        </a>
+
+        <a href="/services/hosting-domain.html">
+          Hosting & Domain
+        </a>
+
+        <a href="/services/wifi-networking.html">
+          WiFi Networking
+        </a>
+
+      </div>
+
+
+      <!-- COLUMN 2: EXPLORE -->
+      <div class="ng-footer-column">
+
+        <span class="ng-footer-column-title">// EXPLORE</span>
+
+        <a href="/index.html#home">Home</a>
+
+        <a href="/index.html#about">About Us</a>
+
+        <a href="/index.html#why-choose-us">Why Choose Us</a>
+
+        <a href="/index.html#founder">Our Founder</a>
+
+        <a href="/index.html#projects">Our Projects</a>
+
+        <a href="/index.html#our-process">Our Process</a>
+
+        <a href="/index.html#faq">FAQs</a>
+
+      </div>
+
+
+      <!-- COLUMN 3: CONNECT -->
+      <div class="ng-footer-column">
+
+        <span class="ng-footer-column-title">// CONNECT</span>
+
+        <a href="https://www.facebook.com/share/18sdx9C7yx/" target="_blank" rel="noopener noreferrer">
+          Facebook
+        </a>
+
+        <a href="https://www.instagram.com/nextgendigitalsolutions.sbp/" target="_blank" rel="noopener noreferrer">
+          Instagram
+        </a>
+
+        <a href="https://t.me/nextgendigitalsolutionssbp" target="_blank" rel="noopener noreferrer">
+          Telegram
+        </a>
+
+        <a href="https://g.page/r/CSrxVehpvmEiECE/review" target="_blank" rel="noopener noreferrer">
+          Google Reviews
+        </a>
+
+        <a href="mailto:infonextgendigitalsolution@gmail.com">
+          Email Us
+        </a>
+
+        <a href="tel:+918984240820">
+          Call Us
+        </a>
+
+      </div>
+
+
+      <!-- COLUMN 4: ABOUT -->
+      <div class="ng-footer-column">
+
+        <span class="ng-footer-column-title">// ABOUT NDS</span>
+
+        <a href="/index.html#about">Our Company</a>
+
+        <a href="/index.html#contact">Contact Us</a>
+
+        <a href="/index.html#our-process">How We Work</a>
+
+        <a href="/index.html#projects">Our Portfolio</a>
+
+        <a href="/index.html#faq">Help & Support</a>
+
+      </div>
+
+    </div>
+
+
+    <!-- SOCIAL / COMMUNITY AREA -->
+    <div class="ng-footer-community">
+
+      <!-- SOCIAL -->
+      <div class="ng-footer-community-text">
+
+        <h3>Stay Connected With Us</h3>
+
+        <p>
+          Follow our journey, explore our latest work
+          and stay updated with our digital services.
+        </p>
+
+        <div class="ng-footer-socials">
+
+          <a href="https://www.facebook.com/share/18sdx9C7yx/" target="_blank" rel="noopener noreferrer"
+            aria-label="Facebook">
+            <i class="bi bi-facebook"></i>
+          </a>
+
+          <a href="https://www.instagram.com/nextgendigitalsolutions.sbp/" target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram">
+            <i class="bi bi-instagram"></i>
+          </a>
+
+          <a href="https://t.me/nextgendigitalsolutionssbp" target="_blank" rel="noopener noreferrer"
+            aria-label="Telegram">
+            <i class="bi bi-telegram"></i>
+          </a>
+
+          <a href="https://g.page/r/CSrxVehpvmEiECE/review" target="_blank" rel="noopener noreferrer"
+            aria-label="Google Reviews">
+            <i class="bi bi-google"></i>
+          </a>
+
+          <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <i class="bi bi-whatsapp"></i>
           </a>
 
         </div>
 
       </div>
+
+
+      <!-- TELEGRAM COMMUNITY -->
+      <div class="ng-footer-join">
+
+        <span class="ng-footer-join-label">
+          JOIN OUR COMMUNITY
+        </span>
+
+        <h3>Be Part of NextGen.</h3>
+
+        <p>
+          Join our Telegram community for updates,
+          announcements and digital insights.
+        </p>
+
+        <a href="https://t.me/nextgendigitalsolutionssbp" target="_blank" rel="noopener noreferrer"
+          class="ng-footer-join-btn">
+
+          <i class="bi bi-telegram"></i>
+          Join Telegram
+          <i class="bi bi-arrow-up-right"></i>
+
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <!-- BOTTOM FOOTER -->
+    <div class="ng-footer-bottom">
+
+      <p>
+        © <span id="ngFooterYear">2026</span>
+        NextGen Digital Solutions. All Rights Reserved.
+      </p>
+
+      <span class="ng-footer-credit">
+        Designed & Developed by <strong>NGDS</strong>
+      </span>
+
+      <div class="ng-footer-bottom-links">
+
+        <a href="/index.html#contact">Contact</a>
+
+        <a href="/index.html#home">Back to Top ↑</a>
+
+      </div>
+
     </div>
 
   </footer>
+
+  <!-- ================= END NGDS FOOTER ================= -->
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2139,12 +2539,6 @@
 
   <!-- CUSTOM JAVASCRIPT -->
   <script src="../assets/js/script.js" defer></script>
-  <script src="../assets/js/navbar.js" defer></script>
-  <script src="../assets/js/animations.js" defer></script>
-  <script src="../assets/js/form.js" defer></script>
-  <script src="../assets/js/faq.js" defer></script>
-  <script src="../assets/js/contact.js" defer></script>
-  <script src="../assets/js/footer.js" defer></script>
 
 </body>
 
