@@ -1166,3 +1166,106 @@ document.querySelectorAll(".dm-faq-question").forEach((button) => {
     });
 
 });
+
+
+
+/* =========================================
+   NGDS PRELOADER CONTROLLER
+========================================= */
+
+(function () {
+    const preloader = document.getElementById("ngdsPreloader");
+    const progressBar = document.getElementById("ngdsLoaderProgress");
+    const percentageText = document.getElementById("ngdsLoaderPercentage");
+    const statusText = document.getElementById("ngdsLoaderStatus");
+
+    if (!preloader || !progressBar || !percentageText || !statusText) {
+        return;
+    }
+
+    let progress = 0;
+    let finished = false;
+
+    const loadingMessages = [
+        "INITIALIZING EXPERIENCE",
+        "LOADING DIGITAL ASSETS",
+        "PREPARING YOUR EXPERIENCE",
+        "ALMOST READY"
+    ];
+
+    function updateProgress(value) {
+        progress = Math.min(100, Math.max(0, value));
+
+        progressBar.style.width = progress + "%";
+        percentageText.textContent =
+            String(Math.floor(progress)).padStart(2, "0") + "%";
+
+        if (progress < 30) {
+            statusText.textContent = loadingMessages[0];
+        } else if (progress < 60) {
+            statusText.textContent = loadingMessages[1];
+        } else if (progress < 90) {
+            statusText.textContent = loadingMessages[2];
+        } else {
+            statusText.textContent = loadingMessages[3];
+        }
+    }
+
+    function animateProgress() {
+        if (finished) return;
+
+        if (progress < 90) {
+            updateProgress(progress + Math.max(0.15, (90 - progress) * 0.025));
+        }
+
+        requestAnimationFrame(animateProgress);
+    }
+
+    function completePreloader() {
+        if (finished) return;
+
+        finished = true;
+        updateProgress(100);
+        statusText.textContent = "EXPERIENCE READY";
+
+        setTimeout(function () {
+            preloader.classList.add("ngds-loaded");
+
+            setTimeout(function () {
+                preloader.style.display = "none";
+            }, 800);
+
+        }, 350);
+    }
+
+    // Start loading animation
+    animateProgress();
+
+    // Hide only after the complete page has loaded
+    if (document.readyState === "complete") {
+        completePreloader();
+    } else {
+        window.addEventListener("load", completePreloader, {
+            once: true
+        });
+    }
+
+})();
+
+
+function completePreloader() {
+    if (finished) return;
+
+    finished = true;
+    updateProgress(400);
+    statusText.textContent = "EXPERIENCE READY";
+
+    setTimeout(function () {
+        preloader.classList.add("ngds-loaded");
+
+        setTimeout(function () {
+            preloader.style.display = "none";
+        }, 1000);
+
+    }, 1000);
+}
