@@ -1269,3 +1269,21 @@ function completePreloader() {
 
     }, 1000);
 }
+
+
+
+document.querySelectorAll(".cb-tech-logo img").forEach((logo) => {
+    const showFallback = () => {
+        logo.style.display = "none";
+        const fallback = logo.nextElementSibling;
+        if (fallback) {
+            fallback.style.display = "block";
+        }
+    };
+
+    logo.addEventListener("error", showFallback);
+
+    if (logo.complete && logo.naturalWidth === 0) {
+        showFallback();
+    }
+});

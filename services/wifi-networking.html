@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>WiFi & Networking Services | NextGen Digital Solutions</title>
+  <title>WiFi & Networking Services | NextGen Digital Solutions (NGDS)</title>
   <meta name="description"
     content="Explore WiFi plan assistance, broadband connectivity, router installation, network installation, business internet solutions and WiFi troubleshooting with NextGen Digital Solutions.">
   <meta name="keywords"
@@ -23,840 +23,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="../assets/css/style.css">
-  <link rel="stylesheet" href="../assets/css/navbar.css">
-  <link rel="stylesheet" href="../assets/css/services.css">
-  <link rel="stylesheet" href="../assets/css/footer.css">
-  <link rel="stylesheet" href="../assets/css/responsive.css">
-
-  <style>
-    .ng-wifi {
-      --w-blue: #1769ff;
-      --w-cyan: #13b9df;
-      --w-dark: #10213e;
-      --w-muted: #65758c;
-      --w-border: #e5ebf4;
-      font-family: 'Manrope', sans-serif;
-      color: var(--w-dark);
-      overflow: hidden;
-    }
-
-    .ng-wifi * {
-      box-sizing: border-box;
-    }
-
-    .ng-wifi .w-container {
-      width: min(1160px, calc(100% - 40px));
-      margin: auto;
-    }
-
-    .ng-wifi a {
-      text-decoration: none;
-    }
-
-    /* TOP ANNOUNCEMENT */
-
-    .ng-wifi .w-topline {
-      padding: 10px 0;
-      color: #fff;
-      background: #10213e;
-      font-size: 11px;
-      text-align: center;
-      letter-spacing: .3px;
-    }
-
-    /* HERO */
-
-    .ng-wifi .w-hero {
-      position: relative;
-      padding: 85px 0 90px;
-      background:
-        radial-gradient(circle at 85% 20%, rgba(19, 185, 223, .15), transparent 28%),
-        radial-gradient(circle at 10% 90%, rgba(23, 105, 255, .08), transparent 28%),
-        linear-gradient(135deg, #f3f8ff, #fff 65%);
-    }
-
-    .ng-wifi .w-hero::before {
-      content: "";
-      position: absolute;
-      width: 390px;
-      height: 390px;
-      right: -150px;
-      top: -180px;
-      border: 1px solid rgba(23, 105, 255, .12);
-      border-radius: 50%;
-      pointer-events: none;
-    }
-
-    .ng-wifi .w-hero-content {
-      position: relative;
-      z-index: 1;
-    }
-
-    .ng-wifi .w-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      padding: 9px 15px;
-      border-radius: 50px;
-      color: var(--w-blue);
-      background: #eaf2ff;
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-    }
-
-    .ng-wifi .w-hero h1 {
-      max-width: 720px;
-      margin: 23px 0 18px;
-      font-size: clamp(38px, 5.5vw, 63px);
-      font-weight: 800;
-      line-height: 1.12;
-      letter-spacing: -2.5px;
-    }
-
-    .ng-wifi .w-gradient {
-      color: var(--w-blue);
-      background: linear-gradient(100deg, #1769ff, #14b8db);
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .ng-wifi .w-hero p {
-      max-width: 640px;
-      color: var(--w-muted);
-      font-size: 15px;
-      line-height: 1.9;
-    }
-
-    .ng-wifi .w-hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 28px;
-    }
-
-    .ng-wifi .w-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      padding: 14px 22px;
-      border-radius: 8px;
-      font-size: 12px;
-      font-weight: 800;
-      transition: .25s;
-    }
-
-    .ng-wifi .w-btn-primary {
-      color: #fff;
-      background: var(--w-blue);
-      box-shadow: 0 10px 25px rgba(23, 105, 255, .2);
-    }
-
-    .ng-wifi .w-btn-primary:hover {
-      color: #fff;
-      background: #0e51ca;
-      transform: translateY(-3px);
-    }
-
-    .ng-wifi .w-btn-outline {
-      color: var(--w-dark);
-      border: 1px solid #dbe5f3;
-      background: #fff;
-    }
-
-    .ng-wifi .w-btn-outline:hover {
-      color: var(--w-blue);
-      border-color: var(--w-blue);
-    }
-
-    .ng-wifi .w-hero-points {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 19px;
-      margin-top: 26px;
-    }
-
-    .ng-wifi .w-hero-points span {
-      color: #3f526c;
-      font-size: 11px;
-      font-weight: 700;
-    }
-
-    .ng-wifi .w-hero-points i {
-      margin-right: 5px;
-      color: #138eeb;
-    }
-
-    /* HERO NETWORK VISUAL */
-
-    .ng-wifi .w-network-visual {
-      position: relative;
-      display: grid;
-      place-items: center;
-      min-height: 365px;
-    }
-
-    .ng-wifi .w-router-card {
-      position: relative;
-      width: min(100%, 390px);
-      padding: 28px;
-      border: 1px solid #e2eaf6;
-      border-radius: 23px;
-      background: rgba(255, 255, 255, .93);
-      box-shadow: 0 25px 65px rgba(30, 67, 120, .12);
-    }
-
-    .ng-wifi .w-router-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 17px;
-      border-bottom: 1px solid #edf1f7;
-    }
-
-    .ng-wifi .w-router-top strong {
-      font-size: 12px;
-      font-weight: 800;
-    }
-
-    .ng-wifi .w-router-top small {
-      color: #159c6c;
-      font-size: 10px;
-      font-weight: 800;
-    }
-
-    .ng-wifi .w-router-icon {
-      display: grid;
-      place-items: center;
-      min-height: 155px;
-      margin: 20px 0;
-      border-radius: 17px;
-      background: linear-gradient(135deg, #eaf2ff, #e7fbff);
-    }
-
-    .ng-wifi .w-router-icon i {
-      color: var(--w-blue);
-      font-size: 82px;
-    }
-
-    .ng-wifi .w-router-icon span {
-      margin-top: 5px;
-      color: var(--w-dark);
-      font-size: 12px;
-      font-weight: 800;
-    }
-
-    .ng-wifi .w-signal-bars {
-      display: flex;
-      align-items: end;
-      justify-content: center;
-      gap: 7px;
-      height: 43px;
-      margin-top: 12px;
-    }
-
-    .ng-wifi .w-signal-bars span {
-      width: 12px;
-      border-radius: 5px 5px 0 0;
-      background: linear-gradient(#18bce0, #1769ff);
-    }
-
-    .ng-wifi .w-signal-bars span:nth-child(1) {
-      height: 14px;
-    }
-
-    .ng-wifi .w-signal-bars span:nth-child(2) {
-      height: 23px;
-    }
-
-    .ng-wifi .w-signal-bars span:nth-child(3) {
-      height: 33px;
-    }
-
-    .ng-wifi .w-signal-bars span:nth-child(4) {
-      height: 43px;
-    }
-
-    .ng-wifi .w-floating-label {
-      position: absolute;
-      right: -5px;
-      bottom: 14px;
-      padding: 13px 16px;
-      border: 1px solid #e5edf8;
-      border-radius: 12px;
-      background: #fff;
-      box-shadow: 0 12px 30px rgba(30, 67, 120, .1);
-      font-size: 11px;
-      font-weight: 800;
-    }
-
-    .ng-wifi .w-floating-label i {
-      margin-right: 6px;
-      color: var(--w-blue);
-    }
-
-    /* SECTION BASE */
-
-    .ng-wifi .w-section {
-      padding: 85px 0;
-    }
-
-    .ng-wifi .w-section-light {
-      background: #f6f9ff;
-    }
-
-    .ng-wifi .w-heading {
-      max-width: 730px;
-      margin: 0 auto 45px;
-      text-align: center;
-    }
-
-    .ng-wifi .w-heading>span {
-      color: var(--w-blue);
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-    }
-
-    .ng-wifi .w-heading h2 {
-      margin: 13px 0;
-      font-size: clamp(28px, 4vw, 42px);
-      font-weight: 800;
-      letter-spacing: -1.3px;
-    }
-
-    .ng-wifi .w-heading p {
-      color: var(--w-muted);
-      font-size: 14px;
-      line-height: 1.85;
-    }
-
-    /* PLAN FINDER */
-
-    .ng-wifi .w-plan-finder {
-      position: relative;
-      z-index: 2;
-      margin-top: -22px;
-    }
-
-    .ng-wifi .w-finder-box {
-      padding: 33px;
-      border: 1px solid var(--w-border);
-      border-radius: 19px;
-      background: #fff;
-      box-shadow: 0 20px 55px rgba(30, 67, 120, .09);
-    }
-
-    .ng-wifi .w-finder-box h2 {
-      margin-bottom: 8px;
-      font-size: 24px;
-      font-weight: 800;
-      text-align: center;
-    }
-
-    .ng-wifi .w-finder-box>p {
-      margin-bottom: 25px;
-      color: var(--w-muted);
-      font-size: 12px;
-      text-align: center;
-    }
-
-    .ng-wifi .w-form-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr auto;
-      gap: 10px;
-    }
-
-    .ng-wifi .w-form-grid input,
-    .ng-wifi .w-form-grid select {
-      width: 100%;
-      min-width: 0;
-      padding: 13px 12px;
-      border: 1px solid #dfe7f2;
-      border-radius: 8px;
-      outline: none;
-      color: var(--w-dark);
-      background: #fff;
-      font-family: inherit;
-      font-size: 11px;
-    }
-
-    .ng-wifi .w-form-grid input:focus,
-    .ng-wifi .w-form-grid select:focus {
-      border-color: var(--w-blue);
-    }
-
-    .ng-wifi .w-form-grid button {
-      padding: 13px 18px;
-      border: 0;
-      border-radius: 8px;
-      color: #fff;
-      background: var(--w-blue);
-      font-family: inherit;
-      font-size: 11px;
-      font-weight: 800;
-      cursor: pointer;
-    }
-
-    .ng-wifi .w-finder-note {
-      margin: 15px 0 0;
-      color: #8793a5;
-      font-size: 10px;
-      text-align: center;
-    }
-
-    /* INTERNET PLAN CARDS */
-
-    .ng-wifi .w-plan-card {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      height: 100%;
-      padding: 27px;
-      border: 1px solid #e0e8f4;
-      border-radius: 16px;
-      background: #fff;
-      transition: .25s;
-    }
-
-    .ng-wifi .w-plan-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 17px 40px rgba(30, 67, 120, .09);
-    }
-
-    .ng-wifi .w-plan-card.w-popular {
-      border: 2px solid var(--w-blue);
-      box-shadow: 0 12px 35px rgba(23, 105, 255, .08);
-    }
-
-    .ng-wifi .w-popular-label {
-      position: absolute;
-      top: -13px;
-      left: 50%;
-      transform: translateX(-50%);
-      padding: 6px 15px;
-      border-radius: 30px;
-      color: #fff;
-      background: var(--w-blue);
-      font-size: 9px;
-      font-weight: 800;
-      white-space: nowrap;
-      letter-spacing: .8px;
-    }
-
-    .ng-wifi .w-plan-category {
-      color: var(--w-blue);
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-    }
-
-    .ng-wifi .w-plan-card h3 {
-      margin: 12px 0 8px;
-      font-size: 22px;
-      font-weight: 800;
-    }
-
-    .ng-wifi .w-plan-speed {
-      margin: 10px 0;
-      color: var(--w-blue);
-      font-size: 32px;
-      font-weight: 800;
-    }
-
-    .ng-wifi .w-plan-speed small {
-      color: var(--w-muted);
-      font-size: 12px;
-      font-weight: 600;
-    }
-
-    .ng-wifi .w-plan-card p {
-      min-height: 55px;
-      color: var(--w-muted);
-      font-size: 11px;
-      line-height: 1.7;
-    }
-
-    .ng-wifi .w-plan-divider {
-      margin: 15px 0;
-      border-top: 1px solid #edf1f7;
-    }
-
-    .ng-wifi .w-plan-card ul {
-      display: grid;
-      gap: 12px;
-      padding: 0;
-      margin: 0 0 24px;
-      list-style: none;
-    }
-
-    .ng-wifi .w-plan-card li {
-      color: #40516a;
-      font-size: 11px;
-    }
-
-    .ng-wifi .w-plan-card li i {
-      margin-right: 7px;
-      color: #159d72;
-    }
-
-    .ng-wifi .w-plan-btn {
-      display: block;
-      margin-top: auto;
-      padding: 13px;
-      border: 1px solid var(--w-blue);
-      border-radius: 8px;
-      color: var(--w-blue);
-      font-size: 11px;
-      font-weight: 800;
-      text-align: center;
-      transition: .2s;
-    }
-
-    .ng-wifi .w-plan-btn:hover,
-    .ng-wifi .w-popular .w-plan-btn {
-      color: #fff;
-      background: var(--w-blue);
-    }
-
-    .ng-wifi .w-plan-disclaimer {
-      max-width: 850px;
-      margin: 25px auto 0;
-      color: #8793a5;
-      font-size: 10px;
-      line-height: 1.8;
-      text-align: center;
-    }
-
-    /* CONNECTIVITY OPTIONS */
-
-    .ng-wifi .w-connect-card {
-      height: 100%;
-      padding: 25px;
-      border: 1px solid var(--w-border);
-      border-radius: 14px;
-      background: #fff;
-      transition: .25s;
-    }
-
-    .ng-wifi .w-connect-card:hover {
-      transform: translateY(-5px);
-      border-color: #b8d1ff;
-      box-shadow: 0 14px 32px rgba(30, 67, 120, .07);
-    }
-
-    .ng-wifi .w-connect-card i {
-      display: grid;
-      place-items: center;
-      width: 50px;
-      height: 50px;
-      margin-bottom: 17px;
-      border-radius: 13px;
-      color: var(--w-blue);
-      background: #eaf2ff;
-      font-size: 23px;
-    }
-
-    .ng-wifi .w-connect-card h3 {
-      margin-bottom: 10px;
-      font-size: 17px;
-      font-weight: 800;
-    }
-
-    .ng-wifi .w-connect-card p {
-      margin: 0;
-      color: var(--w-muted);
-      font-size: 12px;
-      line-height: 1.8;
-    }
-
-    /* SIX SERVICES */
-
-    .ng-wifi .w-service-card {
-      height: 100%;
-      padding: 27px;
-      border: 1px solid var(--w-border);
-      border-radius: 15px;
-      background: #fff;
-      transition: .25s;
-    }
-
-    .ng-wifi .w-service-card:hover {
-      transform: translateY(-5px);
-      border-color: #b8d1ff;
-      box-shadow: 0 15px 35px rgba(30, 67, 120, .08);
-    }
-
-    .ng-wifi .w-service-icon {
-      display: grid;
-      place-items: center;
-      width: 52px;
-      height: 52px;
-      margin-bottom: 20px;
-      border-radius: 14px;
-      color: var(--w-blue);
-      background: #eaf2ff;
-      font-size: 23px;
-    }
-
-    .ng-wifi .w-service-card h3 {
-      margin-bottom: 11px;
-      font-size: 18px;
-      font-weight: 800;
-    }
-
-    .ng-wifi .w-service-card p {
-      color: var(--w-muted);
-      font-size: 12px;
-      line-height: 1.8;
-    }
-
-    .ng-wifi .w-service-card ul {
-      display: grid;
-      gap: 10px;
-      padding: 0;
-      margin: 16px 0 0;
-      list-style: none;
-    }
-
-    .ng-wifi .w-service-card li {
-      color: #40516a;
-      font-size: 11px;
-    }
-
-    .ng-wifi .w-service-card li i {
-      margin-right: 7px;
-      color: var(--w-blue);
-    }
-
-    /* BUSINESS NETWORK */
-
-    .ng-wifi .w-business-box {
-      padding: 38px;
-      border-radius: 19px;
-      color: #fff;
-      background: linear-gradient(120deg, #10213e, #1769ff);
-    }
-
-    .ng-wifi .w-business-box h2 {
-      margin: 15px 0;
-      font-size: clamp(27px, 4vw, 39px);
-      font-weight: 800;
-      letter-spacing: -1px;
-    }
-
-    .ng-wifi .w-business-box p {
-      max-width: 650px;
-      color: rgba(255, 255, 255, .76);
-      font-size: 13px;
-      line-height: 1.9;
-    }
-
-    .ng-wifi .w-business-points {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 15px;
-      margin-top: 25px;
-    }
-
-    .ng-wifi .w-business-points span {
-      color: #fff;
-      font-size: 12px;
-      font-weight: 700;
-    }
-
-    .ng-wifi .w-business-points i {
-      margin-right: 7px;
-      color: #7de4ff;
-    }
-
-    .ng-wifi .w-business-box .w-btn {
-      margin-top: 25px;
-      color: var(--w-blue);
-      background: #fff;
-    }
-
-    /* PROCESS */
-
-    .ng-wifi .w-step {
-      height: 100%;
-      padding: 23px;
-      border: 1px solid var(--w-border);
-      border-radius: 14px;
-      background: #fff;
-    }
-
-    .ng-wifi .w-step-number {
-      display: grid;
-      place-items: center;
-      width: 39px;
-      height: 39px;
-      border-radius: 11px;
-      color: #fff;
-      background: var(--w-blue);
-      font-size: 13px;
-      font-weight: 800;
-    }
-
-    .ng-wifi .w-step h3 {
-      margin: 16px 0 8px;
-      font-size: 15px;
-      font-weight: 800;
-    }
-
-    .ng-wifi .w-step p {
-      margin: 0;
-      color: var(--w-muted);
-      font-size: 11px;
-      line-height: 1.8;
-    }
-
-    /* FAQ */
-
-    .ng-wifi .accordion-item {
-      margin-bottom: 11px;
-      overflow: hidden;
-      border: 1px solid var(--w-border) !important;
-      border-radius: 11px !important;
-    }
-
-    .ng-wifi .accordion-button {
-      padding: 19px;
-      color: var(--w-dark);
-      background: #fff;
-      box-shadow: none !important;
-      font-size: 13px;
-      font-weight: 800;
-    }
-
-    .ng-wifi .accordion-button:not(.collapsed) {
-      color: var(--w-blue);
-      background: #f3f7ff;
-    }
-
-    .ng-wifi .accordion-body {
-      color: var(--w-muted);
-      font-size: 12px;
-      line-height: 1.85;
-    }
-
-    /* CTA */
-
-    .ng-wifi .w-cta {
-      padding: 75px 0;
-      color: #fff;
-      background: linear-gradient(115deg, #10213e, #1769ff);
-    }
-
-    .ng-wifi .w-cta h2 {
-      margin-bottom: 14px;
-      font-size: clamp(28px, 4vw, 42px);
-      font-weight: 800;
-      letter-spacing: -1px;
-    }
-
-    .ng-wifi .w-cta p {
-      max-width: 650px;
-      margin: auto;
-      color: rgba(255, 255, 255, .78);
-      font-size: 13px;
-      line-height: 1.8;
-    }
-
-    .ng-wifi .w-cta-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      margin-top: 25px;
-      padding: 14px 24px;
-      border-radius: 8px;
-      color: var(--w-blue);
-      background: #fff;
-      font-size: 12px;
-      font-weight: 800;
-      transition: .2s;
-    }
-
-    .ng-wifi .w-cta-btn:hover {
-      transform: translateY(-3px);
-      color: var(--w-blue);
-    }
-
-    /* RESPONSIVE */
-
-    @media (max-width: 991px) {
-      .ng-wifi .w-hero {
-        padding: 65px 0 75px;
-      }
-
-      .ng-wifi .w-network-visual {
-        margin-top: 25px;
-      }
-
-      .ng-wifi .w-form-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    @media (max-width: 576px) {
-      .ng-wifi .w-container {
-        width: min(100% - 30px, 1160px);
-      }
-
-      .ng-wifi .w-hero h1 {
-        letter-spacing: -1.5px;
-      }
-
-      .ng-wifi .w-hero-actions {
-        flex-direction: column;
-      }
-
-      .ng-wifi .w-btn {
-        width: 100%;
-      }
-
-      .ng-wifi .w-section {
-        padding: 65px 0;
-      }
-
-      .ng-wifi .w-finder-box {
-        padding: 22px 16px;
-      }
-
-      .ng-wifi .w-form-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .ng-wifi .w-business-box {
-        padding: 25px 20px;
-      }
-
-      .ng-wifi .w-business-points {
-        grid-template-columns: 1fr;
-      }
-
-      .ng-wifi .w-floating-label {
-        right: -5px;
-        bottom: -8px;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-
-      .ng-wifi *,
-      .ng-wifi *::before,
-      .ng-wifi *::after {
-        scroll-behavior: auto !important;
-        transition-duration: .01ms !important;
-        animation-duration: .01ms !important;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="/assets/css/wifi.css">
 
   <script type="application/ld+json">
   {
@@ -883,1136 +50,1417 @@
 
 <body>
 
-  <div id="preloader-container"></div>
-  <div id="navbar-container"></div>
-
   <!-- =========================================
-       NGDS PREMIUM FLOATING NAVBAR
-  ========================================== -->
+     NEXTGEN DIGITAL SOLUTIONS NAVBAR
+========================================= -->
 
-  <header class="ngds-header" id="site-header">
-    <nav class="ngds-navbar" aria-label="Main Navigation">
+  <header class="ngds-header" id="ngdsHeader">
 
-      <a href="../index.html#home" class="ngds-brand">
-        <img src="../assets/images/logo/Glossy Blue Lightning App Icon-2.png" alt="NextGen Digital Solutions Logo"
-          class="ngds-logo">
+    <nav class="ngds-navbar" aria-label="Main navigation">
+
+      <!-- BRAND -->
+      <a href="/index.html#home" class="ngds-brand" aria-label="NextGen Digital Solutions Home">
+
+        <span class="ngds-logo-box">
+          <img src="/assets/images/logo/Glossy Blue Lightning App Icon-2.png" alt="NextGen Digital Solutions Logo"
+            class="ngds-logo">
+        </span>
 
         <span class="ngds-brand-info">
-          <strong>NextGen Digital Solutions</strong>
-          <small>NGDS</small>
+          <strong>NextGen</strong>
+
+          <span class="ngds-brand-subtitle">
+            Digital Solutions
+            <span class="ngds-brand-mark">NGDS</span>
+          </span>
         </span>
+
       </a>
 
+
+      <!-- MOBILE MENU BUTTON -->
       <button class="ngds-menu-toggle" id="ngdsMenuToggle" type="button" aria-label="Open navigation"
-        aria-expanded="false" aria-controls="ngdsNavContent">
+        aria-expanded="false" aria-controls="ngdsNavMenu">
         <span></span>
         <span></span>
         <span></span>
       </button>
 
-      <div class="ngds-nav-content" id="ngdsNavContent">
+
+      <!-- NAVIGATION MENU -->
+      <div class="ngds-nav-menu" id="ngdsNavMenu">
 
         <div class="ngds-nav-links">
 
-          <a href="../index.html#home" class="ngds-nav-link">Home</a>
-          <a href="../index.html#about" class="ngds-nav-link">About</a>
+          <!-- HOME -->
+          <a href="/index.html#home" class="ngds-nav-link">
+            <i class="bi bi-house-door-fill"></i>
+            <span>Home</span>
+          </a>
 
-          <div class="ngds-dropdown">
-            <button class="ngds-nav-link ngds-dropdown-toggle active" type="button" aria-expanded="false"
-              aria-haspopup="true">
-              Services <i class="bi bi-chevron-down"></i>
+
+          <!-- ABOUT -->
+          <a href="/index.html#about" class="ngds-nav-link">
+            <i class="bi bi-building"></i>
+            <span>About</span>
+          </a>
+
+
+          <!-- SERVICES DROPDOWN -->
+          <div class="ngds-nav-dropdown" id="ngdsServicesDropdown">
+
+            <button class="ngds-nav-link ngds-dropdown-toggle" id="ngdsServicesToggle" type="button"
+              aria-expanded="false" aria-controls="ngdsServicesMenu">
+              <i class="bi bi-grid-fill"></i>
+              <span>Services</span>
+              <i class="bi bi-chevron-down ngds-chevron"></i>
             </button>
 
-            <div class="ngds-dropdown-menu">
-              <a href="../index.html#services">All Services</a>
-              <a href="website-development.html">Website Development</a>
-              <a href="digital-marketing.html" class="active" aria-current="page">Digital Marketing</a>
-              <a href="seo-services.html">SEO Services</a>
-              <a href="ecommerce-solutions.html">E-commerce Solutions</a>
-              <a href="creative-branding.html">Creative & Branding</a>
-              <a href="hosting-domain.html">Hosting & Domain</a>
-              <a href="wifi-networking.html">WiFi & Networking</a>
-              <a href="website-maintenance.html">Website Maintenance</a>
-            </div>
-          </div>
 
-          <div class="ngds-dropdown">
-            <button class="ngds-nav-link ngds-dropdown-toggle" type="button" aria-expanded="false" aria-haspopup="true">
-              Industries <i class="bi bi-chevron-down"></i>
-            </button>
+            <!-- SERVICES MENU -->
+            <div class="ngds-dropdown-menu" id="ngdsServicesMenu">
 
-            <div class="ngds-dropdown-menu">
-              <a href="../index.html#industries">All Industries</a>
-              <a href="../index.html#industries">Education</a>
-              <a href="../index.html#industries">Healthcare</a>
-              <a href="../index.html#industries">Real Estate</a>
-              <a href="../index.html#industries">Retail & E-commerce</a>
-              <a href="../index.html#industries">Hospitality</a>
-              <a href="../index.html#industries">Other Industries</a>
-            </div>
-          </div>
+              <div class="ngds-dropdown-heading">
+                <span>WHAT WE OFFER</span>
+                <small>Our Digital Solutions</small>
+              </div>
 
-          <a href="../index.html#why-choose-us" class="ngds-nav-link">Why Choose Us</a>
-          <a href="../index.html#founder" class="ngds-nav-link">Founder</a>
-          <a href="../index.html#projects" class="ngds-nav-link">Projects</a>
-          <a href="../index.html#process" class="ngds-nav-link">Process</a>
-          <a href="../index.html#faq" class="ngds-nav-link">FAQ</a>
 
-        </div>
-
-        <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20want%20to%20discuss%20digital%20marketing%20services."
-          target="_blank" rel="noopener noreferrer" class="ngds-nav-cta">
-          <span>Get Started</span>
-          <span class="ngds-cta-icon"><i class="bi bi-arrow-up-right"></i></span>
-        </a>
-
-      </div>
-    </nav>
-  </header>
-
-  <main class="ng-wifi">
-
-    <!-- TOP BAR -->
-    <div class="w-topline">
-      <div class="w-container">
-        Stay Connected. Work Faster. Build a Better Network.
-      </div>
-    </div>
-
-    <!-- HERO SECTION -->
-    <section class="w-hero">
-      <div class="w-container">
-        <div class="row align-items-center g-5">
-
-          <div class="col-lg-7 w-hero-content">
-
-            <span class="w-eyebrow">
-              <i class="bi bi-wifi"></i>
-              WiFi & Networking Solutions
-            </span>
-
-            <h1>
-              Better Connectivity.
-              <span class="w-gradient">Stronger Connections.</span>
-            </h1>
-
-            <p>
-              Get the right internet connection for your home or business.
-              From WiFi plan assistance and broadband connectivity to
-              router installation, network setup and troubleshooting,
-              we help you stay connected.
-            </p>
-
-            <div class="w-hero-actions">
-              <a href="#connection-check" class="w-btn w-btn-primary">
-                Check Connection Options
-                <i class="bi bi-arrow-right"></i>
+              <!-- WEBSITE DEVELOPMENT -->
+              <a href="/services/website-development.html">
+                <i class="bi bi-code-slash"></i>
+                <span>
+                  <b>Website Development</b>
+                  <small>Websites & Web Applications</small>
+                </span>
               </a>
 
-              <a href="#wifi-services" class="w-btn w-btn-outline">
-                Explore Services
-                <i class="bi bi-grid"></i>
-              </a>
-            </div>
 
-            <div class="w-hero-points">
-              <span><i class="bi bi-check-circle-fill"></i> Home Connectivity</span>
-              <span><i class="bi bi-check-circle-fill"></i> Business Networking</span>
-              <span><i class="bi bi-check-circle-fill"></i> Technical Assistance</span>
-            </div>
-
-          </div>
-
-          <div class="col-lg-5">
-            <div class="w-network-visual">
-
-              <div class="w-router-card">
-
-                <div class="w-router-top">
-                  <strong><i class="bi bi-router-fill me-2 text-primary"></i>Network Dashboard</strong>
-                  <small><i class="bi bi-circle-fill me-1"></i>Connected</small>
-                </div>
-
-                <div class="w-router-icon">
-                  <div class="text-center">
-                    <i class="bi bi-wifi"></i>
-                    <span class="d-block">Wireless Connectivity</span>
-                  </div>
-                </div>
-
-                <div class="text-center">
-                  <strong style="font-size:12px;">Signal Visualization</strong>
-                  <div class="w-signal-bars">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                  </div>
-                  <small class="text-secondary">Illustrative network dashboard</small>
-                </div>
-
-              </div>
-
-              <div class="w-floating-label">
-                <i class="bi bi-router"></i>
-                Home & Business Networks
-              </div>
-
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- CONNECTION FINDER -->
-    <section class="w-plan-finder" id="connection-check">
-      <div class="w-container">
-
-        <div class="w-finder-box">
-          <h2>Find Internet Options for Your Location</h2>
-
-          <p>
-            Tell us your location and connection requirements.
-            Our team can help you explore suitable options.
-          </p>
-
-          <form id="wifiInquiryForm">
-            <div class="w-form-grid">
-
-              <input type="text" id="wifiName" placeholder="Your name" aria-label="Your name" required maxlength="80">
-
-              <input type="text" id="wifiLocation" placeholder="Area / PIN code" aria-label="Area or PIN code" required
-                maxlength="100">
-
-              <select id="wifiRequirement" aria-label="Connection requirement" required>
-                <option value="">Select requirement</option>
-                <option>Home WiFi Connection</option>
-                <option>Business Internet</option>
-                <option>Broadband Connection</option>
-                <option>Router Installation</option>
-                <option>Network Installation</option>
-                <option>WiFi Troubleshooting</option>
-              </select>
-
-              <button type="submit">
-                Check Options <i class="bi bi-arrow-right ms-1"></i>
-              </button>
-
-            </div>
-          </form>
-
-          <p class="w-finder-note">
-            This is a service enquiry form, not a live ISP coverage checker.
-            Provider availability must be confirmed for your location.
-          </p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- CONNECTION OPTIONS -->
-    <section class="w-section">
-      <div class="w-container">
-
-        <div class="w-heading">
-          <span>Internet Connectivity</span>
-          <h2>Choose the Right Internet Connection</h2>
-          <p>
-            Different connection technologies suit different requirements.
-            We help you understand the options and find a suitable provider.
-          </p>
-        </div>
-
-        <div class="row g-4">
-
-          <div class="col-md-6 col-lg-3">
-            <div class="w-connect-card">
-              <i class="bi bi-lightning-charge-fill"></i>
-              <h3>Fiber Broadband</h3>
-              <p>
-                Fiber-based internet options for high-speed connectivity,
-                streaming, work and everyday online activities.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-3">
-            <div class="w-connect-card">
-              <i class="bi bi-router-fill"></i>
-              <h3>Wireless WiFi</h3>
-              <p>
-                Wireless local network setup for connecting laptops,
-                smartphones, smart TVs and other devices.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-3">
-            <div class="w-connect-card">
-              <i class="bi bi-diagram-3-fill"></i>
-              <h3>Wired Networking</h3>
-              <p>
-                Ethernet connectivity for offices, desktops, printers
-                and other network-connected devices.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-3">
-            <div class="w-connect-card">
-              <i class="bi bi-building"></i>
-              <h3>Business Connectivity</h3>
-              <p>
-                Internet and networking options for offices,
-                shops, institutes and commercial spaces.
-              </p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- INTERNET PLAN CATEGORIES -->
-    <section class="w-section w-section-light" id="internet-plans">
-      <div class="w-container">
-
-        <div class="w-heading">
-          <span>Internet Plans</span>
-          <h2>Explore Internet Speed Categories</h2>
-          <p>
-            Select an indicative speed category based on your usage.
-            Actual speeds, plans and availability depend on the ISP.
-          </p>
-        </div>
-
-        <div class="row g-4">
-
-          <div class="col-md-6 col-lg-4">
-            <div class="w-plan-card">
-
-              <span class="w-plan-category">Essential</span>
-              <h3>Basic Internet</h3>
-
-              <div class="w-plan-speed">
-                30–50 <small>Mbps*</small>
-              </div>
-
-              <p>
-                An illustrative speed category for basic home
-                internet usage and everyday browsing.
-              </p>
-
-              <div class="w-plan-divider"></div>
-
-              <ul>
-                <li><i class="bi bi-check-circle-fill"></i> Everyday web browsing</li>
-                <li><i class="bi bi-check-circle-fill"></i> Email and messaging</li>
-                <li><i class="bi bi-check-circle-fill"></i> Standard video streaming</li>
-                <li><i class="bi bi-check-circle-fill"></i> Basic connected devices</li>
-              </ul>
-
-              <a href="https://wa.me/918984240820?text=Hello%2C%20I%20need%20information%20about%20basic%20internet%20plans."
-                class="w-plan-btn" target="_blank" rel="noopener">
-                Enquire Now
+              <!-- WEBSITE MAINTENANCE -->
+              <a href="/services/website-maintenance.html">
+                <i class="bi bi-gear-wide-connected"></i>
+                <span>
+                  <b>Website Maintenance</b>
+                  <small>Updates & Technical Support</small>
+                </span>
               </a>
 
-            </div>
-          </div>
 
-          <div class="col-md-6 col-lg-4">
-            <div class="w-plan-card w-popular">
-
-              <span class="w-popular-label">POPULAR CATEGORY</span>
-              <span class="w-plan-category">Home & Work</span>
-              <h3>Standard Internet</h3>
-
-              <div class="w-plan-speed">
-                100–200 <small>Mbps*</small>
-              </div>
-
-              <p>
-                An illustrative speed category for households
-                with multiple devices and regular online work.
-              </p>
-
-              <div class="w-plan-divider"></div>
-
-              <ul>
-                <li><i class="bi bi-check-circle-fill"></i> Multiple connected devices</li>
-                <li><i class="bi bi-check-circle-fill"></i> HD video streaming</li>
-                <li><i class="bi bi-check-circle-fill"></i> Video meetings</li>
-                <li><i class="bi bi-check-circle-fill"></i> Online learning and work</li>
-              </ul>
-
-              <a href="https://wa.me/918984240820?text=Hello%2C%20I%20need%20information%20about%20standard%20internet%20plans."
-                class="w-plan-btn" target="_blank" rel="noopener">
-                Enquire Now
+              <!-- DIGITAL MARKETING -->
+              <a href="/services/digital-marketing.html">
+                <i class="bi bi-megaphone-fill"></i>
+                <span>
+                  <b>Digital Marketing</b>
+                  <small>Grow Your Online Presence</small>
+                </span>
               </a>
 
-            </div>
-          </div>
 
-          <div class="col-md-6 col-lg-4">
-            <div class="w-plan-card">
-
-              <span class="w-plan-category">High Usage</span>
-              <h3>Advanced Internet</h3>
-
-              <div class="w-plan-speed">
-                300–500 <small>Mbps*</small>
-              </div>
-
-              <p>
-                An illustrative speed category for heavier usage,
-                larger households and demanding online activities.
-              </p>
-
-              <div class="w-plan-divider"></div>
-
-              <ul>
-                <li><i class="bi bi-check-circle-fill"></i> High-bandwidth activities</li>
-                <li><i class="bi bi-check-circle-fill"></i> Large file transfers</li>
-                <li><i class="bi bi-check-circle-fill"></i> Multiple high-resolution streams</li>
-                <li><i class="bi bi-check-circle-fill"></i> Advanced home connectivity</li>
-              </ul>
-
-              <a href="https://wa.me/918984240820?text=Hello%2C%20I%20need%20information%20about%20advanced%20internet%20plans."
-                class="w-plan-btn" target="_blank" rel="noopener">
-                Enquire Now
+              <!-- SEO SERVICES -->
+              <a href="/services/seo-services.html">
+                <i class="bi bi-search"></i>
+                <span>
+                  <b>SEO Services</b>
+                  <small>Improve Search Visibility</small>
+                </span>
               </a>
 
-            </div>
-          </div>
 
-        </div>
+              <!-- CREATIVE BRANDING -->
+              <a href="/services/creative-branding.html">
+                <i class="bi bi-palette-fill"></i>
+                <span>
+                  <b>Creative Branding</b>
+                  <small>Build Your Brand Identity</small>
+                </span>
+              </a>
 
-        <p class="w-plan-disclaimer">
-          *Speed ranges are illustrative categories for helping customers
-          understand typical usage requirements. They are not advertised
-          ISP packages or guaranteed speeds. Actual plan speeds, upload
-          speeds, data limits, fair usage policies, prices, installation
-          charges and availability vary by provider and location.
-        </p>
 
-      </div>
-    </section>
+              <!-- E-COMMERCE SOLUTIONS -->
+              <a href="/services/ecommerce-solutions.html">
+                <i class="bi bi-cart-check-fill"></i>
+                <span>
+                  <b>E-Commerce Solutions</b>
+                  <small>Sell Online With Confidence</small>
+                </span>
+              </a>
 
-    <!-- SIX MAIN SERVICES -->
-    <section class="w-section" id="wifi-services">
-      <div class="w-container">
 
-        <div class="w-heading">
-          <span>Our Services</span>
-          <h2>Complete WiFi & Networking Solutions</h2>
-          <p>
-            From choosing an internet plan to setting up and maintaining
-            your network, explore our connectivity services.
-          </p>
-        </div>
-
-        <div class="row g-4">
-
-          <!-- 01 -->
-          <div class="col-md-6 col-lg-4">
-            <div class="w-service-card">
-              <div class="w-service-icon">
-                <i class="bi bi-speedometer2"></i>
-              </div>
-
-              <h3>WiFi Plan Assistance</h3>
-
-              <p>
-                Choose a suitable WiFi plan according to your internet
-                usage, number of connected devices, budget and location.
-              </p>
-
-              <ul>
-                <li><i class="bi bi-check2"></i> Internet usage assessment</li>
-                <li><i class="bi bi-check2"></i> Plan comparison assistance</li>
-                <li><i class="bi bi-check2"></i> Speed requirement guidance</li>
-                <li><i class="bi bi-check2"></i> Provider and plan information</li>
-                <li><i class="bi bi-check2"></i> Subscription assistance</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- 02 -->
-          <div class="col-md-6 col-lg-4">
-            <div class="w-service-card">
-              <div class="w-service-icon">
+              <!-- HOSTING & DOMAIN -->
+              <a href="/services/hosting-domain.html">
                 <i class="bi bi-globe2"></i>
-              </div>
+                <span>
+                  <b>Hosting & Domain</b>
+                  <small>Reliable Online Infrastructure</small>
+                </span>
+              </a>
 
-              <h3>Broadband Connectivity</h3>
 
-              <p>
-                Get assistance exploring broadband connections for
-                your home, office, shop or commercial location.
-              </p>
+              <!-- WIFI NETWORKING -->
+              <a href="/services/wifi-networking.html">
+                <i class="bi bi-wifi"></i>
+                <span>
+                  <b>WiFi Networking</b>
+                  <small>Connectivity Solutions</small>
+                </span>
+              </a>
 
-              <ul>
-                <li><i class="bi bi-check2"></i> Broadband connection enquiry</li>
-                <li><i class="bi bi-check2"></i> Fiber internet options</li>
-                <li><i class="bi bi-check2"></i> Provider availability coordination</li>
-                <li><i class="bi bi-check2"></i> New connection guidance</li>
-                <li><i class="bi bi-check2"></i> Installation coordination</li>
-              </ul>
             </div>
+
           </div>
 
-          <!-- 03 -->
-          <div class="col-md-6 col-lg-4">
-            <div class="w-service-card">
-              <div class="w-service-icon">
-                <i class="bi bi-router-fill"></i>
-              </div>
 
-              <h3>Router Installation</h3>
+          <!-- WHY CHOOSE US -->
+          <a href="/index.html#why-choose-us" class="ngds-nav-link">
+            <i class="bi bi-patch-check-fill"></i>
+            <span>Why Choose Us</span>
+          </a>
 
-              <p>
-                Get your router installed and configured to establish
-                a suitable wireless network for your premises.
-              </p>
 
-              <ul>
-                <li><i class="bi bi-check2"></i> Router setup and configuration</li>
-                <li><i class="bi bi-check2"></i> WiFi name and password setup</li>
-                <li><i class="bi bi-check2"></i> Wireless security configuration</li>
-                <li><i class="bi bi-check2"></i> Router placement guidance</li>
-                <li><i class="bi bi-check2"></i> Device connectivity testing</li>
-              </ul>
-            </div>
-          </div>
+          <!-- FOUNDER -->
+          <a href="/index.html#founder" class="ngds-nav-link">
+            <i class="bi bi-person-badge-fill"></i>
+            <span>Founder</span>
+          </a>
 
-          <!-- 04 -->
-          <div class="col-md-6 col-lg-4">
-            <div class="w-service-card">
-              <div class="w-service-icon">
-                <i class="bi bi-diagram-3"></i>
-              </div>
 
-              <h3>Network Installation</h3>
+          <!-- PROJECTS -->
+          <a href="/index.html#projects" class="ngds-nav-link">
+            <i class="bi bi-images"></i>
+            <span>Projects</span>
+          </a>
 
-              <p>
-                Set up structured connectivity for homes, offices,
-                institutes and other environments.
-              </p>
 
-              <ul>
-                <li><i class="bi bi-check2"></i> Wired network installation</li>
-                <li><i class="bi bi-check2"></i> Ethernet cable setup</li>
-                <li><i class="bi bi-check2"></i> Access point configuration</li>
-                <li><i class="bi bi-check2"></i> Network device connection</li>
-                <li><i class="bi bi-check2"></i> Basic network testing</li>
-              </ul>
-            </div>
-          </div>
+          <!-- OUR PROCESS -->
+          <a href="/index.html#our-process" class="ngds-nav-link">
+            <i class="bi bi-diagram-3-fill"></i>
+            <span>Our Process</span>
+          </a>
 
-          <!-- 05 -->
-          <div class="col-md-6 col-lg-4">
-            <div class="w-service-card">
-              <div class="w-service-icon">
-                <i class="bi bi-building"></i>
-              </div>
 
-              <h3>Business Internet Solutions</h3>
+          <!-- FAQ -->
+          <a href="/index.html#faq" class="ngds-nav-link">
+            <i class="bi bi-question-circle-fill"></i>
+            <span>FAQ</span>
+          </a>
 
-              <p>
-                Explore connectivity and networking options designed
-                for offices, retail businesses and professional workplaces.
-              </p>
 
-              <ul>
-                <li><i class="bi bi-check2"></i> Business internet plan guidance</li>
-                <li><i class="bi bi-check2"></i> Office WiFi setup</li>
-                <li><i class="bi bi-check2"></i> Wired office connectivity</li>
-                <li><i class="bi bi-check2"></i> Multi-device network planning</li>
-                <li><i class="bi bi-check2"></i> Network configuration support</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- 06 -->
-          <div class="col-md-6 col-lg-4">
-            <div class="w-service-card">
-              <div class="w-service-icon">
-                <i class="bi bi-tools"></i>
-              </div>
-
-              <h3>WiFi Troubleshooting</h3>
-
-              <p>
-                Get help identifying and resolving common WiFi and
-                connectivity issues affecting your devices and network.
-              </p>
-
-              <ul>
-                <li><i class="bi bi-check2"></i> Slow internet diagnosis</li>
-                <li><i class="bi bi-check2"></i> Router configuration checks</li>
-                <li><i class="bi bi-check2"></i> WiFi signal troubleshooting</li>
-                <li><i class="bi bi-check2"></i> Device connection issues</li>
-                <li><i class="bi bi-check2"></i> Basic network troubleshooting</li>
-              </ul>
-            </div>
-          </div>
+          <!-- CONTACT -->
+          <a href="/index.html#contact" class="ngds-nav-link">
+            <i class="bi bi-envelope-fill"></i>
+            <span>Contact</span>
+          </a>
 
         </div>
-      </div>
-    </section>
 
-    <!-- BUSINESS INTERNET -->
-    <section class="w-section w-section-light">
-      <div class="w-container">
 
-        <div class="w-business-box">
+        <!-- RIGHT ACTIONS -->
+        <div class="ngds-nav-actions">
 
-          <span class="w-eyebrow">
-            <i class="bi bi-buildings"></i>
-            Business Connectivity
-          </span>
-
-          <h2>Reliable Networking for Modern Businesses</h2>
-
-          <p>
-            A well-planned business network helps employees, computers,
-            printers and other connected devices communicate efficiently.
-            We assist businesses with internet plan selection, office WiFi
-            configuration, wired networking and connectivity troubleshooting.
-          </p>
-
-          <div class="w-business-points">
-            <span><i class="bi bi-check-circle-fill"></i> Office WiFi Solutions</span>
-            <span><i class="bi bi-check-circle-fill"></i> Wired Network Setup</span>
-            <span><i class="bi bi-check-circle-fill"></i> Router & Access Points</span>
-            <span><i class="bi bi-check-circle-fill"></i> Multi-Device Connectivity</span>
-            <span><i class="bi bi-check-circle-fill"></i> Business Broadband Guidance</span>
-            <span><i class="bi bi-check-circle-fill"></i> Network Troubleshooting</span>
-          </div>
-
-          <a href="https://wa.me/918984240820?text=Hello%20NextGen%20Digital%20Solutions%2C%20I%20need%20business%20internet%20and%20networking%20solutions."
-            class="w-btn" target="_blank" rel="noopener">
-            Discuss Business Requirements
+          <a href="/index.html#contact" class="ngds-nav-cta">
+            <span>Let's Talk</span>
             <i class="bi bi-arrow-up-right"></i>
           </a>
 
         </div>
 
       </div>
-    </section>
 
-    <!-- ROUTER AND NETWORK SETUP -->
-    <section class="w-section">
-      <div class="w-container">
+    </nav>
 
-        <div class="w-heading">
-          <span>Network Setup</span>
-          <h2>Build a Better Connected Environment</h2>
-          <p>
-            Get assistance configuring the essential equipment and
-            connections needed for your home or office network.
+    <div class="ngds-header-line"></div>
+
+  </header>
+
+
+  <!-- MOBILE OVERLAY -->
+  <div class="ngds-mobile-overlay" id="ngdsMobileOverlay"></div>
+
+
+
+
+  <!-- ==========================================
+     NGDS - WIFI & NETWORKING PAGE
+=========================================== -->
+
+
+  <!-- 1. HERO SECTION -->
+  <section class="wn-hero" id="home">
+    <div class="wn-container">
+      <div class="wn-hero-layout">
+
+        <div class="wn-hero-content">
+          <span class="wn-eyebrow">
+            <span class="wn-live-dot"></span>
+            WIFI & NETWORKING SOLUTIONS
+          </span>
+
+          <h1>
+            Internet Connectivity
+            <span>Made Simple.</span>
+          </h1>
+
+          <p class="wn-hero-description">
+            Stay connected with the right WiFi plans, broadband
+            connectivity and networking assistance for your home
+            or business. We help you find suitable solutions
+            according to your requirements.
           </p>
-        </div>
 
-        <div class="row g-4">
-
-          <div class="col-md-6 col-lg-4">
-            <div class="w-connect-card">
-              <i class="bi bi-router-fill"></i>
-              <h3>WiFi Router Setup</h3>
-              <p>
-                Router installation, WiFi network name, password,
-                basic security and device configuration.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="w-connect-card">
-              <i class="bi bi-reception-4"></i>
-              <h3>Access Point Setup</h3>
-              <p>
-                Configure suitable wireless access points to extend
-                WiFi coverage in compatible network environments.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="w-connect-card">
-              <i class="bi bi-ethernet"></i>
-              <h3>Ethernet Connectivity</h3>
-              <p>
-                Wired connectivity setup for desktops, office devices,
-                network equipment and compatible systems.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="w-connect-card">
-              <i class="bi bi-pc-display"></i>
-              <h3>Device Networking</h3>
-              <p>
-                Connect computers, printers and other supported devices
-                to the appropriate network.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="w-connect-card">
-              <i class="bi bi-shield-lock"></i>
-              <h3>Network Security</h3>
-              <p>
-                Basic WiFi security configuration, password changes
-                and secure router settings assistance.
-              </p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-4">
-            <div class="w-connect-card">
-              <i class="bi bi-diagram-2"></i>
-              <h3>Network Planning</h3>
-              <p>
-                Plan network layouts and equipment requirements
-                according to your premises and usage.
-              </p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- PROCESS -->
-    <section class="w-section w-section-light">
-      <div class="w-container">
-
-        <div class="w-heading">
-          <span>Our Working Process</span>
-          <h2>Get Connected in Four Steps</h2>
-          <p>
-            A simple and organized process to understand your needs
-            and coordinate the required connectivity services.
-          </p>
-        </div>
-
-        <div class="row g-3">
-
-          <div class="col-md-6 col-lg-3">
-            <div class="w-step">
-              <div class="w-step-number">01</div>
-              <h3>Share Your Requirements</h3>
-              <p>Tell us your location, connection type and internet usage needs.</p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-3">
-            <div class="w-step">
-              <div class="w-step-number">02</div>
-              <h3>Explore Available Options</h3>
-              <p>We discuss suitable plans, equipment and provider availability.</p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-3">
-            <div class="w-step">
-              <div class="w-step-number">03</div>
-              <h3>Installation & Setup</h3>
-              <p>Coordinate the agreed connection, router or networking setup.</p>
-            </div>
-          </div>
-
-          <div class="col-md-6 col-lg-3">
-            <div class="w-step">
-              <div class="w-step-number">04</div>
-              <h3>Testing & Support</h3>
-              <p>Check the agreed setup and provide support according to the service scope.</p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="w-section">
-      <div class="w-container">
-
-        <div class="w-heading">
-          <span>Frequently Asked Questions</span>
-          <h2>WiFi & Networking FAQs</h2>
-          <p>Answers to common questions about internet connections and network setup.</p>
-        </div>
-
-        <div class="accordion" id="wifiFAQ">
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#wf1">
-                1. What WiFi and networking services do you offer?
-              </button>
-            </h3>
-            <div id="wf1" class="accordion-collapse collapse show" data-bs-parent="#wifiFAQ">
-              <div class="accordion-body">
-                We offer WiFi plan assistance, broadband connectivity,
-                router installation, network installation, business
-                internet solutions and WiFi troubleshooting.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#wf2">
-                2. Can you help me choose an internet plan?
-              </button>
-            </h3>
-            <div id="wf2" class="accordion-collapse collapse" data-bs-parent="#wifiFAQ">
-              <div class="accordion-body">
-                Yes. We can help compare internet speed categories
-                and plan requirements based on your usage, number
-                of devices, budget and location.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#wf3">
-                3. Do you provide broadband connections?
-              </button>
-            </h3>
-            <div id="wf3" class="accordion-collapse collapse" data-bs-parent="#wifiFAQ">
-              <div class="accordion-body">
-                We assist customers in exploring broadband options
-                and coordinating connection enquiries. Actual service
-                availability depends on the ISP and your location.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#wf4">
-                4. Can you install a WiFi router?
-              </button>
-            </h3>
-            <div id="wf4" class="accordion-collapse collapse" data-bs-parent="#wifiFAQ">
-              <div class="accordion-body">
-                Router installation and configuration assistance can
-                include WiFi name and password setup, basic security
-                settings and device connectivity checks, subject to
-                the agreed service scope and location.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#wf5">
-                5. Do you provide office network installation?
-              </button>
-            </h3>
-            <div id="wf5" class="accordion-collapse collapse" data-bs-parent="#wifiFAQ">
-              <div class="accordion-body">
-                Yes. We can discuss office networking requirements
-                such as Ethernet connectivity, router setup, access
-                points and connected device configuration.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#wf6">
-                6. Why is my WiFi connection slow?
-              </button>
-            </h3>
-            <div id="wf6" class="accordion-collapse collapse" data-bs-parent="#wifiFAQ">
-              <div class="accordion-body">
-                Slow WiFi may be caused by signal interference,
-                router placement, network congestion, device limitations
-                or ISP-related issues. A proper diagnosis helps identify
-                the cause.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#wf7">
-                7. Can you troubleshoot WiFi disconnection problems?
-              </button>
-            </h3>
-            <div id="wf7" class="accordion-collapse collapse" data-bs-parent="#wifiFAQ">
-              <div class="accordion-body">
-                Yes. We can help investigate common router, WiFi
-                configuration and device connectivity issues.
-                ISP-side faults may need to be handled by your provider.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#wf8">
-                8. Do you provide business internet solutions?
-              </button>
-            </h3>
-            <div id="wf8" class="accordion-collapse collapse" data-bs-parent="#wifiFAQ">
-              <div class="accordion-body">
-                We assist businesses in evaluating internet plans,
-                office WiFi requirements, wired networking and
-                network configuration needs.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#wf9">
-                9. Are internet plans available in every location?
-              </button>
-            </h3>
-            <div id="wf9" class="accordion-collapse collapse" data-bs-parent="#wifiFAQ">
-              <div class="accordion-body">
-                No. Broadband and fiber availability depends on the
-                network infrastructure and ISP coverage in your area.
-                Availability should be confirmed before ordering.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item">
-            <h3 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#wf10">
-                10. How can I request a WiFi or networking service?
-              </button>
-            </h3>
-            <div id="wf10" class="accordion-collapse collapse" data-bs-parent="#wifiFAQ">
-              <div class="accordion-body">
-                Contact our team through WhatsApp or the enquiry
-                form on this page. Share your location and service
-                requirements so we can discuss the next steps.
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- FINAL CTA -->
-    <section class="w-cta text-center">
-      <div class="w-container">
-        <h2>Let's Get You Connected.</h2>
-
-        <p>
-          Looking for a new broadband connection, router installation
-          or office networking solution? Tell us what you need and
-          our team will help you explore the available options.
-        </p>
-
-        <a href="https://wa.me/918984240820?text=Hello%20NextGen%20Digital%20Solutions%2C%20I%20need%20WiFi%20and%20Networking%20services."
-          class="w-cta-btn" target="_blank" rel="noopener">
-          <i class="bi bi-whatsapp"></i>
-          Contact Our Team
-        </a>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- =========================================
-       NGDS FOOTER
-  ========================================== -->
-
-  <footer class="ngds-footer">
-
-    <div class="ngds-footer-main">
-      <div class="container">
-
-        <div class="ngds-footer-grid">
-
-          <!-- COMPANY -->
-
-          <div class="ngds-footer-brand">
-
-            <a href="../index.html#home" class="ngds-footer-logo">
-              <img src="../assets/images/logo/Glossy Blue Lightning App Icon-2.png" alt="NextGen Digital Solutions Logo"
-                loading="lazy">
+          <div class="wn-hero-buttons">
+            <a href="/index.html#contact" class="wn-btn wn-btn-primary">
+              Get Connected <span>↗</span>
             </a>
 
-            <h3>NextGen Digital Solutions</h3>
+            <a href="#wn-services" class="wn-btn wn-btn-outline">
+              Explore Services
+            </a>
+          </div>
 
-            <p class="ngds-footer-description">
-              Empowering businesses with innovative digital solutions.
-              We combine technology, creativity and strategy to help
-              businesses build their digital presence and grow.
-            </p>
+          <div class="wn-hero-highlights">
+            <span><b>✓</b> WiFi Plan Assistance</span>
+            <span><b>✓</b> Router Setup</span>
+            <span><b>✓</b> Network Support</span>
+          </div>
+        </div>
 
-            <div class="ngds-footer-socials">
-              <a href="https://www.instagram.com/nextgendigitalsolutions.sbp/" target="_blank" rel="noopener noreferrer"
-                aria-label="Instagram">
-                <i class="bi bi-instagram"></i>
-              </a>
+        <div class="wn-hero-visual">
 
-              <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-                <i class="bi bi-whatsapp"></i>
-              </a>
+          <div class="wn-hero-glow"></div>
 
-              <a href="mailto:infonextgendigitalsolution@gmail.com" aria-label="Email">
-                <i class="bi bi-envelope"></i>
-              </a>
+          <div class="wn-network-orbit wn-orbit-one"></div>
+          <div class="wn-network-orbit wn-orbit-two"></div>
+
+          <div class="wn-wifi-main">
+            <div class="wn-wifi-symbol">
+              <span></span>
+              <span></span>
+              <span></span>
+              <i></i>
             </div>
-
+            <strong>STAY CONNECTED</strong>
+            <small>WiFi & Network Solutions</small>
           </div>
 
-
-          <!-- QUICK LINKS -->
-
-          <div class="ngds-footer-column">
-            <h4>Quick Links</h4>
-
-            <ul>
-              <li><a href="../index.html#home">Home</a></li>
-              <li><a href="../index.html#about">About Us</a></li>
-              <li><a href="../index.html#services">Our Services</a></li>
-              <li><a href="../index.html#industries">Industries We Serve</a></li>
-              <li><a href="../index.html#why-choose-us">Why Choose Us</a></li>
-              <li><a href="../index.html#projects">Our Projects</a></li>
-              <li><a href="../index.html#process">Our Process</a></li>
-              <li><a href="../index.html#founder">Founder</a></li>
-              <li><a href="../index.html#faq">FAQs</a></li>
-              <li><a href="../index.html#contact">Contact Us</a></li>
-            </ul>
-          </div>
-
-
-          <!-- SERVICES -->
-
-          <div class="ngds-footer-column">
-            <h4>Our Services</h4>
-
-            <ul>
-              <li><a href="website-development.html">Website Development</a></li>
-              <li><a href="digital-marketing.html">Digital Marketing</a></li>
-              <li><a href="seo-services.html">SEO Services</a></li>
-              <li><a href="ecommerce-solutions.html">E-commerce Solutions</a></li>
-              <li><a href="creative-branding.html">Creative & Branding</a></li>
-              <li><a href="hosting-domain.html">Hosting & Domain</a></li>
-              <li><a href="wifi-networking.html">WiFi & Networking</a></li>
-              <li><a href="website-maintenance.html">Website Maintenance</a></li>
-            </ul>
-          </div>
-
-
-          <!-- CONTACT -->
-
-          <div class="ngds-footer-column ngds-footer-contact">
-            <h4>Get In Touch</h4>
-
-            <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer"
-              class="ngds-footer-contact-item">
-              <i class="bi bi-whatsapp"></i>
-              <span>+91 89842 40820</span>
-            </a>
-
-            <a href="mailto:infonextgendigitalsolution@gmail.com" class="ngds-footer-contact-item">
-              <i class="bi bi-envelope"></i>
-              <span>infonextgendigitalsolution@gmail.com</span>
-            </a>
-
-            <a href="tel:+918984240820" class="ngds-footer-contact-item">
-              <i class="bi bi-telephone"></i>
-              <span>+91 89842 40820</span>
-            </a>
-
-            <div class="ngds-footer-contact-item">
-              <i class="bi bi-geo-alt"></i>
-              <span>Sambalpur, Odisha, India</span>
+          <div class="wn-float-card wn-float-router">
+            <div class="wn-float-icon">⌘</div>
+            <div>
+              <strong>Router Setup</strong>
+              <small>Installation Assistance</small>
             </div>
+          </div>
 
-            <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20want%20to%20discuss%20digital%20marketing%20services."
-              target="_blank" rel="noopener noreferrer" class="ngds-footer-cta">
-              Let's Discuss Your Project
-              <i class="bi bi-arrow-up-right"></i>
-            </a>
+          <div class="wn-float-card wn-float-broadband">
+            <div class="wn-float-icon">⌁</div>
+            <div>
+              <strong>Broadband</strong>
+              <small>Connectivity Assistance</small>
+            </div>
+          </div>
 
+          <div class="wn-float-card wn-float-network">
+            <div class="wn-float-icon">⌖</div>
+            <div>
+              <strong>Networking</strong>
+              <small>Home & Business</small>
+            </div>
           </div>
 
         </div>
       </div>
     </div>
+  </section>
 
 
-    <!-- FOOTER BOTTOM -->
+  <!-- 2. OUR SERVICES -->
+  <section class="wn-services" id="wn-services">
+    <div class="wn-container">
 
-    <div class="ngds-footer-bottom">
-      <div class="container">
+      <div class="wn-section-heading">
+        <span class="wn-eyebrow">WHAT WE OFFER</span>
+        <h2>Our WiFi & <span>Networking Services</span></h2>
+        <p>
+          From choosing a suitable internet plan to setting up
+          your network, we provide assistance for your connectivity needs.
+        </p>
+      </div>
 
-        <div class="ngds-footer-bottom-inner">
+      <div class="wn-services-grid">
 
+        <article class="wn-service-card">
+          <div class="wn-service-icon">@</div>
+          <span class="wn-service-number">01</span>
+          <h3>WiFi Plan Assistance</h3>
           <p>
-            © <span id="ngdsCopyrightYear">2026</span>
-            NextGen Digital Solutions. All Rights Reserved.
+            Get assistance in exploring WiFi plans based on
+            your usage, location and budget.
           </p>
+          <a href="/index.html#contact">Know More <span>↗</span></a>
+        </article>
 
-          <div class="ngds-footer-legal">
-            <a href="../legal/privacy-policy.html">Privacy Policy</a>
-            <a href="../legal/terms-and-conditions.html">Terms & Conditions</a>
-            <a href="../legal/refund-policy.html">Refund Policy</a>
+        <article class="wn-service-card">
+          <div class="wn-service-icon">⌁</div>
+          <span class="wn-service-number">02</span>
+          <h3>Broadband Connectivity</h3>
+          <p>
+            Explore broadband connectivity options through
+            available internet service providers.
+          </p>
+          <a href="/index.html#contact">Know More <span>↗</span></a>
+        </article>
+
+        <article class="wn-service-card">
+          <div class="wn-service-icon">⌘</div>
+          <span class="wn-service-number">03</span>
+          <h3>Router Installation</h3>
+          <p>
+            Get assistance with router installation, initial
+            configuration and WiFi setup.
+          </p>
+          <a href="/index.html#contact">Know More <span>↗</span></a>
+        </article>
+
+        <article class="wn-service-card">
+          <div class="wn-service-icon">⌖</div>
+          <span class="wn-service-number">04</span>
+          <h3>Network Installation</h3>
+          <p>
+            Networking setup assistance for homes, offices
+            and other business environments.
+          </p>
+          <a href="/index.html#contact">Know More <span>↗</span></a>
+        </article>
+
+        <article class="wn-service-card">
+          <div class="wn-service-icon">▤</div>
+          <span class="wn-service-number">05</span>
+          <h3>Business Internet Solutions</h3>
+          <p>
+            Find connectivity options and networking
+            assistance for your business requirements.
+          </p>
+          <a href="/index.html#contact">Know More <span>↗</span></a>
+        </article>
+
+        <article class="wn-service-card">
+          <div class="wn-service-icon">⌕</div>
+          <span class="wn-service-number">06</span>
+          <h3>WiFi Troubleshooting</h3>
+          <p>
+            Assistance with common WiFi connection,
+            router configuration and network issues.
+          </p>
+          <a href="/index.html#contact">Know More <span>↗</span></a>
+        </article>
+
+      </div>
+
+      <div class="wn-services-note">
+        <span>i</span>
+        <p>
+          Internet plans and broadband connections are subject to
+          availability, coverage and terms of the respective service providers.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- 3. HOME WIFI SOLUTIONS -->
+  <section class="wn-home" id="wn-home">
+    <div class="wn-container">
+
+      <div class="wn-home-layout">
+
+        <div class="wn-home-visual">
+          <div class="wn-home-glow"></div>
+
+          <div class="wn-home-card">
+
+            <div class="wn-home-card-header">
+              <span>HOME CONNECTIVITY</span>
+              <span class="wn-home-status">● SETUP</span>
+            </div>
+
+            <div class="wn-home-router">
+              <div class="wn-router-light"></div>
+              <div class="wn-router-light"></div>
+              <div class="wn-router-light"></div>
+              <div class="wn-router-light"></div>
+              <div class="wn-router-signal">⌁</div>
+            </div>
+
+            <div class="wn-home-devices">
+              <div class="wn-device">
+                <span>▣</span>
+                <small>Mobile</small>
+              </div>
+              <div class="wn-device">
+                <span>▤</span>
+                <small>Laptop</small>
+              </div>
+              <div class="wn-device">
+                <span>▣</span>
+                <small>Smart TV</small>
+              </div>
+            </div>
+
+            <div class="wn-home-card-footer">
+              <span>Home WiFi Setup</span>
+              <strong>Connectivity Assistance</strong>
+            </div>
           </div>
 
-          <a href="#page-top" class="ngds-back-to-top" aria-label="Back to top">
-            <i class="bi bi-arrow-up"></i>
+          <div class="wn-home-floating">
+            <span>⌁</span>
+            <div>
+              <strong>Home WiFi</strong>
+              <small>Stay connected</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="wn-home-content">
+          <span class="wn-eyebrow">CONNECT YOUR HOME</span>
+
+          <h2>Bring Reliable <span>Connectivity</span> to Your Home</h2>
+
+          <p>
+            Whether you need internet for everyday browsing,
+            online classes, entertainment or working from home,
+            we help you explore suitable connectivity options.
+          </p>
+
+          <div class="wn-home-features">
+
+            <div class="wn-home-feature">
+              <span>01</span>
+              <div>
+                <h3>Find Suitable WiFi Plans</h3>
+                <p>Explore available plans according to your usage and budget.</p>
+              </div>
+            </div>
+
+            <div class="wn-home-feature">
+              <span>02</span>
+              <div>
+                <h3>Router Setup Assistance</h3>
+                <p>Get help with router installation and basic configuration.</p>
+              </div>
+            </div>
+
+            <div class="wn-home-feature">
+              <span>03</span>
+              <div>
+                <h3>Connectivity Support</h3>
+                <p>Get assistance with common home WiFi connectivity issues.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <a href="/index.html#contact" class="wn-text-link">
+            Discuss Your Home WiFi Needs <span>↗</span>
           </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- 4. BUSINESS & OFFICE CONNECTIVITY -->
+  <section class="wn-business" id="wn-business">
+    <div class="wn-container">
+
+      <div class="wn-section-heading">
+        <span class="wn-eyebrow">CONNECT YOUR WORKSPACE</span>
+        <h2>Business & <span>Office Connectivity</span></h2>
+        <p>
+          Connectivity and networking assistance for offices,
+          shops, startups and growing businesses.
+        </p>
+      </div>
+
+      <div class="wn-business-layout">
+
+        <div class="wn-business-main">
+          <div class="wn-business-main-top">
+            <span class="wn-business-label">BUSINESS CONNECTIVITY</span>
+            <span class="wn-business-symbol">⌘</span>
+          </div>
+
+          <h3>Build a Connected Workspace</h3>
+
+          <p>
+            Explore internet connectivity and networking
+            options that support your team's daily work,
+            communication and business operations.
+          </p>
+
+          <div class="wn-office-network">
+            <div class="wn-office-center">
+              <span>⌘</span>
+              <small>NETWORK</small>
+            </div>
+
+            <div class="wn-office-node wn-node-one">▤</div>
+            <div class="wn-office-node wn-node-two">▣</div>
+            <div class="wn-office-node wn-node-three">⌨</div>
+            <div class="wn-office-node wn-node-four">▥</div>
+
+            <div class="wn-office-line wn-line-one"></div>
+            <div class="wn-office-line wn-line-two"></div>
+            <div class="wn-office-line wn-line-three"></div>
+            <div class="wn-office-line wn-line-four"></div>
+          </div>
+
+          <a href="/index.html#contact" class="wn-business-link">
+            Discuss Business Requirements <span>↗</span>
+          </a>
+        </div>
+
+        <div class="wn-business-benefits">
+
+          <div class="wn-business-benefit">
+            <div class="wn-business-icon">⌁</div>
+            <div>
+              <h3>Business Internet Assistance</h3>
+              <p>
+                Explore available broadband options
+                suitable for your business.
+              </p>
+            </div>
+          </div>
+
+          <div class="wn-business-benefit">
+            <div class="wn-business-icon">⌖</div>
+            <div>
+              <h3>Office Network Installation</h3>
+              <p>
+                Assistance with networking setup
+                for your office environment.
+              </p>
+            </div>
+          </div>
+
+          <div class="wn-business-benefit">
+            <div class="wn-business-icon">⌘</div>
+            <div>
+              <h3>Router Configuration</h3>
+              <p>
+                Router setup and configuration
+                assistance for office connectivity.
+              </p>
+            </div>
+          </div>
+
+          <div class="wn-business-benefit">
+            <div class="wn-business-icon">⌕</div>
+            <div>
+              <h3>Network Troubleshooting</h3>
+              <p>
+                Assistance with common connectivity
+                and network configuration issues.
+              </p>
+            </div>
+          </div>
 
         </div>
       </div>
+    </div>
+  </section>
+
+
+  <!-- 5. ROUTER INSTALLATION -->
+  <section class="wn-router-section" id="wn-router">
+    <div class="wn-container">
+
+      <div class="wn-router-layout">
+
+        <div class="wn-router-content">
+          <span class="wn-eyebrow">ROUTER SETUP & CONFIGURATION</span>
+
+          <h2>Get Your Router <span>Ready to Connect</span></h2>
+
+          <p>
+            A properly configured router helps create a
+            functional WiFi network. Get assistance with
+            installation, basic configuration and connectivity setup.
+          </p>
+
+          <div class="wn-router-points">
+
+            <div class="wn-router-point">
+              <span>✓</span>
+              <div>
+                <h3>Router Installation</h3>
+                <p>Assistance with router placement and initial setup.</p>
+              </div>
+            </div>
+
+            <div class="wn-router-point">
+              <span>✓</span>
+              <div>
+                <h3>WiFi Configuration</h3>
+                <p>Help with WiFi network name and password configuration.</p>
+              </div>
+            </div>
+
+            <div class="wn-router-point">
+              <span>✓</span>
+              <div>
+                <h3>Device Connectivity</h3>
+                <p>Assistance with connecting compatible devices to WiFi.</p>
+              </div>
+            </div>
+
+            <div class="wn-router-point">
+              <span>✓</span>
+              <div>
+                <h3>Basic Network Settings</h3>
+                <p>Support with relevant router and network settings.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="wn-router-visual">
+          <div class="wn-router-visual-glow"></div>
+
+          <div class="wn-router-device">
+            <div class="wn-router-device-top">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="wn-router-device-brand">NETWORK DEVICE</div>
+            <div class="wn-router-device-wifi">⌁</div>
+            <div class="wn-router-device-bottom"></div>
+          </div>
+
+          <div class="wn-router-label wn-router-label-one">
+            <span>✓</span> WiFi Configuration
+          </div>
+
+          <div class="wn-router-label wn-router-label-two">
+            <span>✓</span> Router Setup
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- 6. NETWORKING SUPPORT -->
+  <section class="wn-support" id="wn-support">
+    <div class="wn-container">
+
+      <div class="wn-section-heading">
+        <span class="wn-eyebrow">NETWORK ASSISTANCE</span>
+        <h2>Networking <span>Support & Troubleshooting</span></h2>
+        <p>
+          Facing common connectivity issues? Get assistance
+          in identifying and resolving basic WiFi and network problems.
+        </p>
+      </div>
+
+      <div class="wn-support-grid">
+
+        <div class="wn-support-card">
+          <div class="wn-support-icon">⌁</div>
+          <h3>WiFi Connection Issues</h3>
+          <p>
+            Assistance with devices that cannot connect
+            to your available WiFi network.
+          </p>
+        </div>
+
+        <div class="wn-support-card">
+          <div class="wn-support-icon">⌕</div>
+          <h3>Router Configuration</h3>
+          <p>
+            Help with common router settings and
+            configuration-related problems.
+          </p>
+        </div>
+
+        <div class="wn-support-card">
+          <div class="wn-support-icon">⌖</div>
+          <h3>Network Setup Issues</h3>
+          <p>
+            Assistance with basic home and office
+            network setup concerns.
+          </p>
+        </div>
+
+        <div class="wn-support-card">
+          <div class="wn-support-icon">↗</div>
+          <h3>Connectivity Guidance</h3>
+          <p>
+            Guidance on common connection interruptions
+            and possible next steps.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="wn-support-note">
+        <span>!</span>
+        <p>
+          Some internet outages and provider-side problems must
+          be resolved by the respective broadband service provider.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- 7. HOW IT WORKS -->
+  <section class="wn-process" id="wn-process">
+    <div class="wn-container">
+
+      <div class="wn-section-heading">
+        <span class="wn-eyebrow">SIMPLE & STRAIGHTFORWARD</span>
+        <h2>How It <span>Works</span></h2>
+        <p>
+          Getting started with your connectivity requirements
+          is simple. Follow these steps.
+        </p>
+      </div>
+
+      <div class="wn-process-grid">
+
+        <div class="wn-process-card">
+          <div class="wn-process-number">01</div>
+          <div class="wn-process-icon">☏</div>
+          <h3>Share Your Requirement</h3>
+          <p>
+            Tell us whether you need home WiFi,
+            business internet or networking assistance.
+          </p>
+        </div>
+
+        <div class="wn-process-card">
+          <div class="wn-process-number">02</div>
+          <div class="wn-process-icon">⌕</div>
+          <h3>Explore Available Options</h3>
+          <p>
+            We help you explore suitable plans and
+            connectivity options based on availability.
+          </p>
+        </div>
+
+        <div class="wn-process-card">
+          <div class="wn-process-number">03</div>
+          <div class="wn-process-icon">⌘</div>
+          <h3>Connection & Setup</h3>
+          <p>
+            Coordinate the next steps and get assistance
+            with the required router or network setup.
+          </p>
+        </div>
+
+        <div class="wn-process-card">
+          <div class="wn-process-number">04</div>
+          <div class="wn-process-icon">✓</div>
+          <h3>Get Connected</h3>
+          <p>
+            Complete the setup process and start using
+            your available internet connection.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- 8. WHY CHOOSE NGDS -->
+  <section class="wn-why" id="wn-why">
+    <div class="wn-container">
+
+      <div class="wn-section-heading">
+        <span class="wn-eyebrow">THE NGDS ADVANTAGE</span>
+        <h2>Why Choose <span>NextGen Digital Solutions?</span></h2>
+        <p>
+          We focus on understanding your requirements and
+          helping you explore practical connectivity solutions.
+        </p>
+      </div>
+
+      <div class="wn-why-grid">
+
+        <div class="wn-why-card">
+          <div class="wn-why-icon">◎</div>
+          <h3>Requirement-Based Guidance</h3>
+          <p>
+            Explore connectivity options according to
+            your usage, location and budget.
+          </p>
+          <span>01 / GUIDANCE</span>
+        </div>
+
+        <div class="wn-why-card">
+          <div class="wn-why-icon">⌁</div>
+          <h3>Plan Assistance</h3>
+          <p>
+            Get help understanding available broadband
+            plans and provider options.
+          </p>
+          <span>02 / CONNECTIVITY</span>
+        </div>
+
+        <div class="wn-why-card">
+          <div class="wn-why-icon">⌘</div>
+          <h3>Technical Assistance</h3>
+          <p>
+            Assistance with router setup, configuration
+            and common networking concerns.
+          </p>
+          <span>03 / TECHNICAL SUPPORT</span>
+        </div>
+
+        <div class="wn-why-card">
+          <div class="wn-why-icon">◇</div>
+          <h3>Flexible Options</h3>
+          <p>
+            Explore available solutions based on your
+            requirements and budget.
+          </p>
+          <span>04 / FLEXIBILITY</span>
+        </div>
+
+        <div class="wn-why-card">
+          <div class="wn-why-icon">☏</div>
+          <h3>Direct Communication</h3>
+          <p>
+            Discuss your requirements and understand
+            the next steps with our team.
+          </p>
+          <span>05 / COMMUNICATION</span>
+        </div>
+
+        <div class="wn-why-card">
+          <div class="wn-why-icon">⌖</div>
+          <h3>Home & Business Focus</h3>
+          <p>
+            Connectivity assistance for individuals,
+            families, offices and businesses.
+          </p>
+          <span>06 / SOLUTIONS</span>
+        </div>
+
+      </div>
+
+      <div class="wn-why-footer">
+        <strong>NGDS</strong>
+        <span>Helping You Stay Connected.</span>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- 9. FAQ -->
+  <section class="wn-faq" id="wn-faq">
+    <div class="wn-container">
+
+      <div class="wn-section-heading">
+        <span class="wn-eyebrow">FREQUENTLY ASKED QUESTIONS</span>
+        <h2>Got Questions About <span>WiFi & Networking?</span></h2>
+        <p>
+          Here are answers to some common questions about
+          our connectivity and networking assistance.
+        </p>
+      </div>
+
+      <div class="wn-faq-layout">
+
+        <div class="wn-faq-intro">
+          <div class="wn-faq-question-icon">?</div>
+          <h3>Let's Clear Your Doubts.</h3>
+          <p>
+            Understand our services and how we can help
+            with your home or business connectivity requirements.
+          </p>
+          <span>WIFI & NETWORKING SUPPORT</span>
+        </div>
+
+        <div class="wn-faq-list">
+
+          <details class="wn-faq-item" open>
+            <summary>
+              <span>1. Does NGDS provide its own internet connection?</span>
+              <i></i>
+            </summary>
+            <div class="wn-faq-answer">
+              NGDS assists customers in exploring and arranging
+              broadband connectivity through available service
+              providers. Internet service is subject to the
+              respective provider's coverage and terms.
+            </div>
+          </details>
+
+          <details class="wn-faq-item">
+            <summary>
+              <span>2. Can NGDS help me choose a WiFi plan?</span>
+              <i></i>
+            </summary>
+            <div class="wn-faq-answer">
+              Yes. We can help you explore available WiFi and
+              broadband plans according to your requirements,
+              location and budget.
+            </div>
+          </details>
+
+          <details class="wn-faq-item">
+            <summary>
+              <span>3. Is broadband connectivity available in my area?</span>
+              <i></i>
+            </summary>
+            <div class="wn-faq-answer">
+              Availability depends on the coverage of the
+              respective internet service providers in your area.
+              Share your location with us so available options
+              can be explored.
+            </div>
+          </details>
+
+          <details class="wn-faq-item">
+            <summary>
+              <span>4. Does NGDS provide router installation?</span>
+              <i></i>
+            </summary>
+            <div class="wn-faq-answer">
+              Router installation and configuration assistance
+              is one of our listed services. The exact scope
+              depends on your requirements and service arrangement.
+            </div>
+          </details>
+
+          <details class="wn-faq-item">
+            <summary>
+              <span>5. Can you help set up an office network?</span>
+              <i></i>
+            </summary>
+            <div class="wn-faq-answer">
+              We provide networking installation assistance
+              and can discuss suitable setup options for your
+              office or business environment.
+            </div>
+          </details>
+
+          <details class="wn-faq-item">
+            <summary>
+              <span>6. What should I do if my WiFi is not working?</span>
+              <i></i>
+            </summary>
+            <div class="wn-faq-answer">
+              You can contact us for assistance with common
+              WiFi and router troubleshooting. Provider-side
+              outages may need to be reported to your internet
+              service provider.
+            </div>
+          </details>
+
+          <details class="wn-faq-item">
+            <summary>
+              <span>7. Can I get internet for my business?</span>
+              <i></i>
+            </summary>
+            <div class="wn-faq-answer">
+              Yes. We can help explore business internet
+              connectivity options based on your location
+              and business requirements.
+            </div>
+          </details>
+
+          <details class="wn-faq-item">
+            <summary>
+              <span>8. How can I request WiFi assistance?</span>
+              <i></i>
+            </summary>
+            <div class="wn-faq-answer">
+              Contact NextGen Digital Solutions and share
+              your location, connectivity requirements and
+              preferred setup. Our team can guide you
+              through the next steps.
+            </div>
+          </details>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ==========================================
+     WIFI & NETWORKING - FINAL CTA
+=========================================== -->
+  <section class="wn-final-cta" id="wn-final-cta">
+    <div class="wn-cta-container">
+
+      <div class="wn-cta-card">
+
+        <div class="wn-cta-glow wn-cta-glow-one"></div>
+        <div class="wn-cta-glow wn-cta-glow-two"></div>
+
+        <div class="wn-cta-circle wn-cta-circle-one"></div>
+        <div class="wn-cta-circle wn-cta-circle-two"></div>
+
+        <!-- LEFT CONTENT -->
+        <div class="wn-cta-content">
+
+          <span class="wn-cta-tag">
+            <span></span>
+            LET'S GET YOU CONNECTED
+          </span>
+
+          <h2>
+            Looking for Better
+            <span>Internet Connectivity?</span>
+          </h2>
+
+          <p>
+            Whether it's home WiFi, business broadband,
+            router installation or networking assistance,
+            NextGen Digital Solutions is here to help you
+            explore the right connectivity options.
+          </p>
+
+          <div class="wn-cta-buttons">
+
+            <a href="/index.html#contact" class="wn-cta-primary">
+              Get Connected
+              <span>↗</span>
+            </a>
+
+            <a href="/index.html#services" class="wn-cta-secondary">
+              Explore Our Services
+            </a>
+
+          </div>
+
+          <div class="wn-cta-trust">
+            <span>✓</span> WiFi Plan Assistance
+            <i></i>
+            <span>✓</span> Networking Support
+          </div>
+
+        </div>
+
+
+        <!-- RIGHT VISUAL -->
+        <div class="wn-cta-visual">
+
+          <div class="wn-cta-signal-ring wn-cta-ring-one"></div>
+          <div class="wn-cta-signal-ring wn-cta-ring-two"></div>
+          <div class="wn-cta-signal-ring wn-cta-ring-three"></div>
+
+          <div class="wn-cta-wifi-core">
+
+            <div class="wn-cta-wifi-symbol">
+              <span></span>
+              <span></span>
+              <span></span>
+              <i></i>
+            </div>
+
+            <strong>STAY CONNECTED</strong>
+            <small>WITH NGDS</small>
+
+          </div>
+
+          <div class="wn-cta-info-card wn-cta-info-one">
+            <div class="wn-cta-info-icon">⌁</div>
+            <div>
+              <strong>Broadband</strong>
+              <small>Connectivity Assistance</small>
+            </div>
+          </div>
+
+          <div class="wn-cta-info-card wn-cta-info-two">
+            <div class="wn-cta-info-icon">⌘</div>
+            <div>
+              <strong>Router Setup</strong>
+              <small>Installation Support</small>
+            </div>
+          </div>
+
+          <div class="wn-cta-info-card wn-cta-info-three">
+            <div class="wn-cta-info-icon">⌖</div>
+            <div>
+              <strong>Networking</strong>
+              <small>Home & Business</small>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="wn-cta-bottom-line"></div>
+
+      </div>
+
+      <div class="wn-cta-brand-note">
+        <strong>NGDS</strong>
+        <span>Connecting You to Better Possibilities.</span>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+  <!-- ================= NGDS FOOTER ================= -->
+
+  <footer class="ng-footer">
+
+    <!-- TOP CTA -->
+    <div class="ng-footer-cta">
+
+      <div class="ng-footer-logo">
+        <img src="/assets/images/logo/Glossy Blue Lightning App Icon-2.png" alt="NextGen Digital Solutions Logo">
+      </div>
+
+      <h2>
+        Build Your Digital Future<br>
+        <span>With NextGen.</span>
+      </h2>
+
+      <p>
+        From creative ideas to powerful digital experiences,
+        let's grow your business together.
+      </p>
+
+      <a href="/index.html#contact" class="ng-footer-main-btn">
+        Let's Get Started
+        <i class="bi bi-arrow-up-right"></i>
+      </a>
+
+    </div>
+
+
+    <!-- FOOTER LINKS -->
+    <div class="ng-footer-links">
+
+      <!-- COLUMN 1: SERVICES -->
+      <div class="ng-footer-column">
+
+        <span class="ng-footer-column-title">// SERVICES</span>
+
+        <a href="/services/website-development.html">
+          Website Development
+        </a>
+
+        <a href="/services/website-maintenance.html">
+          Website Maintenance
+        </a>
+
+        <a href="/services/digital-marketing.html">
+          Digital Marketing
+        </a>
+
+        <a href="/services/seo-services.html">
+          SEO Services
+        </a>
+
+        <a href="/services/creative-branding.html">
+          Branding & Graphics
+        </a>
+
+        <a href="/services/ecommerce-solutions.html">
+          E-Commerce Solutions
+        </a>
+
+        <a href="/services/hosting-domain.html">
+          Hosting & Domain
+        </a>
+
+        <a href="/services/wifi-networking.html">
+          WiFi Networking
+        </a>
+
+      </div>
+
+
+      <!-- COLUMN 2: EXPLORE -->
+      <div class="ng-footer-column">
+
+        <span class="ng-footer-column-title">// EXPLORE</span>
+
+        <a href="/index.html#home">Home</a>
+
+        <a href="/index.html#about">About Us</a>
+
+        <a href="/index.html#why-choose-us">Why Choose Us</a>
+
+        <a href="/index.html#founder">Our Founder</a>
+
+        <a href="/index.html#projects">Our Projects</a>
+
+        <a href="/index.html#our-process">Our Process</a>
+
+        <a href="/index.html#faq">FAQs</a>
+
+      </div>
+
+
+      <!-- COLUMN 3: CONNECT -->
+      <div class="ng-footer-column">
+
+        <span class="ng-footer-column-title">// CONNECT</span>
+
+        <a href="https://www.facebook.com/share/18sdx9C7yx/" target="_blank" rel="noopener noreferrer">
+          Facebook
+        </a>
+
+        <a href="https://www.instagram.com/nextgendigitalsolutions.sbp/" target="_blank" rel="noopener noreferrer">
+          Instagram
+        </a>
+
+        <a href="https://t.me/nextgendigitalsolutionssbp" target="_blank" rel="noopener noreferrer">
+          Telegram
+        </a>
+
+        <a href="https://g.page/r/CSrxVehpvmEiECE/review" target="_blank" rel="noopener noreferrer">
+          Google Reviews
+        </a>
+
+        <a href="mailto:infonextgendigitalsolution@gmail.com">
+          Email Us
+        </a>
+
+        <a href="tel:+918984240820">
+          Call Us
+        </a>
+
+      </div>
+
+
+      <!-- COLUMN 4: ABOUT -->
+      <div class="ng-footer-column">
+
+        <span class="ng-footer-column-title">// ABOUT NDS</span>
+
+        <a href="/index.html#about">Our Company</a>
+
+        <a href="/index.html#contact">Contact Us</a>
+
+        <a href="/index.html#our-process">How We Work</a>
+
+        <a href="/index.html#projects">Our Portfolio</a>
+
+        <a href="/index.html#faq">Help & Support</a>
+
+      </div>
+
+    </div>
+
+
+    <!-- SOCIAL / COMMUNITY AREA -->
+    <div class="ng-footer-community">
+
+      <!-- SOCIAL -->
+      <div class="ng-footer-community-text">
+
+        <h3>Stay Connected With Us</h3>
+
+        <p>
+          Follow our journey, explore our latest work
+          and stay updated with our digital services.
+        </p>
+
+        <div class="ng-footer-socials">
+
+          <a href="https://www.facebook.com/share/18sdx9C7yx/" target="_blank" rel="noopener noreferrer"
+            aria-label="Facebook">
+            <i class="bi bi-facebook"></i>
+          </a>
+
+          <a href="https://www.instagram.com/nextgendigitalsolutions.sbp/" target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram">
+            <i class="bi bi-instagram"></i>
+          </a>
+
+          <a href="https://t.me/nextgendigitalsolutionssbp" target="_blank" rel="noopener noreferrer"
+            aria-label="Telegram">
+            <i class="bi bi-telegram"></i>
+          </a>
+
+          <a href="https://g.page/r/CSrxVehpvmEiECE/review" target="_blank" rel="noopener noreferrer"
+            aria-label="Google Reviews">
+            <i class="bi bi-google"></i>
+          </a>
+
+          <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <i class="bi bi-whatsapp"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- TELEGRAM COMMUNITY -->
+      <div class="ng-footer-join">
+
+        <span class="ng-footer-join-label">
+          JOIN OUR COMMUNITY
+        </span>
+
+        <h3>Be Part of NextGen.</h3>
+
+        <p>
+          Join our Telegram community for updates,
+          announcements and digital insights.
+        </p>
+
+        <a href="https://t.me/nextgendigitalsolutionssbp" target="_blank" rel="noopener noreferrer"
+          class="ng-footer-join-btn">
+
+          <i class="bi bi-telegram"></i>
+          Join Telegram
+          <i class="bi bi-arrow-up-right"></i>
+
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <!-- BOTTOM FOOTER -->
+    <div class="ng-footer-bottom">
+
+      <p>
+        © <span id="ngFooterYear">2026</span>
+        NextGen Digital Solutions. All Rights Reserved.
+      </p>
+
+      <span class="ng-footer-credit">
+        Designed & Developed by <strong>NGDS</strong>
+      </span>
+
+      <div class="ng-footer-bottom-links">
+
+        <a href="/index.html#contact">Contact</a>
+
+        <a href="/index.html#home">Back to Top ↑</a>
+
+      </div>
+
     </div>
 
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
   <script src="../assets/js/script.js"></script>
-  <script src="../assets/js/navbar.js"></script>
-  <script src="../assets/js/animations.js"></script>
-
-  <script>
-    // WiFi service enquiry form.
-    // This sends the customer's requirements to NGDS WhatsApp.
-    // It does not check live ISP coverage or availability.
-
-    document.getElementById("wifiInquiryForm").addEventListener("submit", function (event) {
-      event.preventDefault();
-
-      const name = document.getElementById("wifiName").value.trim();
-      const location = document.getElementById("wifiLocation").value.trim();
-      const requirement = document.getElementById("wifiRequirement").value;
-
-      if (!name || !location || !requirement) {
-        return;
-      }
-
-      const message =
-        "Hello NextGen Digital Solutions," +
-        "\nI am interested in WiFi and Networking services." +
-        "\nName: " + name +
-        "\nLocation / PIN Code: " + location +
-        "\nRequirement: " + requirement +
-        "\nPlease share the available options and details.";
-
-      const url = "https://wa.me/918984240820?text=" +
-        encodeURIComponent(message);
-
-      window.open(url, "_blank", "noopener,noreferrer");
-    });
-  </script>
 
 </body>
 

@@ -1,0 +1,2480 @@
+/* ==========================================
+   NGDS - WIFI & NETWORKING
+   THEME: DARK NAVY + ELECTRIC BLUE
+=========================================== */
+
+.wn-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.wn-hero,
+.wn-services,
+.wn-home,
+.wn-business,
+.wn-router-section,
+.wn-support,
+.wn-process,
+.wn-why,
+.wn-faq {
+  position: relative;
+  overflow: hidden;
+  padding: 95px 0;
+  color: #edf3ff;
+  background: #090e1b;
+  font-family: inherit;
+}
+
+.wn-services,
+.wn-business,
+.wn-support,
+.wn-faq {
+  background: #0d1423;
+}
+
+.wn-section-heading {
+  max-width: 720px;
+  margin: 0 auto 52px;
+  text-align: center;
+}
+
+.wn-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 17px;
+  color: #79adff;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 2.2px;
+}
+
+.wn-section-heading h2,
+.wn-home-content h2,
+.wn-router-content h2 {
+  margin: 0 0 17px;
+  color: #f3f6ff;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 850;
+  line-height: 1.2;
+  letter-spacing: -1.3px;
+}
+
+.wn-section-heading h2 span,
+.wn-home-content h2 span,
+.wn-router-content h2 span {
+  color: #6da5ff;
+}
+
+.wn-section-heading p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #a4b2c9;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* ==========================================
+   1. HERO SECTION
+=========================================== */
+
+.wn-hero {
+  min-height: 640px;
+  display: flex;
+  align-items: center;
+  padding: 85px 0;
+  background:
+    radial-gradient(
+      ellipse at 80% 40%,
+      rgba(40, 105, 221, 0.13),
+      transparent 38%
+    ),
+    linear-gradient(115deg, #090e1b, #0d172b);
+}
+
+.wn-hero::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(105, 160, 255, 0.3),
+    transparent
+  );
+  content: "";
+}
+
+.wn-hero-layout {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.wn-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.wn-hero-content .wn-eyebrow {
+  padding: 10px 15px;
+  border: 1px solid rgba(102, 158, 255, 0.24);
+  border-radius: 30px;
+  background: rgba(55, 117, 231, 0.1);
+}
+
+.wn-live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #6da9ff;
+  box-shadow: 0 0 12px #5b9cff;
+}
+
+.wn-hero-content h1 {
+  max-width: 650px;
+  margin: 10px 0 22px;
+  color: #f5f7ff;
+  font-size: clamp(43px, 5vw, 62px);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -2.4px;
+}
+
+.wn-hero-content h1 span {
+  display: block;
+  color: #70aaff;
+}
+
+.wn-hero-description {
+  max-width: 550px;
+  margin: 0 0 30px;
+  color: #a7b6ce;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.wn-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+.wn-btn {
+  display: inline-flex;
+  min-height: 51px;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 0 23px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.wn-btn-primary {
+  background: linear-gradient(135deg, #559aff, #3475e8);
+  color: #fff;
+  box-shadow: 0 10px 25px rgba(50, 112, 224, 0.22);
+}
+
+.wn-btn-primary span {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.wn-btn-primary:hover {
+  transform: translateY(-4px);
+  color: #fff;
+  box-shadow: 0 14px 30px rgba(50, 112, 224, 0.35);
+}
+
+.wn-btn-primary:hover span {
+  transform: translate(3px, -3px);
+}
+
+.wn-btn-outline {
+  border-color: rgba(152, 181, 229, 0.3);
+  background: rgba(255, 255, 255, 0.025);
+  color: #e0eaff;
+}
+
+.wn-btn-outline:hover {
+  transform: translateY(-4px);
+  border-color: #6faaff;
+  background: rgba(73, 132, 239, 0.1);
+  color: #fff;
+}
+
+.wn-hero-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px 20px;
+  margin-top: 32px;
+}
+
+.wn-hero-highlights span {
+  color: #a8b7cf;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.wn-hero-highlights b {
+  margin-right: 5px;
+  color: #72adff;
+}
+
+/* HERO VISUAL */
+
+.wn-hero-visual {
+  position: relative;
+  display: grid;
+  min-height: 440px;
+  place-items: center;
+}
+
+.wn-hero-glow {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: rgba(48, 116, 255, 0.2);
+  filter: blur(80px);
+}
+
+.wn-network-orbit {
+  position: absolute;
+  border: 1px solid rgba(106, 166, 255, 0.17);
+  border-radius: 50%;
+}
+
+.wn-orbit-one {
+  width: 290px;
+  height: 290px;
+}
+
+.wn-orbit-two {
+  width: 390px;
+  height: 390px;
+  border-style: dashed;
+  opacity: 0.6;
+}
+
+.wn-wifi-main {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: 205px;
+  height: 205px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(124, 174, 255, 0.35);
+  border-radius: 50%;
+  background: radial-gradient(circle, #244c85, #122747 75%);
+  box-shadow:
+    0 0 65px rgba(46, 121, 255, 0.2),
+    inset 0 0 35px rgba(113, 169, 255, 0.1);
+}
+
+.wn-wifi-symbol {
+  position: relative;
+  width: 90px;
+  height: 78px;
+  margin-bottom: 14px;
+}
+
+.wn-wifi-symbol span {
+  position: absolute;
+  left: 50%;
+  border: 6px solid #9ac5ff;
+  border-bottom: 0;
+  border-left-color: transparent;
+  border-right-color: transparent;
+  border-radius: 100px 100px 0 0;
+  transform: translateX(-50%);
+}
+
+.wn-wifi-symbol span:nth-child(1) {
+  top: 0;
+  width: 90px;
+  height: 44px;
+}
+
+.wn-wifi-symbol span:nth-child(2) {
+  top: 17px;
+  width: 62px;
+  height: 32px;
+}
+
+.wn-wifi-symbol span:nth-child(3) {
+  top: 34px;
+  width: 34px;
+  height: 18px;
+}
+
+.wn-wifi-symbol i {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #9ac5ff;
+  transform: translateX(-50%);
+}
+
+.wn-wifi-main strong {
+  color: #eaf3ff;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.wn-wifi-main small {
+  margin-top: 6px;
+  color: #a5c5ef;
+  font-size: 9px;
+}
+
+.wn-float-card {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 190px;
+  padding: 12px 14px;
+  border: 1px solid rgba(131, 174, 243, 0.25);
+  border-radius: 12px;
+  background: linear-gradient(145deg, #213957, #15253d);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+  animation: wnFloat 4s ease-in-out infinite;
+}
+
+.wn-float-icon {
+  display: grid;
+  width: 37px;
+  height: 37px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 9px;
+  background: rgba(91, 151, 255, 0.15);
+  color: #91bcff;
+  font-size: 21px;
+}
+
+.wn-float-card strong,
+.wn-float-card small {
+  display: block;
+}
+
+.wn-float-card strong {
+  margin-bottom: 4px;
+  color: #eff5ff;
+  font-size: 11px;
+}
+
+.wn-float-card small {
+  color: #a1b5d5;
+  font-size: 9px;
+}
+
+.wn-float-router {
+  top: 35px;
+  right: -5px;
+}
+
+.wn-float-broadband {
+  bottom: 55px;
+  left: -5px;
+  animation-delay: 0.8s;
+}
+
+.wn-float-network {
+  right: 0;
+  bottom: 5px;
+  animation-delay: 1.5s;
+}
+
+/* ==========================================
+   2. OUR SERVICES
+=========================================== */
+
+.wn-services::before,
+.wn-support::before,
+.wn-faq::before {
+  position: absolute;
+  top: -170px;
+  left: -180px;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: rgba(47, 104, 220, 0.08);
+  filter: blur(85px);
+  content: "";
+  pointer-events: none;
+}
+
+.wn-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 19px;
+}
+
+.wn-service-card {
+  position: relative;
+  min-height: 245px;
+  padding: 28px;
+  overflow: hidden;
+  border: 1px solid rgba(125, 158, 216, 0.15);
+  border-radius: 16px;
+  background: linear-gradient(145deg, #19263e, #111b2e);
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.wn-service-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(91, 152, 255, 0.55);
+}
+
+.wn-service-icon {
+  display: grid;
+  width: 49px;
+  height: 49px;
+  margin-bottom: 23px;
+  place-items: center;
+  border: 1px solid rgba(102, 160, 255, 0.28);
+  border-radius: 13px;
+  background: rgba(61, 122, 239, 0.12);
+  color: #82b3ff;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.wn-service-number {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  color: rgba(112, 159, 230, 0.23);
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.wn-service-card h3 {
+  margin: 0 0 11px;
+  color: #edf3ff;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.wn-service-card p {
+  min-height: 62px;
+  margin: 0 0 18px;
+  color: #a3b1c8;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.wn-service-card a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #7eafff;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.wn-service-card a span {
+  transition: transform 0.25s ease;
+}
+
+.wn-service-card a:hover span {
+  transform: translate(3px, -3px);
+}
+
+.wn-services-note,
+.wn-support-note {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  max-width: 850px;
+  margin: 32px auto 0;
+  padding: 16px 20px;
+  border: 1px solid rgba(100, 154, 247, 0.2);
+  border-radius: 11px;
+  background: rgba(58, 114, 220, 0.07);
+}
+
+.wn-services-note > span,
+.wn-support-note > span {
+  display: grid;
+  width: 29px;
+  height: 29px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 50%;
+  background: #3478e8;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.wn-services-note p,
+.wn-support-note p {
+  margin: 0;
+  color: #a9b8ce;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   3. HOME WIFI SOLUTIONS
+=========================================== */
+
+.wn-home {
+  background: #090e1b;
+}
+
+.wn-home-layout {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: center;
+  gap: 80px;
+}
+
+.wn-home-visual {
+  position: relative;
+  display: grid;
+  min-height: 430px;
+  place-items: center;
+}
+
+.wn-home-glow {
+  position: absolute;
+  width: 310px;
+  height: 310px;
+  border-radius: 50%;
+  background: rgba(49, 115, 242, 0.18);
+  filter: blur(80px);
+}
+
+.wn-home-card {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 390px);
+  padding: 23px;
+  border: 1px solid rgba(122, 166, 237, 0.24);
+  border-radius: 20px;
+  background: linear-gradient(150deg, #1b2b45, #101a2d);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+}
+
+.wn-home-card-header {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(144, 169, 208, 0.14);
+  color: #a5b9d8;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.wn-home-status {
+  color: #78cda5;
+}
+
+.wn-home-router {
+  position: relative;
+  display: flex;
+  width: 180px;
+  height: 75px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin: 38px auto 30px;
+  border: 1px solid rgba(125, 177, 255, 0.35);
+  border-radius: 12px 12px 17px 17px;
+  background: linear-gradient(145deg, #3966a3, #1c3a69);
+  box-shadow: 0 15px 35px rgba(38, 104, 215, 0.2);
+}
+
+.wn-router-light {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #86d9ae;
+  box-shadow: 0 0 8px rgba(134, 217, 174, 0.5);
+}
+
+.wn-router-signal {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  color: #80b4ff;
+  font-size: 35px;
+  transform: translateX(-50%);
+}
+
+.wn-home-devices {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.wn-device {
+  display: grid;
+  min-height: 80px;
+  align-content: center;
+  justify-items: center;
+  gap: 8px;
+  border: 1px solid rgba(129, 165, 223, 0.13);
+  border-radius: 10px;
+  background: rgba(5, 12, 25, 0.3);
+}
+
+.wn-device span {
+  color: #85b5ff;
+  font-size: 24px;
+}
+
+.wn-device small {
+  color: #a6b7d1;
+  font-size: 9px;
+}
+
+.wn-home-card-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 19px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(144, 169, 208, 0.14);
+  font-size: 10px;
+}
+
+.wn-home-card-footer span {
+  color: #a5b7d2;
+}
+
+.wn-home-card-footer strong {
+  color: #81b2ff;
+}
+
+.wn-home-floating {
+  position: absolute;
+  right: -5px;
+  bottom: 35px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 17px;
+  border: 1px solid rgba(115, 168, 248, 0.28);
+  border-radius: 11px;
+  background: #1b2d48;
+  box-shadow: 0 13px 30px rgba(0, 0, 0, 0.25);
+}
+
+.wn-home-floating > span {
+  color: #83b4ff;
+  font-size: 25px;
+}
+
+.wn-home-floating strong,
+.wn-home-floating small {
+  display: block;
+}
+
+.wn-home-floating strong {
+  color: #edf4ff;
+  font-size: 11px;
+}
+
+.wn-home-floating small {
+  margin-top: 4px;
+  color: #9fb4d5;
+  font-size: 9px;
+}
+
+.wn-home-content > p,
+.wn-router-content > p {
+  margin: 0 0 29px;
+  color: #a6b4ca;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.wn-home-features {
+  display: grid;
+  gap: 22px;
+}
+
+.wn-home-feature {
+  display: flex;
+  gap: 16px;
+}
+
+.wn-home-feature > span {
+  display: grid;
+  width: 37px;
+  height: 37px;
+  flex-shrink: 0;
+  place-items: center;
+  border: 1px solid rgba(105, 162, 255, 0.3);
+  border-radius: 10px;
+  background: rgba(61, 122, 239, 0.12);
+  color: #80b1ff;
+  font-size: 11px;
+  font-weight: 900;
+}
+
+.wn-home-feature h3 {
+  margin: 1px 0 7px;
+  color: #e9f1ff;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.wn-home-feature p {
+  margin: 0;
+  color: #9eacc3;
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.wn-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+  color: #80b2ff;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.wn-text-link:hover {
+  color: #b3d2ff;
+}
+
+/* ==========================================
+   4. BUSINESS & OFFICE CONNECTIVITY
+=========================================== */
+
+.wn-business-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  gap: 22px;
+}
+
+.wn-business-main {
+  position: relative;
+  min-height: 460px;
+  padding: 32px;
+  overflow: hidden;
+  border: 1px solid rgba(107, 158, 239, 0.25);
+  border-radius: 19px;
+  background: linear-gradient(145deg, #1b2e4b, #101a2d);
+}
+
+.wn-business-main-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.wn-business-label {
+  color: #85b5ff;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 1.5px;
+}
+
+.wn-business-symbol {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(77, 140, 255, 0.15);
+  color: #89b9ff;
+  font-size: 25px;
+}
+
+.wn-business-main h3 {
+  margin: 24px 0 12px;
+  color: #f0f5ff;
+  font-size: 25px;
+  font-weight: 850;
+}
+
+.wn-business-main > p {
+  max-width: 440px;
+  margin: 0;
+  color: #a6b6cf;
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+.wn-office-network {
+  position: relative;
+  width: 280px;
+  height: 180px;
+  margin: 20px auto 0;
+}
+
+.wn-office-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 2;
+  display: grid;
+  width: 65px;
+  height: 65px;
+  align-content: center;
+  justify-items: center;
+  border: 1px solid rgba(119, 175, 255, 0.4);
+  border-radius: 15px;
+  background: #254d82;
+  box-shadow: 0 0 30px rgba(60, 128, 239, 0.25);
+  transform: translate(-50%, -50%);
+}
+
+.wn-office-center span {
+  color: #c4ddff;
+  font-size: 24px;
+}
+
+.wn-office-center small {
+  color: #d2e4ff;
+  font-size: 7px;
+  font-weight: 800;
+}
+
+.wn-office-node {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  width: 39px;
+  height: 39px;
+  place-items: center;
+  border: 1px solid rgba(113, 166, 245, 0.3);
+  border-radius: 11px;
+  background: #1d3555;
+  color: #9bc3ff;
+  font-size: 18px;
+}
+
+.wn-node-one {
+  top: 0;
+  left: 25px;
+}
+.wn-node-two {
+  top: 0;
+  right: 25px;
+}
+.wn-node-three {
+  bottom: 0;
+  left: 25px;
+}
+.wn-node-four {
+  right: 25px;
+  bottom: 0;
+}
+
+.wn-office-line {
+  position: absolute;
+  z-index: 1;
+  height: 1px;
+  background: rgba(105, 163, 255, 0.55);
+  transform-origin: left center;
+}
+
+.wn-line-one {
+  top: 28px;
+  left: 63px;
+  width: 81px;
+  transform: rotate(25deg);
+}
+.wn-line-two {
+  top: 28px;
+  right: 63px;
+  width: 81px;
+  transform: rotate(155deg);
+}
+.wn-line-three {
+  bottom: 28px;
+  left: 63px;
+  width: 81px;
+  transform: rotate(-25deg);
+}
+.wn-line-four {
+  right: 63px;
+  bottom: 28px;
+  width: 81px;
+  transform: rotate(-155deg);
+}
+
+.wn-business-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  color: #85b5ff;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.wn-business-benefits {
+  display: grid;
+  gap: 13px;
+}
+
+.wn-business-benefit {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 22px;
+  border: 1px solid rgba(123, 157, 216, 0.15);
+  border-radius: 13px;
+  background: #17243a;
+  transition:
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.wn-business-benefit:hover {
+  transform: translateX(5px);
+  border-color: rgba(94, 156, 255, 0.5);
+}
+
+.wn-business-icon {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(67, 130, 245, 0.14);
+  color: #83b4ff;
+  font-size: 21px;
+}
+
+.wn-business-benefit h3 {
+  margin: 2px 0 7px;
+  color: #edf3ff;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.wn-business-benefit p {
+  margin: 0;
+  color: #a3b1c8;
+  font-size: 11px;
+  line-height: 1.75;
+}
+
+/* ==========================================
+   5. ROUTER INSTALLATION
+=========================================== */
+
+.wn-router-section {
+  background: #090e1b;
+}
+
+.wn-router-layout {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.wn-router-points {
+  display: grid;
+  gap: 20px;
+}
+
+.wn-router-point {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.wn-router-point > span {
+  display: grid;
+  width: 31px;
+  height: 31px;
+  flex-shrink: 0;
+  place-items: center;
+  border: 1px solid rgba(91, 157, 255, 0.3);
+  border-radius: 9px;
+  background: rgba(64, 125, 238, 0.12);
+  color: #83b6ff;
+  font-weight: 900;
+}
+
+.wn-router-point h3 {
+  margin: 2px 0 6px;
+  color: #eaf1ff;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.wn-router-point p {
+  margin: 0;
+  color: #9fadc3;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.wn-router-visual {
+  position: relative;
+  display: grid;
+  min-height: 410px;
+  place-items: center;
+}
+
+.wn-router-visual-glow {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: rgba(48, 116, 255, 0.18);
+  filter: blur(80px);
+}
+
+.wn-router-device {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: 270px;
+  height: 150px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(129, 179, 255, 0.35);
+  border-radius: 18px 18px 26px 26px;
+  background: linear-gradient(145deg, #37639e, #18375f);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+}
+
+.wn-router-device-top {
+  position: absolute;
+  top: 17px;
+  display: flex;
+  gap: 10px;
+}
+
+.wn-router-device-top span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #92dfba;
+  box-shadow: 0 0 9px rgba(146, 223, 186, 0.6);
+}
+
+.wn-router-device-brand {
+  margin-top: 18px;
+  color: #bcd8ff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.wn-router-device-wifi {
+  color: #d2e5ff;
+  font-size: 65px;
+  line-height: 1.2;
+}
+
+.wn-router-device-bottom {
+  position: absolute;
+  right: 20px;
+  bottom: 9px;
+  left: 20px;
+  height: 3px;
+  border-radius: 10px;
+  background: rgba(7, 19, 40, 0.25);
+}
+
+.wn-router-label {
+  position: absolute;
+  z-index: 2;
+  padding: 12px 16px;
+  border: 1px solid rgba(116, 171, 255, 0.28);
+  border-radius: 10px;
+  background: #1b2d48;
+  color: #dce9ff;
+  font-size: 10px;
+  font-weight: 750;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+}
+
+.wn-router-label span {
+  margin-right: 6px;
+  color: #79d1a5;
+}
+
+.wn-router-label-one {
+  top: 60px;
+  right: 0;
+}
+
+.wn-router-label-two {
+  bottom: 65px;
+  left: 0;
+}
+
+/* ==========================================
+   6. NETWORKING SUPPORT
+=========================================== */
+
+.wn-support-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+}
+
+.wn-support-card {
+  min-height: 225px;
+  padding: 26px 22px;
+  border: 1px solid rgba(123, 157, 216, 0.15);
+  border-radius: 15px;
+  background: linear-gradient(145deg, #19263e, #111b2e);
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.wn-support-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(92, 153, 255, 0.5);
+}
+
+.wn-support-icon {
+  display: grid;
+  width: 47px;
+  height: 47px;
+  margin-bottom: 22px;
+  place-items: center;
+  border: 1px solid rgba(104, 160, 255, 0.25);
+  border-radius: 13px;
+  background: rgba(60, 121, 239, 0.12);
+  color: #85b5ff;
+  font-size: 24px;
+}
+
+.wn-support-card h3 {
+  margin: 0 0 10px;
+  color: #edf3ff;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.wn-support-card p {
+  margin: 0;
+  color: #a3b1c8;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.wn-support-note {
+  margin-top: 30px;
+}
+
+.wn-support-note > span {
+  background: rgba(214, 151, 62, 0.18);
+  color: #e9b86f;
+}
+
+/* ==========================================
+   7. HOW IT WORKS
+=========================================== */
+
+.wn-process {
+  background: #090e1b;
+}
+
+.wn-process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.wn-process-card {
+  position: relative;
+  min-height: 260px;
+  padding: 28px 23px;
+  border: 1px solid rgba(123, 157, 216, 0.15);
+  border-radius: 16px;
+  background: linear-gradient(145deg, #19263e, #111b2e);
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.wn-process-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(93, 155, 255, 0.5);
+}
+
+.wn-process-number {
+  position: absolute;
+  top: 19px;
+  right: 21px;
+  color: rgba(116, 162, 234, 0.2);
+  font-size: 35px;
+  font-weight: 900;
+}
+
+.wn-process-icon {
+  display: grid;
+  width: 51px;
+  height: 51px;
+  margin-bottom: 23px;
+  place-items: center;
+  border: 1px solid rgba(103, 160, 255, 0.27);
+  border-radius: 13px;
+  background: rgba(62, 123, 239, 0.12);
+  color: #85b6ff;
+  font-size: 24px;
+}
+
+.wn-process-card h3 {
+  margin: 0 0 11px;
+  color: #edf3ff;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.wn-process-card p {
+  margin: 0;
+  color: #a3b1c8;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   8. WHY CHOOSE NGDS
+=========================================== */
+
+.wn-why {
+  background: #0d1423;
+}
+
+.wn-why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.wn-why-card {
+  min-height: 225px;
+  padding: 27px;
+  border: 1px solid rgba(123, 157, 216, 0.15);
+  border-radius: 16px;
+  background: linear-gradient(145deg, #19263e, #111b2e);
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.wn-why-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(94, 156, 255, 0.5);
+}
+
+.wn-why-icon {
+  display: grid;
+  width: 47px;
+  height: 47px;
+  margin-bottom: 20px;
+  place-items: center;
+  border: 1px solid rgba(104, 160, 255, 0.25);
+  border-radius: 13px;
+  background: rgba(60, 121, 239, 0.12);
+  color: #85b5ff;
+  font-size: 23px;
+}
+
+.wn-why-card h3 {
+  margin: 0 0 9px;
+  color: #edf3ff;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.wn-why-card p {
+  margin: 0 0 18px;
+  color: #a3b1c8;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.wn-why-card > span {
+  color: #78a9f5;
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: 1.3px;
+}
+
+.wn-why-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  margin-top: 30px;
+  padding: 21px;
+  border: 1px solid rgba(105, 157, 243, 0.17);
+  border-radius: 12px;
+  background: rgba(55, 112, 224, 0.06);
+}
+
+.wn-why-footer strong {
+  color: #78aaff;
+  font-size: 18px;
+  letter-spacing: 1.5px;
+}
+
+.wn-why-footer span {
+  color: #b1c1da;
+  font-size: 12px;
+}
+
+/* ==========================================
+   9. FAQ
+=========================================== */
+
+.wn-faq-layout {
+  display: grid;
+  grid-template-columns: 0.7fr 1.3fr;
+  align-items: start;
+  gap: 32px;
+}
+
+.wn-faq-intro {
+  position: sticky;
+  top: 110px;
+  padding: 30px;
+  border: 1px solid rgba(112, 162, 241, 0.2);
+  border-radius: 17px;
+  background: linear-gradient(145deg, #1a2a45, #111c30);
+}
+
+.wn-faq-question-icon {
+  display: grid;
+  width: 53px;
+  height: 53px;
+  margin-bottom: 23px;
+  place-items: center;
+  border: 1px solid rgba(115, 167, 255, 0.3);
+  border-radius: 15px;
+  background: rgba(65, 126, 255, 0.13);
+  color: #82b2ff;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.wn-faq-intro h3 {
+  margin: 0 0 12px;
+  color: #edf3ff;
+  font-size: 21px;
+  font-weight: 850;
+  line-height: 1.4;
+}
+
+.wn-faq-intro p {
+  margin: 0 0 24px;
+  color: #a3b1c8;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.wn-faq-intro > span {
+  display: inline-block;
+  padding-top: 15px;
+  border-top: 1px solid rgba(137, 164, 209, 0.16);
+  color: #79aaff;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.wn-faq-list {
+  display: grid;
+  gap: 12px;
+}
+
+.wn-faq-item {
+  overflow: hidden;
+  border: 1px solid rgba(123, 157, 216, 0.15);
+  border-radius: 12px;
+  background: #151f32;
+  transition:
+    border-color 0.3s ease,
+    background 0.3s ease;
+}
+
+.wn-faq-item:hover,
+.wn-faq-item[open] {
+  border-color: rgba(91, 151, 255, 0.42);
+  background: #18253b;
+}
+
+.wn-faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 19px 21px;
+  color: #e6eeff;
+  font-size: 13px;
+  font-weight: 750;
+  line-height: 1.6;
+  cursor: pointer;
+  list-style: none;
+}
+
+.wn-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.wn-faq-item summary i {
+  position: relative;
+  display: block;
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  border: 1px solid rgba(102, 157, 255, 0.35);
+  border-radius: 8px;
+  background: rgba(61, 120, 235, 0.12);
+}
+
+.wn-faq-item summary i::before,
+.wn-faq-item summary i::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 10px;
+  height: 2px;
+  border-radius: 2px;
+  background: #83b3ff;
+  content: "";
+  transform: translate(-50%, -50%);
+}
+
+.wn-faq-item summary i::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+  transition: transform 0.25s ease;
+}
+
+.wn-faq-item[open] summary i::after {
+  transform: translate(-50%, -50%) rotate(0);
+}
+
+.wn-faq-answer {
+  padding: 0 21px 20px;
+  color: #a8b6cd;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* ==========================================
+   ANIMATIONS
+=========================================== */
+
+@keyframes wnFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+=========================================== */
+
+@media (max-width: 1050px) {
+  .wn-hero-layout {
+    gap: 25px;
+  }
+
+  .wn-hero-content h1 {
+    font-size: 48px;
+  }
+
+  .wn-float-card {
+    min-width: 170px;
+  }
+
+  .wn-services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .wn-home-layout,
+  .wn-router-layout {
+    gap: 35px;
+  }
+
+  .wn-support-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .wn-process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .wn-why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+=========================================== */
+
+@media (max-width: 700px) {
+  .wn-container {
+    width: min(100% - 32px, 540px);
+  }
+
+  .wn-hero,
+  .wn-services,
+  .wn-home,
+  .wn-business,
+  .wn-router-section,
+  .wn-support,
+  .wn-process,
+  .wn-why,
+  .wn-faq {
+    padding: 70px 0;
+  }
+
+  .wn-section-heading {
+    margin-bottom: 35px;
+  }
+
+  .wn-section-heading h2,
+  .wn-home-content h2,
+  .wn-router-content h2 {
+    font-size: 30px;
+    letter-spacing: -0.8px;
+  }
+
+  .wn-section-heading p {
+    font-size: 13px;
+  }
+
+  /* HERO */
+
+  .wn-hero {
+    min-height: auto;
+  }
+
+  .wn-hero-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .wn-hero-content {
+    text-align: center;
+  }
+
+  .wn-hero-content h1 {
+    font-size: 39px;
+    letter-spacing: -1.4px;
+  }
+
+  .wn-hero-description {
+    margin-right: auto;
+    margin-left: auto;
+    font-size: 13px;
+  }
+
+  .wn-hero-buttons {
+    justify-content: center;
+  }
+
+  .wn-hero-highlights {
+    justify-content: center;
+    gap: 10px 14px;
+  }
+
+  .wn-hero-highlights span {
+    font-size: 10px;
+  }
+
+  .wn-hero-visual {
+    min-height: 365px;
+    transform: scale(0.88);
+  }
+
+  .wn-orbit-one {
+    width: 250px;
+    height: 250px;
+  }
+
+  .wn-orbit-two {
+    width: 340px;
+    height: 340px;
+  }
+
+  .wn-wifi-main {
+    width: 175px;
+    height: 175px;
+  }
+
+  .wn-float-card {
+    min-width: 160px;
+    padding: 10px;
+  }
+
+  .wn-float-router {
+    top: 5px;
+    right: -5px;
+  }
+
+  .wn-float-broadband {
+    bottom: 35px;
+    left: -5px;
+  }
+
+  .wn-float-network {
+    right: -5px;
+    bottom: 0;
+  }
+
+  /* SERVICES */
+
+  .wn-services-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .wn-service-card {
+    min-height: auto;
+    padding: 24px;
+  }
+
+  .wn-service-card p {
+    min-height: auto;
+  }
+
+  .wn-services-note,
+  .wn-support-note {
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  /* HOME */
+
+  .wn-home-layout,
+  .wn-router-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .wn-home-visual {
+    min-height: 360px;
+    order: 2;
+  }
+
+  .wn-home-content {
+    order: 1;
+  }
+
+  .wn-home-floating {
+    right: 0;
+    bottom: 15px;
+  }
+
+  /* BUSINESS */
+
+  .wn-business-layout {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .wn-business-main {
+    min-height: 440px;
+    padding: 24px;
+  }
+
+  .wn-business-main h3 {
+    font-size: 22px;
+  }
+
+  .wn-business-benefit {
+    padding: 19px;
+  }
+
+  /* ROUTER */
+
+  .wn-router-visual {
+    min-height: 340px;
+  }
+
+  .wn-router-label-one {
+    top: 30px;
+    right: 0;
+  }
+
+  .wn-router-label-two {
+    bottom: 35px;
+    left: 0;
+  }
+
+  /* SUPPORT */
+
+  .wn-support-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .wn-support-card {
+    min-height: auto;
+  }
+
+  /* PROCESS */
+
+  .wn-process-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .wn-process-card {
+    min-height: auto;
+    padding: 24px;
+  }
+
+  /* WHY */
+
+  .wn-why-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .wn-why-card {
+    min-height: auto;
+    padding: 24px;
+  }
+
+  .wn-why-footer {
+    flex-direction: column;
+    gap: 7px;
+    text-align: center;
+  }
+
+  /* FAQ */
+
+  .wn-faq-layout {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .wn-faq-intro {
+    position: relative;
+    top: auto;
+    padding: 24px;
+  }
+
+  .wn-faq-item summary {
+    padding: 16px;
+    font-size: 12px;
+  }
+
+  .wn-faq-answer {
+    padding: 0 16px 17px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+=========================================== */
+
+@media (max-width: 390px) {
+  .wn-hero-content h1 {
+    font-size: 33px;
+  }
+
+  .wn-hero-buttons {
+    flex-direction: column;
+  }
+
+  .wn-btn {
+    width: 100%;
+  }
+
+  .wn-hero-visual {
+    margin: 0 -10px;
+    transform: scale(0.78);
+  }
+
+  .wn-home-card {
+    padding: 17px;
+  }
+
+  .wn-home-card-footer {
+    flex-direction: column;
+  }
+
+  .wn-business-main {
+    padding: 20px;
+  }
+
+  .wn-office-network {
+    transform: scale(0.88);
+  }
+
+  .wn-router-device {
+    width: 230px;
+  }
+}
+
+/* ==========================================
+   REDUCED MOTION
+=========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .wn-float-card {
+    animation: none !important;
+  }
+
+  .wn-btn,
+  .wn-btn-primary span,
+  .wn-service-card,
+  .wn-business-benefit,
+  .wn-support-card,
+  .wn-process-card,
+  .wn-why-card,
+  .wn-faq-item,
+  .wn-faq-item summary i::after {
+    transition: none !important;
+  }
+}
+
+/* ==========================================
+   WIFI & NETWORKING - FINAL CTA
+   WHITE BACKGROUND + NAVY CARD
+=========================================== */
+
+.wn-final-cta {
+  position: relative;
+  overflow: hidden;
+  padding: 90px 0 65px;
+  background: #ffffff;
+  font-family: inherit;
+}
+
+.wn-cta-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* MAIN CTA CARD */
+
+.wn-cta-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  min-height: 460px;
+  padding: 65px;
+  overflow: hidden;
+  border: 1px solid #243d61;
+  border-radius: 25px;
+  background: linear-gradient(120deg, #0e192d, #112441 65%, #15335b);
+  box-shadow: 0 25px 65px rgba(19, 45, 88, 0.15);
+}
+
+/* BACKGROUND EFFECTS */
+
+.wn-cta-glow {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(75px);
+}
+
+.wn-cta-glow-one {
+  top: -160px;
+  left: 12%;
+  width: 370px;
+  height: 370px;
+  background: rgba(47, 111, 239, 0.2);
+}
+
+.wn-cta-glow-two {
+  right: -80px;
+  bottom: -180px;
+  width: 420px;
+  height: 420px;
+  background: rgba(48, 126, 255, 0.22);
+}
+
+.wn-cta-circle {
+  position: absolute;
+  border: 1px solid rgba(139, 180, 255, 0.09);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.wn-cta-circle-one {
+  top: -250px;
+  right: 5%;
+  width: 530px;
+  height: 530px;
+}
+
+.wn-cta-circle-two {
+  right: -180px;
+  bottom: -280px;
+  width: 600px;
+  height: 600px;
+}
+
+/* LEFT CONTENT */
+
+.wn-cta-content {
+  position: relative;
+  z-index: 3;
+  max-width: 590px;
+}
+
+.wn-cta-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 23px;
+  padding: 9px 14px;
+  border: 1px solid rgba(111, 164, 255, 0.27);
+  border-radius: 30px;
+  background: rgba(67, 126, 234, 0.12);
+  color: #91baff;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 1.6px;
+}
+
+.wn-cta-tag span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #70aaff;
+  box-shadow: 0 0 12px #5798ff;
+}
+
+.wn-cta-content h2 {
+  margin: 0 0 20px;
+  color: #ffffff;
+  font-size: clamp(34px, 4vw, 48px);
+  font-weight: 900;
+  line-height: 1.17;
+  letter-spacing: -1.6px;
+}
+
+.wn-cta-content h2 span {
+  display: block;
+  color: #75aaff;
+}
+
+.wn-cta-content > p {
+  max-width: 510px;
+  margin: 0 0 29px;
+  color: #aabbd5;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* BUTTONS */
+
+.wn-cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+.wn-cta-primary,
+.wn-cta-secondary {
+  display: inline-flex;
+  min-height: 51px;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  padding: 0 22px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.wn-cta-primary {
+  border: 1px solid #5797ff;
+  background: linear-gradient(135deg, #5599ff, #3474e8);
+  color: #ffffff;
+  box-shadow: 0 9px 25px rgba(54, 119, 235, 0.25);
+}
+
+.wn-cta-primary span {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.wn-cta-primary:hover {
+  transform: translateY(-4px);
+  color: #ffffff;
+  box-shadow: 0 13px 30px rgba(54, 119, 235, 0.35);
+}
+
+.wn-cta-primary:hover span {
+  transform: translate(3px, -3px);
+}
+
+.wn-cta-secondary {
+  border: 1px solid rgba(171, 198, 239, 0.35);
+  background: rgba(255, 255, 255, 0.04);
+  color: #e3edff;
+}
+
+.wn-cta-secondary:hover {
+  transform: translateY(-4px);
+  border-color: #7eafff;
+  background: rgba(92, 151, 255, 0.12);
+  color: #ffffff;
+}
+
+/* TRUST LINE */
+
+.wn-cta-trust {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 29px;
+  color: #a8bad5;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.wn-cta-trust span {
+  color: #79cfa4;
+  font-weight: 900;
+}
+
+.wn-cta-trust i {
+  width: 4px;
+  height: 4px;
+  margin: 0 5px;
+  border-radius: 50%;
+  background: #718bab;
+}
+
+/* RIGHT VISUAL */
+
+.wn-cta-visual {
+  position: relative;
+  display: grid;
+  min-height: 350px;
+  place-items: center;
+}
+
+.wn-cta-signal-ring {
+  position: absolute;
+  border: 1px solid rgba(114, 171, 255, 0.18);
+  border-radius: 50%;
+}
+
+.wn-cta-ring-one {
+  width: 220px;
+  height: 220px;
+}
+
+.wn-cta-ring-two {
+  width: 310px;
+  height: 310px;
+  border-style: dashed;
+  opacity: 0.7;
+}
+
+.wn-cta-ring-three {
+  width: 400px;
+  height: 400px;
+  opacity: 0.45;
+}
+
+/* WIFI CORE */
+
+.wn-cta-wifi-core {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  width: 175px;
+  height: 175px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(133, 184, 255, 0.35);
+  border-radius: 50%;
+  background: radial-gradient(circle, #28558f, #142b4c 75%);
+  box-shadow:
+    0 0 60px rgba(51, 130, 255, 0.24),
+    inset 0 0 25px rgba(115, 170, 255, 0.12);
+}
+
+.wn-cta-wifi-symbol {
+  position: relative;
+  width: 75px;
+  height: 62px;
+  margin-bottom: 13px;
+}
+
+.wn-cta-wifi-symbol span {
+  position: absolute;
+  left: 50%;
+  border: 5px solid #a6ccff;
+  border-bottom: 0;
+  border-left-color: transparent;
+  border-right-color: transparent;
+  border-radius: 100px 100px 0 0;
+  transform: translateX(-50%);
+}
+
+.wn-cta-wifi-symbol span:nth-child(1) {
+  top: 0;
+  width: 75px;
+  height: 37px;
+}
+
+.wn-cta-wifi-symbol span:nth-child(2) {
+  top: 15px;
+  width: 51px;
+  height: 25px;
+}
+
+.wn-cta-wifi-symbol span:nth-child(3) {
+  top: 30px;
+  width: 27px;
+  height: 14px;
+}
+
+.wn-cta-wifi-symbol i {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #a6ccff;
+  transform: translateX(-50%);
+}
+
+.wn-cta-wifi-core strong {
+  color: #eff6ff;
+  font-size: 9px;
+  letter-spacing: 1.2px;
+}
+
+.wn-cta-wifi-core small {
+  margin-top: 5px;
+  color: #a7c8f4;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+/* FLOATING INFORMATION CARDS */
+
+.wn-cta-info-card {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 190px;
+  padding: 12px 14px;
+  border: 1px solid rgba(140, 180, 245, 0.25);
+  border-radius: 12px;
+  background: linear-gradient(145deg, #263d5e, #182b48);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+  animation: wnCtaFloat 4s ease-in-out infinite;
+}
+
+.wn-cta-info-icon {
+  display: grid;
+  width: 37px;
+  height: 37px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 9px;
+  background: rgba(86, 148, 255, 0.16);
+  color: #91bcff;
+  font-size: 21px;
+}
+
+.wn-cta-info-card strong,
+.wn-cta-info-card small {
+  display: block;
+}
+
+.wn-cta-info-card strong {
+  margin-bottom: 4px;
+  color: #f1f6ff;
+  font-size: 11px;
+}
+
+.wn-cta-info-card small {
+  color: #9eb4d5;
+  font-size: 9px;
+}
+
+.wn-cta-info-one {
+  top: 20px;
+  right: -5px;
+}
+
+.wn-cta-info-two {
+  bottom: 48px;
+  left: -10px;
+  animation-delay: 0.8s;
+}
+
+.wn-cta-info-three {
+  right: -8px;
+  bottom: 5px;
+  animation-delay: 1.5s;
+}
+
+/* BOTTOM DECORATION */
+
+.wn-cta-bottom-line {
+  position: absolute;
+  right: 8%;
+  bottom: 0;
+  left: 8%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(100, 159, 255, 0.5),
+    transparent
+  );
+}
+
+@keyframes wnCtaFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* BRAND NOTE */
+
+.wn-cta-brand-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 27px;
+}
+
+.wn-cta-brand-note strong {
+  color: #3679e5;
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+}
+
+.wn-cta-brand-note span {
+  color: #65748b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+=========================================== */
+
+@media (max-width: 1000px) {
+  .wn-cta-card {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 20px;
+    padding: 45px 35px;
+  }
+
+  .wn-cta-content h2 {
+    font-size: 37px;
+  }
+
+  .wn-cta-visual {
+    transform: scale(0.85);
+  }
+
+  .wn-cta-info-card {
+    min-width: 165px;
+    padding: 10px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+=========================================== */
+
+@media (max-width: 700px) {
+  .wn-final-cta {
+    padding: 65px 0 45px;
+  }
+
+  .wn-cta-container {
+    width: calc(100% - 30px);
+  }
+
+  .wn-cta-card {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 40px 23px 28px;
+    border-radius: 19px;
+  }
+
+  .wn-cta-content {
+    text-align: center;
+  }
+
+  .wn-cta-content h2 {
+    font-size: 33px;
+    letter-spacing: -1px;
+  }
+
+  .wn-cta-content > p {
+    margin-right: auto;
+    margin-left: auto;
+    font-size: 13px;
+  }
+
+  .wn-cta-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .wn-cta-primary,
+  .wn-cta-secondary {
+    width: 100%;
+  }
+
+  .wn-cta-trust {
+    justify-content: center;
+    gap: 7px;
+    font-size: 9px;
+  }
+
+  .wn-cta-visual {
+    min-height: 320px;
+    margin-top: 5px;
+    transform: scale(0.85);
+  }
+
+  .wn-cta-ring-one {
+    width: 190px;
+    height: 190px;
+  }
+
+  .wn-cta-ring-two {
+    width: 270px;
+    height: 270px;
+  }
+
+  .wn-cta-ring-three {
+    width: 340px;
+    height: 340px;
+  }
+
+  .wn-cta-wifi-core {
+    width: 145px;
+    height: 145px;
+  }
+
+  .wn-cta-info-card {
+    min-width: 155px;
+    padding: 9px;
+  }
+
+  .wn-cta-info-one {
+    top: 0;
+    right: -3px;
+  }
+
+  .wn-cta-info-two {
+    bottom: 30px;
+    left: -5px;
+  }
+
+  .wn-cta-info-three {
+    right: -5px;
+    bottom: 0;
+  }
+
+  .wn-cta-brand-note {
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+=========================================== */
+
+@media (max-width: 390px) {
+  .wn-cta-card {
+    padding: 35px 17px 24px;
+  }
+
+  .wn-cta-content h2 {
+    font-size: 29px;
+  }
+
+  .wn-cta-visual {
+    margin-right: -10px;
+    margin-left: -10px;
+    transform: scale(0.76);
+  }
+
+  .wn-cta-trust {
+    font-size: 8px;
+  }
+}
+
+/* ==========================================
+   REDUCED MOTION
+=========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .wn-cta-info-card {
+    animation: none !important;
+  }
+
+  .wn-cta-primary,
+  .wn-cta-secondary,
+  .wn-cta-primary span {
+    transition: none !important;
+  }
+}
