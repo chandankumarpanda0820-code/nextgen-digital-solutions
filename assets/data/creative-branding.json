@@ -1,0 +1,46 @@
+{
+  "services": [
+    {
+      "number": "01",
+      "title": "Logo Design",
+      "icon": "bi-bezier2",
+      "description": "Unique and memorable logos that represent your business identity and make your brand instantly recognizable.",
+      "details": "Logo concepts, brand marks, logo variations and visual symbols developed around your business brief."
+    },
+    {
+      "number": "02",
+      "title": "Brand Identity Design",
+      "icon": "bi-fingerprint",
+      "description": "Complete visual branding with colours, typography and design elements that give your business a consistent identity.",
+      "details": "Brand colour palettes, typography direction, logo usage and visual identity elements."
+    },
+    {
+      "number": "03",
+      "title": "Social Media Graphics",
+      "icon": "bi-share",
+      "description": "Engaging social media creatives, promotional posts and branded visuals to strengthen your online presence.",
+      "details": "Promotional posts, campaign creatives, branded social graphics and platform-specific designs."
+    },
+    {
+      "number": "04",
+      "title": "Print Design",
+      "icon": "bi-printer",
+      "description": "Professional print-ready designs for business cards, brochures, flyers and other business communication materials.",
+      "details": "Business cards, brochures, flyers and other print communication layouts."
+    },
+    {
+      "number": "05",
+      "title": "Banner & Poster Design",
+      "icon": "bi-easel",
+      "description": "Attention-grabbing banners and posters for promotions, events, advertising campaigns and business announcements.",
+      "details": "Promotional banners, event posters, campaign artwork and business announcement designs."
+    },
+    {
+      "number": "06",
+      "title": "Packaging Design",
+      "icon": "bi-box-seam",
+      "description": "Creative product packaging that enhances shelf appeal, communicates your brand and creates a memorable experience.",
+      "details": "Packaging layouts, product labels and visual packaging concepts based on product requirements."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "services": [
+    {
+      "number": "01",
+      "title": "Online Store Development",
+      "icon": "bi-shop",
+      "description": "Get a professional, responsive online store designed to showcase your products and provide a smooth shopping experience."
+    },
+    {
+      "number": "02",
+      "title": "Shopping Cart Integration",
+      "icon": "bi-cart-check",
+      "description": "Allow customers to add products, review their selections and proceed through a convenient checkout experience."
+    },
+    {
+      "number": "03",
+      "title": "Payment Gateway Integration",
+      "icon": "bi-credit-card",
+      "description": "Integrate suitable payment gateways to help customers make online payments through supported payment methods."
+    },
+    {
+      "number": "04",
+      "title": "Product Management",
+      "icon": "bi-box-seam",
+      "description": "Manage your product catalogue with organized product listings, descriptions, images, pricing and inventory details."
+    },
+    {
+      "number": "05",
+      "title": "Order Management System",
+      "icon": "bi-clipboard2-check",
+      "description": "Organize customer orders, review order details and manage order status from a centralized system."
+    },
+    {
+      "number": "06",
+      "title": "Admin Dashboard",
+      "icon": "bi-speedometer2",
+      "description": "Manage your online store through an organized dashboard with access to products, orders and store information."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+
+{
+  "projects": [
+    {
+      "id": "luxora",
+      "number": "01",
+      "name": "Luxora Estates",
+      "category": "Business",
+      "filter": "business",
+      "type": "Real Estate Website",
+      "description": "A premium real estate website concept showcasing luxury residences, curated property collections and personalised property services.",
+      "previewTitle": "Exceptional Living.",
+      "previewSubtitle": "Discover the art of luxury real estate.",
+      "previewKicker": "LUXORA ESTATES",
+      "icon": "bi-buildings",
+      "theme": "luxora",
+      "tags": ["HTML5", "CSS3", "JavaScript", "Bootstrap"],
+      "url": "https://chandankumarpanda0820-code.github.io/luxora-estates/"
+    },
+    {
+      "id": "lifedrop",
+      "number": "02",
+      "name": "LifeDrop",
+      "category": "Social Impact",
+      "filter": "social",
+      "type": "Blood Support Network",
+      "description": "A community-focused platform concept designed to connect patients and families with voluntary blood donors and authorized blood banks.",
+      "previewTitle": "Together, Save Lives.",
+      "previewSubtitle": "Every drop can make a difference.",
+      "previewKicker": "LIFEDROP NETWORK",
+      "icon": "bi-heart-pulse",
+      "theme": "lifedrop",
+      "tags": ["HTML5", "CSS3", "JavaScript", "Bootstrap"],
+      "url": "https://chandankumarpanda0820-code.github.io/LifeDrop/"
+    },
+    {
+      "id": "portfolio",
+      "number": "03",
+      "name": "Personal Portfolio",
+      "category": "Personal",
+      "filter": "personal",
+      "type": "Developer Portfolio",
+      "description": "A personal developer portfolio presenting professional interests, technical skills, education, learning journey and selected work.",
+      "previewTitle": "Building Digital Ideas.",
+      "previewSubtitle": "Creative developer portfolio.",
+      "previewKicker": "CHANDAN KUMAR PANDA",
+      "icon": "bi-code-slash",
+      "theme": "portfolio",
+      "tags": ["HTML5", "CSS3", "JavaScript", "React"],
+      "url": "https://chandankumarpanda0820-code.github.io/Portfolio-chandan/"
+    },
+    {
+      "id": "nexora",
+      "number": "04",
+      "name": "Nexora Institute",
+      "category": "Education",
+      "filter": "education",
+      "type": "Education Website",
+      "description": "An education and technology institute website concept presenting programming, professional computer courses and academic learning programs.",
+      "previewTitle": "Create Your Future.",
+      "previewSubtitle": "Learn with purpose. Grow with confidence.",
+      "previewKicker": "NEXORA INSTITUTE",
+      "icon": "bi-mortarboard",
+      "theme": "nexora",
+      "tags": ["HTML5", "CSS3", "JavaScript", "Bootstrap"],
+      "url": "https://chandankumarpanda0820-code.github.io/nexora-institute/"
+    }
+  ]
+}

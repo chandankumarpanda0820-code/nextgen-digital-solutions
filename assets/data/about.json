@@ -1,0 +1,46 @@
+
+{
+  "description": "NextGen Digital Solutions (NGDS) is a digital solutions company focused on helping businesses establish, strengthen and grow their online presence. We bring together technology, creativity and strategy to deliver practical digital solutions — from website development and branding to digital marketing, SEO and e-commerce.",
+  "approach": {
+    "title": "Our Approach",
+    "text": "We believe every business has different goals. That's why we start by understanding your requirements, identify the right digital strategy, build solutions around your objectives and focus on long-term improvement. Our approach combines thoughtful planning, creative execution and reliable technology."
+  },
+  "values": [
+    {
+      "number": "01",
+      "title": "Innovation",
+      "description": "We explore fresh ideas and modern technologies to create meaningful digital experiences.",
+      "icon": "bi-lightbulb"
+    },
+    {
+      "number": "02",
+      "title": "Integrity",
+      "description": "We believe in honest communication, transparency and building trust through our work.",
+      "icon": "bi-shield-check"
+    },
+    {
+      "number": "03",
+      "title": "Quality",
+      "description": "We focus on thoughtful execution, attention to detail and dependable digital solutions.",
+      "icon": "bi-gem"
+    },
+    {
+      "number": "04",
+      "title": "Creativity",
+      "description": "We combine design thinking and imagination to help businesses stand apart.",
+      "icon": "bi-palette"
+    },
+    {
+      "number": "05",
+      "title": "Commitment",
+      "description": "We value responsibility, consistent effort and meaningful client relationships.",
+      "icon": "bi-hand-thumbs-up"
+    },
+    {
+      "number": "06",
+      "title": "Growth",
+      "description": "We build with a long-term mindset, helping businesses move towards their digital goals.",
+      "icon": "bi-graph-up-arrow"
+    }
+  ]
+}

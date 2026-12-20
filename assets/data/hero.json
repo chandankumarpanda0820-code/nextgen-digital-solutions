@@ -1,0 +1,26 @@
+
+{
+  "description": "From powerful websites to result-driven digital strategies, we combine creativity and technology to help businesses build their presence, connect with customers and grow with confidence.",
+  "services": [
+    {
+      "title": "Website Development",
+      "description": "Modern, responsive and high-performance digital experiences.",
+      "icon": "bi-window"
+    },
+    {
+      "title": "Digital Marketing",
+      "description": "Strategic campaigns that help brands reach the right audience.",
+      "icon": "bi-megaphone"
+    },
+    {
+      "title": "SEO & Growth",
+      "description": "Build visibility, improve search presence and attract customers.",
+      "icon": "bi-graph-up-arrow"
+    },
+    {
+      "title": "Branding & Design",
+      "description": "Distinctive visual identities that make businesses memorable.",
+      "icon": "bi-palette"
+    }
+  ]
+}

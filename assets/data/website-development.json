@@ -1,0 +1,212 @@
+{
+  "services": [
+    {
+      "title": "Business Website Development",
+      "icon": "bi-building",
+      "description": "Professional websites that introduce your business, showcase your services and help customers connect with your brand."
+    },
+    {
+      "title": "E-Commerce Website Development",
+      "icon": "bi-cart3",
+      "description": "Online shopping platforms with product listings, shopping carts, secure payment integration and order management."
+    },
+    {
+      "title": "Educational Website Development",
+      "icon": "bi-mortarboard",
+      "description": "Websites for schools, colleges, coaching centres and educational institutions with useful student-focused features."
+    },
+    {
+      "title": "Portfolio Website Development",
+      "icon": "bi-person-workspace",
+      "description": "Personal and professional portfolio websites to present your skills, achievements, work and experience."
+    },
+    {
+      "title": "Blog & News Website Development",
+      "icon": "bi-newspaper",
+      "description": "Content publishing platforms for articles, news, updates and information with organized categories."
+    },
+    {
+      "title": "Custom Web Application Development",
+      "icon": "bi-window-stack",
+      "description": "Custom web-based systems, dashboards, portals and business applications designed around your workflow."
+    },
+    {
+      "title": "Landing Page Development",
+      "icon": "bi-layout-text-window",
+      "description": "Focused landing pages for campaigns, products, lead generation and marketing activities."
+    },
+    {
+      "title": "Website Redesign & Modernization",
+      "icon": "bi-palette",
+      "description": "Improve your existing website with a modern interface, responsive layouts and better user experience."
+    },
+    {
+      "title": "Website API & Integration",
+      "icon": "bi-plug",
+      "description": "Connect your website with payment gateways, external services, APIs and business tools."
+    },
+    {
+      "title": "Real Estate Website Development",
+      "icon": "bi-house-door",
+      "description": "Property listing websites with property details, search options, enquiry forms and location information."
+    },
+    {
+      "title": "Healthcare Website Development",
+      "icon": "bi-heart-pulse",
+      "description": "Websites for clinics, hospitals and healthcare professionals to present services and receive enquiries."
+    },
+    {
+      "title": "Website Maintenance & Updates",
+      "icon": "bi-gear-wide-connected",
+      "description": "Ongoing website updates, content changes, technical improvements and maintenance support."
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Online Presence",
+      "icon": "bi-globe2",
+      "description": "Help customers discover your business online."
+    },
+    {
+      "title": "Always Accessible",
+      "icon": "bi-clock",
+      "description": "Let visitors explore your business information anytime."
+    },
+    {
+      "title": "Professional Identity",
+      "icon": "bi-patch-check",
+      "description": "Build a consistent and credible digital brand presence."
+    },
+    {
+      "title": "Customer Enquiries",
+      "icon": "bi-chat-dots",
+      "description": "Make it easier for potential customers to contact you."
+    },
+    {
+      "title": "Mobile Experience",
+      "icon": "bi-phone",
+      "description": "Provide a comfortable browsing experience across devices."
+    },
+    {
+      "title": "Business Information",
+      "icon": "bi-diagram-3",
+      "description": "Present your services, products and business details clearly."
+    }
+  ],
+  "industries": [
+    {
+      "title": "Retail & Business",
+      "icon": "bi-shop"
+    },
+    {
+      "title": "Real Estate",
+      "icon": "bi-house-door"
+    },
+    {
+      "title": "Education",
+      "icon": "bi-mortarboard"
+    },
+    {
+      "title": "Healthcare",
+      "icon": "bi-heart-pulse"
+    },
+    {
+      "title": "Hospitality",
+      "icon": "bi-cup-hot"
+    },
+    {
+      "title": "Travel & Tourism",
+      "icon": "bi-airplane"
+    },
+    {
+      "title": "Professionals",
+      "icon": "bi-briefcase"
+    },
+    {
+      "title": "Events & Weddings",
+      "icon": "bi-calendar-event"
+    },
+    {
+      "title": "Restaurants & Cafes",
+      "icon": "bi-shop"
+    },
+    {
+      "title": "Manufacturing",
+      "icon": "bi-gear-wide-connected"
+    },
+    {
+      "title": "IT & Technology",
+      "icon": "bi-code-slash"
+    },
+    {
+      "title": "NGOs & Non-Profits",
+      "icon": "bi-people"
+    }
+  ],
+  "process": [
+    {
+      "title": "Discover",
+      "icon": "bi-chat-square-text",
+      "description": "We understand your business, audience, requirements and project goals."
+    },
+    {
+      "title": "Planning",
+      "icon": "bi-diagram-3",
+      "description": "We organize the website structure, features, content and development roadmap."
+    },
+    {
+      "title": "Design",
+      "icon": "bi-palette",
+      "description": "We create a modern interface focused on usability, clarity and your brand identity."
+    },
+    {
+      "title": "Development",
+      "icon": "bi-code-slash",
+      "description": "We develop the website and integrate the required functionality."
+    },
+    {
+      "title": "Testing",
+      "icon": "bi-clipboard-check",
+      "description": "We check responsiveness, navigation, forms and important website functions."
+    },
+    {
+      "title": "Launch",
+      "icon": "bi-rocket-takeoff",
+      "description": "We deploy your website and help you take your business online."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What types of websites does NGDS develop?",
+      "answer": "NGDS develops business websites, e-commerce websites, educational websites, portfolio websites, blogs, real estate websites, healthcare websites and custom web applications."
+    },
+    {
+      "question": "Will my website work on mobile phones?",
+      "answer": "Yes. We develop responsive websites designed to work across mobile phones, tablets, laptops and desktop screens."
+    },
+    {
+      "question": "Can NGDS redesign my existing website?",
+      "answer": "Yes. We can modernize your existing website with an improved layout, updated design and better user experience."
+    },
+    {
+      "question": "Can you integrate online payments?",
+      "answer": "Yes. Payment gateway integration can be included in projects that require online payments, subject to the selected provider and its approval process."
+    },
+    {
+      "question": "Can NGDS help with domain and hosting?",
+      "answer": "Yes. We can assist with domain and hosting setup based on your website requirements and hosting preferences."
+    },
+    {
+      "question": "How long does website development take?",
+      "answer": "The timeline depends on the number of pages, features, integrations and overall project requirements. We discuss the expected timeline before starting."
+    },
+    {
+      "question": "Can I request changes after the website is completed?",
+      "answer": "Yes. Changes and additional requirements can be discussed. Their scope, timeline and charges depend on the project agreement."
+    },
+    {
+      "question": "How can I start a website development project?",
+      "answer": "Contact NGDS through WhatsApp or email. Share your business details and website requirements so we can discuss the next steps."
+    }
+  ]
+}

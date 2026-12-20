@@ -1,0 +1,40 @@
+{
+  "services": [
+    {
+      "number": "01",
+      "title": "Domain Registration",
+      "icon": "bi-globe2",
+      "description": "Find and register the right domain name for your brand. Build a professional identity with a web address customers can easily remember."
+    },
+    {
+      "number": "02",
+      "title": "Web Hosting",
+      "icon": "bi-server",
+      "description": "Get your website online with suitable hosting solutions. We help you evaluate hosting environments based on your website and business needs."
+    },
+    {
+      "number": "03",
+      "title": "SSL Certificate Setup",
+      "icon": "bi-shield-check",
+      "description": "Secure your website with SSL certificate setup. Enable HTTPS encryption to help protect information exchanged between your website and visitors."
+    },
+    {
+      "number": "04",
+      "title": "Business Email Setup",
+      "icon": "bi-envelope-at",
+      "description": "Create professional email addresses using your business domain. Communicate with customers through a branded business email identity."
+    },
+    {
+      "number": "05",
+      "title": "Website Migration",
+      "icon": "bi-arrow-left-right",
+      "description": "Move your existing website from one hosting provider to another with assistance for website files, databases and relevant configurations."
+    },
+    {
+      "number": "06",
+      "title": "Hosting Management",
+      "icon": "bi-gear-wide-connected",
+      "description": "Get assistance with hosting configurations, domain settings, renewals and routine hosting administration to keep your website organised."
+    }
+  ]
+}

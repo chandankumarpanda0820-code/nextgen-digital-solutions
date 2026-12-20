@@ -1,0 +1,80 @@
+{
+  "services": [
+    {
+      "number": "01 / 06",
+      "title": "On-Page SEO",
+      "icon": "bi-window",
+      "description": "Optimize your website pages with relevant titles, meta descriptions, headings, URLs, internal links and structured content for improved search visibility.",
+      "tags": ["Meta Tags", "Headings", "Internal Links"]
+    },
+    {
+      "number": "02 / 06",
+      "title": "Off-Page SEO",
+      "icon": "bi-link-45deg",
+      "description": "Strengthen your website's authority through relevant backlinks, strategic link building, brand mentions and responsible online reputation practices.",
+      "tags": ["Backlinks", "Link Building", "Authority"]
+    },
+    {
+      "number": "03 / 06",
+      "title": "Technical SEO",
+      "icon": "bi-gear-wide-connected",
+      "description": "Improve website performance, loading speed, mobile usability, indexing, crawlability and technical search engine health.",
+      "tags": ["Website Speed", "Indexing", "Core Web Vitals"]
+    },
+    {
+      "number": "04 / 06",
+      "title": "Local SEO",
+      "icon": "bi-geo-alt",
+      "description": "Help nearby customers discover your business through local search optimization and Google Business Profile improvements.",
+      "tags": ["Google Profile", "Local Rankings", "Local Keywords"]
+    },
+    {
+      "number": "05 / 06",
+      "title": "Keyword Research",
+      "icon": "bi-search",
+      "description": "Discover relevant search terms by studying search intent, keyword competition and opportunities related to your industry.",
+      "tags": ["Search Intent", "Competitor Analysis", "Keyword Mapping"]
+    },
+    {
+      "number": "06 / 06",
+      "title": "Content Optimization",
+      "icon": "bi-file-earmark-richtext",
+      "description": "Improve website content, blogs, headings and readability to match search intent and provide useful information to your audience.",
+      "tags": ["SEO Content", "Blog Optimization", "Readability"]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is SEO and how does it help my business?",
+      "answer": "Search Engine Optimization (SEO) is the process of improving your website so search engines can understand its content and users can discover relevant pages. It can help improve organic visibility and attract relevant visitors over time."
+    },
+    {
+      "question": "How long does SEO take to show results?",
+      "answer": "SEO is a gradual process. The time required depends on your website condition, competition, industry, content quality and the work involved. Meaningful improvements can take several months, and no specific ranking or timeline can be guaranteed."
+    },
+    {
+      "question": "Do you provide local SEO services in Sambalpur?",
+      "answer": "Yes. NGDS offers local SEO support for businesses targeting Sambalpur and other service areas. This can include local keyword research, location-focused website content and Google Business Profile optimization."
+    },
+    {
+      "question": "What is the difference between On-Page SEO and Off-Page SEO?",
+      "answer": "On-Page SEO focuses on improvements within your website, such as content, titles, headings and internal links. Off-Page SEO focuses on relevant external signals, such as quality backlinks and brand mentions."
+    },
+    {
+      "question": "Can SEO improve my website traffic?",
+      "answer": "SEO can help attract more relevant organic visitors when your pages become more useful and discoverable for appropriate searches. Actual traffic depends on competition, search demand, website quality and many other factors."
+    },
+    {
+      "question": "Do I need SEO if I already run paid advertisements?",
+      "answer": "Paid advertising and SEO serve different purposes. Advertising can provide paid visibility, while SEO focuses on organic search visibility. They can complement each other as part of a broader digital marketing strategy."
+    },
+    {
+      "question": "Will NGDS guarantee first-page Google rankings?",
+      "answer": "No responsible SEO provider can guarantee a specific Google ranking. NGDS focuses on relevant optimization, website quality, technical improvements and transparent communication rather than guaranteed ranking claims."
+    },
+    {
+      "question": "Can you optimize an existing website?",
+      "answer": "Yes. We can review an existing website and identify opportunities involving page content, metadata, technical SEO, local search and overall website structure."
+    }
+  ]
+}

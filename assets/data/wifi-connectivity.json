@@ -1,0 +1,94 @@
+{
+  "services": [
+    {
+      "number": "01",
+      "title": "WiFi Plan Assistance",
+      "icon": "bi-wifi",
+      "description": "Get assistance in exploring WiFi plans based on your usage, location and budget.",
+      "link": "https://nextgendigitalsbp.services/index.html#contact"
+    },
+    {
+      "number": "02",
+      "title": "Broadband Connectivity",
+      "icon": "bi-globe2",
+      "description": "Explore broadband connectivity options through available internet service providers.",
+      "link": "https://nextgendigitalsbp.services/index.html#contact"
+    },
+    {
+      "number": "03",
+      "title": "Router Installation",
+      "icon": "bi-router",
+      "description": "Get assistance with router installation, initial configuration and WiFi setup.",
+      "link": "https://nextgendigitalsbp.services/index.html#contact"
+    },
+    {
+      "number": "04",
+      "title": "Network Installation",
+      "icon": "bi-diagram-3",
+      "description": "Networking setup assistance for homes, offices and other business environments.",
+      "link": "https://nextgendigitalsbp.services/index.html#contact"
+    },
+    {
+      "number": "05",
+      "title": "Business Internet Solutions",
+      "icon": "bi-buildings",
+      "description": "Find connectivity options and networking assistance for your business requirements.",
+      "link": "https://nextgendigitalsbp.services/index.html#contact"
+    },
+    {
+      "number": "06",
+      "title": "WiFi Troubleshooting",
+      "icon": "bi-tools",
+      "description": "Assistance with common WiFi connection, router configuration and network issues.",
+      "link": "https://nextgendigitalsbp.services/index.html#contact"
+    }
+  ],
+  "process": [
+    {
+      "number": "01",
+      "title": "Share Your Requirement",
+      "icon": "bi-chat-square-text",
+      "description": "Tell us whether you need home WiFi, business internet or networking assistance."
+    },
+    {
+      "number": "02",
+      "title": "Explore Available Options",
+      "icon": "bi-search",
+      "description": "We help you explore suitable plans and connectivity options based on availability."
+    },
+    {
+      "number": "03",
+      "title": "Connection & Setup",
+      "icon": "bi-router",
+      "description": "Coordinate the next steps and get assistance with the required router or network setup."
+    },
+    {
+      "number": "04",
+      "title": "Get Connected",
+      "icon": "bi-check-lg",
+      "description": "Complete the setup process and start using your available internet connection."
+    }
+  ],
+  "routerFeatures": [
+    {
+      "title": "Router Installation",
+      "icon": "bi-router",
+      "description": "Assistance with router placement and initial setup."
+    },
+    {
+      "title": "WiFi Configuration",
+      "icon": "bi-wifi",
+      "description": "Help with WiFi network name and password configuration."
+    },
+    {
+      "title": "Device Connectivity",
+      "icon": "bi-laptop",
+      "description": "Assistance with connecting compatible devices to WiFi."
+    },
+    {
+      "title": "Basic Network Settings",
+      "icon": "bi-gear",
+      "description": "Support with relevant router and network settings."
+    }
+  ]
+}

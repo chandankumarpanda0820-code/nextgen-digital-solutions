@@ -1,0 +1,61 @@
+
+{
+  "services": [
+    {
+      "number": "01",
+      "title": "Website Development",
+      "description": "Modern, responsive and user-focused websites designed to establish a powerful digital presence for your business.",
+      "icon": "bi-code-slash",
+      "link": "/services/website-development.html"
+    },
+    {
+      "number": "02",
+      "title": "Website Maintenance",
+      "description": "Keep your website secure, updated, optimized and running smoothly with reliable ongoing maintenance.",
+      "icon": "bi-gear-wide-connected",
+      "link": "/services/website-maintenance.html"
+    },
+    {
+      "number": "03",
+      "title": "Digital Marketing",
+      "description": "Reach the right audience, strengthen your brand presence and build meaningful customer engagement.",
+      "icon": "bi-megaphone",
+      "link": "/services/digital-marketing.html"
+    },
+    {
+      "number": "04",
+      "title": "SEO Services",
+      "description": "Improve search visibility, strengthen your website structure and attract relevant organic traffic.",
+      "icon": "bi-search",
+      "link": "/services/seo-services.html"
+    },
+    {
+      "number": "05",
+      "title": "Creative Branding",
+      "description": "Build a recognizable brand identity through thoughtful design, graphics and consistent visual communication.",
+      "icon": "bi-palette",
+      "link": "/services/creative-branding.html"
+    },
+    {
+      "number": "06",
+      "title": "E-Commerce Solutions",
+      "description": "Create online shopping experiences that help businesses showcase products and serve customers digitally.",
+      "icon": "bi-cart3",
+      "link": "/services/ecommerce-solutions.html"
+    },
+    {
+      "number": "07",
+      "title": "Hosting & Domain",
+      "description": "Get your digital presence online with domain and hosting solutions for your website requirements.",
+      "icon": "bi-globe2",
+      "link": "/services/hosting-domain.html"
+    },
+    {
+      "number": "08",
+      "title": "WiFi & Networking",
+      "description": "Explore connectivity and networking solutions designed for dependable digital access and communication.",
+      "icon": "bi-wifi",
+      "link": "/services/wifi-networking.html"
+    }
+  ]
+}

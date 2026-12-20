@@ -1,0 +1,64 @@
+{
+  "process": [
+    {
+      "number": "01",
+      "name": "Discover",
+      "phase": "PHASE 01 / UNDERSTAND",
+      "title": "First, We Understand Your Vision.",
+      "description": "We begin by understanding your business, objectives, target audience, expectations and the challenges you want to solve. This gives us a clear picture of what success should look like.",
+      "output": "Clear project understanding",
+      "icon": "bi-compass",
+      "status": "DISCOVERY ACTIVE"
+    },
+    {
+      "number": "02",
+      "name": "Define",
+      "phase": "PHASE 02 / PLAN",
+      "title": "Turn Requirements Into a Clear Strategy.",
+      "description": "We define the project scope, important features, suitable technology, priorities and execution roadmap. Every decision is aligned with your requirements.",
+      "output": "Project scope and roadmap",
+      "icon": "bi-diagram-3",
+      "status": "STRATEGY MAPPING"
+    },
+    {
+      "number": "03",
+      "name": "Design",
+      "phase": "PHASE 03 / EXPERIENCE",
+      "title": "Design Experiences That Make Sense.",
+      "description": "We shape the visual direction, page structure, user journeys and interface experience to create a consistent and intuitive digital product.",
+      "output": "Approved design direction",
+      "icon": "bi-palette",
+      "status": "DESIGN IN PROGRESS"
+    },
+    {
+      "number": "04",
+      "name": "Develop",
+      "phase": "PHASE 04 / BUILD",
+      "title": "Bring the Digital Experience to Life.",
+      "description": "We develop the agreed solution, integrate required functionality and connect the relevant systems. We focus on responsive layouts, maintainable code and practical performance.",
+      "output": "Functional digital solution",
+      "icon": "bi-code-slash",
+      "status": "BUILD IN PROGRESS"
+    },
+    {
+      "number": "05",
+      "name": "Deploy",
+      "phase": "PHASE 05 / LAUNCH",
+      "title": "Test, Prepare and Launch With Confidence.",
+      "description": "We review functionality, responsiveness and key user journeys, resolve identified issues and prepare the approved solution for deployment.",
+      "output": "Tested and deployed solution",
+      "icon": "bi-rocket-takeoff",
+      "status": "LAUNCH PREPARATION"
+    },
+    {
+      "number": "06",
+      "name": "Evolve",
+      "phase": "PHASE 06 / IMPROVE",
+      "title": "Keep Improving Beyond the Launch.",
+      "description": "After delivery, we can continue with maintenance, support, improvements and digital growth activities according to the agreed service arrangement.",
+      "output": "Ongoing improvement and support",
+      "icon": "bi-graph-up-arrow",
+      "status": "GROWTH & SUPPORT"
+    }
+  ]
+}
