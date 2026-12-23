@@ -1,0 +1,67 @@
+{
+  "page": {
+    "name": "App Development",
+    "brand": "NextGen Digital Solutions",
+    "shortName": "NGDS",
+    "url": "https://nextgendigitalsbp.services/services/app-development.html",
+    "language": "en-IN",
+    "theme": {
+      "background": "#f3f0e8",
+      "text": "#22231f",
+      "accent": "#e34d35",
+      "muted": "#77776f",
+      "dark": "#242520"
+    }
+  },
+
+  "navigation": {
+    "home": "../index.html",
+    "contact": "../contact.html"
+  },
+
+  "services": [
+    {
+      "id": "01",
+      "name": "Android Application Development",
+      "category": "App Development",
+      "platform": "Android",
+      "icon": "bi-android2",
+      "contactUrl": "../contact.html?category=App%20Development&service=Android%20Application%20Development"
+    },
+    {
+      "id": "02",
+      "name": "iOS Application Development",
+      "category": "App Development",
+      "platform": "iOS",
+      "icon": "bi-apple",
+      "contactUrl": "../contact.html?category=App%20Development&service=iOS%20Application%20Development"
+    }
+  ],
+
+  "developmentProcess": [
+    {
+      "step": "01",
+      "title": "Discovery & Planning"
+    },
+    {
+      "step": "02",
+      "title": "Interface & Experience"
+    },
+    {
+      "step": "03",
+      "title": "Development"
+    },
+    {
+      "step": "04",
+      "title": "Testing & Delivery"
+    }
+  ],
+
+  "animations": {
+    "aos": true,
+    "phoneFloat": true,
+    "mouseInteraction": true,
+    "serviceReveal": true,
+    "reducedMotionSupport": true
+  }
+}
