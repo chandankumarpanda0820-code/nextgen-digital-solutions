@@ -1,1597 +1,4157 @@
 
-/* =========================================
-   NGDS NAVIGATION SYSTEM
-========================================= */
-
 document.addEventListener("DOMContentLoaded", () => {
 
-  const header = document.getElementById("ngdsHeader");
-  const menuToggle = document.getElementById("ngdsMenuToggle");
-  const navMenu = document.getElementById("ngdsNavMenu");
-  const overlay = document.getElementById("ngdsMobileOverlay");
-  const progress = document.getElementById("ngdsScrollProgress");
+    const header = document.getElementById("ngdsHeader");
 
-  if (!header || !menuToggle || !navMenu || !overlay) return;
+    const menuToggle = document.getElementById("ngdsMenuToggle");
+    const mobileMenu = document.getElementById("ngdsMobileMenu");
 
-  const navLinks = [...document.querySelectorAll(
-    '.ngds-nav-links a[href^="#"], .ngds-nav-links .ngds-nav-link[href^="#"]'
-  )];
+    const dropdowns = document.querySelectorAll(".editorial-dropdown");
 
-  const dropdowns = document.querySelectorAll(".ngds-dropdown");
+    const mobileServices = document.querySelector(".mobile-services");
+    const mobileServicesToggle = document.getElementById("mobileServicesToggle");
 
-  /* MOBILE MENU */
+    const searchToggle = document.getElementById("ngdsSearchToggle");
+    const searchOverlay = document.getElementById("ngdsSearchOverlay");
+    const searchClose = document.getElementById("ngdsSearchClose");
+    const searchInput = document.getElementById("ngdsSearchInput");
+    const searchResults = document.getElementById("ngdsSearchResults");
+    const searchCount = document.getElementById("ngdsSearchCount");
 
-  function openMenu() {
-    navMenu.classList.add("active");
-    overlay.classList.add("active");
-    menuToggle.classList.add("active");
+    /* ===================================
+       SCROLL EFFECT
+    =================================== */
 
-    menuToggle.setAttribute("aria-expanded", "true");
-    menuToggle.setAttribute("aria-label", "Close navigation");
+    function handleScroll() {
+        header.classList.toggle("scrolled", window.scrollY > 30);
+    }
 
-    document.body.style.overflow = "hidden";
-  }
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
 
-  function closeMenu() {
-    navMenu.classList.remove("active");
-    overlay.classList.remove("active");
-    menuToggle.classList.remove("active");
 
-    menuToggle.setAttribute("aria-expanded", "false");
-    menuToggle.setAttribute("aria-label", "Open navigation");
-
-    document.body.style.overflow = "";
+    /* ===================================
+       DESKTOP DROPDOWNS
+    =================================== */
 
     dropdowns.forEach(dropdown => {
-      dropdown.classList.remove("open");
 
-      const button = dropdown.querySelector(".ngds-dropdown-toggle");
-      if (button) button.setAttribute("aria-expanded", "false");
-    });
-  }
+        const trigger = dropdown.querySelector(".editorial-dropdown-trigger");
 
-  menuToggle.addEventListener("click", () => {
-    navMenu.classList.contains("active")
-      ? closeMenu()
-      : openMenu();
-  });
+        trigger.addEventListener("click", event => {
 
-  overlay.addEventListener("click", closeMenu);
+            event.stopPropagation();
 
-  /* DROPDOWNS */
+            const wasOpen = dropdown.classList.contains("active");
 
-  dropdowns.forEach(dropdown => {
+            dropdowns.forEach(item => {
+                item.classList.remove("active");
+                item.querySelector(".editorial-dropdown-trigger")
+                    .setAttribute("aria-expanded", "false");
+            });
 
-    const button = dropdown.querySelector(".ngds-dropdown-toggle");
+            if (!wasOpen) {
+                dropdown.classList.add("active");
+                trigger.setAttribute("aria-expanded", "true");
+            }
 
-    if (!button) return;
-
-    button.addEventListener("click", () => {
-
-      const isOpen = dropdown.classList.contains("open");
-
-      dropdowns.forEach(item => {
-        item.classList.remove("open");
-
-        const itemButton = item.querySelector(".ngds-dropdown-toggle");
-        if (itemButton) itemButton.setAttribute("aria-expanded", "false");
-      });
-
-      if (!isOpen) {
-        dropdown.classList.add("open");
-        button.setAttribute("aria-expanded", "true");
-      }
+        });
 
     });
 
-  });
 
-  /* CLOSE DROPDOWN ON OUTSIDE CLICK */
+    document.addEventListener("click", event => {
 
-  document.addEventListener("click", event => {
+        if (!event.target.closest(".editorial-dropdown")) {
 
-    if (!event.target.closest(".ngds-dropdown")) {
-      dropdowns.forEach(dropdown => {
-        dropdown.classList.remove("open");
+            dropdowns.forEach(dropdown => {
+                dropdown.classList.remove("active");
+                dropdown.querySelector(".editorial-dropdown-trigger")
+                    .setAttribute("aria-expanded", "false");
+            });
 
-        const button = dropdown.querySelector(".ngds-dropdown-toggle");
-        if (button) button.setAttribute("aria-expanded", "false");
-      });
+        }
+
+    });
+
+
+    /* ===================================
+       MOBILE NAVIGATION
+    =================================== */
+
+    function closeMobileMenu() {
+
+        mobileMenu.classList.remove("active");
+        menuToggle.classList.remove("active");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open menu");
+
+        mobileServices.classList.remove("active");
+        mobileServicesToggle.setAttribute("aria-expanded", "false");
+
     }
 
-  });
 
-  /* ESCAPE KEY */
+    menuToggle.addEventListener("click", () => {
 
-  document.addEventListener("keydown", event => {
+        const isOpen = mobileMenu.classList.toggle("active");
 
-    if (event.key === "Escape") {
-      closeMenu();
-    }
-
-  });
-
-  /* SMOOTH NAVIGATION */
-
-  navLinks.forEach(link => {
-
-    link.addEventListener("click", event => {
-
-      const targetId = link.getAttribute("href");
-      const target = document.querySelector(targetId);
-
-      if (!target) return;
-
-      event.preventDefault();
-
-      closeMenu();
-
-      const headerHeight = header.offsetHeight;
-
-      const targetPosition =
-        target.getBoundingClientRect().top +
-        window.scrollY -
-        headerHeight -
-        12;
-
-      window.scrollTo({
-        top: targetPosition,
-        behavior: window.matchMedia(
-          "(prefers-reduced-motion: reduce)"
-        ).matches ? "instant" : "smooth"
-      });
-
-      history.pushState(null, "", targetId);
-
-    });
-
-  });
-
-  /* ACTIVE SECTION - SCROLL SPY */
-
-  const sections = [...document.querySelectorAll(
-    "main section[id], section[id]"
-  )];
-
-  function setActiveSection(id) {
-
-    navLinks.forEach(link => {
-
-      const isActive = link.getAttribute("href") === `#${id}`;
-
-      link.classList.toggle("active", isActive);
-
-      if (isActive) {
-        link.setAttribute("aria-current", "location");
-      } else {
-        link.removeAttribute("aria-current");
-      }
-
-    });
-
-  }
-
-  if ("IntersectionObserver" in window) {
-
-    const sectionObserver = new IntersectionObserver(entries => {
-
-      const visibleSections = entries
-        .filter(entry => entry.isIntersecting)
-        .sort((a, b) =>
-          b.intersectionRatio - a.intersectionRatio
+        menuToggle.classList.toggle("active", isOpen);
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close menu" : "Open menu"
         );
 
-      if (visibleSections.length) {
-        setActiveSection(visibleSections[0].target.id);
-      }
+        if (!isOpen) {
+            mobileServices.classList.remove("active");
+            mobileServicesToggle.setAttribute("aria-expanded", "false");
+        }
 
-    }, {
-      root: null,
-      rootMargin: "-100px 0px -55% 0px",
-      threshold: [0, 0.1, 0.25, 0.5, 0.75]
     });
 
-    sections.forEach(section => sectionObserver.observe(section));
 
-  }
+    /* MOBILE SERVICES ACCORDION */
 
-  /* HEADER SCROLL EFFECT + PROGRESS */
+    mobileServicesToggle.addEventListener("click", () => {
 
-  let ticking = false;
+        const isOpen = mobileServices.classList.toggle("active");
 
-  function updateScrollEffects() {
+        mobileServicesToggle.setAttribute("aria-expanded", String(isOpen));
 
-    const scrollTop = window.scrollY;
-    const scrollHeight =
-      document.documentElement.scrollHeight - window.innerHeight;
+    });
 
-    header.classList.toggle("scrolled", scrollTop > 30);
 
-    if (progress) {
-      const percentage = scrollHeight > 0
-        ? (scrollTop / scrollHeight) * 100
-        : 0;
+    /* CLOSE MENU ON NAVIGATION */
 
-      progress.style.width = `${Math.min(percentage, 100)}%`;
+    mobileMenu.querySelectorAll("a").forEach(link => {
+
+        link.addEventListener("click", closeMobileMenu);
+
+    });
+
+
+    /* ===================================
+       SEARCH DATABASE
+    =================================== */
+
+    const searchData = [
+
+        {
+            title: "Home",
+            description: "Explore the NGDS digital world.",
+            url: "/#home",
+            keywords: "home homepage main"
+        },
+
+        {
+            title: "About Us",
+            description: "Discover NextGen Digital Solutions.",
+            url: "/#about",
+            keywords: "about company introduction"
+        },
+
+        {
+            title: "Website Development",
+            description: "Websites, landing pages and web applications.",
+            url: "/services/website-development.html",
+            keywords: "website web development web design"
+        },
+
+        {
+            title: "Website Maintenance",
+            description: "Website updates, security and support.",
+            url: "/services/website-maintenance.html",
+            keywords: "maintenance updates security support"
+        },
+
+        {
+            title: "Digital Marketing",
+            description: "Digital campaigns and online business growth.",
+            url: "/services/digital-marketing.html",
+            keywords: "marketing social media campaigns advertising"
+        },
+
+        {
+            title: "SEO Services",
+            description: "Search visibility and website optimization.",
+            url: "/services/seo-services.html",
+            keywords: "seo google search ranking optimization"
+        },
+
+        {
+            title: "Creative & Branding",
+            description: "Logo, graphics and visual brand identity.",
+            url: "/services/creative-branding.html",
+            keywords: "creative logo branding graphics identity"
+        },
+
+        {
+            title: "E-Commerce Solutions",
+            description: "Online shopping stores and commerce systems.",
+            url: "/services/ecommerce-solutions.html",
+            keywords: "ecommerce shopping store online shop"
+        },
+
+        {
+            title: "Hosting & Domain",
+            description: "Hosting, domains and digital infrastructure.",
+            url: "/services/hosting-domain.html",
+            keywords: "hosting domain server website"
+        },
+
+        {
+            title: "WiFi & Networking",
+            description: "WiFi, internet and networking services.",
+            url: "/services/wifi-networking.html",
+            keywords: "wifi internet networking connectivity"
+        },
+
+        {
+            title: "App Development",
+            description: "Android and iOS mobile applications.",
+            url: "/services/app-development.html",
+            keywords: "app android ios mobile application"
+        },
+
+        {
+            title: "Business Management Software",
+            description: "Business systems and management solutions.",
+            url: "/services/business-management-software.html",
+            keywords: "business management crm erp software"
+        },
+
+        {
+            title: "Software Development",
+            description: "Custom software and digital platforms.",
+            url: "/services/software-development.html",
+            keywords: "custom software application development"
+        },
+
+        {
+            title: "IT Consulting & Support",
+            description: "Technical consulting and IT support.",
+            url: "/services/it-consulting-support.html",
+            keywords: "it consulting technical support"
+        },
+
+        {
+            title: "AI & Automation Solutions",
+            description: "AI-powered tools and automation systems.",
+            url: "/services/ai-automation-solutions.html",
+            keywords: "ai artificial intelligence automation chatbot"
+        },
+
+        {
+            title: "Founder",
+            description: "Meet the founder of NGDS.",
+            url: "/#founder",
+            keywords: "founder leadership"
+        },
+
+        {
+            title: "Projects",
+            description: "Explore our portfolio and completed work.",
+            url: "/#projects",
+            keywords: "projects portfolio work"
+        },
+
+        {
+            title: "Our Process",
+            description: "Discover our development workflow.",
+            url: "/#our-process",
+            keywords: "process workflow development"
+        },
+
+        {
+            title: "Why Choose Us",
+            description: "Discover what makes NGDS different.",
+            url: "/#why-choose-us",
+            keywords: "why choose us benefits"
+        },
+
+        {
+            title: "FAQ",
+            description: "Frequently asked questions.",
+            url: "/#faq",
+            keywords: "faq questions help"
+        },
+
+        {
+            title: "Contact",
+            description: "Connect with NextGen Digital Solutions.",
+            url: "/contact.html",
+            keywords: "contact enquiry email phone message"
+        },
+
+        {
+            title: "Service Catalogue",
+            description: "Explore all 13 categories and 77 offerings.",
+            url: "/assets/documents/NGDS.pdf",
+            keywords: "catalogue pdf services offerings"
+        },
+
+        {
+            title: "MSME Registration",
+            description: "View the official Udyam registration certificate.",
+            url: "/assets/documents/Udyam Registration Certificate.pdf",
+            keywords: "msme udyam certificate registration"
+        }
+
+    ];
+
+
+    /* ===================================
+       OPEN SEARCH
+    =================================== */
+
+    function openSearch() {
+
+        searchOverlay.classList.add("active");
+        searchOverlay.setAttribute("aria-hidden", "false");
+
+        document.body.style.overflow = "hidden";
+
+        closeMobileMenu();
+
+        dropdowns.forEach(dropdown => dropdown.classList.remove("active"));
+
+        setTimeout(() => {
+            searchInput.focus();
+        }, 250);
+
     }
 
-    ticking = false;
-  }
 
-  window.addEventListener("scroll", () => {
+    /* ===================================
+       CLOSE SEARCH
+    =================================== */
 
-    if (!ticking) {
-      window.requestAnimationFrame(updateScrollEffects);
-      ticking = true;
+    function closeSearch() {
+
+        searchOverlay.classList.remove("active");
+        searchOverlay.setAttribute("aria-hidden", "true");
+
+        document.body.style.overflow = "";
+
+        searchInput.value = "";
+
+        renderSearchResults("");
+
     }
 
-  }, { passive: true });
 
-  updateScrollEffects();
+    searchToggle.addEventListener("click", openSearch);
+    searchClose.addEventListener("click", closeSearch);
 
-  /* RESPONSIVE MENU RESET */
 
-  window.addEventListener("resize", () => {
+    /* CLOSE BY CLICKING OUTSIDE */
 
-    if (window.innerWidth > 1100) {
-      closeMenu();
+    searchOverlay.addEventListener("click", event => {
+
+        if (event.target === searchOverlay) {
+            closeSearch();
+        }
+
+    });
+
+
+    /* ===================================
+       LIVE SEARCH
+    =================================== */
+
+    function renderSearchResults(query) {
+
+        const value = query.trim().toLowerCase();
+
+        if (!value) {
+
+            searchCount.textContent = "0 RESULTS";
+
+            searchResults.innerHTML = `
+        <p>Explore our services, projects and digital solutions.</p>
+      `;
+
+            return;
+
+        }
+
+        const words = value.split(/\s+/);
+
+        const filtered = searchData.filter(item => {
+
+            const content = (
+                item.title + " " +
+                item.description + " " +
+                item.keywords
+            ).toLowerCase();
+
+            return words.every(word => content.includes(word));
+
+        });
+
+        searchCount.textContent = `${filtered.length} RESULTS`;
+
+        if (!filtered.length) {
+
+            searchResults.innerHTML = `
+        <div class="editorial-search-empty">
+          No matching results found. Try another keyword.
+        </div>
+      `;
+
+            return;
+
+        }
+
+        searchResults.replaceChildren();
+
+        filtered.forEach(item => {
+
+            const link = document.createElement("a");
+            link.className = "editorial-search-result";
+            link.href = item.url;
+
+            const content = document.createElement("span");
+
+            const title = document.createElement("b");
+            title.textContent = item.title;
+
+            const description = document.createElement("small");
+            description.textContent = item.description;
+
+            content.append(title, description);
+
+            const icon = document.createElement("i");
+            icon.className = "bi bi-arrow-up-right";
+
+            link.append(content, icon);
+
+            searchResults.appendChild(link);
+
+        });
+
     }
 
-  });
+
+    searchInput.addEventListener("input", () => {
+
+        renderSearchResults(searchInput.value);
+
+    });
+
+
+    /* ===================================
+       KEYBOARD SHORTCUTS
+    =================================== */
+
+    document.addEventListener("keydown", event => {
+
+        if (event.key === "Escape") {
+
+            closeSearch();
+
+            if (mobileMenu.classList.contains("active")) {
+                closeMobileMenu();
+            }
+
+            dropdowns.forEach(dropdown => {
+                dropdown.classList.remove("active");
+                dropdown.querySelector(".editorial-dropdown-trigger")
+                    .setAttribute("aria-expanded", "false");
+            });
+
+        }
+
+        if (
+            (event.ctrlKey || event.metaKey) &&
+            event.key.toLowerCase() === "k"
+        ) {
+
+            event.preventDefault();
+            openSearch();
+
+        }
+
+    });
+
+
+    /* ===================================
+       RESPONSIVE CLEANUP
+    =================================== */
+
+    window.addEventListener("resize", () => {
+
+        if (window.innerWidth > 1000) {
+            closeMobileMenu();
+        }
+
+    });
+
 
 });
 
 
 
-/* =========================================
-   NGDS HERO - JSON + AJAX + SWIPER
-========================================= */
 
-document.addEventListener("DOMContentLoaded", async () => {
-  const descriptionElement = document.getElementById("heroDescription");
-  const slidesContainer = document.getElementById("heroServiceSlides");
 
-  if (!descriptionElement || !slidesContainer) return;
+/* =====================================================
+   NEXTGEN DIGITAL SOLUTIONS (NGDS)
+   MAIN JAVASCRIPT
+   HERO JSON + AOS + SWIPER + SWEETALERT2
+===================================================== */
 
-  try {
-    // Fetch API: JSON data load
-    const response = await fetch("/assets/data/hero.json");
+"use strict";
 
-    if (!response.ok) {
-      throw new Error("Hero content could not be loaded.");
+
+/* =====================================================
+   01. DOM CONTENT LOADED
+===================================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    console.log("NGDS Website Initialized");
+
+
+    /* =================================================
+       02. AOS INITIALIZATION
+    ================================================= */
+
+    if (typeof AOS !== "undefined") {
+
+        const prefersReducedMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        ).matches;
+
+        AOS.init({
+            duration: prefersReducedMotion ? 0 : 850,
+            easing: "ease-out-cubic",
+            once: true,
+            offset: 60,
+            delay: 0,
+            disable: prefersReducedMotion
+        });
+
     }
 
-    const heroData = await response.json();
 
-    // Dynamic description
-    descriptionElement.textContent = heroData.description;
+    /* =================================================
+       03. SWEETALERT2 TOAST FUNCTION
+    ================================================= */
 
-    // Dynamic service slides
-    slidesContainer.innerHTML = heroData.services.map(service => `
-      <div class="swiper-slide">
-        <div class="hero-service-card">
-          <div class="hero-service-card-icon">
-            <i class="bi ${service.icon}"></i>
-          </div>
-          <h4>${service.title}</h4>
-          <p>${service.description}</p>
-        </div>
-      </div>
+    window.ngdsToast = function (
+        message,
+        icon = "success"
+    ) {
+
+        if (typeof Swal === "undefined") {
+            console.warn("SweetAlert2 is not loaded.");
+            return;
+        }
+
+        Swal.fire({
+            toast: true,
+            position: "bottom-end",
+            icon: icon,
+            title: message,
+            showConfirmButton: false,
+            timer: 2500,
+            timerProgressBar: true,
+            customClass: {
+                popup: "ngds-swal-toast"
+            }
+        });
+
+    };
+
+
+    /* =================================================
+       04. HERO JSON LOADER
+       FILE: /assets/data/hero.json
+    ================================================= */
+
+    async function loadHeroData() {
+
+        try {
+
+            const response = await fetch(
+                "/assets/data/hero.json",
+                {
+                    method: "GET",
+                    headers: {
+                        "Accept": "application/json"
+                    }
+                }
+            );
+
+            if (!response.ok) {
+                throw new Error(
+                    "Hero JSON loading failed: " + response.status
+                );
+            }
+
+            const data = await response.json();
+
+            if (!data || !data.hero) {
+                throw new Error("Invalid Hero JSON structure.");
+            }
+
+            console.log("NGDS Hero JSON Loaded:", data.hero);
+
+            renderHeroData(data.hero);
+
+        } catch (error) {
+
+            console.error("NGDS Hero Data Error:", error);
+
+        }
+
+    }
+
+
+    /* =================================================
+       05. HERO JSON RENDER FUNCTION
+       Updates matching HTML elements if present.
+    ================================================= */
+
+    function renderHeroData(hero) {
+
+        if (!hero) return;
+
+
+        // Hero eyebrow
+        const eyebrow = document.querySelector(
+            ".ngds-hero-kicker span:last-child"
+        );
+
+        if (eyebrow && hero.eyebrow) {
+            eyebrow.textContent = hero.eyebrow;
+        }
+
+
+        // Hero location
+        const location = document.querySelector(
+            ".ngds-hero-location"
+        );
+
+        if (location && hero.location) {
+            location.textContent = hero.location;
+        }
+
+
+        // Hero heading
+        const heading = hero.heading;
+
+        if (heading) {
+
+            const title = document.querySelector(
+                ".ngds-hero-title"
+            );
+
+            if (title) {
+
+                const line1 = document.createTextNode(
+                    heading.line1 + " "
+                );
+
+                const line2 = document.createElement("span");
+                line2.className = "ngds-title-outline";
+                line2.textContent = heading.line2;
+
+                const line3 = document.createElement("span");
+                line3.className = "ngds-title-last";
+                line3.textContent = heading.line3;
+
+                const accent = document.createElement("span");
+                accent.className = "ngds-red-dot";
+                accent.textContent = heading.accent || ".";
+
+                line3.appendChild(accent);
+
+                title.replaceChildren(
+                    line1,
+                    line2,
+                    line3
+                );
+
+            }
+
+        }
+
+
+        // Hero description
+        const description = document.querySelector(
+            ".ngds-hero-description"
+        );
+
+        if (description && hero.description) {
+
+            // Preserve SEO description as text.
+            description.textContent = hero.description;
+
+        }
+
+
+        // Hero CTA buttons
+        if (hero.buttons) {
+
+            hero.buttons.forEach(function (button) {
+
+                const selector = button.type === "primary"
+                    ? ".ngds-hero-primary"
+                    : ".ngds-hero-secondary";
+
+                const element = document.querySelector(selector);
+
+                if (!element) return;
+
+                element.href = button.url;
+                element.setAttribute("aria-label", button.text);
+
+                const textElement = element.querySelector("span");
+
+                if (textElement) {
+                    textElement.textContent = button.text;
+                } else {
+                    const icon = element.querySelector("i");
+
+                    element.textContent = button.text + " ";
+
+                    if (icon) {
+                        element.appendChild(icon);
+                    }
+                }
+
+            });
+
+        }
+
+
+        // MSME trust information
+        if (hero.trust) {
+
+            const trustTitle = document.querySelector(
+                ".ngds-trust-text strong"
+            );
+
+            const trustDescription = document.querySelector(
+                ".ngds-trust-text span"
+            );
+
+            const trustLink = document.querySelector(
+                ".ngds-hero-trust > a"
+            );
+
+            if (trustTitle) {
+                trustTitle.textContent = hero.trust.title;
+            }
+
+            if (trustDescription) {
+                trustDescription.textContent = hero.trust.description;
+            }
+
+            if (trustLink) {
+                trustLink.href = hero.trust.url;
+            }
+
+        }
+
+
+        // Visual labels
+        if (hero.visual) {
+
+            const visualLabel = document.querySelector(
+                ".ngds-visual-label span"
+            );
+
+            const visualHeading = document.querySelector(
+                ".ngds-visual-heading"
+            );
+
+            const visualFooter = document.querySelector(
+                ".ngds-visual-bottom span:first-child"
+            );
+
+            const visualBrand = document.querySelector(
+                ".ngds-visual-bottom span:last-child"
+            );
+
+            if (visualLabel) {
+                visualLabel.textContent = hero.visual.label;
+            }
+
+            if (visualHeading && Array.isArray(hero.visual.heading)) {
+
+                visualHeading.replaceChildren();
+
+                hero.visual.heading.forEach(function (item, index) {
+
+                    const span = document.createElement("span");
+
+                    if (index === 2) {
+                        span.className = "ngds-visual-red";
+                    }
+
+                    span.textContent = item;
+
+                    visualHeading.appendChild(span);
+
+                });
+
+            }
+
+            if (visualFooter) {
+                visualFooter.textContent = hero.visual.footer;
+            }
+
+            if (visualBrand) {
+                visualBrand.textContent = hero.visual.brand;
+            }
+
+        }
+
+
+        // Hero bottom text
+        if (hero.bottom) {
+
+            const bottomNumber = document.querySelector(
+                ".ngds-bottom-number"
+            );
+
+            const bottomText = document.querySelector(
+                ".ngds-bottom-left span:last-child"
+            );
+
+            const scrollLink = document.querySelector(
+                ".ngds-scroll-link"
+            );
+
+            if (bottomNumber) {
+                bottomNumber.textContent = hero.bottom.number;
+            }
+
+            if (bottomText) {
+                bottomText.textContent = hero.bottom.text;
+            }
+
+            if (scrollLink) {
+
+                scrollLink.href = hero.bottom.scrollUrl;
+
+                const icon = scrollLink.querySelector("i");
+
+                scrollLink.textContent = hero.bottom.scrollText + " ";
+
+                if (icon) {
+                    scrollLink.appendChild(icon);
+                }
+
+            }
+
+        }
+
+
+        // Rebuild service preview from JSON
+        if (Array.isArray(hero.services)) {
+
+            const wrapper = document.querySelector(
+                ".ngdsHeroSwiper .swiper-wrapper"
+            );
+
+            if (wrapper) {
+
+                wrapper.replaceChildren();
+
+                hero.services.forEach(function (service) {
+
+                    const slide = document.createElement("div");
+                    slide.className = "swiper-slide";
+
+                    const card = document.createElement("div");
+                    card.className = "ngds-service-slide";
+
+                    const number = document.createElement("span");
+                    number.textContent = service.number;
+
+                    const content = document.createElement("div");
+
+                    const title = document.createElement("h3");
+                    title.textContent = service.title;
+
+                    const description = document.createElement("p");
+                    description.textContent = service.description;
+
+                    const icon = document.createElement("i");
+                    icon.className = "bi " + service.icon;
+                    icon.setAttribute("aria-hidden", "true");
+
+                    content.append(title, description);
+                    card.append(number, content, icon);
+                    slide.appendChild(card);
+
+                    wrapper.appendChild(slide);
+
+                });
+
+            }
+
+        }
+
+
+        // Refresh AOS after content updates
+        if (typeof AOS !== "undefined") {
+            AOS.refreshHard();
+        }
+
+
+        // Initialize Swiper after JSON rendering
+        initializeHeroSwiper();
+
+    }
+
+
+    /* =================================================
+       06. HERO SWIPER INITIALIZATION
+    ================================================= */
+
+    let heroSwiper = null;
+
+    function initializeHeroSwiper() {
+
+        const swiperElement = document.querySelector(
+            ".ngdsHeroSwiper"
+        );
+
+        if (!swiperElement || typeof Swiper === "undefined") {
+            return;
+        }
+
+        // Destroy previous instance if present
+        if (heroSwiper) {
+            heroSwiper.destroy(true, true);
+            heroSwiper = null;
+        }
+
+        const slideCount = swiperElement.querySelectorAll(
+            ".swiper-slide"
+        ).length;
+
+        if (slideCount === 0) return;
+
+        heroSwiper = new Swiper(swiperElement, {
+
+            slidesPerView: 1,
+            spaceBetween: 15,
+            loop: slideCount > 1,
+            speed: 650,
+
+            autoplay: slideCount > 1 ? {
+                delay: 3500,
+                disableOnInteraction: false,
+                pauseOnMouseEnter: true
+            } : false,
+
+            navigation: {
+                nextEl: ".ngds-swiper-next",
+                prevEl: ".ngds-swiper-prev"
+            },
+
+            keyboard: {
+                enabled: true
+            },
+
+            a11y: {
+                enabled: true
+            }
+
+        });
+
+    }
+
+
+    /* =================================================
+       07. HERO CONTACT BUTTON
+    ================================================= */
+
+    const projectButton = document.querySelector(
+        ".ngds-hero-primary"
+    );
+
+    if (projectButton) {
+
+        projectButton.addEventListener("click", function () {
+
+            console.log("NGDS Project Enquiry Clicked");
+
+        });
+
+    }
+
+
+    /* =================================================
+       08. HERO SCROLL LINK
+    ================================================= */
+
+    const scrollLink = document.querySelector(
+        ".ngds-scroll-link"
+    );
+
+    if (scrollLink) {
+
+        scrollLink.addEventListener("click", function (event) {
+
+            const target = document.querySelector("#services");
+
+            if (target) {
+
+                event.preventDefault();
+
+                target.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+
+            }
+
+        });
+
+    }
+
+
+    /* =================================================
+       09. START HERO JSON LOADING
+    ================================================= */
+
+    loadHeroData();
+
+
+});
+
+
+
+
+
+/* =====================================================
+   NGDS ABOUT SECTION
+   JSON DATA LOADER + CONTENT RENDERER
+   FILE: /assets/data/about.json
+===================================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    async function loadAboutData() {
+
+        try {
+
+            const response = await fetch("/assets/data/about.json");
+
+            if (!response.ok) {
+                throw new Error("About JSON loading failed: " + response.status);
+            }
+
+            const data = await response.json();
+
+            if (!data || !data.about) {
+                throw new Error("Invalid About JSON structure.");
+            }
+
+            renderAboutSection(data.about);
+
+            console.log("NGDS About Section Loaded Successfully.");
+
+        } catch (error) {
+
+            console.error("NGDS About Section Error:", error);
+
+        }
+
+    }
+
+
+    /* =============================================
+       RENDER ABOUT CONTENT
+    ============================================= */
+
+    function renderAboutSection(about) {
+
+        // Eyebrow
+        const eyebrow = document.querySelector(
+            ".ngds-about-eyebrow"
+        );
+
+        if (eyebrow && about.eyebrow) {
+
+            const line = eyebrow.querySelector("span");
+
+            eyebrow.textContent = about.eyebrow;
+
+            if (line) {
+                eyebrow.prepend(line);
+            }
+
+        }
+
+
+        // Main heading
+        const heading = document.querySelector(
+            ".ngds-about-title"
+        );
+
+        if (heading && about.heading) {
+
+            heading.replaceChildren();
+
+            const line1 = document.createTextNode(
+                about.heading.line1 + " "
+            );
+
+            const line2 = document.createElement("span");
+            line2.className = "ngds-about-outline";
+            line2.textContent = about.heading.line2;
+
+            const line3 = document.createElement("span");
+            line3.textContent = about.heading.line3;
+
+            const line4 = document.createElement("span");
+            line4.className = "ngds-about-red";
+            line4.textContent = about.heading.line4;
+
+            heading.append(
+                line1,
+                line2,
+                line3,
+                line4
+            );
+
+        }
+
+
+        // Intro
+        const intro = document.querySelector(
+            "#ngdsAboutIntro"
+        );
+
+        if (intro && about.intro) {
+            intro.textContent = about.intro;
+        }
+
+
+        // Description
+        const description = document.querySelector(
+            "#ngdsAboutDescription"
+        );
+
+        if (description && about.description) {
+            description.textContent = about.description;
+        }
+
+
+        // CTA
+        const cta = document.querySelector(
+            ".ngds-about-link"
+        );
+
+        if (cta && about.cta) {
+
+            cta.href = about.cta.url;
+
+            const text = cta.querySelector("span");
+
+            if (text) {
+                text.textContent = about.cta.text;
+            }
+
+        }
+
+
+        // Visual card
+        if (about.visual) {
+
+            const visual = about.visual;
+
+            const label = document.querySelector(
+                ".ngds-about-card-top span:first-child"
+            );
+
+            const reference = document.querySelector(
+                ".ngds-about-card-top span:last-child"
+            );
+
+            const monogram = document.querySelector(
+                ".ngds-about-monogram"
+            );
+
+            const purposeLabel = document.querySelector(
+                ".ngds-about-card-message > span"
+            );
+
+            const purpose = document.querySelector(
+                "#ngdsAboutPurpose"
+            );
+
+            const footer = document.querySelector(
+                ".ngds-about-card-footer span:first-child"
+            );
+
+            const brand = document.querySelector(
+                ".ngds-about-card-footer span:last-child"
+            );
+
+            if (label) label.textContent = visual.label;
+
+            if (reference) reference.textContent = visual.reference;
+
+            if (monogram) {
+
+                monogram.textContent = visual.monogram;
+
+                const registered = document.createElement("span");
+                registered.textContent = "®";
+
+                monogram.appendChild(registered);
+
+            }
+
+            if (purposeLabel) {
+                purposeLabel.textContent = visual.purposeLabel;
+            }
+
+            if (purpose) {
+                purpose.textContent = visual.purpose;
+            }
+
+            if (footer) {
+                footer.textContent = visual.footer;
+            }
+
+            if (brand) {
+                brand.textContent = visual.brand;
+            }
+
+        }
+
+
+        // Floating note
+        if (about.note) {
+
+            const noteTitle = document.querySelector(
+                ".ngds-about-note strong"
+            );
+
+            const noteDescription = document.querySelector(
+                ".ngds-about-note > div span"
+            );
+
+            if (noteTitle) {
+                noteTitle.textContent = about.note.title;
+            }
+
+            if (noteDescription) {
+                noteDescription.textContent = about.note.description;
+            }
+
+        }
+
+
+        // Highlights heading
+        if (about.highlightsHeading) {
+
+            const highlightEyebrow = document.querySelector(
+                ".ngds-about-highlight-heading > span"
+            );
+
+            const highlightDescription = document.querySelector(
+                ".ngds-about-highlight-heading p"
+            );
+
+            if (highlightEyebrow) {
+                highlightEyebrow.textContent =
+                    about.highlightsHeading.eyebrow;
+            }
+
+            if (highlightDescription) {
+                highlightDescription.textContent =
+                    about.highlightsHeading.description;
+            }
+
+        }
+
+
+        // Highlights cards
+        const highlightGrid = document.querySelector(
+            ".ngds-about-highlight-grid"
+        );
+
+        if (highlightGrid && Array.isArray(about.highlights)) {
+
+            highlightGrid.replaceChildren();
+
+            about.highlights.forEach(function (item) {
+
+                const card = document.createElement("div");
+                card.className = "ngds-about-highlight";
+
+                const number = document.createElement("span");
+                number.className = "ngds-about-highlight-number";
+                number.textContent = item.number;
+
+                const icon = document.createElement("i");
+                icon.className = "bi " + item.icon;
+                icon.setAttribute("aria-hidden", "true");
+
+                const title = document.createElement("h3");
+                title.textContent = item.title;
+
+                const text = document.createElement("p");
+                text.textContent = item.description;
+
+                card.append(
+                    number,
+                    icon,
+                    title,
+                    text
+                );
+
+                highlightGrid.appendChild(card);
+
+            });
+
+        }
+
+
+        // Bottom ecosystem information
+        if (about.bottom) {
+
+            const bottomLabel = document.querySelector(
+                ".ngds-about-bottom-label span"
+            );
+
+            const bottomCount = document.querySelector(
+                ".ngds-about-bottom-label strong"
+            );
+
+            const bottomLink = document.querySelector(
+                ".ngds-about-bottom > a"
+            );
+
+            if (bottomLabel) {
+                bottomLabel.textContent = about.bottom.label;
+            }
+
+            if (bottomCount) {
+                bottomCount.textContent = about.bottom.count;
+            }
+
+            if (bottomLink) {
+
+                bottomLink.href = about.bottom.linkUrl;
+
+                const icon = bottomLink.querySelector("i");
+
+                bottomLink.textContent = about.bottom.linkText + " ";
+
+                if (icon) {
+                    bottomLink.appendChild(icon);
+                }
+
+            }
+
+        }
+
+
+        // Refresh AOS after dynamic content rendering
+        if (typeof AOS !== "undefined") {
+            AOS.refreshHard();
+        }
+
+    }
+
+
+    /* =============================================
+       INITIALIZE ABOUT SECTION
+    ============================================= */
+
+    loadAboutData();
+
+});
+
+
+
+
+
+/* =========================================================
+   NEXTGEN DIGITAL SOLUTIONS (NGDS)
+   MAIN WEBSITE JAVASCRIPT
+   HERO + ABOUT + SERVICES
+   JSON DATA LOADING + AOS + SWIPER + SWEETALERT2
+========================================================= */
+
+"use strict";
+
+
+/* =========================================================
+   01. MAIN INITIALIZATION
+========================================================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    console.log("NGDS Website Initialized");
+
+
+    /* =====================================================
+       02. AOS INITIALIZATION
+    ===================================================== */
+
+    const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    if (typeof AOS !== "undefined") {
+
+        AOS.init({
+            duration: reducedMotion ? 0 : 850,
+            easing: "ease-out-cubic",
+            once: true,
+            offset: 60,
+            delay: 0,
+            disable: reducedMotion
+        });
+
+    }
+
+
+    /* =====================================================
+       03. SWEETALERT2 TOAST
+    ===================================================== */
+
+    window.ngdsToast = function (
+        message,
+        icon = "success"
+    ) {
+
+        if (typeof Swal === "undefined") {
+            console.warn("SweetAlert2 is not loaded.");
+            return;
+        }
+
+        Swal.fire({
+            toast: true,
+            position: "bottom-end",
+            icon: icon,
+            title: message,
+            showConfirmButton: false,
+            timer: 2500,
+            timerProgressBar: true,
+            customClass: {
+                popup: "ngds-swal-toast"
+            }
+        });
+
+    };
+
+
+    /* =====================================================
+       04. COMMON JSON LOADER
+    ===================================================== */
+
+    async function fetchNGDSData(path) {
+
+        const response = await fetch(path, {
+            method: "GET",
+            headers: {
+                "Accept": "application/json"
+            }
+        });
+
+        if (!response.ok) {
+            throw new Error(
+                "Unable to load " + path +
+                " | Status: " + response.status
+            );
+        }
+
+        return await response.json();
+
+    }
+
+
+    /* =====================================================
+       05. HERO SECTION
+       FILE: /assets/data/hero.json
+    ===================================================== */
+
+    let heroSwiper = null;
+
+
+    async function loadHeroData() {
+
+        const heroSection = document.querySelector(".ngds-hero");
+
+        if (!heroSection) return;
+
+        try {
+
+            const data = await fetchNGDSData(
+                "/assets/data/hero.json"
+            );
+
+            if (!data || !data.hero) {
+                throw new Error("Invalid hero JSON structure.");
+            }
+
+            renderHeroData(data.hero);
+
+            console.log("NGDS Hero Loaded Successfully.");
+
+        } catch (error) {
+
+            console.error("NGDS Hero Error:", error);
+
+        }
+
+    }
+
+
+    function renderHeroData(hero) {
+
+        if (!hero) return;
+
+
+        /* HERO EYEBROW */
+
+        const eyebrow = document.querySelector(
+            ".ngds-hero-kicker span:last-child"
+        );
+
+        if (eyebrow && hero.eyebrow) {
+            eyebrow.textContent = hero.eyebrow;
+        }
+
+
+        /* LOCATION */
+
+        const location = document.querySelector(
+            ".ngds-hero-location"
+        );
+
+        if (location && hero.location) {
+            location.textContent = hero.location;
+        }
+
+
+        /* MAIN HEADING */
+
+        const title = document.querySelector(
+            ".ngds-hero-title"
+        );
+
+        if (title && hero.heading) {
+
+            const line1 = document.createTextNode(
+                hero.heading.line1 + " "
+            );
+
+            const line2 = document.createElement("span");
+            line2.className = "ngds-title-outline";
+            line2.textContent = hero.heading.line2;
+
+            const line3 = document.createElement("span");
+            line3.className = "ngds-title-last";
+            line3.textContent = hero.heading.line3;
+
+            const accent = document.createElement("span");
+            accent.className = "ngds-red-dot";
+            accent.textContent = hero.heading.accent || ".";
+
+            line3.appendChild(accent);
+
+            title.replaceChildren(line1, line2, line3);
+
+        }
+
+
+        /* DESCRIPTION */
+
+        const description = document.querySelector(
+            ".ngds-hero-description"
+        );
+
+        if (description && hero.description) {
+            description.textContent = hero.description;
+        }
+
+
+        /* CTA BUTTONS */
+
+        if (Array.isArray(hero.buttons)) {
+
+            hero.buttons.forEach(function (button) {
+
+                const selector = button.type === "primary"
+                    ? ".ngds-hero-primary"
+                    : ".ngds-hero-secondary";
+
+                const element = document.querySelector(selector);
+
+                if (!element) return;
+
+                element.href = button.url;
+
+                element.setAttribute(
+                    "aria-label",
+                    button.text
+                );
+
+                const textElement = element.querySelector("span");
+
+                if (textElement) {
+                    textElement.textContent = button.text;
+                }
+
+            });
+
+        }
+
+
+        /* TRUST / MSME */
+
+        if (hero.trust) {
+
+            const trustTitle = document.querySelector(
+                ".ngds-trust-text strong"
+            );
+
+            const trustDescription = document.querySelector(
+                ".ngds-trust-text span"
+            );
+
+            const trustLink = document.querySelector(
+                ".ngds-hero-trust > a"
+            );
+
+            if (trustTitle) {
+                trustTitle.textContent = hero.trust.title;
+            }
+
+            if (trustDescription) {
+                trustDescription.textContent =
+                    hero.trust.description;
+            }
+
+            if (trustLink) {
+                trustLink.href = hero.trust.url;
+            }
+
+        }
+
+
+        /* VISUAL CARD */
+
+        if (hero.visual) {
+
+            const visualLabel = document.querySelector(
+                ".ngds-visual-label span"
+            );
+
+            const visualHeading = document.querySelector(
+                ".ngds-visual-heading"
+            );
+
+            const visualFooter = document.querySelector(
+                ".ngds-visual-bottom span:first-child"
+            );
+
+            const visualBrand = document.querySelector(
+                ".ngds-visual-bottom span:last-child"
+            );
+
+            if (visualLabel) {
+                visualLabel.textContent = hero.visual.label;
+            }
+
+            if (
+                visualHeading &&
+                Array.isArray(hero.visual.heading)
+            ) {
+
+                visualHeading.replaceChildren();
+
+                hero.visual.heading.forEach(function (item, index) {
+
+                    const span = document.createElement("span");
+
+                    if (index === 2) {
+                        span.className = "ngds-visual-red";
+                    }
+
+                    span.textContent = item;
+
+                    visualHeading.appendChild(span);
+
+                });
+
+            }
+
+            if (visualFooter) {
+                visualFooter.textContent = hero.visual.footer;
+            }
+
+            if (visualBrand) {
+                visualBrand.textContent = hero.visual.brand;
+            }
+
+        }
+
+
+        /* HERO BOTTOM */
+
+        if (hero.bottom) {
+
+            const bottomNumber = document.querySelector(
+                ".ngds-bottom-number"
+            );
+
+            const bottomText = document.querySelector(
+                ".ngds-bottom-left span:last-child"
+            );
+
+            const scrollLink = document.querySelector(
+                ".ngds-scroll-link"
+            );
+
+            if (bottomNumber) {
+                bottomNumber.textContent = hero.bottom.number;
+            }
+
+            if (bottomText) {
+                bottomText.textContent = hero.bottom.text;
+            }
+
+            if (scrollLink) {
+
+                scrollLink.href = hero.bottom.scrollUrl;
+
+                const icon = scrollLink.querySelector("i");
+
+                scrollLink.textContent =
+                    hero.bottom.scrollText + " ";
+
+                if (icon) {
+                    scrollLink.appendChild(icon);
+                }
+
+            }
+
+        }
+
+
+        /* HERO SERVICE SLIDER */
+
+        if (Array.isArray(hero.services)) {
+
+            const wrapper = document.querySelector(
+                ".ngdsHeroSwiper .swiper-wrapper"
+            );
+
+            if (wrapper) {
+
+                wrapper.replaceChildren();
+
+                hero.services.forEach(function (service) {
+
+                    const slide = document.createElement("div");
+                    slide.className = "swiper-slide";
+
+                    const card = document.createElement("div");
+                    card.className = "ngds-service-slide";
+
+                    const number = document.createElement("span");
+                    number.textContent = service.number;
+
+                    const content = document.createElement("div");
+
+                    const heading = document.createElement("h3");
+                    heading.textContent = service.title;
+
+                    const text = document.createElement("p");
+                    text.textContent = service.description;
+
+                    const icon = document.createElement("i");
+                    icon.className = "bi " + service.icon;
+
+                    content.append(heading, text);
+                    card.append(number, content, icon);
+                    slide.appendChild(card);
+                    wrapper.appendChild(slide);
+
+                });
+
+            }
+
+        }
+
+
+        initializeHeroSwiper();
+
+    }
+
+
+    /* =====================================================
+       06. HERO SWIPER
+    ===================================================== */
+
+    function initializeHeroSwiper() {
+
+        const swiperElement = document.querySelector(
+            ".ngdsHeroSwiper"
+        );
+
+        if (!swiperElement || typeof Swiper === "undefined") {
+            return;
+        }
+
+        if (heroSwiper) {
+            heroSwiper.destroy(true, true);
+            heroSwiper = null;
+        }
+
+        const slideCount = swiperElement.querySelectorAll(
+            ".swiper-slide"
+        ).length;
+
+        if (slideCount === 0) return;
+
+        heroSwiper = new Swiper(swiperElement, {
+
+            slidesPerView: 1,
+            spaceBetween: 15,
+            loop: slideCount > 1,
+            speed: 650,
+
+            autoplay: slideCount > 1 ? {
+                delay: 3500,
+                disableOnInteraction: false,
+                pauseOnMouseEnter: true
+            } : false,
+
+            navigation: {
+                nextEl: ".ngds-swiper-next",
+                prevEl: ".ngds-swiper-prev"
+            },
+
+            keyboard: {
+                enabled: true
+            },
+
+            a11y: {
+                enabled: true
+            }
+
+        });
+
+    }
+
+
+    /* =====================================================
+       07. ABOUT SECTION
+       FILE: /assets/data/about.json
+    ===================================================== */
+
+    async function loadAboutData() {
+
+        const aboutSection = document.querySelector(".ngds-about");
+
+        if (!aboutSection) return;
+
+        try {
+
+            const data = await fetchNGDSData(
+                "/assets/data/about.json"
+            );
+
+            if (!data || !data.about) {
+                throw new Error("Invalid About JSON structure.");
+            }
+
+            renderAboutData(data.about);
+
+            console.log("NGDS About Loaded Successfully.");
+
+        } catch (error) {
+
+            console.error("NGDS About Error:", error);
+
+        }
+
+    }
+
+
+    function renderAboutData(about) {
+
+        if (!about) return;
+
+
+        /* EYEBROW */
+
+        const eyebrow = document.querySelector(
+            ".ngds-about-eyebrow"
+        );
+
+        if (eyebrow && about.eyebrow) {
+
+            const line = eyebrow.querySelector("span");
+
+            eyebrow.textContent = about.eyebrow;
+
+            if (line) {
+                eyebrow.prepend(line);
+            }
+
+        }
+
+
+        /* MAIN HEADING */
+
+        const heading = document.querySelector(
+            ".ngds-about-title"
+        );
+
+        if (heading && about.heading) {
+
+            const fragment = document.createDocumentFragment();
+
+            const line1 = document.createTextNode(
+                about.heading.line1 + " "
+            );
+
+            const line2 = document.createElement("span");
+            line2.className = "ngds-about-outline";
+            line2.textContent = about.heading.line2;
+
+            const line3 = document.createTextNode(
+                about.heading.line3 + " "
+            );
+
+            const line4 = document.createElement("span");
+            line4.className = "ngds-about-red";
+            line4.textContent = about.heading.line4;
+
+            fragment.append(line1, line2, line3, line4);
+
+            heading.replaceChildren(fragment);
+
+        }
+
+
+        /* INTRO */
+
+        const intro = document.querySelector("#ngdsAboutIntro");
+
+        if (intro && about.intro) {
+            intro.textContent = about.intro;
+        }
+
+
+        /* DESCRIPTION */
+
+        const description = document.querySelector(
+            "#ngdsAboutDescription"
+        );
+
+        if (description && about.description) {
+            description.textContent = about.description;
+        }
+
+
+        /* CTA */
+
+        const cta = document.querySelector(".ngds-about-link");
+
+        if (cta && about.cta) {
+
+            cta.href = about.cta.url;
+
+            const text = cta.querySelector("span");
+
+            if (text) {
+                text.textContent = about.cta.text;
+            }
+
+        }
+
+
+        /* VISUAL CARD */
+
+        if (about.visual) {
+
+            const visual = about.visual;
+
+            const label = document.querySelector(
+                ".ngds-about-card-top span:first-child"
+            );
+
+            const reference = document.querySelector(
+                ".ngds-about-card-top span:last-child"
+            );
+
+            const monogram = document.querySelector(
+                ".ngds-about-monogram"
+            );
+
+            const purposeLabel = document.querySelector(
+                ".ngds-about-card-message > span"
+            );
+
+            const purpose = document.querySelector(
+                "#ngdsAboutPurpose"
+            );
+
+            const footer = document.querySelector(
+                ".ngds-about-card-footer span:first-child"
+            );
+
+            const brand = document.querySelector(
+                ".ngds-about-card-footer span:last-child"
+            );
+
+            if (label) label.textContent = visual.label;
+
+            if (reference) reference.textContent = visual.reference;
+
+            if (monogram) {
+
+                monogram.textContent = visual.monogram;
+
+                const registered = document.createElement("span");
+                registered.textContent = "®";
+
+                monogram.appendChild(registered);
+
+            }
+
+            if (purposeLabel) {
+                purposeLabel.textContent = visual.purposeLabel;
+            }
+
+            if (purpose) {
+                purpose.textContent = visual.purpose;
+            }
+
+            if (footer) {
+                footer.textContent = visual.footer;
+            }
+
+            if (brand) {
+                brand.textContent = visual.brand;
+            }
+
+        }
+
+
+        /* FLOATING NOTE */
+
+        if (about.note) {
+
+            const noteTitle = document.querySelector(
+                ".ngds-about-note strong"
+            );
+
+            const noteDescription = document.querySelector(
+                ".ngds-about-note > div span"
+            );
+
+            if (noteTitle) {
+                noteTitle.textContent = about.note.title;
+            }
+
+            if (noteDescription) {
+                noteDescription.textContent =
+                    about.note.description;
+            }
+
+        }
+
+
+        /* HIGHLIGHTS HEADING */
+
+        if (about.highlightsHeading) {
+
+            const title = document.querySelector(
+                ".ngds-about-highlight-heading > span"
+            );
+
+            const text = document.querySelector(
+                ".ngds-about-highlight-heading p"
+            );
+
+            if (title) {
+                title.textContent = about.highlightsHeading.eyebrow;
+            }
+
+            if (text) {
+                text.textContent =
+                    about.highlightsHeading.description;
+            }
+
+        }
+
+
+        /* HIGHLIGHT CARDS */
+
+        const highlightGrid = document.querySelector(
+            ".ngds-about-highlight-grid"
+        );
+
+        if (
+            highlightGrid &&
+            Array.isArray(about.highlights)
+        ) {
+
+            highlightGrid.replaceChildren();
+
+            about.highlights.forEach(function (item) {
+
+                const card = document.createElement("div");
+                card.className = "ngds-about-highlight";
+
+                const number = document.createElement("span");
+                number.className = "ngds-about-highlight-number";
+                number.textContent = item.number;
+
+                const icon = document.createElement("i");
+                icon.className = "bi " + item.icon;
+                icon.setAttribute("aria-hidden", "true");
+
+                const title = document.createElement("h3");
+                title.textContent = item.title;
+
+                const text = document.createElement("p");
+                text.textContent = item.description;
+
+                card.append(number, icon, title, text);
+
+                highlightGrid.appendChild(card);
+
+            });
+
+        }
+
+
+        /* BOTTOM STRIP */
+
+        if (about.bottom) {
+
+            const label = document.querySelector(
+                ".ngds-about-bottom-label span"
+            );
+
+            const count = document.querySelector(
+                ".ngds-about-bottom-label strong"
+            );
+
+            const link = document.querySelector(
+                ".ngds-about-bottom > a"
+            );
+
+            if (label) {
+                label.textContent = about.bottom.label;
+            }
+
+            if (count) {
+                count.textContent = about.bottom.count;
+            }
+
+            if (link) {
+
+                link.href = about.bottom.linkUrl;
+
+                const icon = link.querySelector("i");
+
+                link.textContent =
+                    about.bottom.linkText + " ";
+
+                if (icon) {
+                    link.appendChild(icon);
+                }
+
+            }
+
+        }
+
+    }
+
+
+    /* =====================================================
+       08. SERVICES SECTION
+       FILE: /assets/data/services.json
+    ===================================================== */
+
+    const categoryList = document.getElementById(
+        "ngdsCategoryList"
+    );
+
+    const serviceItems = document.getElementById(
+        "ngdsServiceItems"
+    );
+
+    const searchInput = document.getElementById(
+        "ngdsServiceSearch"
+    );
+
+    const activeCategory = document.getElementById(
+        "ngdsActiveCategory"
+    );
+
+    const activeNumber = document.getElementById(
+        "ngdsActiveNumber"
+    );
+
+    const categoryDescription = document.getElementById(
+        "ngdsCategoryDescription"
+    );
+
+    const resultCount = document.getElementById(
+        "ngdsServiceResultCount"
+    );
+
+    const categoryCount = document.getElementById(
+        "ngdsCategoryCount"
+    );
+
+    const footerText = document.getElementById(
+        "ngdsServicesFooterText"
+    );
+
+    const categoryEnquiry = document.getElementById(
+        "ngdsCategoryEnquiry"
+    );
+
+    const emptyState = document.getElementById(
+        "ngdsServicesEmpty"
+    );
+
+
+    let serviceCategories = [];
+    let selectedCategoryIndex = 0;
+
+
+    /* =====================================================
+       09. LOAD SERVICES JSON
+    ===================================================== */
+
+    async function loadServicesData() {
+
+        if (!categoryList || !serviceItems) return;
+
+        try {
+
+            const data = await fetchNGDSData(
+                "/assets/data/services.json"
+            );
+
+            if (
+                !data ||
+                !data.services ||
+                !Array.isArray(data.services.categories)
+            ) {
+                throw new Error(
+                    "Invalid services JSON structure."
+                );
+            }
+
+            serviceCategories = data.services.categories;
+
+            const totalOfferings = serviceCategories.reduce(
+                function (total, category) {
+                    return total + category.offerings.length;
+                },
+                0
+            );
+
+            console.log(
+                "NGDS Categories:",
+                serviceCategories.length
+            );
+
+            console.log(
+                "NGDS Offerings:",
+                totalOfferings
+            );
+
+            if (
+                serviceCategories.length !== 13 ||
+                totalOfferings !== 77
+            ) {
+                console.warn(
+                    "Check NGDS service catalogue counts."
+                );
+            }
+
+            renderCategoryNavigation();
+
+            selectCategory(0, false);
+
+            console.log("NGDS Services Loaded Successfully.");
+
+        } catch (error) {
+
+            console.error("NGDS Services Error:", error);
+
+        }
+
+    }
+
+
+    /* =====================================================
+       10. RENDER CATEGORY NAVIGATION
+    ===================================================== */
+
+    function renderCategoryNavigation() {
+
+        categoryList.replaceChildren();
+
+        if (categoryCount) {
+            categoryCount.textContent = String(
+                serviceCategories.length
+            ).padStart(2, "0");
+        }
+
+        serviceCategories.forEach(function (category, index) {
+
+            const button = document.createElement("button");
+
+            button.type = "button";
+            button.className = "ngds-category-button";
+
+            button.dataset.index = index;
+
+            button.setAttribute("aria-pressed", "false");
+
+            const number = document.createElement("span");
+            number.className = "ngds-category-number";
+            number.textContent = category.number;
+
+            const name = document.createElement("span");
+            name.className = "ngds-category-name";
+            name.textContent = category.name;
+
+            const count = document.createElement("span");
+            count.className = "ngds-category-count";
+            count.textContent = category.count;
+
+            button.append(number, name, count);
+
+            button.addEventListener("click", function () {
+                selectCategory(index, true);
+            });
+
+            categoryList.appendChild(button);
+
+        });
+
+    }
+
+
+    /* =====================================================
+       11. MOBILE CATEGORY SCROLL
+       Scroll category strip only.
+       Do not move the entire page.
+    ===================================================== */
+
+    function keepActiveCategoryVisible(button) {
+
+        if (!button || window.innerWidth > 767) {
+            return;
+        }
+
+        const container = categoryList;
+
+        const buttonLeft = button.offsetLeft;
+        const buttonWidth = button.offsetWidth;
+
+        const visibleLeft = container.scrollLeft;
+        const visibleRight = visibleLeft + container.clientWidth;
+
+        const buttonRight = buttonLeft + buttonWidth;
+
+        let targetLeft = visibleLeft;
+
+        if (buttonLeft < visibleLeft) {
+
+            targetLeft = buttonLeft - 13;
+
+        } else if (buttonRight > visibleRight) {
+
+            targetLeft =
+                buttonRight - container.clientWidth + 13;
+
+        }
+
+        container.scrollTo({
+            left: Math.max(0, targetLeft),
+            behavior: "smooth"
+        });
+
+    }
+
+
+    /* =====================================================
+       12. SELECT CATEGORY
+    ===================================================== */
+
+    function selectCategory(index, moveToVisible = true) {
+
+        if (!serviceCategories[index]) return;
+
+        selectedCategoryIndex = index;
+
+        const category = serviceCategories[index];
+
+        const buttons = categoryList.querySelectorAll(
+            ".ngds-category-button"
+        );
+
+        buttons.forEach(function (button, buttonIndex) {
+
+            const isActive = buttonIndex === index;
+
+            button.classList.toggle("active", isActive);
+
+            button.setAttribute(
+                "aria-pressed",
+                String(isActive)
+            );
+
+        });
+
+
+        // Update category information.
+        if (activeCategory) {
+            activeCategory.textContent = category.name;
+        }
+
+        if (activeNumber) {
+            activeNumber.textContent = category.number;
+        }
+
+        if (categoryDescription) {
+            categoryDescription.textContent =
+                category.description;
+        }
+
+
+        // Reset search.
+        if (searchInput) {
+            searchInput.value = "";
+        }
+
+
+        // Update category enquiry URL.
+        if (categoryEnquiry) {
+
+            const url = new URL(
+                "/contact.html",
+                window.location.origin
+            );
+
+            url.searchParams.set(
+                "category",
+                category.name
+            );
+
+            categoryEnquiry.href =
+                url.pathname + url.search;
+
+        }
+
+
+        // Render selected category offerings.
+        renderServiceItems(category);
+
+
+        // Scroll horizontal category list only.
+        if (moveToVisible) {
+
+            const activeButton = buttons[index];
+
+            keepActiveCategoryVisible(activeButton);
+
+        }
+
+    }
+
+
+    /* =====================================================
+       13. CREATE SERVICE ENQUIRY URL
+    ===================================================== */
+
+    function createServiceEnquiryURL(category, service) {
+
+        const url = new URL(
+            "/contact.html",
+            window.location.origin
+        );
+
+        url.searchParams.set(
+            "category",
+            category.name
+        );
+
+        url.searchParams.set(
+            "service",
+            service
+        );
+
+        return url.pathname + url.search;
+
+    }
+
+
+    /* =====================================================
+       14. RENDER SERVICE ITEMS
+    ===================================================== */
+
+    function renderServiceItems(category, searchTerm = "") {
+
+        serviceItems.replaceChildren();
+
+        const query = searchTerm.trim().toLowerCase();
+
+        const filteredServices = category.offerings.filter(
+            function (service) {
+                return service.toLowerCase().includes(query);
+            }
+        );
+
+
+        // Result count.
+        if (resultCount) {
+
+            resultCount.textContent =
+                filteredServices.length +
+                (
+                    filteredServices.length === 1
+                        ? " SERVICE"
+                        : " SERVICES"
+                );
+
+        }
+
+
+        // Footer count.
+        if (footerText) {
+
+            footerText.textContent =
+                filteredServices.length +
+                " OF " +
+                category.offerings.length +
+                " SERVICES IN THIS CATEGORY";
+
+        }
+
+
+        // Empty state.
+        if (emptyState) {
+            emptyState.hidden = filteredServices.length !== 0;
+        }
+
+        serviceItems.hidden = filteredServices.length === 0;
+
+
+        filteredServices.forEach(function (service) {
+
+            const originalIndex = category.offerings.indexOf(
+                service
+            );
+
+            const item = document.createElement("a");
+
+            item.className = "ngds-service-item";
+
+            item.href = createServiceEnquiryURL(
+                category,
+                service
+            );
+
+            item.setAttribute(
+                "aria-label",
+                "Enquire about " + service
+            );
+
+
+            // Service number.
+            const number = document.createElement("span");
+
+            number.className = "ngds-service-item-number";
+
+            number.textContent = String(
+                originalIndex + 1
+            ).padStart(2, "0");
+
+
+            // Service title.
+            const content = document.createElement("div");
+
+            content.className = "ngds-service-item-content";
+
+            const title = document.createElement("h4");
+
+            title.textContent = service;
+
+            content.appendChild(title);
+
+
+            // Arrow icon.
+            const icon = document.createElement("i");
+
+            icon.className = "bi bi-arrow-up-right";
+
+            icon.setAttribute("aria-hidden", "true");
+
+
+            item.append(number, content, icon);
+
+            serviceItems.appendChild(item);
+
+        });
+
+    }
+
+
+    /* =====================================================
+       15. SERVICE SEARCH
+    ===================================================== */
+
+    if (searchInput) {
+
+        searchInput.addEventListener("input", function () {
+
+            const category = serviceCategories[
+                selectedCategoryIndex
+            ];
+
+            if (!category) return;
+
+            renderServiceItems(
+                category,
+                searchInput.value
+            );
+
+        });
+
+    }
+
+
+    /* =====================================================
+       16. HERO SCROLL LINK
+    ===================================================== */
+
+    const heroScrollLink = document.querySelector(
+        ".ngds-scroll-link"
+    );
+
+    if (heroScrollLink) {
+
+        heroScrollLink.addEventListener("click", function (event) {
+
+            const target = document.querySelector("#services");
+
+            if (!target) return;
+
+            event.preventDefault();
+
+            target.scrollIntoView({
+                behavior: reducedMotion ? "auto" : "smooth",
+                block: "start"
+            });
+
+        });
+
+    }
+
+
+    /* =====================================================
+       17. INITIALIZE ALL SECTIONS
+    ===================================================== */
+
+    loadHeroData();
+
+    loadAboutData();
+
+    loadServicesData();
+
+
+    /* =====================================================
+       18. PAGE READY
+    ===================================================== */
+
+    console.log(
+        "NGDS Hero, About and Services modules initialized."
+    );
+
+});
+
+
+
+/* =====================================================
+   NGDS WHY CHOOSE US SECTION
+   JSON DATA LOADER + DYNAMIC RENDERING
+   FILE: /assets/data/why-us.json
+===================================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const whySection = document.querySelector(".ngds-why");
+
+    if (!whySection) return;
+
+
+    /* =============================================
+       01. LOAD WHY US JSON
+    ============================================= */
+
+    async function loadWhyUsData() {
+
+        try {
+
+            const response = await fetch(
+                "/assets/data/why-us.json",
+                {
+                    method: "GET",
+                    headers: {
+                        "Accept": "application/json"
+                    }
+                }
+            );
+
+            if (!response.ok) {
+                throw new Error(
+                    "Why Us JSON loading failed: " + response.status
+                );
+            }
+
+            const data = await response.json();
+
+            if (!data || !data.whyUs) {
+                throw new Error("Invalid Why Us JSON structure.");
+            }
+
+            renderWhyUs(data.whyUs);
+
+            console.log("NGDS Why Us Loaded Successfully.");
+
+        } catch (error) {
+
+            console.error("NGDS Why Us Error:", error);
+
+        }
+
+    }
+
+
+    /* =============================================
+       02. RENDER WHY US CONTENT
+    ============================================= */
+
+    function renderWhyUs(why) {
+
+        if (!why) return;
+
+
+        /* EYEBROW */
+
+        const eyebrow = whySection.querySelector(
+            ".ngds-why-eyebrow"
+        );
+
+        if (eyebrow && why.eyebrow) {
+            eyebrow.textContent = why.eyebrow;
+        }
+
+
+        /* MAIN HEADING */
+
+        const heading = whySection.querySelector(
+            ".ngds-why-heading h2"
+        );
+
+        if (heading && why.heading) {
+
+            heading.replaceChildren();
+
+            const line1 = document.createElement("span");
+            line1.textContent = why.heading.line1;
+
+            const line2 = document.createElement("span");
+            line2.textContent = why.heading.line2;
+
+            const line3 = document.createElement("span");
+            line3.className = "ngds-why-red";
+            line3.textContent = why.heading.line3;
+
+            heading.append(line1, line2, line3);
+
+        }
+
+
+        /* INTRO DESCRIPTION */
+
+        const intro = whySection.querySelector(
+            "#ngdsWhyIntro"
+        );
+
+        if (intro && why.intro) {
+            intro.textContent = why.intro;
+        }
+
+
+        /* FEATURE PANEL */
+
+        if (why.feature) {
+
+            const feature = why.feature;
+
+            const featureTop = whySection.querySelector(
+                ".ngds-why-feature-top"
+            );
+
+            const featureLabel = whySection.querySelector(
+                ".ngds-why-feature-label"
+            );
+
+            const featureHeading = whySection.querySelector(
+                "#ngdsWhyFeatureHeading"
+            );
+
+            const featureDescription = whySection.querySelector(
+                "#ngdsWhyFeatureDescription"
+            );
+
+            const featureFooter = whySection.querySelector(
+                ".ngds-why-feature-bottom"
+            );
+
+            if (featureTop) {
+
+                const spans = featureTop.querySelectorAll("span");
+
+                if (spans[0]) {
+                    spans[0].textContent = feature.reference;
+                }
+
+                if (spans[1]) {
+                    spans[1].textContent = feature.code;
+                }
+
+            }
+
+            if (featureLabel) {
+                featureLabel.textContent = feature.label;
+            }
+
+            if (featureHeading) {
+                featureHeading.textContent = feature.heading;
+            }
+
+            if (featureDescription) {
+                featureDescription.textContent =
+                    feature.description;
+            }
+
+            if (featureFooter) {
+
+                const footerText = featureFooter.querySelector(
+                    "span:first-child"
+                );
+
+                const footerBrand = featureFooter.querySelector(
+                    ".ngds-why-feature-mark"
+                );
+
+                if (footerText) {
+                    footerText.textContent = feature.footer;
+                }
+
+                if (footerBrand) {
+
+                    footerBrand.replaceChildren();
+
+                    footerBrand.appendChild(
+                        document.createTextNode(feature.brand)
+                    );
+
+                    const registered = document.createElement("span");
+                    registered.textContent = "®";
+
+                    footerBrand.appendChild(registered);
+
+                }
+
+            }
+
+        }
+
+
+        /* STATS */
+
+        if (Array.isArray(why.stats)) {
+
+            const statCards = whySection.querySelectorAll(
+                ".ngds-why-stat"
+            );
+
+            why.stats.forEach(function (stat, index) {
+
+                const card = statCards[index];
+
+                if (!card) return;
+
+                const number = card.querySelector("strong");
+
+                const label = card.querySelector(
+                    "span:not(.ngds-why-stat-number)"
+                );
+
+                const description = card.querySelector("p");
+
+                if (number) {
+                    number.textContent = stat.number;
+                }
+
+                if (label) {
+                    label.textContent = stat.label;
+                }
+
+                if (description) {
+                    description.textContent = stat.description;
+                }
+
+            });
+
+        }
+
+
+        /* REASONS HEADING */
+
+        if (why.reasonsHeading) {
+
+            const reasonsEyebrow = whySection.querySelector(
+                ".ngds-why-reasons-header > div > span"
+            );
+
+            const reasonsTitle = whySection.querySelector(
+                ".ngds-why-reasons-header h3"
+            );
+
+            const reasonsDescription = whySection.querySelector(
+                ".ngds-why-reasons-header > p"
+            );
+
+            if (reasonsEyebrow) {
+                reasonsEyebrow.textContent =
+                    why.reasonsHeading.eyebrow;
+            }
+
+            if (reasonsTitle) {
+                reasonsTitle.textContent =
+                    why.reasonsHeading.title;
+            }
+
+            if (reasonsDescription) {
+                reasonsDescription.textContent =
+                    why.reasonsHeading.description;
+            }
+
+        }
+
+
+        /* REASONS CARDS */
+
+        const reasonsGrid = whySection.querySelector(
+            "#ngdsWhyGrid"
+        );
+
+        if (
+            reasonsGrid &&
+            Array.isArray(why.reasons)
+        ) {
+
+            reasonsGrid.replaceChildren();
+
+            why.reasons.forEach(function (reason) {
+
+                const card = document.createElement("article");
+
+                card.className = "ngds-why-card";
+
+
+                const number = document.createElement("span");
+
+                number.className = "ngds-why-card-number";
+
+                number.textContent = reason.number;
+
+
+                const icon = document.createElement("i");
+
+                icon.className = "bi " + reason.icon;
+
+                icon.setAttribute("aria-hidden", "true");
+
+
+                const title = document.createElement("h4");
+
+                title.textContent = reason.title;
+
+
+                const description = document.createElement("p");
+
+                description.textContent = reason.description;
+
+
+                const arrow = document.createElement("span");
+
+                arrow.className = "ngds-why-card-arrow";
+
+
+                const arrowIcon = document.createElement("i");
+
+                arrowIcon.className = "bi bi-arrow-up-right";
+
+                arrow.appendChild(arrowIcon);
+
+
+                card.append(
+                    number,
+                    icon,
+                    title,
+                    description,
+                    arrow
+                );
+
+                reasonsGrid.appendChild(card);
+
+            });
+
+        }
+
+
+        /* MSME TRUST */
+
+        if (why.trust) {
+
+            const trustTitle = whySection.querySelector(
+                "#ngdsWhyTrustTitle"
+            );
+
+            const trustDescription = whySection.querySelector(
+                "#ngdsWhyTrustDescription"
+            );
+
+            const trustLink = whySection.querySelector(
+                "#ngdsWhyTrustLink"
+            );
+
+            if (trustTitle) {
+                trustTitle.textContent = why.trust.title;
+            }
+
+            if (trustDescription) {
+                trustDescription.textContent =
+                    why.trust.description;
+            }
+
+            if (trustLink) {
+                trustLink.href = why.trust.url;
+            }
+
+        }
+
+
+        /* CTA */
+
+        if (why.cta) {
+
+            const ctaEyebrow = whySection.querySelector(
+                ".ngds-why-cta > div > span"
+            );
+
+            const ctaHeading = whySection.querySelector(
+                "#ngdsWhyCtaHeading"
+            );
+
+            const ctaLink = whySection.querySelector(
+                "#ngdsWhyCtaLink"
+            );
+
+            if (ctaEyebrow) {
+                ctaEyebrow.textContent = why.cta.eyebrow;
+            }
+
+            if (ctaHeading) {
+                ctaHeading.textContent = why.cta.heading;
+            }
+
+            if (ctaLink) {
+
+                ctaLink.href = why.cta.url;
+
+                const icon = ctaLink.querySelector("i");
+
+                ctaLink.textContent = why.cta.text + " ";
+
+                if (icon) {
+                    ctaLink.appendChild(icon);
+                }
+
+            }
+
+        }
+
+
+        /* FOOTER */
+
+        if (why.footer) {
+
+            const footer = whySection.querySelector(
+                ".ngds-why-footer"
+            );
+
+            if (footer) {
+
+                const spans = footer.querySelectorAll("span");
+
+                if (spans[0]) {
+                    spans[0].textContent = why.footer.left;
+                }
+
+                if (spans[1]) {
+                    spans[1].textContent = why.footer.center;
+                }
+
+                if (spans[2]) {
+                    spans[2].textContent = why.footer.right;
+                }
+
+            }
+
+        }
+
+
+        /* REFRESH AOS */
+
+        if (typeof AOS !== "undefined") {
+            AOS.refreshHard();
+        }
+
+    }
+
+
+    /* =============================================
+       03. INITIALIZE WHY US
+    ============================================= */
+
+    loadWhyUsData();
+
+});
+
+
+
+
+document.addEventListener("DOMContentLoaded", async () => {
+  const filterContainer = document.getElementById("ngdsProjectFilters");
+  const searchInput = document.getElementById("ngdsProjectSearch");
+  const projectGrid = document.getElementById("ngdsProjectGrid");
+  const emptyState = document.getElementById("ngdsProjectEmpty");
+  const totalElement = document.getElementById("ngdsProjectTotal");
+
+  if (!filterContainer || !searchInput || !projectGrid) return;
+
+  let projects = [];
+  let activeCategory = "all";
+
+  const escapeHTML = value =>
+    String(value ?? "").replace(/[&<>"']/g, char => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    })[char]);
+
+  const safeIcon = value =>
+    /^bi-[a-z0-9-]+$/.test(value || "") ? value : "bi-folder";
+
+  const validGitHubURL = value => {
+    try {
+      const url = new URL(value);
+      return url.protocol === "https:" &&
+        url.hostname === "github.com";
+    } catch {
+      return false;
+    }
+  };
+
+  try {
+    const response = await fetch("/assets/data/projects.json");
+
+    if (!response.ok) {
+      throw new Error("Projects JSON could not be loaded.");
+    }
+
+    const data = await response.json();
+
+    projects = Array.isArray(data.projects) ? data.projects : [];
+
+    if (totalElement) {
+      totalElement.textContent = String(projects.length).padStart(2, "0");
+    }
+
+    // Render filters
+    filterContainer.innerHTML = (data.filters || []).map(filter => `
+      <button
+        type="button"
+        class="ngds-project-filter ${filter.value === "all" ? "active" : ""}"
+        data-category="${escapeHTML(filter.value)}">
+        ${escapeHTML(filter.label)}
+      </button>
     `).join("");
 
-    // Initialize Swiper after JSON content loads
-    if (typeof Swiper !== "undefined") {
-      new Swiper(".hero-service-swiper", {
-        slidesPerView: 1,
-        spaceBetween: 14,
-        loop: true,
-        autoplay: {
-          delay: 2800,
-          disableOnInteraction: false
-        },
-        speed: 650,
-        grabCursor: true
+    // Profile link
+    const profileLink = document.querySelector(".ngds-github-profile");
+
+    if (profileLink && validGitHubURL(data.profile?.url)) {
+      profileLink.href = data.profile.url;
+    }
+
+    renderProjects();
+
+  } catch (error) {
+    console.error("NGDS Projects Error:", error);
+
+    projectGrid.textContent =
+      "Projects could not be loaded. Please refresh the page.";
+  }
+
+  function renderProjects() {
+    const searchTerm = searchInput.value.trim().toLowerCase();
+
+    const filtered = projects.filter(project => {
+      const matchesCategory =
+        activeCategory === "all" ||
+        project.filter === activeCategory;
+
+      const searchable = [
+        project.name,
+        project.category,
+        project.description,
+        ...(project.technologies || [])
+      ].join(" ").toLowerCase();
+
+      return matchesCategory && searchable.includes(searchTerm);
+    });
+
+    projectGrid.innerHTML = filtered.map(project => {
+      const name = escapeHTML(project.name);
+      const category = escapeHTML(project.category);
+      const description = escapeHTML(project.description);
+      const status = escapeHTML(project.status);
+      const number = escapeHTML(project.number);
+      const icon = safeIcon(project.icon);
+
+      const technologies = (project.technologies || [])
+        .map(tech => `<span>${escapeHTML(tech)}</span>`)
+        .join("");
+
+      const image = typeof project.image === "string"
+        ? project.image
+        : "";
+
+      const imageMarkup = image
+        ? `<img src="${escapeHTML(image)}"
+             alt="${name} project preview" loading="lazy">`
+        : "";
+
+      const githubMarkup = validGitHubURL(project.github)
+        ? `<a class="ngds-project-github"
+             href="${escapeHTML(project.github)}"
+             target="_blank"
+             rel="noopener noreferrer">
+             <i class="bi bi-github"></i>
+             View on GitHub
+             <i class="bi bi-arrow-up-right"></i>
+           </a>`
+        : "";
+
+      return `
+        <article class="ngds-project-card">
+
+          <div class="ngds-project-image">
+            <span class="ngds-project-number">${number}</span>
+
+            ${imageMarkup}
+
+            <div class="ngds-project-placeholder"
+                 ${image ? 'hidden' : ''}>
+              <i class="bi ${icon}"></i>
+              <span>${name}</span>
+            </div>
+
+            ${validGitHubURL(project.github) ? `
+              <a class="ngds-project-open"
+                 href="${escapeHTML(project.github)}"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 aria-label="Open ${name} on GitHub">
+                <i class="bi bi-arrow-up-right"></i>
+              </a>
+            ` : ""}
+          </div>
+
+          <div class="ngds-project-info">
+
+            <div class="ngds-project-meta">
+              <span class="ngds-project-category">${category}</span>
+              <span class="ngds-project-status">${status}</span>
+            </div>
+
+            <h3>${name}</h3>
+            <p>${description}</p>
+
+            <div class="ngds-project-tech">
+              ${technologies}
+            </div>
+
+            ${githubMarkup}
+
+          </div>
+        </article>
+      `;
+    }).join("");
+
+    // Handle missing project screenshots
+    projectGrid.querySelectorAll(".ngds-project-image").forEach(wrapper => {
+      const img = wrapper.querySelector("img");
+      const placeholder = wrapper.querySelector(".ngds-project-placeholder");
+
+      if (!img || !placeholder) return;
+
+      const showPlaceholder = () => {
+        img.hidden = true;
+        placeholder.hidden = false;
+      };
+
+      img.addEventListener("error", showPlaceholder, { once: true });
+
+      if (img.complete && img.naturalWidth === 0) {
+        showPlaceholder();
+      }
+    });
+
+    if (emptyState) {
+      emptyState.hidden = filtered.length > 0;
+    }
+  }
+
+  // Category filtering
+  filterContainer.addEventListener("click", event => {
+    const button = event.target.closest(".ngds-project-filter");
+    if (!button) return;
+
+    activeCategory = button.dataset.category || "all";
+
+    filterContainer.querySelectorAll(".ngds-project-filter")
+      .forEach(item => {
+        item.classList.toggle("active", item === button);
       });
+
+    renderProjects();
+  });
+
+  // Live search
+  searchInput.addEventListener("input", renderProjects);
+});
+
+
+
+
+
+document.addEventListener("DOMContentLoaded", async () => {
+  const processGrid = document.getElementById("ngdsProcessGrid");
+  const progressBar = document.getElementById("ngdsProcessProgress");
+
+  if (!processGrid) return;
+
+  const escapeHTML = value =>
+    String(value ?? "").replace(/[&<>"']/g, char => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    })[char]);
+
+  const safeIcon = value =>
+    /^bi-[a-z0-9-]+$/.test(value || "")
+      ? value
+      : "bi-check-circle";
+
+  try {
+    const response = await fetch("/assets/data/process.json");
+
+    if (!response.ok) {
+      throw new Error("Unable to load process data.");
+    }
+
+    const data = await response.json();
+    const steps = data.process?.steps || [];
+
+    processGrid.innerHTML = steps.map((step, index) => `
+      <article class="ngds-process-card"
+        style="animation-delay:${index * 100}ms">
+
+        <div class="ngds-process-card-top">
+
+          <span class="ngds-process-step">
+            ${escapeHTML(step.number)}
+          </span>
+
+          <i class="ngds-process-icon bi ${safeIcon(step.icon)}"></i>
+
+        </div>
+
+        <h3>${escapeHTML(step.title)}</h3>
+
+        <p>${escapeHTML(step.description)}</p>
+
+        <span class="ngds-process-card-label">
+          ${escapeHTML(step.label)}
+        </span>
+
+      </article>
+    `).join("");
+
+    // Scroll-based progress indicator
+    if (progressBar && "IntersectionObserver" in window) {
+      const section = document.getElementById("process");
+
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            progressBar.style.width = "100%";
+            progressBar.style.height = "100%";
+          } else {
+            progressBar.style.width = "0";
+            progressBar.style.height = "0";
+          }
+        });
+      }, {
+        threshold: 0.2
+      });
+
+      if (section) observer.observe(section);
     }
 
   } catch (error) {
-    console.error("NGDS Hero Error:", error);
+    console.error("NGDS Process Error:", error);
 
-    descriptionElement.textContent =
-      "We combine creativity, technology and strategy to build digital solutions that help businesses grow.";
-  }
-
-  // SweetAlert2: Discover our approach
-  const exploreButton = document.querySelector(".hero-btn-secondary");
-
-  if (exploreButton && typeof Swal !== "undefined") {
-    exploreButton.addEventListener("contextmenu", (event) => {
-      event.preventDefault();
-
-      Swal.fire({
-        title: "Our Digital Approach",
-        text: "We understand your goals, plan the right strategy and build solutions focused on meaningful business growth.",
-        icon: "info",
-        confirmButtonText: "Let's Connect",
-        confirmButtonColor: "#1769d2",
-        background: "#ffffff",
-        color: "#10213d"
-      }).then((result) => {
-        if (result.isConfirmed) {
-          window.location.hash = "contact";
-        }
-      });
-    });
+    processGrid.innerHTML = `
+      <p class="ngds-process-error">
+        Our process information could not be loaded.
+      </p>
+    `;
   }
 });
 
 
-if (typeof AOS !== "undefined") {
-  AOS.init({
-    duration: 850,
-    once: true,
-    offset: 70
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  const faqList = document.getElementById("ngdsFaqList");
+
+  if (!faqList) return;
+
+  const faqs = [
+    {
+      question: "What services does NextGen Digital Solutions offer?",
+      answer: "NGDS offers a wide range of digital services, including website development, website maintenance, digital marketing, SEO, creative branding, e-commerce solutions, hosting and domain, WiFi and networking, app development, business management software, software development, IT consulting and AI automation solutions."
+    },
+    {
+      question: "How can I start a project with NGDS?",
+      answer: "You can start by contacting our team through the Contact page. Share your business requirements and project idea. We will review your requirements and discuss the appropriate next steps."
+    },
+    {
+      question: "Do you provide customised website development?",
+      answer: "Yes. Website solutions can be planned according to your business requirements, design preferences, functionality and project scope."
+    },
+    {
+      question: "Can you develop e-commerce websites?",
+      answer: "Yes. NGDS provides e-commerce development solutions. Features, integrations, payment options and overall functionality are planned according to the agreed project requirements."
+    },
+    {
+      question: "Do you develop Android and iOS applications?",
+      answer: "NGDS offers Android and iOS application development services. The application scope, features and technical requirements are discussed before project execution."
+    },
+    {
+      question: "How much does a website or software project cost?",
+      answer: "Project pricing depends on the required features, complexity, design, technology and overall scope. After understanding your requirements, we can prepare a suitable quotation."
+    },
+    {
+      question: "How long does it take to complete a project?",
+      answer: "The development timeline depends on project size, functionality, integrations and approval stages. A project-specific timeline is discussed during planning."
+    },
+    {
+      question: "What is the payment process?",
+      answer: "Payment terms are discussed and documented in the project quotation or agreement. Depending on the project, payments may be structured into advance, milestone and final payments."
+    },
+    {
+      question: "Do you provide website maintenance and technical support?",
+      answer: "Yes. NGDS provides website maintenance and technical support services. The exact scope, coverage and duration depend on the selected service or maintenance agreement."
+    },
+    {
+      question: "Can I request changes during development?",
+      answer: "Yes. Requirements and feedback can be discussed during the development process. Changes are reviewed against the agreed project scope, and additional work may require a revised quotation."
+    },
+    {
+      question: "Do you work with businesses outside Odisha?",
+      answer: "Yes. NGDS operates online, so project discussions and service delivery can be coordinated remotely with clients from different locations."
+    },
+    {
+      question: "How can I get a quotation for my project?",
+      answer: "Visit our Contact page and share your project details, required services and expectations. Our team can review the information and discuss the quotation process."
+    }
+  ];
+
+  const escapeHTML = value =>
+    String(value ?? "").replace(/[&<>"']/g, char => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    })[char]);
+
+  // Generate FAQ items
+  faqList.innerHTML = faqs.map((faq, index) => `
+    <article class="ngds-faq-item">
+
+      <button
+        type="button"
+        class="ngds-faq-question"
+        id="ngdsFaqQuestion${index}"
+        aria-expanded="false"
+        aria-controls="ngdsFaqAnswer${index}">
+
+        <span class="ngds-faq-number">
+          ${String(index + 1).padStart(2, "0")}
+        </span>
+
+        <span class="ngds-faq-question-text">
+          ${escapeHTML(faq.question)}
+        </span>
+
+        <span class="ngds-faq-toggle" aria-hidden="true">
+          <i class="bi bi-plus-lg"></i>
+        </span>
+
+      </button>
+
+      <div
+        class="ngds-faq-answer"
+        id="ngdsFaqAnswer${index}"
+        role="region"
+        aria-labelledby="ngdsFaqQuestion${index}"
+        aria-hidden="true">
+
+        <div class="ngds-faq-answer-inner">
+          <p>${escapeHTML(faq.answer)}</p>
+        </div>
+
+      </div>
+
+    </article>
+  `).join("");
+
+  const faqItems = faqList.querySelectorAll(".ngds-faq-item");
+
+  // Accordion functionality
+  faqItems.forEach(item => {
+
+    const button = item.querySelector(".ngds-faq-question");
+    const answer = item.querySelector(".ngds-faq-answer");
+    const icon = item.querySelector(".ngds-faq-toggle i");
+
+    button.addEventListener("click", () => {
+
+      const isCurrentlyOpen = item.classList.contains("active");
+
+      // Close all other FAQs
+      faqItems.forEach(otherItem => {
+
+        otherItem.classList.remove("active");
+
+        const otherButton =
+          otherItem.querySelector(".ngds-faq-question");
+
+        const otherAnswer =
+          otherItem.querySelector(".ngds-faq-answer");
+
+        const otherIcon =
+          otherItem.querySelector(".ngds-faq-toggle i");
+
+        otherButton.setAttribute("aria-expanded", "false");
+        otherAnswer.setAttribute("aria-hidden", "true");
+
+        otherIcon.className = "bi bi-plus-lg";
+
+      });
+
+      // Open selected FAQ
+      if (!isCurrentlyOpen) {
+
+        item.classList.add("active");
+
+        button.setAttribute("aria-expanded", "true");
+        answer.setAttribute("aria-hidden", "false");
+
+        icon.className = "bi bi-dash-lg";
+
+      }
+
+    });
+
   });
+
+});
+
+
+
+/* =========================================
+   NGDS CONTACT PAGE
+   Dynamic Content + Enquiry Form
+========================================= */
+
+document.addEventListener("DOMContentLoaded", () => {
+  loadContactData();
+  initContactForm();
+});
+
+
+/* =========================================
+   LOAD CONTACT JSON
+========================================= */
+
+async function loadContactData() {
+
+  try {
+
+    const response = await fetch("/assets/data/contact.json");
+
+    if (!response.ok) {
+      throw new Error("Unable to load contact data.");
+    }
+
+    const data = await response.json();
+
+    renderContactServices(data);
+    renderContactProcess(data);
+
+    requestAnimationFrame(() => {
+      initContactAnimations();
+    });
+
+  } catch (error) {
+
+    console.error("NGDS Contact Page:", error);
+
+  }
+
+}
+
+
+/* =========================================
+   SAFE TEXT
+========================================= */
+
+function contactEscape(value = "") {
+
+  return String(value).replace(/[&<>"']/g, char => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#039;"
+  })[char]);
+
+}
+
+
+/* =========================================
+   SERVICE DROPDOWN
+========================================= */
+
+function renderContactServices(data) {
+
+  const select = document.getElementById("contactService");
+
+  if (!select || !Array.isArray(data.services)) return;
+
+  select.innerHTML = `
+    <option value="">Select a service</option>
+
+    ${data.services.map(service => `
+      <option value="${contactEscape(service)}">
+        ${contactEscape(service)}
+      </option>
+    `).join("")}
+  `;
+
+  // Preselect service from URL query
+  const params = new URLSearchParams(window.location.search);
+  const requestedService = params.get("service");
+  const requestedCategory = params.get("category");
+
+  if (requestedService) {
+    const option = [...select.options].find(
+      item => item.value.toLowerCase() === requestedService.toLowerCase()
+    );
+
+    if (option) {
+      select.value = option.value;
+      return;
+    }
+  }
+
+  if (requestedCategory) {
+    const option = [...select.options].find(
+      item => item.value.toLowerCase() === requestedCategory.toLowerCase()
+    );
+
+    if (option) {
+      select.value = option.value;
+    }
+  }
+
+}
+
+
+/* =========================================
+   PROCESS CARDS
+========================================= */
+
+function renderContactProcess(data) {
+
+  const container = document.getElementById("contactProcessGrid");
+
+  if (!container || !Array.isArray(data.process)) return;
+
+  container.innerHTML = data.process.map(item => `
+
+    <article class="contact-process-card">
+
+      <div class="contact-process-card-top">
+
+        <span>${contactEscape(item.number)}</span>
+
+        <i class="bi ${contactEscape(item.icon)}"></i>
+
+      </div>
+
+      <h3>${contactEscape(item.title)}</h3>
+
+      <p>${contactEscape(item.description)}</p>
+
+    </article>
+
+  `).join("");
+
+}
+
+
+/* =========================================
+   FORM VALIDATION
+========================================= */
+
+function initContactForm() {
+
+  const form = document.getElementById("ngdsContactForm");
+
+  if (!form) return;
+
+  const fields = [
+    "contactName",
+    "contactEmail",
+    "contactPhone",
+    "contactService",
+    "contactMessage"
+  ];
+
+  fields.forEach(id => {
+
+    const field = document.getElementById(id);
+
+    if (!field) return;
+
+    field.addEventListener("input", () => {
+      clearContactError(field);
+    });
+
+    field.addEventListener("change", () => {
+      clearContactError(field);
+    });
+
+  });
+
+
+  form.addEventListener("submit", event => {
+
+    event.preventDefault();
+
+    const name = document.getElementById("contactName");
+    const email = document.getElementById("contactEmail");
+    const phone = document.getElementById("contactPhone");
+    const company = document.getElementById("contactCompany");
+    const service = document.getElementById("contactService");
+    const budget = document.getElementById("contactBudget");
+    const message = document.getElementById("contactMessage");
+    const consent = document.getElementById("contactConsent");
+
+    let valid = true;
+
+    fields.forEach(id => {
+      clearContactError(document.getElementById(id));
+    });
+
+    document.querySelector(".contact-consent-error").textContent = "";
+
+
+    // Name
+    if (name.value.trim().length < 2) {
+      showContactError(name, "Please enter your name.");
+      valid = false;
+    }
+
+    // Email
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!emailPattern.test(email.value.trim())) {
+      showContactError(email, "Please enter a valid email address.");
+      valid = false;
+    }
+
+    // Phone
+    const phoneDigits = phone.value.replace(/\D/g, "");
+
+    if (phoneDigits.length < 10 || phoneDigits.length > 15) {
+      showContactError(phone, "Please enter a valid phone number.");
+      valid = false;
+    }
+
+    // Service
+    if (!service.value) {
+      showContactError(service, "Please select a service.");
+      valid = false;
+    }
+
+    // Message
+    if (message.value.trim().length < 10) {
+      showContactError(message, "Please describe your project in at least 10 characters.");
+      valid = false;
+    }
+
+    // Consent
+    if (!consent.checked) {
+      document.querySelector(".contact-consent-error").textContent =
+        "Please agree before submitting your enquiry.";
+
+      valid = false;
+    }
+
+    if (!valid) {
+
+      const firstError = form.querySelector(".contact-error:not(:empty)");
+
+      firstError?.parentElement?.querySelector("input, select, textarea")?.focus();
+
+      return;
+
+    }
+
+
+    // Prepare enquiry message
+    const enquiry = [
+      "NEW PROJECT ENQUIRY — NGDS",
+      "",
+      `Name: ${name.value.trim()}`,
+      `Email: ${email.value.trim()}`,
+      `Phone: ${phone.value.trim()}`,
+      `Business: ${company.value.trim() || "Not provided"}`,
+      `Service: ${service.value}`,
+      `Budget: ${budget.value || "Not specified"}`,
+      "",
+      "Project Details:",
+      message.value.trim()
+    ].join("\n");
+
+
+    // WhatsApp destination
+    const whatsappNumber = "918984240820";
+
+    const whatsappURL =
+      `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(enquiry)}`;
+
+    const button = form.querySelector(".contact-submit-btn");
+
+    button.classList.add("is-loading");
+
+    button.querySelector("span").textContent = "OPENING WHATSAPP...";
+
+    // Open WhatsApp in a new tab
+    const newWindow = window.open(whatsappURL, "_blank");
+
+    if (!newWindow) {
+      button.classList.remove("is-loading");
+      button.querySelector("span").textContent = "SEND YOUR ENQUIRY";
+
+      window.location.href = whatsappURL;
+      return;
+    }
+
+    newWindow.opener = null;
+
+    button.classList.remove("is-loading");
+    button.querySelector("span").textContent = "SEND YOUR ENQUIRY";
+
+  });
+
+}
+
+
+/* =========================================
+   ERROR HELPERS
+========================================= */
+
+function showContactError(field, message) {
+
+  if (!field) return;
+
+  field.classList.add("has-error");
+
+  const error = field.parentElement.querySelector(".contact-error");
+
+  if (error) {
+    error.textContent = message;
+  }
+
+}
+
+
+function clearContactError(field) {
+
+  if (!field) return;
+
+  field.classList.remove("has-error");
+
+  const error = field.parentElement.querySelector(".contact-error");
+
+  if (error) {
+    error.textContent = "";
+  }
+
+}
+
+
+/* =========================================
+   SCROLL ANIMATIONS
+========================================= */
+
+function initContactAnimations() {
+
+  const elements = document.querySelectorAll(`
+    .contact-main-section,
+    .contact-process,
+    .contact-final-cta,
+    .contact-info-item,
+    .contact-process-card
+  `);
+
+  if (
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+    !("IntersectionObserver" in window)
+  ) {
+
+    elements.forEach(element => {
+      element.classList.add("is-visible");
+    });
+
+    return;
+
+  }
+
+
+  const observer = new IntersectionObserver((entries, currentObserver) => {
+
+    entries.forEach(entry => {
+
+      if (entry.isIntersecting) {
+
+        entry.target.classList.add("is-visible");
+
+        currentObserver.unobserve(entry.target);
+
+      }
+
+    });
+
+  }, {
+
+    threshold: 0.12,
+    rootMargin: "0px 0px -30px 0px"
+
+  });
+
+
+  elements.forEach((element, index) => {
+
+    element.classList.add("contact-reveal");
+
+    if (
+      element.classList.contains("contact-info-item") ||
+      element.classList.contains("contact-process-card")
+    ) {
+
+      element.style.setProperty(
+        "--contact-delay",
+        `${(index % 4) * 100}ms`
+      );
+
+    }
+
+    observer.observe(element);
+
+  });
+
 }
 
 
 
-/* =========================================
-   NGDS ABOUT SECTION
-   FETCH + JSON + SWIPER + SWEETALERT2
-========================================= */
+document.addEventListener("DOMContentLoaded", () => {
 
-(() => {
-  "use strict";
+  const CTA_DATA_URL = "/assets/data/cta.json";
 
-  const initNGDSAbout = async () => {
-
-    const description = document.getElementById("aboutDescription");
-    const valuesContainer = document.getElementById("ngdsCoreValues");
-    const approachButton = document.getElementById("aboutApproachBtn");
-
-    // Stop if About section is not available
-    if (!description || !valuesContainer) return;
-
-    let aboutData;
-
-    try {
-      // AJAX / Fetch API
-      const response = await fetch("/assets/data/about.json");
-
-      if (!response.ok) {
-        throw new Error(`HTTP Error: ${response.status}`);
-      }
-
-      aboutData = await response.json();
-
-      // Load company introduction
-      description.textContent = aboutData.description;
-
-      // Generate Core Value cards
-      valuesContainer.innerHTML = aboutData.values.map(value => `
-        <div class="swiper-slide">
-          <article class="ngds-value-card">
-
-            <span class="ngds-value-number">
-              ${value.number}
-            </span>
-
-            <div class="ngds-value-icon">
-              <i class="bi ${value.icon}" aria-hidden="true"></i>
-            </div>
-
-            <h3>${value.title}</h3>
-
-            <p>${value.description}</p>
-
-          </article>
-        </div>
-      `).join("");
-
-      // Initialize Core Values Swiper
-      if (typeof Swiper !== "undefined") {
-
-        new Swiper(".ngds-values-swiper", {
-          slidesPerView: 1,
-          spaceBetween: 16,
-          speed: 650,
-          grabCursor: true,
-          watchOverflow: true,
-
-          navigation: {
-            nextEl: ".ngds-values-next",
-            prevEl: ".ngds-values-prev"
-          },
-
-          pagination: {
-            el: ".ngds-values-pagination",
-            clickable: true
-          },
-
-          breakpoints: {
-            576: {
-              slidesPerView: 2,
-              spaceBetween: 18
-            },
-
-            992: {
-              slidesPerView: 3,
-              spaceBetween: 20
-            }
-          }
-        });
-
-      } else {
-        console.warn("NGDS About: Swiper library not found.");
-      }
-
-    } catch (error) {
-
-      console.error("NGDS About loading error:", error);
-
-      description.textContent =
-        "NextGen Digital Solutions helps businesses build their digital presence through technology, creativity and strategic digital solutions.";
-
-      valuesContainer.innerHTML = `
-        <div class="swiper-slide">
-          <article class="ngds-value-card">
-            <div class="ngds-value-icon">
-              <i class="bi bi-lightbulb"></i>
-            </div>
-            <h3>Innovation</h3>
-            <p>We believe in creative thinking and meaningful digital experiences.</p>
-          </article>
-        </div>
-      `;
-    }
-
-    // SweetAlert2 - Our Approach
-    if (approachButton) {
-
-      approachButton.addEventListener("click", () => {
-
-        if (typeof Swal === "undefined") {
-          alert("We understand your goals, plan the right strategy and build solutions focused on meaningful business growth.");
-          return;
-        }
-
-        const approach = aboutData?.approach || {
-          title: "Our Approach",
-          text: "We understand your goals, plan the right strategy and build solutions focused on meaningful business growth."
-        };
-
-        Swal.fire({
-          title: approach.title,
-          text: approach.text,
-          icon: "info",
-          confirmButtonText: "Got It",
-          confirmButtonColor: "#1769ff",
-          background: "#ffffff",
-          color: "#10213d",
-          width: "480px",
-          customClass: {
-            popup: "ngds-about-popup",
-            confirmButton: "ngds-about-popup-button"
-          }
-        });
-
-      });
-
-    }
-
-  };
-
-  // Initialize when DOM is ready
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initNGDSAbout);
-  } else {
-    initNGDSAbout();
-  }
-
-})();
-
-
-
-
-/* =========================================
-   NGDS SERVICES SECTION
-   FETCH API + JSON + DYNAMIC CARDS
-========================================= */
-
-(() => {
-  "use strict";
-
-  const initNGDSServices = async () => {
-
-    const servicesGrid = document.getElementById("ngdsServicesGrid");
-
-    if (!servicesGrid) return;
-
-    // Prevent HTML injection from dynamic text
-    const escapeHTML = (value) => {
-      return String(value ?? "").replace(/[&<>"']/g, (char) => ({
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#39;"
-      })[char]);
-    };
+  async function loadCTA() {
 
     try {
 
-      // Fetch services JSON
-      const response = await fetch("/assets/data/services.json");
+      const response = await fetch(CTA_DATA_URL);
 
       if (!response.ok) {
-        throw new Error(`HTTP Error: ${response.status}`);
+        throw new Error("Unable to load CTA content.");
       }
 
       const data = await response.json();
 
-      if (!Array.isArray(data.services) || data.services.length === 0) {
-        throw new Error("No services found.");
-      }
-
-      // Generate service cards
-      servicesGrid.innerHTML = data.services.map((service) => {
-
-        const number = escapeHTML(service.number);
-        const title = escapeHTML(service.title);
-        const description = escapeHTML(service.description);
-        const icon = escapeHTML(service.icon);
-
-        // Allow only local service-page links
-        const link = typeof service.link === "string" &&
-          /^\/services\/[a-z0-9-]+\.html$/i.test(service.link)
-          ? service.link
-          : "/services/";
-
-        return `
-          <div class="col-md-6 col-lg-3">
-            <article class="ngds-service-card">
-
-              <div class="ngds-service-card-top">
-                <div class="ngds-service-icon">
-                  <i class="bi ${icon}" aria-hidden="true"></i>
-                </div>
-
-                <span class="ngds-service-number">
-                  ${number}
-                </span>
-              </div>
-
-              <h3>${title}</h3>
-
-              <p>${description}</p>
-
-              <a href="${link}" class="ngds-service-link">
-                Explore Service
-                <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
-              </a>
-
-            </article>
-          </div>
-        `;
-
-      }).join("");
-
-      // Refresh AOS after dynamically adding cards
-      if (typeof AOS !== "undefined") {
-        AOS.refreshHard();
-      }
+      renderCTA(data);
 
     } catch (error) {
 
-      console.error("NGDS Services Error:", error);
-
-      servicesGrid.innerHTML = `
-        <div class="col-12">
-          <div class="ngds-services-error" role="alert">
-            <i class="bi bi-exclamation-circle me-2"></i>
-            Our services are temporarily unavailable.
-            Please refresh the page and try again.
-          </div>
-        </div>
-      `;
+      console.error("CTA Error:", error);
 
     }
 
-  };
-
-  // Initialize after DOM is ready
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initNGDSServices);
-  } else {
-    initNGDSServices();
   }
 
-})();
 
+  function renderCTA(data) {
 
+    // Hero content
+    document.getElementById("ctaEyebrow").textContent =
+      data.eyebrow;
 
+    document.getElementById("ctaHeading").innerHTML =
+      data.heading;
 
-/* =========================================
-   NGDS WHY CHOOSE US
-   FETCH API + JSON + SWEETALERT2
-========================================= */
+    document.getElementById("ctaDescription").textContent =
+      data.description;
 
-(() => {
-  "use strict";
+    document.getElementById("ctaPrimaryText").textContent =
+      data.primaryButton;
 
-  const initNGDSWhy = async () => {
+    document.getElementById("ctaSecondaryText").textContent =
+      data.secondaryButton;
 
-    const description = document.getElementById("ngdsWhyDescription");
-    const cardsContainer = document.getElementById("ngdsWhyCards");
-    const principlesContainer = document.getElementById("ngdsWhyPrinciples");
-    const approachButton = document.getElementById("ngdsWhyApproachBtn");
+    document.getElementById("ctaNote").textContent =
+      data.note;
 
-    if (!description || !cardsContainer || !principlesContainer) return;
 
-    let whyData = null;
+    // Primary button
+    document.getElementById("ctaPrimary").href =
+      "/contact.html";
 
-    // Escape dynamic content before inserting into HTML
-    const escapeHTML = (value) => {
-      return String(value ?? "").replace(/[&<>"']/g, (char) => ({
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#39;"
-      })[char]);
-    };
 
-    try {
-
-      // Fetch JSON data
-      const response = await fetch("/assets/data/why-choose-us.json");
-
-      if (!response.ok) {
-        throw new Error(`HTTP Error: ${response.status}`);
-      }
-
-      whyData = await response.json();
-
-      // Load introduction
-      description.textContent = whyData.description;
-
-      // Generate advantage cards
-      cardsContainer.innerHTML = whyData.advantages.map(item => `
-        <article class="ngds-why-card">
-
-          <div class="ngds-why-card-top">
-
-            <div class="ngds-why-card-icon">
-              <i class="bi ${escapeHTML(item.icon)}" aria-hidden="true"></i>
-            </div>
-
-            <span class="ngds-why-card-number">
-              ${escapeHTML(item.number)}
-            </span>
-
-          </div>
-
-          <h3>${escapeHTML(item.title)}</h3>
-
-          <p>${escapeHTML(item.description)}</p>
-
-        </article>
-      `).join("");
-
-      // Generate working principles
-      principlesContainer.innerHTML = whyData.principles.map(item => `
-        <div class="col-6 col-lg-3">
-
-          <article class="ngds-why-principle-card">
-
-            <div class="ngds-why-principle-top">
-
-              <div class="ngds-why-principle-icon">
-                <i class="bi ${escapeHTML(item.icon)}" aria-hidden="true"></i>
-              </div>
-
-              <span class="ngds-why-principle-number">
-                ${escapeHTML(item.number)}
-              </span>
-
-            </div>
-
-            <h3>${escapeHTML(item.title)}</h3>
-
-            <p>${escapeHTML(item.description)}</p>
-
-          </article>
-
-        </div>
-      `).join("");
-
-      // Refresh AOS for dynamically loaded content
-      if (typeof AOS !== "undefined") {
-        AOS.refreshHard();
-      }
-
-    } catch (error) {
-
-      console.error("NGDS Why Choose Us Error:", error);
-
-      description.textContent =
-        "We combine technology, creativity and business-focused thinking to build practical digital solutions.";
-
-      cardsContainer.innerHTML = `
-        <div class="ngds-why-loading">
-          Unable to load advantages. Please refresh the page.
-        </div>
-      `;
-
-      principlesContainer.innerHTML = `
-        <div class="col-12">
-          <p class="text-muted small">
-            Working principles are temporarily unavailable.
-          </p>
-        </div>
-      `;
-
-    }
-
-    // SweetAlert2 interaction
-    if (approachButton) {
-
-      approachButton.addEventListener("click", () => {
-
-        const approach = whyData?.approach || {
-          title: "The NGDS Difference",
-          text: "We understand your business, plan a suitable solution and focus on quality execution."
-        };
-
-        if (typeof Swal === "undefined") {
-          alert(`${approach.title}\n\n${approach.text}`);
-          return;
-        }
-
-        Swal.fire({
-          title: approach.title,
-          text: approach.text,
-          icon: "info",
-          confirmButtonText: "Let's Connect",
-          confirmButtonColor: "#1769ff",
-          background: "#ffffff",
-          color: "#10213d",
-          width: "480px"
-        }).then(result => {
-          if (result.isConfirmed) {
-            window.location.hash = "contact";
-          }
-        });
-
-      });
-
-    }
-
-  };
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initNGDSWhy);
-  } else {
-    initNGDSWhy();
-  }
-
-})();
-
-
-
-
-/* =========================================
-   NGDS FOUNDER MODULE
-========================================== */
-
-(() => {
-  const initNGDSFounder = async () => {
-    const section = document.getElementById("founder");
-
-    if (!section) return;
-
-    const fields = {
-      name: document.getElementById("founderName"),
-      designation: document.getElementById("founderDesignation"),
-      intro: document.getElementById("founderIntro"),
-      quote: document.getElementById("founderQuote"),
-      signature: document.getElementById("founderSignature")
-    };
-
-    const escapeHTML = (value) => {
-      return String(value ?? "").replace(/[&<>"']/g, (char) => ({
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#039;"
-      })[char]);
-    };
-
-    try {
-      const response = await fetch("/assets/data/founder.json");
-
-      if (!response.ok) {
-        throw new Error("Founder data could not be loaded.");
-      }
-
-      const data = await response.json();
-
-      if (fields.name) {
-        fields.name.textContent = data.name || "";
-      }
-
-      if (fields.designation) {
-        fields.designation.textContent = data.designation || "";
-      }
-
-      if (fields.intro) {
-        fields.intro.textContent = data.intro || "";
-      }
-
-      if (fields.quote) {
-        fields.quote.textContent = data.quote || "";
-      }
-
-      if (fields.signature) {
-        fields.signature.textContent = data.signature || "";
-      }
-
-      if (typeof AOS !== "undefined") {
-        AOS.refreshHard();
-      }
-
-    } catch (error) {
-      console.error("NGDS Founder Module:", error);
-
-      if (fields.intro) {
-        fields.intro.textContent =
-          "We believe in building meaningful digital solutions through technology, creativity and commitment.";
-      }
-
-      if (fields.quote) {
-        fields.quote.textContent =
-          "Every great digital journey begins with an idea.";
-      }
-    }
-  };
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initNGDSFounder);
-  } else {
-    initNGDSFounder();
-  }
-})();
-
-
-
-/* =========================================
-   NGDS PROJECTS MODULE
-========================================== */
-
-(() => {
-  const initNGDSProjects = async () => {
-    const section = document.getElementById("projects");
-    const grid = document.getElementById("ngdsProjectsGrid");
-    const filters = document.getElementById("ngdsProjectFilters");
-
-    if (!section || !grid || !filters) return;
-
-    const allowedProjects = {
-      luxora: "https://chandankumarpanda0820-code.github.io/luxora-estates/",
-      lifedrop: "https://chandankumarpanda0820-code.github.io/LifeDrop/",
-      portfolio: "https://chandankumarpanda0820-code.github.io/Portfolio-chandan/",
-      nexora: "https://chandankumarpanda0820-code.github.io/nexora-institute/"
-    };
-
-    const escapeHTML = (value) => {
-      return String(value ?? "").replace(/[&<>"']/g, (char) => ({
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#039;"
-      })[char]);
-    };
-
-    let projectList = [];
-
-    const renderProjects = (filter = "all") => {
-      const filteredProjects = projectList.filter((project) => {
-        return filter === "all" || project.filter === filter;
-      });
-
-      if (!filteredProjects.length) {
-        grid.innerHTML = `
-          <div class="col-12">
-            <div class="ngds-projects-empty">
-              No projects found in this category.
-            </div>
-          </div>
-        `;
-        return;
-      }
-
-      grid.innerHTML = filteredProjects.map((project) => {
-        const safeURL = allowedProjects[project.id];
-
-        if (!safeURL || project.url !== safeURL) {
-          return "";
-        }
-
-        const tags = Array.isArray(project.tags)
-          ? project.tags.map((tag) =>
-            `<span class="ngds-project-tag">${escapeHTML(tag)}</span>`
-          ).join("")
-          : "";
-
-        return `
-          <div class="col-md-6 col-xl-3"
-               data-aos="fade-up">
-
-            <article class="ngds-project-card">
-
-              <div class="ngds-project-preview theme-${escapeHTML(project.theme)}">
-
-                <div class="ngds-project-browser">
-
-                  <div class="ngds-project-browser-top">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                  </div>
-
-                  <div class="ngds-project-browser-body">
-                    <div class="ngds-project-preview-mark">
-                      <i class="bi ${escapeHTML(project.icon)}"></i>
-                    </div>
-
-                    <span class="ngds-project-preview-kicker">
-                      ${escapeHTML(project.previewKicker)}
-                    </span>
-
-                    <div class="ngds-project-preview-title">
-                      ${escapeHTML(project.previewTitle)}
-                    </div>
-
-                    <p class="ngds-project-preview-subtitle">
-                      ${escapeHTML(project.previewSubtitle)}
-                    </p>
-                  </div>
-
-                </div>
-              </div>
-
-              <div class="ngds-project-content">
-
-                <div class="ngds-project-meta">
-                  <span class="ngds-project-category">
-                    ${escapeHTML(project.category)}
-                  </span>
-
-                  <span class="ngds-project-number">
-                    ${escapeHTML(project.number)}
-                  </span>
-                </div>
-
-                <h3 class="ngds-project-title">
-                  ${escapeHTML(project.name)}
-                </h3>
-
-                <p class="ngds-project-description">
-                  ${escapeHTML(project.description)}
-                </p>
-
-                <div class="ngds-project-tags">
-                  ${tags}
-                </div>
-
-                <div class="ngds-project-card-footer">
-                  <span class="ngds-project-type">
-                    ${escapeHTML(project.type)}
-                  </span>
-
-                  <a
-                    href="${safeURL}"
-                    class="ngds-project-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="View ${escapeHTML(project.name)} live website"
-                  >
-                    Live Preview
-                    <i class="bi bi-arrow-up-right"></i>
-                  </a>
-                </div>
-
-              </div>
-            </article>
-          </div>
-        `;
-      }).join("");
-
-      if (typeof AOS !== "undefined") {
-        AOS.refreshHard();
-      }
-    };
-
-    try {
-      const response = await fetch("/assets/data/projects.json");
-
-      if (!response.ok) {
-        throw new Error("Projects data could not be loaded.");
-      }
-
-      const data = await response.json();
-
-      projectList = Array.isArray(data.projects)
-        ? data.projects
-        : [];
-
-      renderProjects();
-
-      filters.addEventListener("click", (event) => {
-        const button = event.target.closest("[data-filter]");
-
-        if (!button || !filters.contains(button)) return;
-
-        filters.querySelectorAll("[data-filter]").forEach((item) => {
-          item.classList.toggle("active", item === button);
-        });
-
-        renderProjects(button.dataset.filter);
-      });
-
-    } catch (error) {
-      console.error("NGDS Projects Module:", error);
-
-      grid.innerHTML = `
-        <div class="col-12">
-          <div class="ngds-projects-empty">
-            Projects could not be loaded. Please refresh the page.
-          </div>
-        </div>
-      `;
-    }
-  };
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initNGDSProjects);
-  } else {
-    initNGDSProjects();
-  }
-})();
-
-
-
-/* =========================================
-   NGDS INTERACTIVE PROCESS ENGINE
-========================================== */
-
-(() => {
-  const initNGDSProcess = async () => {
-    const section = document.getElementById("our-process");
-
-    if (!section) return;
-
-    const elements = {
-      steps: document.getElementById("ngdsProcessSteps"),
-      phase: document.getElementById("ngdsProcessPhase"),
-      title: document.getElementById("ngdsProcessTitle"),
-      description: document.getElementById("ngdsProcessDescription"),
-      output: document.getElementById("ngdsProcessOutput"),
-      icon: document.getElementById("ngdsProcessVisualIcon"),
-      status: document.getElementById("ngdsProcessVisualStatus"),
-      counter: document.getElementById("ngdsProcessCounter"),
-      progress: section.querySelector(".ngds-process-progress-fill"),
-      previous: document.getElementById("ngdsProcessPrevious"),
-      next: document.getElementById("ngdsProcessNext")
-    };
-
-    if (Object.values(elements).some((element) => !element)) {
-      console.error("NGDS Process: Required elements are missing.");
-      return;
-    }
-
-    const escapeHTML = (value) => {
-      return String(value ?? "").replace(/[&<>"']/g, (char) => ({
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#039;"
-      })[char]);
-    };
-
-    let processData = [];
-    let activeIndex = 0;
-
-    const updateProcess = (index) => {
-      if (index < 0 || index >= processData.length) return;
-
-      activeIndex = index;
-
-      const item = processData[index];
-
-      elements.phase.textContent = item.phase;
-      elements.title.textContent = item.title;
-      elements.description.textContent = item.description;
-      elements.output.textContent = item.output;
-      elements.status.textContent = item.status;
-
-      elements.icon.innerHTML = `
-        <i class="bi ${escapeHTML(item.icon)}"></i>
-      `;
-
-      elements.counter.textContent =
-        `${String(index + 1).padStart(2, "0")} / ${String(processData.length).padStart(2, "0")}`;
-
-      elements.progress.style.width =
-        `${(index / (processData.length - 1)) * 100}%`;
-
-      elements.steps.querySelectorAll("[data-step]").forEach((button, i) => {
-        const active = i === index;
-
-        button.classList.toggle("active", active);
-        button.setAttribute("aria-pressed", String(active));
-      });
-
-      elements.previous.disabled = index === 0;
-      elements.next.disabled = index === processData.length - 1;
-    };
-
-    try {
-      const response = await fetch("/assets/data/process.json");
-
-      if (!response.ok) {
-        throw new Error("Process data could not be loaded.");
-      }
-
-      const data = await response.json();
-
-      if (!Array.isArray(data.process) || data.process.length < 2) {
-        throw new Error("Invalid process data.");
-      }
-
-      processData = data.process;
-
-      // Build step buttons from JSON.
-      elements.steps.innerHTML = processData.map((item, index) => `
-        <button
-          class="ngds-process-step ${index === 0 ? "active" : ""}"
-          type="button"
-          data-step="${index}"
-          aria-pressed="${index === 0 ? "true" : "false"}"
-        >
-          <span class="ngds-process-step-number">
-            ${escapeHTML(item.number)}
-          </span>
-
-          <span class="ngds-process-step-icon">
-            <i class="bi ${escapeHTML(item.icon)}"></i>
-          </span>
-
-          <span class="ngds-process-step-name">
-            ${escapeHTML(item.name)}
-          </span>
-        </button>
-      `).join("");
-
-      elements.steps.addEventListener("click", (event) => {
-        const button = event.target.closest("[data-step]");
-
-        if (!button || !elements.steps.contains(button)) return;
-
-        updateProcess(Number(button.dataset.step));
-      });
-
-      elements.previous.addEventListener("click", () => {
-        updateProcess(activeIndex - 1);
-      });
-
-      elements.next.addEventListener("click", () => {
-        updateProcess(activeIndex + 1);
-      });
-
-      updateProcess(0);
-
-      if (typeof AOS !== "undefined") {
-        AOS.refreshHard();
-      }
-
-    } catch (error) {
-      console.error("NGDS Process Module:", error);
-
-      elements.title.textContent = "Our Approach, Your Growth.";
-      elements.description.textContent =
-        "We understand your requirements, plan carefully, develop your solution and support your digital journey.";
-      elements.output.textContent = "A solution built around your goals";
-      elements.phase.textContent = "THE NGDS APPROACH";
-      elements.status.textContent = "PROCESS INFORMATION";
-      elements.steps.innerHTML = "";
-      elements.previous.disabled = true;
-      elements.next.disabled = true;
-    }
-  };
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initNGDSProcess);
-  } else {
-    initNGDSProcess();
-  }
-})();
-
-
-
-/* =========================================
-   NGDS FAQ KNOWLEDGE HUB
-========================================== */
-
-(() => {
-  const initNGDSFAQ = async () => {
-    const section = document.getElementById("faq");
-
-    if (!section) return;
-
-    const list = document.getElementById("ngdsFaqList");
-    const search = document.getElementById("ngdsFaqSearch");
-    const categories = document.getElementById("ngdsFaqCategories");
-    const count = document.getElementById("ngdsFaqCount");
-    const empty = document.getElementById("ngdsFaqNoResults");
-
-    if (!list || !search || !categories || !count || !empty) return;
-
-    let faqData = [];
-    let activeCategory = "all";
-    let activeQuestion = null;
-    let searchTerm = "";
-
-    const escapeHTML = (value) => {
-      return String(value ?? "").replace(/[&<>"']/g, (char) => ({
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#039;"
-      })[char]);
-    };
-
-    const renderFAQ = () => {
-      const filteredFAQs = faqData.filter((faq) => {
-        const matchesCategory =
-          activeCategory === "all" ||
-          faq.category === activeCategory;
-
-        const searchableText =
-          `${faq.question} ${faq.answer}`.toLowerCase();
-
-        const matchesSearch =
-          searchableText.includes(searchTerm);
-
-        return matchesCategory && matchesSearch;
-      });
-
-      count.textContent =
-        `${String(filteredFAQs.length).padStart(2, "0")} QUESTIONS`;
-
-      empty.hidden = filteredFAQs.length !== 0;
-
-      list.innerHTML = filteredFAQs.map((faq, index) => {
-        const isOpen = faq.id === activeQuestion;
-
-        return `
-          <article class="ngds-faq-item ${isOpen ? "open" : ""}">
-
-            <button
-              type="button"
-              class="ngds-faq-question"
-              id="ngdsFaqQuestion${index}"
-              aria-expanded="${isOpen}"
-              aria-controls="ngdsFaqAnswer${index}"
-              data-faq-id="${escapeHTML(faq.id)}"
-            >
-
-              <span class="ngds-faq-question-number">
-                ${String(index + 1).padStart(2, "0")}
-              </span>
-
-              <span class="ngds-faq-question-text">
-                ${escapeHTML(faq.question)}
-              </span>
-
-              <span class="ngds-faq-question-icon">
-                <i class="bi bi-plus-lg"></i>
-              </span>
-
-            </button>
-
-            <div
-              class="ngds-faq-answer"
-              id="ngdsFaqAnswer${index}"
-              role="region"
-              aria-labelledby="ngdsFaqQuestion${index}"
-              ${isOpen ? "" : "inert"}
-            >
-
-              <div class="ngds-faq-answer-inner">
-                <div class="ngds-faq-answer-content">
-                  <p>${escapeHTML(faq.answer)}</p>
-                </div>
-              </div>
-
-            </div>
-
-          </article>
-        `;
-      }).join("");
-
-      if (typeof AOS !== "undefined") {
-        AOS.refreshHard();
-      }
-    };
-
-    // Accordion click
-    list.addEventListener("click", (event) => {
-      const button = event.target.closest("[data-faq-id]");
-
-      if (!button || !list.contains(button)) return;
-
-      const selectedId = button.dataset.faqId;
-
-      activeQuestion =
-        activeQuestion === selectedId ? null : selectedId;
-
-      renderFAQ();
-    });
-
-    // Category filter
-    categories.addEventListener("click", (event) => {
-      const button = event.target.closest("[data-category]");
-
-      if (!button || !categories.contains(button)) return;
-
-      activeCategory = button.dataset.category;
-      activeQuestion = null;
-
-      categories.querySelectorAll("[data-category]").forEach((item) => {
-        const isActive = item === button;
-
-        item.classList.toggle("active", isActive);
-        item.setAttribute("aria-pressed", String(isActive));
-      });
-
-      renderFAQ();
-    });
-
-    // Search
-    search.addEventListener("input", () => {
-      searchTerm = search.value.trim().toLowerCase();
-      activeQuestion = null;
-      renderFAQ();
-    });
-
-    try {
-      const response = await fetch("/assets/data/faq.json");
-
-      if (!response.ok) {
-        throw new Error("FAQ data could not be loaded.");
-      }
-
-      const data = await response.json();
-
-      faqData = Array.isArray(data.faqs)
-        ? data.faqs.map((faq, index) => ({
-          ...faq,
-          id: `faq-${index + 1}`
-        }))
-        : [];
-
-      renderFAQ();
-
-    } catch (error) {
-      console.error("NGDS FAQ Module:", error);
-
-      list.innerHTML = `
-        <div class="ngds-faq-loading">
-          FAQ information could not be loaded.
-          Please refresh the page.
-        </div>
-      `;
-
-      count.textContent = "UNAVAILABLE";
-    }
-  };
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initNGDSFAQ);
-  } else {
-    initNGDSFAQ();
-  }
-})();
-
-
-
-
-/* =========================================
-   NGDS CONTACT FORM - WHATSAPP INTEGRATION
-========================================== */
-
-(() => {
-  const initNGDSContact = () => {
-
-    const form = document.getElementById("ngdsContactForm");
-
-    if (!form || form.dataset.initialized === "true") return;
-
-    form.dataset.initialized = "true";
-
-    const fields = {
-      name: document.getElementById("ngdsContactName"),
-      email: document.getElementById("ngdsContactEmail"),
-      phone: document.getElementById("ngdsContactPhone"),
-      service: document.getElementById("ngdsContactService"),
-      budget: document.getElementById("ngdsContactBudget"),
-      message: document.getElementById("ngdsContactMessage"),
-      consent: document.getElementById("ngdsContactConsent")
-    };
-
-    const errors = {
-      name: document.getElementById("ngdsContactNameError"),
-      email: document.getElementById("ngdsContactEmailError"),
-      service: document.getElementById("ngdsContactServiceError"),
-      message: document.getElementById("ngdsContactMessageError")
-    };
-
-    // NGDS WhatsApp number with country code.
-    const whatsappNumber = "918984240820";
-
-    const showError = (field, message) => {
-      errors[field].textContent = message;
-    };
-
-    const clearErrors = () => {
-      Object.values(errors).forEach((element) => {
-        element.textContent = "";
-      });
-    };
-
-    const isValidEmail = (email) => {
-      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-    };
-
-    form.addEventListener("submit", (event) => {
-
-      event.preventDefault();
-      clearErrors();
-
-      const name = fields.name.value.trim();
-      const email = fields.email.value.trim();
-      const phone = fields.phone.value.trim();
-      const service = fields.service.value;
-      const budget = fields.budget.value || "Not specified";
-      const message = fields.message.value.trim();
-
-      let valid = true;
-
-      if (name.length < 2) {
-        showError("name", "Please enter your name.");
-        valid = false;
-      }
-
-      if (!isValidEmail(email)) {
-        showError("email", "Please enter a valid email address.");
-        valid = false;
-      }
-
-      if (!service) {
-        showError("service", "Please select a service.");
-        valid = false;
-      }
-
-      if (message.length < 10) {
-        showError("message", "Please enter at least 10 characters.");
-        valid = false;
-      }
-
-      if (!fields.consent.checked) {
-        valid = false;
-
-        if (typeof Swal !== "undefined") {
-          Swal.fire({
-            icon: "warning",
-            title: "Consent Required",
-            text: "Please agree to be contacted regarding your enquiry."
-          });
-        } else {
-          alert("Please agree to be contacted regarding your enquiry.");
-        }
-      }
-
-      if (!valid) {
-        const firstError = Object.values(errors).find(
-          element => element.textContent
-        );
-
-        if (firstError) {
-          firstError.scrollIntoView({
-            behavior: "smooth",
-            block: "center"
-          });
-        }
-
-        return;
-      }
-
-      // Prepare WhatsApp message.
-      const whatsappMessage = [
-        "*NEW PROJECT ENQUIRY - NGDS*",
-        "━━━━━━━━━━━━━━━━━━",
-        "",
-        `*Name:* ${name}`,
-        `*Email:* ${email}`,
-        `*Phone:* ${phone || "Not provided"}`,
-        `*Required Service:* ${service}`,
-        `*Estimated Budget:* ${budget}`,
-        "",
-        "*PROJECT DETAILS*",
-        message,
-        "",
-        "━━━━━━━━━━━━━━━━━━",
-        "Enquiry submitted through NGDS Website."
-      ].join("\n");
-
-      const whatsappURL =
-        `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
-
-      // Open WhatsApp from the user's submit action.
-      window.open(
-        whatsappURL,
-        "_blank",
-        "noopener,noreferrer"
+    // WhatsApp button
+    const whatsappMessage =
+      encodeURIComponent(
+        "Hello NGDS, I am interested in your digital services. Let's discuss my project."
       );
 
+    document.getElementById("ctaSecondary").href =
+      `https://wa.me/${data.whatsappNumber}?text=${whatsappMessage}`;
+
+    document.getElementById("ctaSecondary").target = "_blank";
+
+    document.getElementById("ctaSecondary").rel =
+      "noopener noreferrer";
+
+
+    // Services
+    const serviceContainer =
+      document.getElementById("ctaServices");
+
+    serviceContainer.innerHTML = "";
+
+    data.services.forEach(service => {
+
+      const item = document.createElement("div");
+
+      item.className = "cta-service-item";
+
+      const icon = document.createElement("i");
+      icon.className = `bi ${service.icon}`;
+      icon.setAttribute("aria-hidden", "true");
+
+      const heading = document.createElement("h3");
+      heading.textContent = service.title;
+
+      item.append(icon, heading);
+
+      serviceContainer.appendChild(item);
+
     });
 
-    // Clear errors while typing.
-    fields.name.addEventListener("input", () => {
-      errors.name.textContent = "";
-    });
 
-    fields.email.addEventListener("input", () => {
-      errors.email.textContent = "";
-    });
+    // Final CTA
+    document.getElementById("ctaFinalHeading").textContent =
+      data.finalHeading;
 
-    fields.service.addEventListener("change", () => {
-      errors.service.textContent = "";
-    });
+    document.getElementById("ctaFinalDescription").textContent =
+      data.finalDescription;
 
-    fields.message.addEventListener("input", () => {
-      errors.message.textContent = "";
-    });
-
-  };
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initNGDSContact);
-  } else {
-    initNGDSContact();
   }
 
-})();
+
+  loadCTA();
+
+});
 
 
 
 
-/* =========================================
-   NGDS FOOTER
-========================================== */
+const copyrightYear = document.getElementById("ngdsCopyrightYear");
 
-(() => {
+if (copyrightYear) {
+    copyrightYear.textContent = new Date().getFullYear();
+}
 
-  const yearElement = document.getElementById("ngdsFooterYear");
 
-  if (yearElement) {
-    yearElement.textContent = new Date().getFullYear();
-  }
-
-})();

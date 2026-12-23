@@ -1,0 +1,45 @@
+{
+  "eyebrow": "YOUR DIGITAL JOURNEY STARTS HERE",
+  "heading": "Have an idea? <span>Let's build it.</span>",
+  "description": "From a powerful website to complete digital solutions, we help businesses turn ambitious ideas into meaningful digital experiences.",
+  "primaryButton": "Start Your Project",
+  "secondaryButton": "Chat With Us",
+  "note": "Let's discuss your idea and explore what's possible.",
+  "services": [
+    {
+      "title": "Website Development",
+      "icon": "bi-window"
+    },
+    {
+      "title": "Digital Marketing",
+      "icon": "bi-megaphone"
+    },
+    {
+      "title": "SEO Solutions",
+      "icon": "bi-search"
+    },
+    {
+      "title": "Creative & Branding",
+      "icon": "bi-palette"
+    },
+    {
+      "title": "E-Commerce Solutions",
+      "icon": "bi-cart3"
+    },
+    {
+      "title": "App Development",
+      "icon": "bi-phone"
+    },
+    {
+      "title": "Business Software",
+      "icon": "bi-grid-1x2"
+    },
+    {
+      "title": "AI & Automation",
+      "icon": "bi-cpu"
+    }
+  ],
+  "finalHeading": "Your next big move starts with one conversation.",
+  "finalDescription": "Tell us what you want to create. Let's explore the right digital solution for your business.",
+  "whatsappNumber": "918984240820"
+}

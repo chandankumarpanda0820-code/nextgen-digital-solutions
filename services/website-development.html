@@ -48,13 +48,14 @@
        4. FAVICON & BRAND IDENTITY
   ========================================== -->
 
-  <!-- FAVICON -->
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="shortcut icon" href="/favicon.ico">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-  <link rel="apple-touch-icon" href="https://nextgendigitalsbp.services/assets/images/logo/logo.png">
-
+  <!-- NGDS FAVICON -->
+  <link rel="icon" type="image/png" href="/favicon-96x96.png?v=2" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
+  <link rel="shortcut icon" href="/favicon.ico?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+  <meta name="apple-mobile-web-app-title" content="NextGen Digital Solutions">
+  <link rel="manifest" href="/site.webmanifest?v=2">
 
   <!-- =========================================
        5. OPEN GRAPH / FACEBOOK / LINKEDIN
@@ -372,715 +373,487 @@
 
 <body>
 
-  <!-- ================================
-     NGDS PREMIUM NAVIGATION
-================================= -->
 
-  <header class="ngds-header" id="ngdsHeader">
+  <div class="wd-page">
 
-    <nav class="ngds-navbar" aria-label="Main navigation">
-
-      <!-- BRAND -->
-      <a href="/index.html#home" class="ngds-brand" aria-label="NGDS Home">
-        <span class="ngds-logo-box">
-         <img
-    src="/assets/images/logo/logo.png"
-    alt="NextGen Digital Solutions"
-    class="ngds-logo"
-    width="180"
-    height="60"
-    fetchpriority="high"
-    decoding="async"
->
-        </span>
-
-        <span class="ngds-brand-info">
-          <strong>NextGen<span class="ngds-brand-dot">.</span></strong>
-          <span class="ngds-brand-subtitle">
-            DIGITAL SOLUTIONS
-            <small>NGDS</small>
-          </span>
-        </span>
+    <!-- TOP BAR -->
+    <div class="wd-topbar">
+      <a href="../index.html" class="wd-logo">
+        <img src="../assets/images/logo/logo.png" alt="NGDS Logo">
       </a>
 
-      <!-- MOBILE TOGGLE -->
-      <button class="ngds-menu-toggle" id="ngdsMenuToggle" type="button" aria-label="Open navigation"
-        aria-expanded="false" aria-controls="ngdsNavMenu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <!-- NAVIGATION MENU -->
-      <div class="ngds-nav-menu" id="ngdsNavMenu">
-
-        <div class="ngds-nav-links">
-
-          <a href="/index.html#home" class="ngds-nav-link">
-            <i class="bi bi-house-door"></i>
-            <span>Home</span>
-          </a>
-
-          <a href="/index.html#about" class="ngds-nav-link">
-            <i class="bi bi-buildings"></i>
-            <span>About</span>
-          </a>
-
-          <!-- SERVICES -->
-          <div class="ngds-dropdown" id="ngdsServicesDropdown">
-
-            <button class="ngds-nav-link ngds-dropdown-toggle" id="ngdsServicesToggle" type="button"
-              aria-expanded="false" aria-controls="ngdsServicesMenu">
-              <i class="bi bi-grid"></i>
-              <span>Services</span>
-              <i class="bi bi-chevron-down ngds-chevron"></i>
-            </button>
-
-            <div class="ngds-dropdown-menu" id="ngdsServicesMenu">
-
-              <div class="ngds-dropdown-heading">
-                <span>WHAT WE DO</span>
-                <strong>Digital Solutions For Growth.</strong>
-                <small>Explore our expertise and services.</small>
-              </div>
-
-              <a href="/services/website-development.html">
-                <span class="ngds-service-icon"><i class="bi bi-code-slash"></i></span>
-                <span><b>Website Development</b><small>Websites & Applications</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/website-maintenance.html">
-                <span class="ngds-service-icon"><i class="bi bi-gear-wide-connected"></i></span>
-                <span><b>Website Maintenance</b><small>Updates & Technical Support</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/digital-marketing.html">
-                <span class="ngds-service-icon"><i class="bi bi-megaphone"></i></span>
-                <span><b>Digital Marketing</b><small>Grow Your Online Presence</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/seo-services.html">
-                <span class="ngds-service-icon"><i class="bi bi-search"></i></span>
-                <span><b>SEO Services</b><small>Search Engine Visibility</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/creative-branding.html">
-                <span class="ngds-service-icon"><i class="bi bi-palette"></i></span>
-                <span><b>Creative Branding</b><small>Visual Brand Identity</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/ecommerce-solutions.html">
-                <span class="ngds-service-icon"><i class="bi bi-cart3"></i></span>
-                <span><b>E-Commerce Solutions</b><small>Online Business Solutions</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/hosting-domain.html">
-                <span class="ngds-service-icon"><i class="bi bi-globe2"></i></span>
-                <span><b>Hosting & Domain</b><small>Reliable Infrastructure</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/wifi-networking.html">
-                <span class="ngds-service-icon"><i class="bi bi-wifi"></i></span>
-                <span><b>WiFi Networking</b><small>Smart Connectivity</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-            </div>
-          </div>
-
-          <a href="/index.html#why-choose-us" class="ngds-nav-link">
-            <i class="bi bi-patch-check"></i>
-            <span>Why Us</span>
-          </a>
-
-          <!-- MORE DROPDOWN -->
-          <div class="ngds-dropdown ngds-more-dropdown">
-
-            <button class="ngds-nav-link ngds-dropdown-toggle" type="button" aria-expanded="false"
-              aria-controls="ngdsMoreMenu">
-              <i class="bi bi-three-dots"></i>
-              <span>Explore</span>
-              <i class="bi bi-chevron-down ngds-chevron"></i>
-            </button>
-
-            <div class="ngds-dropdown-menu ngds-more-menu" id="ngdsMoreMenu">
-
-              <a href="/index.html#founder">
-                <i class="bi bi-person-badge"></i>
-                <span><b>Founder</b><small>Meet our founder</small></span>
-              </a>
-
-              <a href="/index.html#projects">
-                <i class="bi bi-briefcase"></i>
-                <span><b>Projects</b><small>Our work & portfolio</small></span>
-              </a>
-
-              <a href="/index.html#our-process">
-                <i class="bi bi-diagram-3"></i>
-                <span><b>Our Process</b><small>How we work</small></span>
-              </a>
-
-              <a href="/assets/documents/Udyam Registration Certificate.pdf" target="_blank" rel="noopener noreferrer">
-                <i class="bi bi-patch-check"></i>
-                <span><b>MSME Certificate</b><small>Official registration</small></span>
-              </a>
-
-              <a href="/index.html#faq">
-                <i class="bi bi-question-circle"></i>
-                <span><b>FAQ</b><small>Common questions</small></span>
-              </a>
-
-            </div>
-          </div>
-
-          <a href="/index.html#contact" class="ngds-nav-link">
-            <i class="bi bi-envelope"></i>
-            <span>Contact</span>
-          </a>
-
-        </div>
-
-        <!-- RIGHT ACTION -->
-        <div class="ngds-nav-actions">
-
-          <a href="/index.html#contact" class="ngds-nav-cta">
-            <span>Let's Talk</span>
-            <i class="bi bi-arrow-up-right"></i>
-          </a>
-
-        </div>
-
+      <div class="wd-top-label">
+        <span class="wd-status-dot"></span>
+        DIGITAL SOLUTIONS / 01
       </div>
-    </nav>
 
-    <div class="ngds-scroll-progress" id="ngdsScrollProgress"></div>
-
-  </header>
-
-  <!-- MOBILE BACKDROP -->
-  <div class="ngds-mobile-overlay" id="ngdsMobileOverlay"></div>
-
-
-
-
-
-    <main class="ngds-webdev-page">
-
-    <!-- BREADCRUMB -->
-    <div class="webdev-breadcrumb">
-      <div class="container">
-        <a href="/">Home</a>
-        <i class="bi bi-chevron-right"></i>
-        <a href="/services.html">Services</a>
-        <i class="bi bi-chevron-right"></i>
-        <span>Website Development</span>
-      </div>
+      <a href="../contact.html" class="wd-top-contact">
+        START A PROJECT <i class="bi bi-arrow-up-right"></i>
+      </a>
     </div>
 
     <!-- HERO -->
-    <section class="webdev-hero">
-      <div class="webdev-orb webdev-orb-one"></div>
-      <div class="webdev-orb webdev-orb-two"></div>
+    <section class="wd-hero">
 
-      <div class="container">
-        <div class="webdev-hero-grid">
+      <div class="wd-hero-left">
 
-          <div class="webdev-hero-content reveal">
-            <div class="webdev-eyebrow">
-              <span class="webdev-live-dot"></span>
-              DIGITAL EXPERIENCES THAT WORK
-            </div>
+        <div class="wd-eyebrow">
+          <span>01 — OUR SERVICES</span>
+          <span>WEBSITE DEVELOPMENT</span>
+        </div>
 
-            <h1>
-              We Build Websites
-              <span>That Build Businesses.</span>
-            </h1>
+        <h1>
+          Digital ideas.<br>
+          <span>Built to</span><br>
+          <em>perform.</em>
+        </h1>
 
-            <p class="webdev-hero-description">
-              Your website is more than just an online presence.
-              It is your digital identity, your sales platform and
-              the first impression of your business.
-            </p>
+        <p class="wd-hero-description">
+          We create purposeful digital experiences that help businesses
+          establish their presence, connect with customers and grow online.
+        </p>
 
-            <div class="webdev-hero-actions">
-              <a href="#webdev-contact" class="webdev-primary-btn">
-                Start Your Project
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
+        <div class="wd-hero-actions">
+          <a href="#wd-services" class="wd-primary-btn">
+            EXPLORE SERVICES <i class="bi bi-arrow-down-right"></i>
+          </a>
 
-              <a href="#webdev-services" class="webdev-secondary-btn">
-                Explore Services
-                <i class="bi bi-arrow-down"></i>
-              </a>
-            </div>
+          <a href="../contact.html" class="wd-text-link">
+            DISCUSS YOUR PROJECT <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
 
-            <div class="webdev-hero-meta">
-              <div>
-                <strong>01</strong>
-                <span>Strategy First</span>
-              </div>
-              <div>
-                <strong>02</strong>
-                <span>Modern Design</span>
-              </div>
-              <div>
-                <strong>03</strong>
-                <span>Built to Grow</span>
-              </div>
-            </div>
+        <div class="wd-hero-bottom">
+          <span>DESIGN / DEVELOPMENT / EXPERIENCE</span>
+          <span>NGDS — 2026</span>
+        </div>
+
+      </div>
+
+      <div class="wd-hero-right">
+
+        <div class="wd-visual-frame">
+
+          <div class="wd-visual-top">
+            <span>NGDS / WEB STUDIO</span>
+            <span>01.12</span>
           </div>
 
-          <div class="webdev-hero-visual reveal">
-            <div class="webdev-artboard">
-
-              <div class="webdev-visual-top">
-                <span class="visual-status">
-                  <span></span> LIVE PREVIEW
-                </span>
-                <span class="visual-dots">•••</span>
+          <div class="wd-browser">
+            <div class="wd-browser-head">
+              <div class="wd-browser-dots">
+                <i></i><i></i><i></i>
               </div>
+              <div class="wd-browser-url">yourbusiness.com</div>
+              <i class="bi bi-three-dots"></i>
+            </div>
 
-              <div class="webdev-browser-window">
-                <div class="webdev-browser-bar">
-                  <div class="webdev-browser-dots">
-                    <span></span><span></span><span></span>
-                  </div>
-                  <div class="webdev-browser-address">
-                    yourbusiness.com
-                  </div>
-                </div>
+            <div class="wd-browser-content">
 
-                <div class="webdev-browser-page">
-                  <div class="webdev-preview-nav">
-                    <div class="preview-logo"></div>
-                    <div class="preview-menu">
-                      <span></span><span></span><span></span>
-                    </div>
-                  </div>
-
-                  <div class="webdev-preview-hero">
-                    <div class="webdev-preview-copy">
-                      <span class="preview-label"></span>
-                      <div class="preview-heading"></div>
-                      <div class="preview-heading short"></div>
-                      <div class="preview-line"></div>
-                      <div class="preview-line small"></div>
-                      <div class="preview-button"></div>
-                    </div>
-
-                    <div class="webdev-preview-art">
-                      <div class="webdev-preview-shape shape-one"></div>
-                      <div class="webdev-preview-shape shape-two"></div>
-                      <div class="webdev-preview-shape shape-three"></div>
-                      <div class="webdev-preview-circle"></div>
-                    </div>
-                  </div>
-
-                  <div class="webdev-preview-cards">
-                    <span></span><span></span><span></span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="webdev-floating-card webdev-floating-card-one">
-                <i class="bi bi-phone"></i>
+              <div class="wd-demo-nav">
+                <strong>BRAND.</strong>
                 <div>
-                  <strong>100% Responsive</strong>
-                  <small>Every screen, every device</small>
+                  <span>Home</span>
+                  <span>About</span>
+                  <span>Contact</span>
                 </div>
               </div>
 
-              <div class="webdev-floating-card webdev-floating-card-two">
-                <i class="bi bi-lightning-charge-fill"></i>
-                <div>
-                  <strong>Modern Experience</strong>
-                  <small>Designed for your audience</small>
-                </div>
+              <div class="wd-demo-hero">
+                <span>WELCOME TO THE FUTURE</span>
+                <h2>Build your<br>digital world.</h2>
+                <p>Creative solutions for modern businesses.</p>
+                <div class="wd-demo-button">DISCOVER MORE ↗</div>
               </div>
 
-              <div class="webdev-visual-footer">
-                <span>DESIGN</span>
-                <span>DEVELOPMENT</span>
-                <span>GROWTH</span>
+              <div class="wd-demo-bottom">
+                <div></div>
+                <div></div>
+                <div></div>
               </div>
 
             </div>
           </div>
+
+          <div class="wd-floating-card wd-float-one">
+            <i class="bi bi-code-slash"></i>
+            <div>
+              <strong>Clean Code</strong>
+              <span>Built with purpose</span>
+            </div>
+          </div>
+
+          <div class="wd-floating-card wd-float-two">
+            <i class="bi bi-phone"></i>
+            <div>
+              <strong>Responsive</strong>
+              <span>Every screen matters</span>
+            </div>
+          </div>
+
+          <div class="wd-visual-index">WEB / 001</div>
 
         </div>
+
+      </div>
+
+    </section>
+
+    <!-- INTRO STRIP -->
+    <section class="wd-intro-strip">
+      <div class="wd-intro-number">12</div>
+
+      <div class="wd-intro-content">
+        <span>OUR WEB DEVELOPMENT CAPABILITIES</span>
+        <h2>One digital partner. Multiple ways to build your online presence.</h2>
+      </div>
+
+      <div class="wd-intro-arrow">
+        <i class="bi bi-arrow-down-right"></i>
       </div>
     </section>
 
     <!-- SERVICES -->
-    <section class="webdev-services section-space" id="webdev-services">
-      <div class="container">
+    <section class="wd-services" id="wd-services">
 
-        <div class="webdev-section-heading reveal">
-          <span class="webdev-section-label">WHAT WE CREATE</span>
-          <h2>Website Solutions for <span>Every Business.</span></h2>
-          <p>
-            From a professional business website to a powerful
-            custom web application, we build digital solutions
-            around your goals.
-          </p>
+      <div class="wd-section-heading">
+        <div>
+          <span class="wd-eyebrow-text">WHAT WE BUILD / 01—12</span>
+          <h2>Explore our<br><em>expertise.</em></h2>
         </div>
 
-        <div class="row g-4" id="wdServicesGrid">
-          <div class="col-12">
-            <div class="webdev-loading">Loading services...</div>
-          </div>
-        </div>
-
+        <p>
+          From your first business website to advanced digital platforms,
+          find the right development solution for your goals.
+        </p>
       </div>
-    </section>
 
-    <!-- WHY WEBSITE -->
-    <section class="webdev-value section-space" id="why-website">
-      <div class="container">
+      <div class="wd-services-grid">
 
-        <div class="webdev-value-panel">
-          <div class="row align-items-center g-5">
+        <!-- 01 -->
+        <a class="wd-service-card wd-card-featured"
+          href="../contact.html?category=Website%20Development&service=Business%20Website%20Development">
 
-            <div class="col-lg-5 reveal">
-              <span class="webdev-section-label">WHY YOUR BUSINESS NEEDS IT</span>
-
-              <h2>
-                Your Business Deserves
-                <span>a Strong Digital Presence.</span>
-              </h2>
-
-              <p>
-                Customers search online before making decisions.
-                A professional website helps them discover your
-                business, understand your services and connect with you.
-              </p>
-
-              <a href="#webdev-contact" class="webdev-primary-btn">
-                Build My Website
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-            </div>
-
-            <div class="col-lg-7">
-              <div class="webdev-benefits-grid" id="wdBenefitsGrid">
-                <div class="webdev-loading">Loading benefits...</div>
-              </div>
-            </div>
-
+          <div class="wd-card-top">
+            <span>01 / BUSINESS</span>
+            <i class="bi bi-arrow-up-right"></i>
           </div>
-        </div>
 
-      </div>
-    </section>
+          <div class="wd-card-icon"><i class="bi bi-building"></i></div>
 
-    <!-- INDUSTRIES -->
-    <section class="webdev-industries section-space" id="webdev-industries">
-      <div class="container">
+          <h3>Business Website Development</h3>
 
-        <div class="webdev-section-heading reveal">
-          <span class="webdev-section-label">INDUSTRIES WE SERVE</span>
-          <h2>Digital Solutions for <span>Every Industry.</span></h2>
-          <p>
-            We create websites for businesses, professionals,
-            organizations and growing brands.
-          </p>
-        </div>
+          <p>Professional websites that present your business, services and brand online.</p>
 
-        <div class="webdev-industries-grid" id="wdIndustriesGrid">
-          <div class="webdev-loading">Loading industries...</div>
-        </div>
+          <span class="wd-card-link">EXPLORE SERVICE <i class="bi bi-arrow-right"></i></span>
+        </a>
+
+        <!-- 02 -->
+        <a class="wd-service-card"
+          href="../contact.html?category=Website%20Development&service=E-Commerce%20Website%20Development">
+
+          <div class="wd-card-top">
+            <span>02 / COMMERCE</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </div>
+
+          <div class="wd-card-icon"><i class="bi bi-bag-check"></i></div>
+
+          <h3>E-Commerce Website Development</h3>
+
+          <p>Online stores designed to showcase products and support digital selling.</p>
+
+          <span class="wd-card-link">EXPLORE SERVICE <i class="bi bi-arrow-right"></i></span>
+        </a>
+
+        <!-- 03 -->
+        <a class="wd-service-card"
+          href="../contact.html?category=Website%20Development&service=Portfolio%20Website%20Development">
+
+          <div class="wd-card-top">
+            <span>03 / PORTFOLIO</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </div>
+
+          <div class="wd-card-icon"><i class="bi bi-person-workspace"></i></div>
+
+          <h3>Portfolio Website Development</h3>
+
+          <p>Personal portfolio websites to highlight your work, skills and achievements.</p>
+
+          <span class="wd-card-link">EXPLORE SERVICE <i class="bi bi-arrow-right"></i></span>
+        </a>
+
+        <!-- 04 -->
+        <a class="wd-service-card"
+          href="../contact.html?category=Website%20Development&service=Blog%20%26%20News%20Website%20Development">
+
+          <div class="wd-card-top">
+            <span>04 / PUBLISHING</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </div>
+
+          <div class="wd-card-icon"><i class="bi bi-newspaper"></i></div>
+
+          <h3>Blog & News Website Development</h3>
+
+          <p>Content-driven platforms for publishing articles, updates and news.</p>
+
+          <span class="wd-card-link">EXPLORE SERVICE <i class="bi bi-arrow-right"></i></span>
+        </a>
+
+        <!-- 05 -->
+        <a class="wd-service-card"
+          href="../contact.html?category=Website%20Development&service=Custom%20Web%20Application%20Development">
+
+          <div class="wd-card-top">
+            <span>05 / APPLICATION</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </div>
+
+          <div class="wd-card-icon"><i class="bi bi-window-stack"></i></div>
+
+          <h3>Custom Web Application Development</h3>
+
+          <p>Tailored web applications built around your unique business requirements.</p>
+
+          <span class="wd-card-link">EXPLORE SERVICE <i class="bi bi-arrow-right"></i></span>
+        </a>
+
+        <!-- 06 -->
+        <a class="wd-service-card"
+          href="../contact.html?category=Website%20Development&service=Landing%20Page%20Development">
+
+          <div class="wd-card-top">
+            <span>06 / CAMPAIGNS</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </div>
+
+          <div class="wd-card-icon"><i class="bi bi-layout-text-window"></i></div>
+
+          <h3>Landing Page Development</h3>
+
+          <p>Focused landing pages for campaigns, promotions and business conversions.</p>
+
+          <span class="wd-card-link">EXPLORE SERVICE <i class="bi bi-arrow-right"></i></span>
+        </a>
+
+        <!-- 07 -->
+        <a class="wd-service-card"
+          href="../contact.html?category=Website%20Development&service=Website%20Redesign%20%26%20Modernization">
+
+          <div class="wd-card-top">
+            <span>07 / TRANSFORMATION</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </div>
+
+          <div class="wd-card-icon"><i class="bi bi-arrow-repeat"></i></div>
+
+          <h3>Website Redesign & Modernization</h3>
+
+          <p>Refresh existing websites with a modern design and improved experience.</p>
+
+          <span class="wd-card-link">EXPLORE SERVICE <i class="bi bi-arrow-right"></i></span>
+        </a>
+
+        <!-- 08 -->
+        <a class="wd-service-card"
+          href="../contact.html?category=Website%20Development&service=Website%20API%20%26%20Integration">
+
+          <div class="wd-card-top">
+            <span>08 / CONNECTIVITY</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </div>
+
+          <div class="wd-card-icon"><i class="bi bi-plug"></i></div>
+
+          <h3>Website API & Integration</h3>
+
+          <p>Connect websites with external services, tools and business systems.</p>
+
+          <span class="wd-card-link">EXPLORE SERVICE <i class="bi bi-arrow-right"></i></span>
+        </a>
+
+        <!-- 09 -->
+        <a class="wd-service-card"
+          href="../contact.html?category=Website%20Development&service=Real%20Estate%20Website%20Development">
+
+          <div class="wd-card-top">
+            <span>09 / PROPERTY</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </div>
+
+          <div class="wd-card-icon"><i class="bi bi-houses"></i></div>
+
+          <h3>Real Estate Website Development</h3>
+
+          <p>Property-focused websites for showcasing listings and real estate services.</p>
+
+          <span class="wd-card-link">EXPLORE SERVICE <i class="bi bi-arrow-right"></i></span>
+        </a>
+
+        <!-- 10 -->
+        <a class="wd-service-card"
+          href="../contact.html?category=Website%20Development&service=Healthcare%20Website%20Development">
+
+          <div class="wd-card-top">
+            <span>10 / HEALTHCARE</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </div>
+
+          <div class="wd-card-icon"><i class="bi bi-heart-pulse"></i></div>
+
+          <h3>Healthcare Website Development</h3>
+
+          <p>Healthcare websites for clinics, hospitals and medical professionals.</p>
+
+          <span class="wd-card-link">EXPLORE SERVICE <i class="bi bi-arrow-right"></i></span>
+        </a>
+
+        <!-- 11 -->
+        <a class="wd-service-card"
+          href="../contact.html?category=Website%20Development&service=Website%20Maintenance%20%26%20Updates">
+
+          <div class="wd-card-top">
+            <span>11 / CONTINUITY</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </div>
+
+          <div class="wd-card-icon"><i class="bi bi-gear-wide-connected"></i></div>
+
+          <h3>Website Maintenance & Updates</h3>
+
+          <p>Keep your website updated, maintained and running smoothly.</p>
+
+          <span class="wd-card-link">EXPLORE SERVICE <i class="bi bi-arrow-right"></i></span>
+        </a>
+
+        <!-- 12 -->
+        <a class="wd-service-card wd-card-last"
+          href="../contact.html?category=Website%20Development&service=Other%20Custom%20Website%20Requirements">
+
+          <div class="wd-card-top">
+            <span>12 / CUSTOM</span>
+            <i class="bi bi-arrow-up-right"></i>
+          </div>
+
+          <div class="wd-card-icon"><i class="bi bi-plus-square-dotted"></i></div>
+
+          <h3>Other Custom Website Requirements</h3>
+
+          <p>Have a unique website idea? Let's discuss your specific requirements.</p>
+
+          <span class="wd-card-link">EXPLORE SERVICE <i class="bi bi-arrow-right"></i></span>
+        </a>
 
       </div>
     </section>
 
     <!-- PROCESS -->
-    <section class="webdev-process section-space" id="webdev-process">
-      <div class="container">
+    <section class="wd-process">
 
-        <div class="webdev-section-heading reveal">
-          <span class="webdev-section-label">HOW WE WORK</span>
-          <h2>From Idea to <span>Launch.</span></h2>
-          <p>
-            A clear and organized process to turn your idea
-            into a working digital product.
-          </p>
+      <div class="wd-process-heading">
+        <span class="wd-eyebrow-text">OUR APPROACH / HOW WE WORK</span>
+        <h2>From concept<br>to <em>creation.</em></h2>
+      </div>
+
+      <div class="wd-process-list">
+
+        <div class="wd-process-item">
+          <span>01</span>
+          <div>
+            <h3>Understand</h3>
+            <p>We understand your business, goals and project requirements.</p>
+          </div>
+          <i class="bi bi-search"></i>
         </div>
 
-        <div class="webdev-process-grid" id="wdProcessGrid">
-          <div class="webdev-loading">Loading process...</div>
+        <div class="wd-process-item">
+          <span>02</span>
+          <div>
+            <h3>Design</h3>
+            <p>We plan the website structure and create its visual direction.</p>
+          </div>
+          <i class="bi bi-bezier2"></i>
+        </div>
+
+        <div class="wd-process-item">
+          <span>03</span>
+          <div>
+            <h3>Develop</h3>
+            <p>We build the website with functionality and responsive layouts.</p>
+          </div>
+          <i class="bi bi-code-square"></i>
+        </div>
+
+        <div class="wd-process-item">
+          <span>04</span>
+          <div>
+            <h3>Deliver</h3>
+            <p>We test the website and prepare it for launch.</p>
+          </div>
+          <i class="bi bi-rocket-takeoff"></i>
         </div>
 
       </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="webdev-faq section-space" id="webdev-faq">
-      <div class="container">
+    <!-- CTA -->
+    <section class="wd-cta">
 
-        <div class="webdev-section-heading reveal">
-          <span class="webdev-section-label">FREQUENTLY ASKED QUESTIONS</span>
-          <h2>Questions? <span>We've Got Answers.</span></h2>
-          <p>Some common questions about our website development services.</p>
-        </div>
+      <div class="wd-cta-small">HAVE A WEBSITE IDEA?</div>
 
-        <div class="webdev-faq-list" id="wdFaqList">
-          <div class="webdev-loading">Loading FAQs...</div>
-        </div>
+      <h2>Let's build something<br><em>worth visiting.</em></h2>
 
-      </div>
+      <p>
+        Tell us what you have in mind. We'll help turn your idea
+        into a meaningful digital experience.
+      </p>
+
+      <a href="../contact.html?category=Website%20Development" class="wd-cta-button">
+        START YOUR PROJECT <i class="bi bi-arrow-up-right"></i>
+      </a>
+
+      <div class="wd-cta-decoration">NGDS</div>
+
     </section>
 
-    <!-- CONTACT CTA -->
-    <section class="webdev-contact section-space" id="webdev-contact">
-      <div class="container">
+    <!-- FOOTER -->
+    <footer class="wd-footer">
+      <a href="../index.html">NEXTGEN DIGITAL SOLUTIONS</a>
+      <span>DESIGNED FOR THE DIGITAL WORLD.</span>
+      <a href="../contact.html">GET IN TOUCH ↗</a>
+    </footer>
 
-        <div class="webdev-contact-panel reveal">
-          <div class="webdev-contact-decoration"></div>
-
-          <span class="webdev-section-label">LET'S BUILD SOMETHING GREAT</span>
-
-          <h2>
-            Have a Website Idea?
-            <span>Let's Make It Real.</span>
-          </h2>
-
-          <p>
-            Tell us about your business and your goals.
-            Let's create a website that works for you.
-          </p>
-
-          <div class="webdev-contact-actions">
-            <a
-              href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20want%20to%20discuss%20a%20website%20development%20project."
-              target="_blank"
-              rel="noopener"
-              class="webdev-primary-btn"
-            >
-              Discuss Your Project
-              <i class="bi bi-whatsapp"></i>
-            </a>
-
-            <a href="mailto:infonextgendigitalsolution@gmail.com" class="webdev-contact-email">
-              <i class="bi bi-envelope"></i>
-              infonextgendigitalsolution@gmail.com
-            </a>
-          </div>
-
-          <div class="webdev-contact-bottom">
-            <span><i class="bi bi-telephone"></i> +91 8984240820</span>
-            <span><i class="bi bi-globe"></i> nextgendigitalsbp.services</span>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-  </main>
+  </div>
 
 
 
 
-  <!-- =========================================
-     NGDS PREMIUM FOOTER
-========================================== -->
 
-  <footer class="ngds-footer" id="footer">
 
-    <div class="container ngds-footer-container">
 
-      <!-- FOOTER MAIN -->
-      <div class="ngds-footer-main">
 
-        <!-- BRAND COLUMN -->
-        <div class="ngds-footer-brand">
-
-          <a href="/index.html#home" class="ngds-footer-logo">
-            <img src="/assets/images/logo/logo.png" alt="NextGen Digital Solutions Logo">
-            <span>
-              <strong>NextGen</strong>
-              <small>DIGITAL SOLUTIONS</small>
-            </span>
-          </a>
-
-          <p>
-            Empowering businesses with technology, creativity and
-            digital strategies. We build meaningful digital
-            experiences that help businesses move forward.
-          </p>
-
-          <div class="ngds-footer-badges">
-            <span><i class="bi bi-patch-check-fill"></i> MSME Registered</span>
-            <span><i class="bi bi-shield-check"></i> Digital Solutions</span>
-          </div>
-
-          <!-- GOOGLE REVIEW CTA -->
-          <a href="https://g.page/r/CSrxVehpvmEiECE/review" class="ngds-footer-review" id="ngdsGoogleReviewLink"
-            target="_blank" rel="noopener noreferrer">
-            <span class="ngds-footer-review-icon">
-              <i class="bi bi-google"></i>
-            </span>
-
-            <span>
-              <strong>Enjoyed working with us?</strong>
-              <small>Share your experience on Google</small>
-            </span>
-
-            <i class="bi bi-arrow-up-right"></i>
-          </a>
-
-        </div>
-
-        <!-- COMPANY LINKS -->
-        <div class="ngds-footer-column">
-
-          <h3>Company</h3>
-
-          <ul>
-            <li><a href="/index.html#home">Home</a></li>
-            <li><a href="/index.html#about">About Us</a></li>
-            <li><a href="/index.html#founder">Our Founder</a></li>
-            <li><a href="/index.html#projects">Our Projects</a></li>
-            <li><a href="/index.html#why-choose-us">Why Choose Us</a></li>
-            <li><a href="/index.html#our-process">Our Process</a></li>
-            <li><a href="/index.html#faq">FAQs</a></li>
-            <li><a href="/index.html#contact">Contact Us</a></li>
-          </ul>
-
-        </div>
-
-        <!-- SERVICES LINKS -->
-        <div class="ngds-footer-column">
-
-          <h3>Our Services</h3>
-
-          <ul>
-            <li><a href="/services/website-development.html">Website Development</a></li>
-            <li><a href="/services/website-maintenance.html">Website Maintenance</a></li>
-            <li><a href="/services/digital-marketing.html">Digital Marketing</a></li>
-            <li><a href="/services/seo-services.html">SEO Services</a></li>
-            <li><a href="/services/creative-branding.html">Creative Branding</a></li>
-            <li><a href="/services/ecommerce-solutions.html">E-Commerce Solutions</a></li>
-            <li><a href="/services/hosting-domain.html">Hosting & Domain</a></li>
-            <li><a href="/services/wifi-networking.html">WiFi & Networking</a></li>
-          </ul>
-
-        </div>
-
-        <!-- CONTACT COLUMN -->
-        <div class="ngds-footer-column ngds-footer-contact">
-
-          <h3>Get In Touch</h3>
-
-          <p class="ngds-footer-contact-intro">
-            Have an idea or project in mind? Let's discuss it.
-          </p>
-
-          <a href="mailto:chandankumarpanda0820@gmail.com">
-            <i class="bi bi-envelope"></i>
-            <span>chandankumarpanda0820@gmail.com</span>
-          </a>
-
-          <a href="tel:+918984240820">
-            <i class="bi bi-telephone"></i>
-            <span>+91 89842 40820</span>
-          </a>
-
-          <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer">
-            <i class="bi bi-whatsapp"></i>
-            <span>Chat on WhatsApp</span>
-          </a>
-
-          <div class="ngds-footer-address">
-            <i class="bi bi-geo-alt"></i>
-            <span>
-              House No. 1, Lane No. 1,<br>
-              Near Small Hanuman Temple,<br>
-              Mahaveerpara, Dhanupali,<br>
-              Sambalpur, Odisha, India.
-            </span>
-          </div>
-
-          <a href="https://www.google.com/maps/search/?api=1&query=Mahaveerpara%2C+Dhanupali%2C+Sambalpur%2C+Odisha"
-            target="_blank" rel="noopener noreferrer" class="ngds-footer-directions">
-            Get Directions
-            <i class="bi bi-arrow-up-right"></i>
-          </a>
-
-        </div>
-
-      </div>
-
-      <!-- FOOTER CTA -->
-      <div class="ngds-footer-cta">
-
-        <div>
-          <span>HAVE A PROJECT IN MIND?</span>
-          <h3>Let's create something meaningful together.</h3>
-        </div>
-
-        <a href="/index.html#contact">
-          Start a Project
-          <i class="bi bi-arrow-up-right"></i>
-        </a>
-
-      </div>
-
-      <!-- FOOTER BOTTOM -->
-      <div class="ngds-footer-bottom">
-
-        <p>
-          © <span id="ngdsFooterYear">2026</span>
-          NextGen Digital Solutions. All Rights Reserved.
-        </p>
-
-        <div class="ngds-footer-bottom-links">
-          <a href="/index.html#home">Back to Top <i class="bi bi-arrow-up"></i></a>
-          <span>Designed with <i class="bi bi-heart-fill"></i> by NGDS</span>
-        </div>
-
-      </div>
-
-    </div>
-
-  </footer>
 
 
   <!-- =========================================
        BOOTSTRAP JAVASCRIPT
   ========================================== -->
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
 
   <!-- AOS JS -->
   <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- Swiper CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
 
   <!-- SWIPER JS -->
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
   <!-- SweetAlert2 -->
   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-
-
-
-  <!-- =========================================
-       THIRD-PARTY LIBRARIES
-  ========================================== -->
-
-  <!-- Business Card Export -->
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js">
-  </script>
-
-  <!-- QR Code Generator -->
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js">
-  </script>
-
 
   <!-- =========================================
        CUSTOM JAVASCRIPT

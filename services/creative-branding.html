@@ -23,10 +23,14 @@
 
   <link rel="canonical" href="https://nextgendigitalsbp.services/services/creative-branding.html">
 
-  <!-- FAVICON -->
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="shortcut icon" href="/favicon.ico">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <!-- NGDS FAVICON -->
+  <link rel="icon" type="image/png" href="/favicon-96x96.png?v=2" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
+  <link rel="shortcut icon" href="/favicon.ico?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+  <meta name="apple-mobile-web-app-title" content="NextGen Digital Solutions">
+  <link rel="manifest" href="/site.webmanifest?v=2">
 
   <!-- OPEN GRAPH -->
   <meta property="og:type" content="website">
@@ -202,722 +206,141 @@
 
 <body>
 
-  <!-- ================================
-     NGDS PREMIUM NAVIGATION
-================================= -->
-
-  <header class="ngds-header" id="ngdsHeader">
-
-    <nav class="ngds-navbar" aria-label="Main navigation">
-
-      <!-- BRAND -->
-      <a href="/index.html#home" class="ngds-brand" aria-label="NGDS Home">
-        <span class="ngds-logo-box">
-          <img src="/assets/images/logo/logo.png" alt="NextGen Digital Solutions" class="ngds-logo" width="180"
-            height="60" fetchpriority="high" decoding="async">
-        </span>
-
-        <span class="ngds-brand-info">
-          <strong>NextGen<span class="ngds-brand-dot">.</span></strong>
-          <span class="ngds-brand-subtitle">
-            DIGITAL SOLUTIONS
-            <small>NGDS</small>
-          </span>
-        </span>
+  <main class="brand-studio" id="top">
+    <header class="studio-topline">
+      <a class="back-home" href="../index.html"><i class="bi bi-arrow-left"></i> Back to Home</a>
+      <a class="studio-mark" href="../index.html">
+        <img src="../assets/images/logo/logo.png" alt="NGDS">
+        <span>NGDS <small>CREATIVE STUDIO</small></span>
       </a>
-
-      <!-- MOBILE TOGGLE -->
-      <button class="ngds-menu-toggle" id="ngdsMenuToggle" type="button" aria-label="Open navigation"
-        aria-expanded="false" aria-controls="ngdsNavMenu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <!-- NAVIGATION MENU -->
-      <div class="ngds-nav-menu" id="ngdsNavMenu">
-
-        <div class="ngds-nav-links">
-
-          <a href="/index.html#home" class="ngds-nav-link">
-            <i class="bi bi-house-door"></i>
-            <span>Home</span>
-          </a>
-
-          <a href="/index.html#about" class="ngds-nav-link">
-            <i class="bi bi-buildings"></i>
-            <span>About</span>
-          </a>
-
-          <!-- SERVICES -->
-          <div class="ngds-dropdown" id="ngdsServicesDropdown">
-
-            <button class="ngds-nav-link ngds-dropdown-toggle" id="ngdsServicesToggle" type="button"
-              aria-expanded="false" aria-controls="ngdsServicesMenu">
-              <i class="bi bi-grid"></i>
-              <span>Services</span>
-              <i class="bi bi-chevron-down ngds-chevron"></i>
-            </button>
-
-            <div class="ngds-dropdown-menu" id="ngdsServicesMenu">
-
-              <div class="ngds-dropdown-heading">
-                <span>WHAT WE DO</span>
-                <strong>Digital Solutions For Growth.</strong>
-                <small>Explore our expertise and services.</small>
-              </div>
-
-              <a href="/services/website-development.html">
-                <span class="ngds-service-icon"><i class="bi bi-code-slash"></i></span>
-                <span><b>Website Development</b><small>Websites & Applications</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/website-maintenance.html">
-                <span class="ngds-service-icon"><i class="bi bi-gear-wide-connected"></i></span>
-                <span><b>Website Maintenance</b><small>Updates & Technical Support</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/digital-marketing.html">
-                <span class="ngds-service-icon"><i class="bi bi-megaphone"></i></span>
-                <span><b>Digital Marketing</b><small>Grow Your Online Presence</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/seo-services.html">
-                <span class="ngds-service-icon"><i class="bi bi-search"></i></span>
-                <span><b>SEO Services</b><small>Search Engine Visibility</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/creative-branding.html">
-                <span class="ngds-service-icon"><i class="bi bi-palette"></i></span>
-                <span><b>Creative Branding</b><small>Visual Brand Identity</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/ecommerce-solutions.html">
-                <span class="ngds-service-icon"><i class="bi bi-cart3"></i></span>
-                <span><b>E-Commerce Solutions</b><small>Online Business Solutions</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/hosting-domain.html">
-                <span class="ngds-service-icon"><i class="bi bi-globe2"></i></span>
-                <span><b>Hosting & Domain</b><small>Reliable Infrastructure</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/wifi-networking.html">
-                <span class="ngds-service-icon"><i class="bi bi-wifi"></i></span>
-                <span><b>WiFi Networking</b><small>Smart Connectivity</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-            </div>
-          </div>
-
-          <a href="/index.html#why-choose-us" class="ngds-nav-link">
-            <i class="bi bi-patch-check"></i>
-            <span>Why Us</span>
-          </a>
-
-          <!-- MORE DROPDOWN -->
-          <div class="ngds-dropdown ngds-more-dropdown">
-
-            <button class="ngds-nav-link ngds-dropdown-toggle" type="button" aria-expanded="false"
-              aria-controls="ngdsMoreMenu">
-              <i class="bi bi-three-dots"></i>
-              <span>Explore</span>
-              <i class="bi bi-chevron-down ngds-chevron"></i>
-            </button>
-
-            <div class="ngds-dropdown-menu ngds-more-menu" id="ngdsMoreMenu">
-
-              <a href="/index.html#founder">
-                <i class="bi bi-person-badge"></i>
-                <span><b>Founder</b><small>Meet our founder</small></span>
-              </a>
-
-              <a href="/index.html#projects">
-                <i class="bi bi-briefcase"></i>
-                <span><b>Projects</b><small>Our work & portfolio</small></span>
-              </a>
-
-              <a href="/index.html#our-process">
-                <i class="bi bi-diagram-3"></i>
-                <span><b>Our Process</b><small>How we work</small></span>
-              </a>
-
-              <a href="/assets/documents/Udyam Registration Certificate.pdf" target="_blank" rel="noopener noreferrer">
-                <i class="bi bi-patch-check"></i>
-                <span><b>MSME Certificate</b><small>Official registration</small></span>
-              </a>
-
-              <a href="/index.html#faq">
-                <i class="bi bi-question-circle"></i>
-                <span><b>FAQ</b><small>Common questions</small></span>
-              </a>
-
-            </div>
-          </div>
-
-          <a href="/index.html#contact" class="ngds-nav-link">
-            <i class="bi bi-envelope"></i>
-            <span>Contact</span>
-          </a>
-
-        </div>
-
-        <!-- RIGHT ACTION -->
-        <div class="ngds-nav-actions">
-
-          <a href="/index.html#contact" class="ngds-nav-cta">
-            <span>Let's Talk</span>
-            <i class="bi bi-arrow-up-right"></i>
-          </a>
-
-        </div>
-
-      </div>
-    </nav>
-
-    <div class="ngds-scroll-progress" id="ngdsScrollProgress"></div>
-
-  </header>
-
-  <!-- MOBILE BACKDROP -->
-  <div class="ngds-mobile-overlay" id="ngdsMobileOverlay"></div>
-
-
-
-  <main class="ngds-branding-page">
-
-    <!-- BREADCRUMB -->
-    <nav class="ngds-branding-breadcrumb" aria-label="Breadcrumb">
-      <div class="container">
-        <a href="/">Home</a>
-        <i class="bi bi-chevron-right"></i>
-        <a href="/#services">Services</a>
-        <i class="bi bi-chevron-right"></i>
-        <span aria-current="page">Creative Branding</span>
-      </div>
-    </nav>
-
-    <!-- HERO -->
-    <section class="ngds-branding-hero">
-      <div class="container">
-        <div class="ngds-branding-hero-grid">
-
-          <div class="ngds-branding-hero-content" data-aos="fade-up">
-
-            <span class="ngds-branding-eyebrow">
-              <span class="ngds-branding-live-dot"></span>
-              CREATIVE & BRANDING SOLUTIONS
-            </span>
-
-            <h1>
-              Build a Brand That
-              <span>People Remember.</span>
-            </h1>
-
-            <p class="ngds-branding-hero-description">
-              Your brand is more than a logo. It is the identity,
-              personality and visual experience people associate
-              with your business. NGDS creates thoughtful branding
-              and graphic design that helps your business stand out.
-            </p>
-
-            <div class="ngds-branding-hero-actions">
-              <a href="#branding-services" class="ngds-branding-primary-btn">
-                Explore Our Services
-                <i class="bi bi-arrow-down-right"></i>
-              </a>
-
-              <a href="#branding-contact" class="ngds-branding-secondary-btn">
-                Discuss Your Project
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-            </div>
-
-            <div class="ngds-branding-hero-meta">
-              <span><i class="bi bi-check-circle-fill"></i> Purpose-led design</span>
-              <span><i class="bi bi-check-circle-fill"></i> Consistent identity</span>
-              <span><i class="bi bi-check-circle-fill"></i> Business-focused</span>
-            </div>
-
-          </div>
-
-          <!-- CSS-BASED BRAND VISUAL -->
-          <div class="ngds-branding-hero-visual" data-aos="fade-left">
-
-            <div class="ngds-branding-visual-top">
-              <span>NGDS / CREATIVE STUDIO</span>
-              <span>IDENTITY_001</span>
-            </div>
-
-            <div class="ngds-branding-artboard">
-
-              <div class="ngds-branding-artboard-grid"></div>
-
-              <div class="ngds-branding-orbit orbit-one"></div>
-              <div class="ngds-branding-orbit orbit-two"></div>
-
-              <div class="ngds-branding-monogram">N<span>G</span></div>
-
-              <div class="ngds-branding-artboard-caption">
-                <span>BRAND IDENTITY</span>
-                <strong>MAKE IT MEMORABLE.</strong>
-              </div>
-
-              <div class="ngds-branding-color-chip chip-one"></div>
-              <div class="ngds-branding-color-chip chip-two"></div>
-              <div class="ngds-branding-color-chip chip-three"></div>
-
-            </div>
-
-            <div class="ngds-branding-visual-footer">
-              <span>STRATEGY</span>
-              <span>DESIGN</span>
-              <span>IDENTITY</span>
-              <i class="bi bi-arrow-up-right"></i>
-            </div>
-
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- SERVICES -->
-    <section class="ngds-branding-services" id="branding-services">
-      <div class="container">
-
-        <div class="ngds-branding-section-heading" data-aos="fade-up">
-          <span class="ngds-branding-eyebrow">
-            WHAT WE CREATE
-          </span>
-
-          <h2>
-            Creative Services That
-            <span>Shape Your Identity.</span>
-          </h2>
-
-          <p>
-            From your first logo to complete brand communication,
-            explore creative branding and graphic design services
-            designed around your business requirements.
+      <a class="top-contact" href="https://wa.me/918984240820">Start a project ↗</a>
+    </header>
+
+    <section class="studio-hero">
+      <div class="hero-copy">
+        <p class="eyebrow">CATEGORY 05 / CREATIVE & BRANDING</p>
+        <h1>Make your<br><em>mark.</em></h1>
+        <div class="hero-bottom">
+          <p class="hero-description">Distinctive design for businesses ready to be recognised, remembered and chosen.
           </p>
+          <a class="round-link" href="#services"><i class="bi bi-arrow-down"></i></a>
         </div>
-
-        <div class="row g-4" id="ngdsBrandingServicesGrid">
-
-          <div class="col-md-6 col-lg-4">
-            <div class="ngds-branding-loading">
-              <span class="spinner-border spinner-border-sm"></span>
-              Loading creative services...
-            </div>
-          </div>
-
-        </div>
-
+      </div>
+      <div class="hero-art">
+        <div class="art-label">IDEAS INTO IDENTITY ✳</div>
+        <div class="art-shape shape-disc"></div>
+        <div class="art-shape shape-square"></div>
+        <div class="art-shape shape-ring"></div>
+        <div class="art-word">GOOD<br>DESIGN<br><span>STAYS.</span></div>
+        <div class="art-number">NG—05</div>
+        <div class="art-label art-label-bottom">STRATEGY · FORM · IMPACT</div>
       </div>
     </section>
 
-    <!-- BRAND VALUE -->
-    <section class="ngds-branding-value">
-      <div class="container">
-
-        <div class="ngds-branding-value-panel" data-aos="fade-up">
-
-          <div class="ngds-branding-value-content">
-            <span class="ngds-branding-eyebrow">
-              BEYOND GOOD LOOKS
-            </span>
-
-            <h2>
-              Design With Purpose.
-              <span>Brand With Confidence.</span>
-            </h2>
-
-            <p>
-              Effective branding brings your business message,
-              visual identity and customer experience together.
-              We focus on creating designs that communicate clearly,
-              remain consistent and support your brand's goals.
-            </p>
-
-            <a href="#branding-contact" class="ngds-branding-primary-btn">
-              Let's Discuss Your Brand
-              <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </div>
-
-          <div class="ngds-branding-value-points">
-
-            <div>
-              <span>01</span>
-              <strong>Recognition</strong>
-              <p>Build a visual identity that people can identify.</p>
-            </div>
-
-            <div>
-              <span>02</span>
-              <strong>Consistency</strong>
-              <p>Maintain a unified look across brand touchpoints.</p>
-            </div>
-
-            <div>
-              <span>03</span>
-              <strong>Communication</strong>
-              <p>Present your business message with clarity.</p>
-            </div>
-
-            <div>
-              <span>04</span>
-              <strong>Personality</strong>
-              <p>Express what makes your business distinctive.</p>
-            </div>
-
-          </div>
-
-        </div>
-      </div>
+    <section class="intro-strip">
+      <span class="strip-kicker">THE NGDS APPROACH</span>
+      <p>We turn business ideas into <strong>visual identities</strong> that feel clear, consistent and unmistakably
+        yours.</p>
     </section>
 
-    <!-- PROCESS -->
-    <section class="ngds-branding-process" id="branding-process">
-      <div class="container">
-
-        <div class="ngds-branding-section-heading" data-aos="fade-up">
-          <span class="ngds-branding-eyebrow">OUR CREATIVE WORKFLOW</span>
-
-          <h2>
-            From First Idea
-            <span>To Final Design.</span>
-          </h2>
-
-          <p>
-            A clear creative process helps us understand your needs,
-            explore ideas and develop design solutions around your brief.
-          </p>
-        </div>
-
-        <div class="ngds-branding-process-grid">
-
-          <article class="ngds-branding-process-card">
-            <span>01</span>
-            <i class="bi bi-chat-square-text"></i>
-            <h3>Discover</h3>
-            <p>Understand your business, audience, goals and design requirements.</p>
-          </article>
-
-          <article class="ngds-branding-process-card">
-            <span>02</span>
-            <i class="bi bi-lightbulb"></i>
-            <h3>Research</h3>
-            <p>Explore your brand direction, references and creative opportunities.</p>
-          </article>
-
-          <article class="ngds-branding-process-card">
-            <span>03</span>
-            <i class="bi bi-pencil-square"></i>
-            <h3>Concept</h3>
-            <p>Develop suitable visual concepts based on the agreed brief.</p>
-          </article>
-
-          <article class="ngds-branding-process-card">
-            <span>04</span>
-            <i class="bi bi-palette"></i>
-            <h3>Design</h3>
-            <p>Create the selected design with attention to detail and consistency.</p>
-          </article>
-
-          <article class="ngds-branding-process-card">
-            <span>05</span>
-            <i class="bi bi-check2-circle"></i>
-            <h3>Refine</h3>
-            <p>Review feedback and make revisions within the agreed project scope.</p>
-          </article>
-
-          <article class="ngds-branding-process-card">
-            <span>06</span>
-            <i class="bi bi-box-arrow-up-right"></i>
-            <h3>Deliver</h3>
-            <p>Prepare and hand over the agreed final design assets.</p>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="ngds-branding-faq" id="branding-faq">
-      <div class="container">
-
-        <div class="ngds-branding-section-heading" data-aos="fade-up">
-          <span class="ngds-branding-eyebrow">COMMON QUESTIONS</span>
-          <h2>
-            Creative Branding
-            <span>FAQs.</span>
-          </h2>
-        </div>
-
-        <div class="ngds-branding-faq-list">
-
-          <details>
-            <summary>What creative branding services does NGDS provide?</summary>
-            <p>
-              NGDS provides logo design, brand identity design,
-              social media graphics, print design, banner and poster
-              design, and packaging design.
-            </p>
-          </details>
-
-          <details>
-            <summary>Can you design a logo for a new business?</summary>
-            <p>
-              Yes. We can discuss your business, audience, preferences
-              and requirements before developing a suitable logo design concept.
-            </p>
-          </details>
-
-          <details>
-            <summary>What is included in brand identity design?</summary>
-            <p>
-              Depending on the agreed scope, brand identity may include
-              logo variations, brand colours, typography and visual
-              elements that help maintain a consistent brand appearance.
-            </p>
-          </details>
-
-          <details>
-            <summary>Can you create social media posts and promotional graphics?</summary>
-            <p>
-              Yes. We create social media graphics and promotional
-              creatives according to your campaign, platform and brand requirements.
-            </p>
-          </details>
-
-          <details>
-            <summary>Do you provide print-ready designs?</summary>
-            <p>
-              Print design can include business cards, brochures,
-              flyers and other communication materials. Final formats
-              and specifications are agreed according to the print requirements.
-            </p>
-          </details>
-
-          <details>
-            <summary>How do I start a creative branding project?</summary>
-            <p>
-              Contact NGDS with your business details, required design
-              service and project brief. We can then discuss the scope,
-              timeline and quotation.
-            </p>
-          </details>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- FINAL CTA -->
-    <section class="ngds-branding-contact" id="branding-contact">
-      <div class="container">
-
-        <div class="ngds-branding-contact-panel" data-aos="zoom-in">
-
-          <span class="ngds-branding-eyebrow">
-            YOUR BRAND. YOUR STORY.
-          </span>
-
-          <h2>
-            Ready to Make Your
-            <span>Brand Stand Out?</span>
-          </h2>
-
-          <p>
-            Tell us about your business and creative requirements.
-            Let's discuss a design direction that works for your brand.
-          </p>
-
-          <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20your%20Creative%20%26%20Branding%20services."
-            target="_blank" rel="noopener noreferrer" class="ngds-branding-primary-btn">
-            <i class="bi bi-whatsapp"></i>
-            Start Your Branding Project
-            <i class="bi bi-arrow-up-right"></i>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- =========================================
-     NGDS PREMIUM FOOTER
-========================================== -->
-
-  <footer class="ngds-footer" id="footer">
-
-    <div class="container ngds-footer-container">
-
-      <!-- FOOTER MAIN -->
-      <div class="ngds-footer-main">
-
-        <!-- BRAND COLUMN -->
-        <div class="ngds-footer-brand">
-
-          <a href="/index.html#home" class="ngds-footer-logo">
-            <img src="/assets/images/logo/logo.png" alt="NextGen Digital Solutions Logo">
-            <span>
-              <strong>NextGen</strong>
-              <small>DIGITAL SOLUTIONS</small>
-            </span>
-          </a>
-
-          <p>
-            Empowering businesses with technology, creativity and
-            digital strategies. We build meaningful digital
-            experiences that help businesses move forward.
-          </p>
-
-          <div class="ngds-footer-badges">
-            <span><i class="bi bi-patch-check-fill"></i> MSME Registered</span>
-            <span><i class="bi bi-shield-check"></i> Digital Solutions</span>
-          </div>
-
-          <!-- GOOGLE REVIEW CTA -->
-          <a href="https://g.page/r/CSrxVehpvmEiECE/review" class="ngds-footer-review" id="ngdsGoogleReviewLink"
-            target="_blank" rel="noopener noreferrer">
-            <span class="ngds-footer-review-icon">
-              <i class="bi bi-google"></i>
-            </span>
-
-            <span>
-              <strong>Enjoyed working with us?</strong>
-              <small>Share your experience on Google</small>
-            </span>
-
-            <i class="bi bi-arrow-up-right"></i>
-          </a>
-
-        </div>
-
-        <!-- COMPANY LINKS -->
-        <div class="ngds-footer-column">
-
-          <h3>Company</h3>
-
-          <ul>
-            <li><a href="/index.html#home">Home</a></li>
-            <li><a href="/index.html#about">About Us</a></li>
-            <li><a href="/index.html#founder">Our Founder</a></li>
-            <li><a href="/index.html#projects">Our Projects</a></li>
-            <li><a href="/index.html#why-choose-us">Why Choose Us</a></li>
-            <li><a href="/index.html#our-process">Our Process</a></li>
-            <li><a href="/index.html#faq">FAQs</a></li>
-            <li><a href="/index.html#contact">Contact Us</a></li>
-          </ul>
-
-        </div>
-
-        <!-- SERVICES LINKS -->
-        <div class="ngds-footer-column">
-
-          <h3>Our Services</h3>
-
-          <ul>
-            <li><a href="/services/website-development.html">Website Development</a></li>
-            <li><a href="/services/website-maintenance.html">Website Maintenance</a></li>
-            <li><a href="/services/digital-marketing.html">Digital Marketing</a></li>
-            <li><a href="/services/seo-services.html">SEO Services</a></li>
-            <li><a href="/services/creative-branding.html">Creative Branding</a></li>
-            <li><a href="/services/ecommerce-solutions.html">E-Commerce Solutions</a></li>
-            <li><a href="/services/hosting-domain.html">Hosting & Domain</a></li>
-            <li><a href="/services/wifi-networking.html">WiFi & Networking</a></li>
-          </ul>
-
-        </div>
-
-        <!-- CONTACT COLUMN -->
-        <div class="ngds-footer-column ngds-footer-contact">
-
-          <h3>Get In Touch</h3>
-
-          <p class="ngds-footer-contact-intro">
-            Have an idea or project in mind? Let's discuss it.
-          </p>
-
-          <a href="mailto:chandankumarpanda0820@gmail.com">
-            <i class="bi bi-envelope"></i>
-            <span>chandankumarpanda0820@gmail.com</span>
-          </a>
-
-          <a href="tel:+918984240820">
-            <i class="bi bi-telephone"></i>
-            <span>+91 89842 40820</span>
-          </a>
-
-          <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer">
-            <i class="bi bi-whatsapp"></i>
-            <span>Chat on WhatsApp</span>
-          </a>
-
-          <div class="ngds-footer-address">
-            <i class="bi bi-geo-alt"></i>
-            <span>
-              House No. 1, Lane No. 1,<br>
-              Near Small Hanuman Temple,<br>
-              Mahaveerpara, Dhanupali,<br>
-              Sambalpur, Odisha, India.
-            </span>
-          </div>
-
-          <a href="https://www.google.com/maps/search/?api=1&query=Mahaveerpara%2C+Dhanupali%2C+Sambalpur%2C+Odisha"
-            target="_blank" rel="noopener noreferrer" class="ngds-footer-directions">
-            Get Directions
-            <i class="bi bi-arrow-up-right"></i>
-          </a>
-
-        </div>
-
-      </div>
-
-      <!-- FOOTER CTA -->
-      <div class="ngds-footer-cta">
-
+    <section class="services-section" id="services">
+      <div class="section-heading">
         <div>
-          <span>HAVE A PROJECT IN MIND?</span>
-          <h3>Let's create something meaningful together.</h3>
+          <p class="eyebrow">WHAT WE CREATE / 06 SERVICES</p>
+          <h2>Built to be<br><em>recognised.</em></h2>
         </div>
-
-        <a href="/index.html#contact">
-          Start a Project
-          <i class="bi bi-arrow-up-right"></i>
-        </a>
-
+        <p class="section-note">From the first visual impression to the details people take home, every touchpoint works
+          together.</p>
       </div>
 
-      <!-- FOOTER BOTTOM -->
-      <div class="ngds-footer-bottom">
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="card-meta">01 / IDENTITY <i class="bi bi-arrow-up-right"></i></div>
+          <div class="visual visual-logo">
+            <div class="logo-sample">N<i>✳</i></div>
+          </div>
+          <div class="card-copy">
+            <h3>Logo Design</h3>
+            <p>A distinctive mark that gives your business a recognisable face.</p>
+          </div>
+        </article>
 
-        <p>
-          © <span id="ngdsFooterYear">2026</span>
-          NextGen Digital Solutions. All Rights Reserved.
-        </p>
+        <article class="service-card">
+          <div class="card-meta">02 / SYSTEM <i class="bi bi-arrow-up-right"></i></div>
+          <div class="visual visual-identity">
+            <div class="identity-sheet"><small>FORM / 01</small><b>Brand<br>language.</b>
+              <div class="swatches"><i></i><i></i><i></i><i></i></div><small>COLOUR · TYPE · TONE</small>
+            </div>
+          </div>
+          <div class="card-copy">
+            <h3>Brand Identity Design</h3>
+            <p>A consistent visual system across every place your brand appears.</p>
+          </div>
+        </article>
 
-        <div class="ngds-footer-bottom-links">
-          <a href="/index.html#home">Back to Top <i class="bi bi-arrow-up"></i></a>
-          <span>Designed with <i class="bi bi-heart-fill"></i> by NGDS</span>
-        </div>
+        <article class="service-card">
+          <div class="card-meta">03 / DIGITAL <i class="bi bi-arrow-up-right"></i></div>
+          <div class="visual visual-social">
+            <div class="social-post post-back">MAKE<br>IT<br>MATTER.</div>
+            <div class="social-post post-front"><small>YOUR BRAND</small><b>Scroll-<br>stopping<br>stories.</b>✳</div>
+          </div>
+          <div class="card-copy">
+            <h3>Social Media Graphics</h3>
+            <p>Scroll-stopping creative assets that keep your feed on-brand.</p>
+          </div>
+        </article>
 
+        <article class="service-card">
+          <div class="card-meta">04 / TACTILE <i class="bi bi-arrow-up-right"></i></div>
+          <div class="visual visual-print">
+            <div class="print-paper"><small>NGDS / PRINT</small><b>Ideas<br>you can<br><em>hold.</em></b><small>BUSINESS
+                · EDITORIAL · PROMO</small></div>
+          </div>
+          <div class="card-copy">
+            <h3>Print Design</h3>
+            <p>Thoughtful print layouts for meaningful, real-world brand moments.</p>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="card-meta">05 / CAMPAIGN <i class="bi bi-arrow-up-right"></i></div>
+          <div class="visual visual-banner">
+            <div class="banner-panel"><small>MAKE SOME NOISE</small><b>BIG<br>IDEAS.</b><small>CAMPAIGN / 2026</small>
+            </div>
+          </div>
+          <div class="card-copy">
+            <h3>Banner & Poster Design</h3>
+            <p>High-impact campaign visuals that communicate at a glance.</p>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="card-meta">06 / EXPERIENCE <i class="bi bi-arrow-up-right"></i></div>
+          <div class="visual visual-packaging">
+            <div class="pack-box"><b>GOOD<br>THINGS.</b><small>PACKED WITH PURPOSE</small></div>
+          </div>
+          <div class="card-copy">
+            <h3>Packaging Design</h3>
+            <p>Packaging that makes the product experience feel complete.</p>
+          </div>
+        </article>
       </div>
+    </section>
 
-    </div>
+    <section class="closing-band">
+      <div>
+        <p class="eyebrow">HAVE A BRAND IN MIND?</p>
+        <h2>Let’s make it<br><em>unforgettable.</em></h2>
+      </div>
+      <a class="closing-cta" href="https://wa.me/918984240820">Discuss your project ↗</a>
+    </section>
 
-  </footer>
+    <footer class="studio-footer">
+      <span>© <span id="year"></span> NEXTGEN DIGITAL SOLUTIONS</span>
+      <span>CREATIVE & BRANDING / NGDS</span>
+      <a href="#top">BACK TO TOP ↑</a>
+    </footer>
+  </main>
 
 
   <!-- =========================================
@@ -926,28 +349,20 @@
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
   <!-- AOS JS -->
   <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- Swiper CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
 
   <!-- SWIPER JS -->
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
   <!-- SweetAlert2 -->
   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-
-
-
-  <!-- =========================================
-       THIRD-PARTY LIBRARIES
-  ========================================== -->
-
-  <!-- Business Card Export -->
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js">
-  </script>
-
-  <!-- QR Code Generator -->
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js">
-  </script>
 
 
   <!-- =========================================

@@ -25,10 +25,14 @@
   <!-- GOOGLE SEARCH CONSOLE -->
   <meta name="google-site-verification" content="SmtPnrOJfZNYAXaPl_lVrdEPqVqv3NhXOeNJGfsc_o0">
 
-  <!-- FAVICON -->
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="shortcut icon" href="/favicon.ico">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <!-- NGDS FAVICON -->
+  <link rel="icon" type="image/png" href="/favicon-96x96.png?v=2" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
+  <link rel="shortcut icon" href="/favicon.ico?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+  <meta name="apple-mobile-web-app-title" content="NextGen Digital Solutions">
+  <link rel="manifest" href="/site.webmanifest?v=2">
 
   <!-- OPEN GRAPH -->
   <meta property="og:type" content="website">
@@ -216,807 +220,406 @@
 
 
 <body>
-  <!-- ================================
-     NGDS PREMIUM NAVIGATION
-================================= -->
 
-  <header class="ngds-header" id="ngdsHeader">
 
-    <nav class="ngds-navbar" aria-label="Main navigation">
+  <div class="ec-page">
 
-      <!-- BRAND -->
-      <a href="/index.html#home" class="ngds-brand" aria-label="NGDS Home">
-        <span class="ngds-logo-box">
-          <img src="/assets/images/logo/logo.png" alt="NextGen Digital Solutions" class="ngds-logo" width="180"
-            height="60" fetchpriority="high" decoding="async">
-        </span>
+    <!-- HEADER -->
+    <header class="ec-header">
 
-        <span class="ngds-brand-info">
-          <strong>NextGen<span class="ngds-brand-dot">.</span></strong>
-          <span class="ngds-brand-subtitle">
-            DIGITAL SOLUTIONS
-            <small>NGDS</small>
-          </span>
-        </span>
+      <a href="../index.html" class="ec-logo">
+        <img src="../assets/images/logo/logo.png" alt="NextGen Digital Solutions">
       </a>
 
-      <!-- MOBILE TOGGLE -->
-      <button class="ngds-menu-toggle" id="ngdsMenuToggle" type="button" aria-label="Open navigation"
-        aria-expanded="false" aria-controls="ngdsNavMenu">
+      <div class="ec-header-label">
         <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <!-- NAVIGATION MENU -->
-      <div class="ngds-nav-menu" id="ngdsNavMenu">
-
-        <div class="ngds-nav-links">
-
-          <a href="/index.html#home" class="ngds-nav-link">
-            <i class="bi bi-house-door"></i>
-            <span>Home</span>
-          </a>
-
-          <a href="/index.html#about" class="ngds-nav-link">
-            <i class="bi bi-buildings"></i>
-            <span>About</span>
-          </a>
-
-          <!-- SERVICES -->
-          <div class="ngds-dropdown" id="ngdsServicesDropdown">
-
-            <button class="ngds-nav-link ngds-dropdown-toggle" id="ngdsServicesToggle" type="button"
-              aria-expanded="false" aria-controls="ngdsServicesMenu">
-              <i class="bi bi-grid"></i>
-              <span>Services</span>
-              <i class="bi bi-chevron-down ngds-chevron"></i>
-            </button>
-
-            <div class="ngds-dropdown-menu" id="ngdsServicesMenu">
-
-              <div class="ngds-dropdown-heading">
-                <span>WHAT WE DO</span>
-                <strong>Digital Solutions For Growth.</strong>
-                <small>Explore our expertise and services.</small>
-              </div>
-
-              <a href="/services/website-development.html">
-                <span class="ngds-service-icon"><i class="bi bi-code-slash"></i></span>
-                <span><b>Website Development</b><small>Websites & Applications</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/website-maintenance.html">
-                <span class="ngds-service-icon"><i class="bi bi-gear-wide-connected"></i></span>
-                <span><b>Website Maintenance</b><small>Updates & Technical Support</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/digital-marketing.html">
-                <span class="ngds-service-icon"><i class="bi bi-megaphone"></i></span>
-                <span><b>Digital Marketing</b><small>Grow Your Online Presence</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/seo-services.html">
-                <span class="ngds-service-icon"><i class="bi bi-search"></i></span>
-                <span><b>SEO Services</b><small>Search Engine Visibility</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/creative-branding.html">
-                <span class="ngds-service-icon"><i class="bi bi-palette"></i></span>
-                <span><b>Creative Branding</b><small>Visual Brand Identity</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/ecommerce-solutions.html">
-                <span class="ngds-service-icon"><i class="bi bi-cart3"></i></span>
-                <span><b>E-Commerce Solutions</b><small>Online Business Solutions</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/hosting-domain.html">
-                <span class="ngds-service-icon"><i class="bi bi-globe2"></i></span>
-                <span><b>Hosting & Domain</b><small>Reliable Infrastructure</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-              <a href="/services/wifi-networking.html">
-                <span class="ngds-service-icon"><i class="bi bi-wifi"></i></span>
-                <span><b>WiFi Networking</b><small>Smart Connectivity</small></span>
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
-
-            </div>
-          </div>
-
-          <a href="/index.html#why-choose-us" class="ngds-nav-link">
-            <i class="bi bi-patch-check"></i>
-            <span>Why Us</span>
-          </a>
-
-          <!-- MORE DROPDOWN -->
-          <div class="ngds-dropdown ngds-more-dropdown">
-
-            <button class="ngds-nav-link ngds-dropdown-toggle" type="button" aria-expanded="false"
-              aria-controls="ngdsMoreMenu">
-              <i class="bi bi-three-dots"></i>
-              <span>Explore</span>
-              <i class="bi bi-chevron-down ngds-chevron"></i>
-            </button>
-
-            <div class="ngds-dropdown-menu ngds-more-menu" id="ngdsMoreMenu">
-
-              <a href="/index.html#founder">
-                <i class="bi bi-person-badge"></i>
-                <span><b>Founder</b><small>Meet our founder</small></span>
-              </a>
-
-              <a href="/index.html#projects">
-                <i class="bi bi-briefcase"></i>
-                <span><b>Projects</b><small>Our work & portfolio</small></span>
-              </a>
-
-              <a href="/index.html#our-process">
-                <i class="bi bi-diagram-3"></i>
-                <span><b>Our Process</b><small>How we work</small></span>
-              </a>
-
-              <a href="/assets/documents/Udyam Registration Certificate.pdf" target="_blank" rel="noopener noreferrer">
-                <i class="bi bi-patch-check"></i>
-                <span><b>MSME Certificate</b><small>Official registration</small></span>
-              </a>
-
-              <a href="/index.html#faq">
-                <i class="bi bi-question-circle"></i>
-                <span><b>FAQ</b><small>Common questions</small></span>
-              </a>
-
-            </div>
-          </div>
-
-          <a href="/index.html#contact" class="ngds-nav-link">
-            <i class="bi bi-envelope"></i>
-            <span>Contact</span>
-          </a>
-
-        </div>
-
-        <!-- RIGHT ACTION -->
-        <div class="ngds-nav-actions">
-
-          <a href="/index.html#contact" class="ngds-nav-cta">
-            <span>Let's Talk</span>
-            <i class="bi bi-arrow-up-right"></i>
-          </a>
-
-        </div>
-
+        E-COMMERCE / DIGITAL COMMERCE
       </div>
-    </nav>
 
-    <div class="ngds-scroll-progress" id="ngdsScrollProgress"></div>
+      <a href="../index.html" class="ec-back-home">
+        <i class="bi bi-arrow-left"></i>
+        BACK TO HOME
+      </a>
 
-  </header>
-
-  <!-- MOBILE BACKDROP -->
-  <div class="ngds-mobile-overlay" id="ngdsMobileOverlay"></div>
-
-
-
-
-
-  <main class="ngds-eco-page">
-
-    <!-- BREADCRUMB -->
-    <nav class="ngds-eco-breadcrumb" aria-label="Breadcrumb">
-      <div class="container">
-        <a href="/">Home</a>
-        <i class="bi bi-chevron-right"></i>
-        <a href="/#services">Services</a>
-        <i class="bi bi-chevron-right"></i>
-        <span aria-current="page">E-Commerce Solutions</span>
-      </div>
-    </nav>
+    </header>
 
     <!-- HERO -->
-    <section class="ngds-eco-hero">
-      <div class="container">
-        <div class="ngds-eco-hero-grid">
+    <section class="ec-hero">
 
-          <div class="ngds-eco-hero-content" data-aos="fade-up">
+      <div class="ec-hero-content">
 
-            <span class="ngds-eco-eyebrow">
-              <span class="ngds-eco-live-dot"></span>
-              E-COMMERCE DEVELOPMENT SOLUTIONS
-            </span>
+        <div class="ec-overline">
+          <span>NGDS SERVICE COLLECTION</span>
+          <span>02 / 13</span>
+        </div>
 
-            <h1>
-              Take Your Business
-              <span>Online. Sell with Confidence.</span>
-            </h1>
+        <div class="ec-hero-tag">
+          <i class="bi bi-bag-check"></i>
+          E-COMMERCE SOLUTIONS
+        </div>
 
-            <p class="ngds-eco-hero-description">
-              Build a professional online store designed around
-              your products, customers and business requirements.
-              NGDS develops e-commerce experiences that bring
-              product discovery, shopping, payments and order
-              management together.
-            </p>
+        <h1>
+          Sell more.<br>
+          <span>Grow</span> beyond<br>
+          <em>boundaries.</em>
+        </h1>
 
-            <div class="ngds-eco-hero-actions">
-              <a href="#eco-services" class="ngds-eco-primary-btn">
-                Explore E-Commerce Services
-                <i class="bi bi-arrow-down-right"></i>
-              </a>
+        <p class="ec-hero-description">
+          Transform your business into a digital storefront.
+          We build e-commerce experiences that make online
+          shopping simple, seamless and effective.
+        </p>
 
-              <a href="#eco-contact" class="ngds-eco-secondary-btn">
-                Discuss Your Store
-                <i class="bi bi-arrow-up-right"></i>
-              </a>
+        <div class="ec-hero-buttons">
+          <a href="#ec-services" class="ec-button-dark">
+            EXPLORE SOLUTIONS
+            <i class="bi bi-arrow-down-right"></i>
+          </a>
+
+          <a href="../contact.html?category=E-Commerce%20Solutions" class="ec-button-text">
+            BUILD YOUR STORE <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
+
+        <div class="ec-hero-foot">
+          <span>COMMERCE / TECHNOLOGY / EXPERIENCE</span>
+          <span>EST. NGDS</span>
+        </div>
+
+      </div>
+
+      <!-- STORE VISUAL -->
+      <div class="ec-hero-visual">
+
+        <div class="ec-visual-heading">
+          <span>YOUR DIGITAL STORE</span>
+          <span>LIVE PREVIEW ↗</span>
+        </div>
+
+        <div class="ec-store-window">
+
+          <div class="ec-store-nav">
+            <strong>THE MARKET.</strong>
+
+            <div class="ec-store-nav-icons">
+              <i class="bi bi-search"></i>
+              <i class="bi bi-person"></i>
+              <i class="bi bi-bag"></i>
+            </div>
+          </div>
+
+          <div class="ec-store-banner">
+
+            <div class="ec-store-banner-content">
+              <span>THE NEW COLLECTION</span>
+              <h2>Discover<br>your style.</h2>
+              <p>Curated products. Better experiences.</p>
+              <div>SHOP NOW ↗</div>
             </div>
 
-            <div class="ngds-eco-hero-meta">
-              <span><i class="bi bi-check-circle-fill"></i> Storefront solutions</span>
-              <span><i class="bi bi-check-circle-fill"></i> Integrated workflows</span>
-              <span><i class="bi bi-check-circle-fill"></i> Business-focused</span>
+            <div class="ec-store-art">
+              <div class="ec-art-circle"></div>
+              <div class="ec-art-product">
+                <i class="bi bi-handbag"></i>
+              </div>
+              <span>NEW<br>ARRIVAL</span>
             </div>
 
           </div>
 
-          <!-- STORE DASHBOARD VISUAL -->
-          <div class="ngds-eco-hero-visual" data-aos="fade-left">
+          <div class="ec-store-products">
 
-            <div class="ngds-eco-visual-top">
-              <span><i class="bi bi-circle-fill"></i> NGDS COMMERCE STUDIO</span>
-              <span>STORE / 001</span>
+            <div class="ec-product">
+              <div class="ec-product-art ec-product-one">
+                <i class="bi bi-watch"></i>
+              </div>
+              <span>ACCESSORIES</span>
+              <strong>Essential Collection</strong>
             </div>
 
-            <div class="ngds-eco-store-window">
-
-              <div class="ngds-eco-store-nav">
-                <strong>YOUR STORE.</strong>
-                <div>
-                  <i class="bi bi-search"></i>
-                  <i class="bi bi-person"></i>
-                  <i class="bi bi-bag"></i>
-                </div>
+            <div class="ec-product">
+              <div class="ec-product-art ec-product-two">
+                <i class="bi bi-headphones"></i>
               </div>
-
-              <div class="ngds-eco-store-banner">
-                <span>YOUR ONLINE BUSINESS</span>
-                <h2>Discover. Shop. Enjoy.</h2>
-                <p>A better way to bring products to customers.</p>
-                <span class="ngds-eco-store-cta">EXPLORE STORE <i class="bi bi-arrow-right"></i></span>
-              </div>
-
-              <div class="ngds-eco-product-heading">
-                <strong>FEATURED COLLECTION</strong>
-                <span>PRODUCT SHOWCASE</span>
-              </div>
-
-              <div class="ngds-eco-product-grid">
-
-                <div class="ngds-eco-product">
-                  <div class="ngds-eco-product-art product-art-one">
-                    <i class="bi bi-bag-heart"></i>
-                  </div>
-                  <span>Product One</span>
-                  <small>Product showcase</small>
-                </div>
-
-                <div class="ngds-eco-product">
-                  <div class="ngds-eco-product-art product-art-two">
-                    <i class="bi bi-gift"></i>
-                  </div>
-                  <span>Product Two</span>
-                  <small>Product showcase</small>
-                </div>
-
-                <div class="ngds-eco-product">
-                  <div class="ngds-eco-product-art product-art-three">
-                    <i class="bi bi-box-seam"></i>
-                  </div>
-                  <span>Product Three</span>
-                  <small>Product showcase</small>
-                </div>
-
-              </div>
-
+              <span>TECHNOLOGY</span>
+              <strong>Modern Essentials</strong>
             </div>
 
-            <div class="ngds-eco-visual-footer">
-              <span>PRODUCTS</span>
-              <span>CHECKOUT</span>
-              <span>ORDERS</span>
+            <div class="ec-product">
+              <div class="ec-product-art ec-product-three">
+                <i class="bi bi-bag"></i>
+              </div>
+              <span>LIFESTYLE</span>
+              <strong>Everyday Collection</strong>
             </div>
 
           </div>
 
         </div>
+
+        <div class="ec-visual-note">
+          <i class="bi bi-stars"></i>
+          DESIGNED FOR DIGITAL COMMERCE
+        </div>
+
+        <div class="ec-side-number">EC — 002</div>
+
       </div>
+
+    </section>
+
+    <!-- STATEMENT -->
+    <section class="ec-statement">
+
+      <div class="ec-statement-label">
+        <span>THE DIGITAL COMMERCE EXPERIENCE</span>
+        <div class="ec-statement-line"></div>
+      </div>
+
+      <h2>
+        Your products deserve<br>
+        a <em>better storefront.</em>
+      </h2>
+
+      <p>
+        From product discovery to order management,
+        we help create the essential digital infrastructure
+        behind your online business.
+      </p>
+
+      <div class="ec-statement-mark">NGDS / 02</div>
+
     </section>
 
     <!-- SERVICES -->
-    <section class="ngds-eco-services" id="eco-services">
-      <div class="container">
+    <section class="ec-services" id="ec-services">
 
-        <div class="ngds-eco-section-heading" data-aos="fade-up">
-          <span class="ngds-eco-eyebrow">WHAT WE BUILD</span>
-
-          <h2>
-            Complete E-Commerce Services
-            <span>For Your Online Business.</span>
-          </h2>
-
-          <p>
-            From setting up your online storefront to managing
-            products, payments and orders, explore the essential
-            e-commerce solutions available at NGDS.
-          </p>
-        </div>
-
-        <div class="row g-4" id="ngdsEcommerceServicesGrid">
-
-          <div class="col-md-6 col-lg-4">
-            <div class="ngds-eco-loading">
-              <span class="spinner-border spinner-border-sm"></span>
-              Loading e-commerce services...
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- E-COMMERCE FEATURES -->
-    <section class="ngds-eco-features">
-      <div class="container">
-
-        <div class="ngds-eco-features-panel" data-aos="fade-up">
-
-          <div class="ngds-eco-features-content">
-            <span class="ngds-eco-eyebrow">ONE CONNECTED STORE EXPERIENCE</span>
-
-            <h2>
-              Every Part of Your Store.
-              <span>Working Together.</span>
-            </h2>
-
-            <p>
-              An online store needs more than a product catalogue.
-              Its customer-facing experience and business operations
-              should work together. We plan e-commerce solutions
-              around the complete shopping and management journey.
-            </p>
-
-            <a href="#eco-contact" class="ngds-eco-primary-btn">
-              Plan Your Online Store
-              <i class="bi bi-arrow-up-right"></i>
-            </a>
-          </div>
-
-          <div class="ngds-eco-feature-list">
-
-            <div>
-              <span><i class="bi bi-shop"></i></span>
-              <div>
-                <strong>Storefront Experience</strong>
-                <small>Product discovery and browsing</small>
-              </div>
-              <i class="bi bi-arrow-up-right"></i>
-            </div>
-
-            <div>
-              <span><i class="bi bi-cart3"></i></span>
-              <div>
-                <strong>Shopping & Checkout</strong>
-                <small>Cart and checkout workflow</small>
-              </div>
-              <i class="bi bi-arrow-up-right"></i>
-            </div>
-
-            <div>
-              <span><i class="bi bi-credit-card"></i></span>
-              <div>
-                <strong>Payment Experience</strong>
-                <small>Supported payment gateway integration</small>
-              </div>
-              <i class="bi bi-arrow-up-right"></i>
-            </div>
-
-            <div>
-              <span><i class="bi bi-clipboard-data"></i></span>
-              <div>
-                <strong>Store Administration</strong>
-                <small>Products, orders and store information</small>
-              </div>
-              <i class="bi bi-arrow-up-right"></i>
-            </div>
-
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- PROCESS -->
-    <section class="ngds-eco-process" id="eco-process">
-      <div class="container">
-
-        <div class="ngds-eco-section-heading" data-aos="fade-up">
-          <span class="ngds-eco-eyebrow">OUR DEVELOPMENT WORKFLOW</span>
-
-          <h2>
-            From Store Idea
-            <span>To Online Launch.</span>
-          </h2>
-
-          <p>
-            A structured development process helps us understand
-            your requirements and build an online store around
-            your business operations.
-          </p>
-        </div>
-
-        <div class="ngds-eco-process-grid">
-
-          <article class="ngds-eco-process-card">
-            <span>01</span>
-            <i class="bi bi-chat-square-text"></i>
-            <h3>Discover</h3>
-            <p>Understand your business model, products, audience and store requirements.</p>
-          </article>
-
-          <article class="ngds-eco-process-card">
-            <span>02</span>
-            <i class="bi bi-diagram-3"></i>
-            <h3>Plan</h3>
-            <p>Define store structure, features, integrations and development scope.</p>
-          </article>
-
-          <article class="ngds-eco-process-card">
-            <span>03</span>
-            <i class="bi bi-palette"></i>
-            <h3>Design</h3>
-            <p>Plan responsive storefront pages and an intuitive shopping experience.</p>
-          </article>
-
-          <article class="ngds-eco-process-card">
-            <span>04</span>
-            <i class="bi bi-code-slash"></i>
-            <h3>Develop</h3>
-            <p>Build the store, product catalogue, cart and agreed integrations.</p>
-          </article>
-
-          <article class="ngds-eco-process-card">
-            <span>05</span>
-            <i class="bi bi-shield-check"></i>
-            <h3>Test</h3>
-            <p>Review shopping flows, forms, checkout and store functionality.</p>
-          </article>
-
-          <article class="ngds-eco-process-card">
-            <span>06</span>
-            <i class="bi bi-rocket-takeoff"></i>
-            <h3>Launch</h3>
-            <p>Prepare the agreed store for deployment and handover.</p>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="ngds-eco-faq" id="eco-faq">
-      <div class="container">
-
-        <div class="ngds-eco-section-heading" data-aos="fade-up">
-          <span class="ngds-eco-eyebrow">FREQUENTLY ASKED QUESTIONS</span>
-
-          <h2>
-            E-Commerce Development
-            <span>FAQs.</span>
-          </h2>
-
-          <p>
-            Find answers to common questions about online store
-            development, payments and store management.
-          </p>
-        </div>
-
-        <div class="ngds-eco-faq-list">
-
-          <details>
-            <summary>What e-commerce services does NGDS provide?</summary>
-            <p>
-              NGDS provides online store development, shopping cart
-              integration, payment gateway integration, product
-              management, order management systems and admin dashboard
-              development.
-            </p>
-          </details>
-
-          <details>
-            <summary>Can you develop a custom online shopping website?</summary>
-            <p>
-              Yes. We can discuss your products, business model,
-              design preferences and required features to plan a
-              custom online store within the agreed project scope.
-            </p>
-          </details>
-
-          <details>
-            <summary>Can you integrate online payment gateways?</summary>
-            <p>
-              Payment gateway integration can be included based on
-              the selected provider, merchant eligibility, account
-              approval and technical requirements.
-            </p>
-          </details>
-
-          <details>
-            <summary>Can I manage products and orders from an admin dashboard?</summary>
-            <p>
-              Yes. An agreed admin dashboard can provide tools to
-              manage product information, catalogue details, orders
-              and relevant store settings.
-            </p>
-          </details>
-
-          <details>
-            <summary>Will my online store work on mobile devices?</summary>
-            <p>
-              We plan responsive layouts so the storefront can adapt
-              to mobile phones, tablets and desktop screens.
-            </p>
-          </details>
-
-          <details>
-            <summary>How much does e-commerce website development cost?</summary>
-            <p>
-              The cost depends on design complexity, number of
-              features, payment integrations, product requirements
-              and administration workflows. Contact NGDS to discuss
-              your project and receive a quotation.
-            </p>
-          </details>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- FINAL CTA -->
-    <section class="ngds-eco-contact" id="eco-contact">
-      <div class="container">
-
-        <div class="ngds-eco-contact-panel" data-aos="zoom-in">
-
-          <span class="ngds-eco-eyebrow">LET'S BUILD YOUR ONLINE STORE</span>
-
-          <h2>
-            Your Products Deserve
-            <span>A Better Online Experience.</span>
-          </h2>
-
-          <p>
-            Tell us about your products, business and e-commerce
-            requirements. Let's discuss a suitable online store
-            solution for your business.
-          </p>
-
-          <a href="https://wa.me/918984240820?text=Hello%20NGDS%2C%20I%20am%20interested%20in%20E-Commerce%20Development%20services."
-            target="_blank" rel="noopener noreferrer" class="ngds-eco-primary-btn">
-            <i class="bi bi-whatsapp"></i>
-            Discuss Your E-Commerce Project
-            <i class="bi bi-arrow-up-right"></i>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-
-
-  <!-- =========================================
-     NGDS PREMIUM FOOTER
-========================================== -->
-
-  <footer class="ngds-footer" id="footer">
-
-    <div class="container ngds-footer-container">
-
-      <!-- FOOTER MAIN -->
-      <div class="ngds-footer-main">
-
-        <!-- BRAND COLUMN -->
-        <div class="ngds-footer-brand">
-
-          <a href="/index.html#home" class="ngds-footer-logo">
-            <img src="/assets/images/logo/logo.png" alt="NextGen Digital Solutions Logo">
-            <span>
-              <strong>NextGen</strong>
-              <small>DIGITAL SOLUTIONS</small>
-            </span>
-          </a>
-
-          <p>
-            Empowering businesses with technology, creativity and
-            digital strategies. We build meaningful digital
-            experiences that help businesses move forward.
-          </p>
-
-          <div class="ngds-footer-badges">
-            <span><i class="bi bi-patch-check-fill"></i> MSME Registered</span>
-            <span><i class="bi bi-shield-check"></i> Digital Solutions</span>
-          </div>
-
-          <!-- GOOGLE REVIEW CTA -->
-          <a href="https://g.page/r/CSrxVehpvmEiECE/review" class="ngds-footer-review" id="ngdsGoogleReviewLink"
-            target="_blank" rel="noopener noreferrer">
-            <span class="ngds-footer-review-icon">
-              <i class="bi bi-google"></i>
-            </span>
-
-            <span>
-              <strong>Enjoyed working with us?</strong>
-              <small>Share your experience on Google</small>
-            </span>
-
-            <i class="bi bi-arrow-up-right"></i>
-          </a>
-
-        </div>
-
-        <!-- COMPANY LINKS -->
-        <div class="ngds-footer-column">
-
-          <h3>Company</h3>
-
-          <ul>
-            <li><a href="/index.html#home">Home</a></li>
-            <li><a href="/index.html#about">About Us</a></li>
-            <li><a href="/index.html#founder">Our Founder</a></li>
-            <li><a href="/index.html#projects">Our Projects</a></li>
-            <li><a href="/index.html#why-choose-us">Why Choose Us</a></li>
-            <li><a href="/index.html#our-process">Our Process</a></li>
-            <li><a href="/index.html#faq">FAQs</a></li>
-            <li><a href="/index.html#contact">Contact Us</a></li>
-          </ul>
-
-        </div>
-
-        <!-- SERVICES LINKS -->
-        <div class="ngds-footer-column">
-
-          <h3>Our Services</h3>
-
-          <ul>
-            <li><a href="/services/website-development.html">Website Development</a></li>
-            <li><a href="/services/website-maintenance.html">Website Maintenance</a></li>
-            <li><a href="/services/digital-marketing.html">Digital Marketing</a></li>
-            <li><a href="/services/seo-services.html">SEO Services</a></li>
-            <li><a href="/services/creative-branding.html">Creative Branding</a></li>
-            <li><a href="/services/ecommerce-solutions.html">E-Commerce Solutions</a></li>
-            <li><a href="/services/hosting-domain.html">Hosting & Domain</a></li>
-            <li><a href="/services/wifi-networking.html">WiFi & Networking</a></li>
-          </ul>
-
-        </div>
-
-        <!-- CONTACT COLUMN -->
-        <div class="ngds-footer-column ngds-footer-contact">
-
-          <h3>Get In Touch</h3>
-
-          <p class="ngds-footer-contact-intro">
-            Have an idea or project in mind? Let's discuss it.
-          </p>
-
-          <a href="mailto:chandankumarpanda0820@gmail.com">
-            <i class="bi bi-envelope"></i>
-            <span>chandankumarpanda0820@gmail.com</span>
-          </a>
-
-          <a href="tel:+918984240820">
-            <i class="bi bi-telephone"></i>
-            <span>+91 89842 40820</span>
-          </a>
-
-          <a href="https://wa.me/918984240820" target="_blank" rel="noopener noreferrer">
-            <i class="bi bi-whatsapp"></i>
-            <span>Chat on WhatsApp</span>
-          </a>
-
-          <div class="ngds-footer-address">
-            <i class="bi bi-geo-alt"></i>
-            <span>
-              House No. 1, Lane No. 1,<br>
-              Near Small Hanuman Temple,<br>
-              Mahaveerpara, Dhanupali,<br>
-              Sambalpur, Odisha, India.
-            </span>
-          </div>
-
-          <a href="https://www.google.com/maps/search/?api=1&query=Mahaveerpara%2C+Dhanupali%2C+Sambalpur%2C+Odisha"
-            target="_blank" rel="noopener noreferrer" class="ngds-footer-directions">
-            Get Directions
-            <i class="bi bi-arrow-up-right"></i>
-          </a>
-
-        </div>
-
-      </div>
-
-      <!-- FOOTER CTA -->
-      <div class="ngds-footer-cta">
+      <div class="ec-services-header">
 
         <div>
-          <span>HAVE A PROJECT IN MIND?</span>
-          <h3>Let's create something meaningful together.</h3>
+          <span class="ec-section-label">OUR E-COMMERCE CAPABILITIES</span>
+          <h2>Everything your<br>store <em>needs.</em></h2>
         </div>
 
-        <a href="/index.html#contact">
-          Start a Project
-          <i class="bi bi-arrow-up-right"></i>
+        <div class="ec-services-side">
+          <span>06 SERVICES</span>
+          <p>
+            Explore our e-commerce solutions and choose
+            the right services for your online business.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="ec-service-list">
+
+        <!-- 01 -->
+        <a class="ec-service-row"
+          href="../contact.html?category=E-Commerce%20Solutions&service=Online%20Store%20Development">
+
+          <span class="ec-service-number">01</span>
+
+          <div class="ec-service-icon">
+            <i class="bi bi-shop-window"></i>
+          </div>
+
+          <div class="ec-service-info">
+            <h3>Online Store Development</h3>
+            <p>Build a professional online store to showcase and sell your products.</p>
+          </div>
+
+          <span class="ec-service-type">STORE BUILDING</span>
+
+          <div class="ec-service-arrow">
+            <i class="bi bi-arrow-up-right"></i>
+          </div>
+
+        </a>
+
+        <!-- 02 -->
+        <a class="ec-service-row"
+          href="../contact.html?category=E-Commerce%20Solutions&service=Shopping%20Cart%20Integration">
+
+          <span class="ec-service-number">02</span>
+
+          <div class="ec-service-icon">
+            <i class="bi bi-cart3"></i>
+          </div>
+
+          <div class="ec-service-info">
+            <h3>Shopping Cart Integration</h3>
+            <p>Make product selection and shopping cart management convenient.</p>
+          </div>
+
+          <span class="ec-service-type">SHOPPING EXPERIENCE</span>
+
+          <div class="ec-service-arrow">
+            <i class="bi bi-arrow-up-right"></i>
+          </div>
+
+        </a>
+
+        <!-- 03 -->
+        <a class="ec-service-row"
+          href="../contact.html?category=E-Commerce%20Solutions&service=Payment%20Gateway%20Integration">
+
+          <span class="ec-service-number">03</span>
+
+          <div class="ec-service-icon">
+            <i class="bi bi-credit-card"></i>
+          </div>
+
+          <div class="ec-service-info">
+            <h3>Payment Gateway Integration</h3>
+            <p>Integrate digital payment options for convenient online transactions.</p>
+          </div>
+
+          <span class="ec-service-type">DIGITAL PAYMENTS</span>
+
+          <div class="ec-service-arrow">
+            <i class="bi bi-arrow-up-right"></i>
+          </div>
+
+        </a>
+
+        <!-- 04 -->
+        <a class="ec-service-row" href="../contact.html?category=E-Commerce%20Solutions&service=Product%20Management">
+
+          <span class="ec-service-number">04</span>
+
+          <div class="ec-service-icon">
+            <i class="bi bi-box-seam"></i>
+          </div>
+
+          <div class="ec-service-info">
+            <h3>Product Management</h3>
+            <p>Organize and manage products, categories and product information.</p>
+          </div>
+
+          <span class="ec-service-type">PRODUCT CONTROL</span>
+
+          <div class="ec-service-arrow">
+            <i class="bi bi-arrow-up-right"></i>
+          </div>
+
+        </a>
+
+        <!-- 05 -->
+        <a class="ec-service-row"
+          href="../contact.html?category=E-Commerce%20Solutions&service=Order%20Management%20System">
+
+          <span class="ec-service-number">05</span>
+
+          <div class="ec-service-icon">
+            <i class="bi bi-clipboard2-check"></i>
+          </div>
+
+          <div class="ec-service-info">
+            <h3>Order Management System</h3>
+            <p>Manage customer orders and track the order processing workflow.</p>
+          </div>
+
+          <span class="ec-service-type">ORDER OPERATIONS</span>
+
+          <div class="ec-service-arrow">
+            <i class="bi bi-arrow-up-right"></i>
+          </div>
+
+        </a>
+
+        <!-- 06 -->
+        <a class="ec-service-row ec-service-featured"
+          href="../contact.html?category=E-Commerce%20Solutions&service=Admin%20Dashboard">
+
+          <span class="ec-service-number">06</span>
+
+          <div class="ec-service-icon">
+            <i class="bi bi-grid-1x2"></i>
+          </div>
+
+          <div class="ec-service-info">
+            <h3>Admin Dashboard</h3>
+            <p>Manage your online store operations from a centralized dashboard.</p>
+          </div>
+
+          <span class="ec-service-type">STORE MANAGEMENT</span>
+
+          <div class="ec-service-arrow">
+            <i class="bi bi-arrow-up-right"></i>
+          </div>
+
         </a>
 
       </div>
 
-      <!-- FOOTER BOTTOM -->
-      <div class="ngds-footer-bottom">
+    </section>
+
+    <!-- BOTTOM CTA -->
+    <section class="ec-cta">
+
+      <div class="ec-cta-left">
+        <span>YOUR BUSINESS. YOUR ONLINE STORE.</span>
+
+        <h2>
+          Ready to enter<br>
+          the <em>digital market?</em>
+        </h2>
 
         <p>
-          © <span id="ngdsFooterYear">2026</span>
-          NextGen Digital Solutions. All Rights Reserved.
+          Let's create an online shopping experience
+          that moves your business forward.
         </p>
 
-        <div class="ngds-footer-bottom-links">
-          <a href="/index.html#home">Back to Top <i class="bi bi-arrow-up"></i></a>
-          <span>Designed with <i class="bi bi-heart-fill"></i> by NGDS</span>
-        </div>
-
+        <a href="../contact.html?category=E-Commerce%20Solutions" class="ec-cta-button">
+          START YOUR E-COMMERCE PROJECT
+          <i class="bi bi-arrow-up-right"></i>
+        </a>
       </div>
 
-    </div>
+      <div class="ec-cta-right">
+        <i class="bi bi-bag-heart"></i>
+        <span>YOUR NEXT<br>CHAPTER STARTS ONLINE.</span>
+      </div>
 
-  </footer>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="ec-footer">
+
+      <a href="../index.html" class="ec-footer-brand">
+        NEXTGEN DIGITAL SOLUTIONS
+      </a>
+
+      <span>BUILDING DIGITAL EXPERIENCES.</span>
+
+      <a href="../index.html" class="ec-footer-home">
+        <i class="bi bi-arrow-left"></i> BACK TO HOME
+      </a>
+
+    </footer>
+
+  </div>
+
 
 
   <!-- =========================================
        BOOTSTRAP JAVASCRIPT
   ========================================== -->
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
 
   <!-- AOS JS -->
   <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- Swiper CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
 
   <!-- SWIPER JS -->
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
   <!-- SweetAlert2 -->
   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-
-
-
-  <!-- =========================================
-       THIRD-PARTY LIBRARIES
-  ========================================== -->
-
-  <!-- Business Card Export -->
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js">
-  </script>
-
-  <!-- QR Code Generator -->
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js">
-  </script>
-
 
   <!-- =========================================
        CUSTOM JAVASCRIPT

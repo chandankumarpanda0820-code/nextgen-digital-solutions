@@ -1,46 +1,18 @@
+
 {
+  "category": "Website Maintenance",
   "services": [
-    {
-      "number": "01",
-      "title": "Website Updates",
-      "category": "CONTENT & UPDATES",
-      "icon": "bi-arrow-repeat",
-      "description": "Keep your website fresh with regular content, image, page and functionality updates."
-    },
-    {
-      "number": "02",
-      "title": "Technical Issue Support",
-      "category": "ERROR RESOLUTION",
-      "icon": "bi-tools",
-      "description": "Resolve website errors, broken links, form issues and other technical problems."
-    },
-    {
-      "number": "03",
-      "title": "Security Monitoring",
-      "category": "WEBSITE PROTECTION",
-      "icon": "bi-shield-check",
-      "description": "Review security settings, updates and potential vulnerabilities to help protect your website."
-    },
-    {
-      "number": "04",
-      "title": "Performance Review",
-      "category": "SPEED & PERFORMANCE",
-      "icon": "bi-speedometer2",
-      "description": "Review website speed, loading time, responsiveness and overall browsing experience."
-    },
-    {
-      "number": "05",
-      "title": "Backup Management",
-      "category": "DATA PROTECTION",
-      "icon": "bi-database-check",
-      "description": "Maintain regular website file and database backups to support data recovery when needed."
-    },
-    {
-      "number": "06",
-      "title": "Technical Assistance",
-      "category": "ONGOING SUPPORT",
-      "icon": "bi-headset",
-      "description": "Get ongoing technical guidance and support for your website maintenance requirements."
-    }
-  ]
+    "Website Updates",
+    "Technical Issue Support",
+    "Security Monitoring",
+    "Performance Review",
+    "Backup Management",
+    "Technical Assistance"
+  ],
+  "contactPage": "../contact.html",
+  "theme": {
+    "background": "#f3f0e8",
+    "text": "#22231f",
+    "accent": "#e34d35"
+  }
 }

@@ -1,46 +1,66 @@
-
 {
-  "description": "NextGen Digital Solutions (NGDS) is a digital solutions company focused on helping businesses establish, strengthen and grow their online presence. We bring together technology, creativity and strategy to deliver practical digital solutions — from website development and branding to digital marketing, SEO and e-commerce.",
-  "approach": {
-    "title": "Our Approach",
-    "text": "We believe every business has different goals. That's why we start by understanding your requirements, identify the right digital strategy, build solutions around your objectives and focus on long-term improvement. Our approach combines thoughtful planning, creative execution and reliable technology."
-  },
-  "values": [
-    {
-      "number": "01",
-      "title": "Innovation",
-      "description": "We explore fresh ideas and modern technologies to create meaningful digital experiences.",
-      "icon": "bi-lightbulb"
+  "about": {
+    "eyebrow": "MORE THAN A DIGITAL AGENCY",
+    "heading": {
+      "line1": "We Turn",
+      "line2": "Ideas",
+      "line3": "Into",
+      "line4": "Possibilities."
     },
-    {
-      "number": "02",
-      "title": "Integrity",
-      "description": "We believe in honest communication, transparency and building trust through our work.",
-      "icon": "bi-shield-check"
+    "intro": "NextGen Digital Solutions (NGDS) is a digital solutions company focused on helping businesses establish, strengthen and grow their digital presence.",
+    "description": "We bring together technology, creativity and strategic thinking to deliver practical digital solutions for businesses and individuals. From website development and digital marketing to software solutions, branding and IT services, we help turn business ideas into meaningful digital experiences.",
+    "cta": {
+      "text": "LET'S BUILD SOMETHING MEANINGFUL",
+      "url": "/contact.html"
     },
-    {
-      "number": "03",
-      "title": "Quality",
-      "description": "We focus on thoughtful execution, attention to detail and dependable digital solutions.",
-      "icon": "bi-gem"
+    "visual": {
+      "label": "THE NGDS PHILOSOPHY",
+      "reference": "EST. / DIGITAL",
+      "monogram": "NGDS",
+      "purposeLabel": "OUR PURPOSE",
+      "purpose": "Technology With Purpose. Creativity With Direction.",
+      "footer": "NEXTGEN DIGITAL SOLUTIONS",
+      "brand": "NGDS"
     },
-    {
-      "number": "04",
-      "title": "Creativity",
-      "description": "We combine design thinking and imagination to help businesses stand apart.",
-      "icon": "bi-palette"
+    "note": {
+      "title": "THINK DIFFERENT.",
+      "description": "Build Better. Move Forward."
     },
-    {
-      "number": "05",
-      "title": "Commitment",
-      "description": "We value responsibility, consistent effort and meaningful client relationships.",
-      "icon": "bi-hand-thumbs-up"
+    "highlightsHeading": {
+      "eyebrow": "THE BIGGER PICTURE",
+      "description": "One ecosystem. Multiple digital possibilities."
     },
-    {
-      "number": "06",
-      "title": "Growth",
-      "description": "We build with a long-term mindset, helping businesses move towards their digital goals.",
-      "icon": "bi-graph-up-arrow"
+    "highlights": [
+      {
+        "number": "01",
+        "title": "Digital First",
+        "description": "Online-focused digital solutions for modern businesses.",
+        "icon": "bi-globe2"
+      },
+      {
+        "number": "02",
+        "title": "Complete Ecosystem",
+        "description": "Multiple digital services under one business ecosystem.",
+        "icon": "bi-layers"
+      },
+      {
+        "number": "03",
+        "title": "Practical Innovation",
+        "description": "Technology and creativity focused on real business needs.",
+        "icon": "bi-lightning-charge"
+      },
+      {
+        "number": "04",
+        "title": "Growth Focused",
+        "description": "Solutions designed to support long-term digital growth.",
+        "icon": "bi-people"
+      }
+    ],
+    "bottom": {
+      "label": "OUR DIGITAL ECOSYSTEM",
+      "count": "13 CATEGORIES / 77 OFFERINGS",
+      "linkText": "EXPLORE WHAT WE DO",
+      "linkUrl": "/#services"
     }
-  ]
+  }
 }

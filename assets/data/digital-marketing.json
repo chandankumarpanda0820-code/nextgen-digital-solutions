@@ -1,47 +1,17 @@
-
 {
+  "category": "Digital Marketing",
   "services": [
-    {
-      "number": "01",
-      "title": "Social Media Marketing",
-      "icon": "bi-share",
-      "description": "Build a strong social media presence, engage your audience and connect your brand with potential customers across digital platforms.",
-      "tags": ["Social Strategy", "Engagement"]
-    },
-    {
-      "number": "02",
-      "title": "Search Engine Optimization",
-      "icon": "bi-search",
-      "description": "Improve your website's search visibility with strategic optimization that helps potential customers discover your business online.",
-      "tags": ["On-Page SEO", "Keyword Research"]
-    },
-    {
-      "number": "03",
-      "title": "Paid Advertising Management",
-      "icon": "bi-bullseye",
-      "description": "Plan and manage targeted advertising campaigns to promote your products and services to relevant audiences across digital channels.",
-      "tags": ["Campaign Strategy", "Ad Management"]
-    },
-    {
-      "number": "04",
-      "title": "Content Marketing",
-      "icon": "bi-file-earmark-text",
-      "description": "Create valuable and engaging content that communicates your brand message and helps build meaningful audience relationships.",
-      "tags": ["Content Strategy", "Creative Content"]
-    },
-    {
-      "number": "05",
-      "title": "Email Marketing",
-      "icon": "bi-envelope-paper",
-      "description": "Connect with your customers through relevant email campaigns, promotional updates and consistent brand communication.",
-      "tags": ["Email Campaigns", "Customer Updates"]
-    },
-    {
-      "number": "06",
-      "title": "Online Brand Promotion",
-      "icon": "bi-megaphone",
-      "description": "Strengthen your brand identity, increase online awareness and promote your business across relevant digital platforms.",
-      "tags": ["Brand Awareness", "Online Promotion"]
-    }
-  ]
+    "Social Media Marketing",
+    "Search Engine Optimization",
+    "Paid Advertising Management",
+    "Content Marketing",
+    "Email Marketing",
+    "Online Brand Promotion"
+  ],
+  "contactPage": "../contact.html",
+  "theme": {
+    "background": "#f3f0e8",
+    "text": "#22231f",
+    "accent": "#e34d35"
+  }
 }

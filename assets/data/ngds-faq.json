@@ -1,0 +1,80 @@
+
+{
+  "faqs": [
+    {
+      "question": "What services does NextGen Digital Solutions provide?",
+      "answer": "NGDS provides website development, website maintenance, digital marketing, SEO, creative and branding, e-commerce solutions, hosting and domain services, WiFi and networking assistance, Android and iOS app development, business management software, custom software development, IT consulting and AI automation solutions.",
+      "category": "Services"
+    },
+    {
+      "question": "Does NGDS develop both websites and mobile applications?",
+      "answer": "Yes. NGDS provides website development as well as Android and iOS application development. The right solution and technology are selected according to your business requirements.",
+      "category": "Development"
+    },
+    {
+      "question": "Can you develop a website according to my business requirements?",
+      "answer": "Yes. We develop business websites, e-commerce websites, portfolios, landing pages, custom web applications and other website solutions based on the project scope and requirements.",
+      "category": "Development"
+    },
+    {
+      "question": "Do you provide custom software development?",
+      "answer": "Yes. NGDS provides custom software solutions such as ERP, CRM, HRM, billing, inventory management and other business management systems. Features are planned according to your operational needs.",
+      "category": "Development"
+    },
+    {
+      "question": "How can I get a price quotation for my project?",
+      "answer": "Contact NGDS with your project requirements. After understanding the scope, features and expected deliverables, we can prepare a suitable quotation or proposal for your project.",
+      "category": "Pricing"
+    },
+    {
+      "question": "How much advance payment is required?",
+      "answer": "Payment terms depend on the project scope and agreed proposal. The advance amount, milestones and remaining payment schedule are communicated before development begins.",
+      "category": "Payments"
+    },
+    {
+      "question": "How long does it take to complete a project?",
+      "answer": "The timeline depends on project complexity, features, integrations and requirements. An estimated timeline and milestones are discussed and agreed upon before development starts.",
+      "category": "Development"
+    },
+    {
+      "question": "Can I request changes during development?",
+      "answer": "Yes. You can discuss feedback and change requests during development. Their impact on scope, cost and timeline will be reviewed and agreed upon before implementation.",
+      "category": "Development"
+    },
+    {
+      "question": "Do you provide domain and hosting services?",
+      "answer": "Yes. NGDS provides domain registration assistance, web hosting, SSL setup, business email setup, website migration and hosting management services.",
+      "category": "Hosting"
+    },
+    {
+      "question": "Will my website work on mobile devices?",
+      "answer": "Responsive design is considered during website development so that the website can adapt to supported mobile phones, tablets and desktop screen sizes. Device and browser testing is included according to the project scope.",
+      "category": "Development"
+    },
+    {
+      "question": "Do you provide website maintenance after delivery?",
+      "answer": "Yes. NGDS offers website maintenance services including website updates, technical issue support, security monitoring, performance reviews and backup management according to the selected service agreement.",
+      "category": "Support"
+    },
+    {
+      "question": "Can NGDS redesign my existing website?",
+      "answer": "Yes. We provide website redesign and modernization services to improve the visual design, usability, responsiveness and overall website experience based on your requirements.",
+      "category": "Development"
+    },
+    {
+      "question": "Do you provide SEO and digital marketing services?",
+      "answer": "Yes. Our services include on-page SEO, off-page SEO, technical SEO, local SEO, keyword research, social media marketing, paid advertising management, content marketing and online brand promotion.",
+      "category": "Marketing"
+    },
+    {
+      "question": "How can I track my project progress?",
+      "answer": "Project updates and milestone progress can be shared through the agreed communication channel. Project tracking and reporting arrangements depend on the service and project agreement.",
+      "category": "Projects"
+    },
+    {
+      "question": "How can I contact NGDS for a new project?",
+      "answer": "You can contact NextGen Digital Solutions through the website contact section, call or WhatsApp at +91 8984240820, or email infonextgendigitalsolution@gmail.com.",
+      "category": "Contact"
+    }
+  ]
+}

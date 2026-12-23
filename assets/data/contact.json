@@ -1,0 +1,38 @@
+{
+  "services": [
+    "Website Development",
+    "Website Maintenance",
+    "Digital Marketing",
+    "SEO Services",
+    "Creative & Branding",
+    "E-Commerce Solutions",
+    "Hosting & Domain",
+    "WiFi & Networking",
+    "App Development",
+    "Business Management Software",
+    "Software Development",
+    "IT Consulting & Support",
+    "AI & Automation Solutions",
+    "Other / Not Sure"
+  ],
+  "process": [
+    {
+      "number": "01",
+      "title": "Share Your Idea",
+      "description": "Tell us about your business, requirements and the solution you are looking for.",
+      "icon": "bi-chat-square-text"
+    },
+    {
+      "number": "02",
+      "title": "Discuss & Plan",
+      "description": "We review your enquiry and discuss the right approach for your project.",
+      "icon": "bi-diagram-3"
+    },
+    {
+      "number": "03",
+      "title": "Move Forward",
+      "description": "Once the scope and proposal are agreed upon, we move towards the next steps.",
+      "icon": "bi-rocket-takeoff"
+    }
+  ]
+}

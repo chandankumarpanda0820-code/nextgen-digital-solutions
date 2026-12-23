@@ -1,69 +1,80 @@
-
 {
+  "profile": {
+    "name": "Chandan Kumar Panda",
+    "url": "https://github.com/chandankumarpanda0820-code"
+  },
+  "filters": [
+    { "label": "All Projects", "value": "all" },
+    { "label": "Portfolio", "value": "portfolio" },
+    { "label": "Web Design", "value": "web-design" },
+    { "label": "Digital Platform", "value": "platform" },
+    { "label": "Education", "value": "education" }
+  ],
   "projects": [
     {
-      "id": "luxora",
+      "id": "portfolio-chandan",
       "number": "01",
+      "name": "Portfolio Chandan",
+      "category": "Personal Portfolio",
+      "filter": "portfolio",
+      "status": "GitHub Repository",
+      "description": "A personal portfolio project created to present professional identity, work and digital presence.",
+      "technologies": [],
+      "image": "/assets/images/projects/portfolio-chandan.webp",
+      "icon": "bi-person-badge",
+      "github": "https://github.com/chandankumarpanda0820-code/Portfolio-chandan"
+    },
+    {
+      "id": "luxora-estates",
+      "number": "02",
       "name": "Luxora Estates",
-      "category": "Business",
-      "filter": "business",
-      "type": "Real Estate Website",
-      "description": "A premium real estate website concept showcasing luxury residences, curated property collections and personalised property services.",
-      "previewTitle": "Exceptional Living.",
-      "previewSubtitle": "Discover the art of luxury real estate.",
-      "previewKicker": "LUXORA ESTATES",
+      "category": "Real Estate",
+      "filter": "web-design",
+      "status": "GitHub Repository",
+      "description": "A real estate website project focused on presenting property-related information through a digital experience.",
+      "technologies": [],
+      "image": "/assets/images/projects/luxora-estates.webp",
       "icon": "bi-buildings",
-      "theme": "luxora",
-      "tags": ["HTML5", "CSS3", "JavaScript", "Bootstrap"],
-      "url": "https://chandankumarpanda0820-code.github.io/luxora-estates/"
+      "github": "https://github.com/chandankumarpanda0820-code/luxora-estates"
     },
     {
       "id": "lifedrop",
-      "number": "02",
-      "name": "LifeDrop",
-      "category": "Social Impact",
-      "filter": "social",
-      "type": "Blood Support Network",
-      "description": "A community-focused platform concept designed to connect patients and families with voluntary blood donors and authorized blood banks.",
-      "previewTitle": "Together, Save Lives.",
-      "previewSubtitle": "Every drop can make a difference.",
-      "previewKicker": "LIFEDROP NETWORK",
-      "icon": "bi-heart-pulse",
-      "theme": "lifedrop",
-      "tags": ["HTML5", "CSS3", "JavaScript", "Bootstrap"],
-      "url": "https://chandankumarpanda0820-code.github.io/LifeDrop/"
-    },
-    {
-      "id": "portfolio",
       "number": "03",
-      "name": "Personal Portfolio",
-      "category": "Personal",
-      "filter": "personal",
-      "type": "Developer Portfolio",
-      "description": "A personal developer portfolio presenting professional interests, technical skills, education, learning journey and selected work.",
-      "previewTitle": "Building Digital Ideas.",
-      "previewSubtitle": "Creative developer portfolio.",
-      "previewKicker": "CHANDAN KUMAR PANDA",
-      "icon": "bi-code-slash",
-      "theme": "portfolio",
-      "tags": ["HTML5", "CSS3", "JavaScript", "React"],
-      "url": "https://chandankumarpanda0820-code.github.io/Portfolio-chandan/"
+      "name": "LifeDrop",
+      "category": "Digital Platform",
+      "filter": "platform",
+      "status": "GitHub Repository",
+      "description": "A digital project built around the LifeDrop name. Explore the repository for its features, implementation and development details.",
+      "technologies": [],
+      "image": "/assets/images/projects/lifedrop.webp",
+      "icon": "bi-droplet-half",
+      "github": "https://github.com/chandankumarpanda0820-code/LifeDrop"
     },
     {
-      "id": "nexora",
+      "id": "chandans-digital-world",
       "number": "04",
+      "name": "Chandan's Digital World",
+      "category": "Personal Brand",
+      "filter": "portfolio",
+      "status": "GitHub Repository",
+      "description": "A personal digital-world project showcasing a distinct online identity and creative direction.",
+      "technologies": [],
+      "image": "/assets/images/projects/chandans-digital-world.webp",
+      "icon": "bi-globe-asia-australia",
+      "github": "https://github.com/chandankumarpanda0820-code/chandans-digital-world"
+    },
+    {
+      "id": "nexora-institute",
+      "number": "05",
       "name": "Nexora Institute",
       "category": "Education",
       "filter": "education",
-      "type": "Education Website",
-      "description": "An education and technology institute website concept presenting programming, professional computer courses and academic learning programs.",
-      "previewTitle": "Create Your Future.",
-      "previewSubtitle": "Learn with purpose. Grow with confidence.",
-      "previewKicker": "NEXORA INSTITUTE",
-      "icon": "bi-mortarboard",
-      "theme": "nexora",
-      "tags": ["HTML5", "CSS3", "JavaScript", "Bootstrap"],
-      "url": "https://chandankumarpanda0820-code.github.io/nexora-institute/"
+      "status": "GitHub Repository",
+      "description": "An institute-focused website project designed around an educational identity and online presence.",
+      "technologies": [],
+      "image": "/assets/images/projects/nexora-institute.webp",
+      "icon": "bi-mortarboard-fill",
+      "github": "https://github.com/chandankumarpanda0820-code/nexora-institute"
     }
   ]
 }
