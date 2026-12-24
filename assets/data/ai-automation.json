@@ -1,0 +1,66 @@
+{
+  "page": {
+    "title": "AI & Automation Solutions",
+    "subtitle": "AI Innovation Lab",
+    "category": "AI & Automation Solutions",
+    "brand": "NextGen Digital Solutions",
+    "shortName": "NGDS",
+    "description": "AI chatbot development, workflow automation and business process automation solutions for businesses in Sambalpur, Odisha and across India.",
+    "theme": {
+      "background": "#f3f0e8",
+      "text": "#22231f",
+      "accent": "#e34d35"
+    }
+  },
+  "services": [
+    {
+      "id": "01",
+      "name": "AI Chatbot Development",
+      "type": "CONVERSATIONAL AI",
+      "icon": "bi-chat-dots",
+      "description": "Build AI-powered chatbots that help handle customer queries, provide information and support conversations.",
+      "category": "AI & Automation Solutions",
+      "url": "../contact.html?category=AI%20%26%20Automation%20Solutions&service=AI%20Chatbot%20Development"
+    },
+    {
+      "id": "02",
+      "name": "Workflow Automation",
+      "type": "CONNECTED OPERATIONS",
+      "icon": "bi-arrow-repeat",
+      "description": "Automate recurring tasks and connect different steps of your business workflows for smoother operations.",
+      "category": "AI & Automation Solutions",
+      "url": "../contact.html?category=AI%20%26%20Automation%20Solutions&service=Workflow%20Automation"
+    },
+    {
+      "id": "03",
+      "name": "Business Process Automation",
+      "type": "BUSINESS INTELLIGENCE",
+      "icon": "bi-gear-wide-connected",
+      "description": "Streamline repetitive business activities and organise operational processes through automation solutions.",
+      "category": "AI & Automation Solutions",
+      "url": "../contact.html?category=AI%20%26%20Automation%20Solutions&service=Business%20Process%20Automation"
+    }
+  ],
+  "process": [
+    {
+      "id": "01",
+      "name": "Discover",
+      "description": "Understand your requirements and identify opportunities."
+    },
+    {
+      "id": "02",
+      "name": "Design",
+      "description": "Plan the AI solution and automation workflow."
+    },
+    {
+      "id": "03",
+      "name": "Develop",
+      "description": "Build and configure the required solution."
+    },
+    {
+      "id": "04",
+      "name": "Deploy",
+      "description": "Test and prepare the solution for implementation."
+    }
+  ]
+}
