@@ -3562,3 +3562,29 @@ body {
     padding: 9px 3px;
   }
 }
+
+.vyora-whatsapp-channel {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  padding: 12px 20px;
+  border: 1px solid #25d366;
+  border-radius: 5px;
+  color: #171717;
+  background: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.vyora-whatsapp-channel:hover {
+  background: #25d366;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+.channel-arrow {
+  font-size: 17px;
+}
